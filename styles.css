@@ -24,6 +24,7 @@ button { font: inherit; touch-action: manipulation; }
 
 .site-header { background: rgba(255,255,255,.94); backdrop-filter: blur(16px); border-color: var(--line); }
 .site-header > div { max-width: 1160px; min-height: 76px; }
+.site-logo { display:block; width:44px; height:44px; flex:0 0 44px; border-radius:13px; box-shadow:0 5px 12px rgba(64,54,143,.18); }
 .site-header h1 { color: var(--ink); letter-spacing: -.025em; }
 .site-header nav { border: 1px solid var(--line); background: #f4f5fa; }
 .site-header nav button { white-space: nowrap; }
