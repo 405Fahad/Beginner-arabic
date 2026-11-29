@@ -15,6 +15,7 @@ html { min-width: 320px; scroll-behavior: smooth; }
 body { margin: 0; color: var(--ink); font-family: Inter, system-ui, sans-serif; background: #f5f6fb; }
 button { font: inherit; touch-action: manipulation; }
 .font-arabic { font-family: Lateef, "Noto Naskh Arabic", serif; }
+.mode-panel[hidden], .category-browser[hidden] { display:none !important; }
 .perspective-1000 { perspective: 1200px; }
 .transform-style-3d { transform-style: preserve-3d; }
 .backface-hidden { backface-visibility: hidden; -webkit-backface-visibility: hidden; }

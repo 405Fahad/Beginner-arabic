@@ -26,9 +26,9 @@
                 </div>
             </div>
             <nav class="flex bg-slate-100 p-1 rounded-xl text-xs font-semibold text-slate-600 w-full sm:w-auto justify-center gap-1">
-                <button onclick="switchMode('flashcards')" id="nav-flashcards" class="px-3 py-1.5 rounded-lg transition bg-white text-indigo-600 shadow-sm"><i class="fa-solid fa-clone mr-1"></i> Flashcards</button>
-                <button onclick="switchMode('sarf')" id="nav-sarf" class="px-3 py-1.5 rounded-lg transition"><i class="fa-solid fa-table-cells-large mr-1"></i> Sarf Tables</button>
-                <button onclick="switchMode('table')" id="nav-table" class="px-3 py-1.5 rounded-lg transition"><i class="fa-solid fa-table mr-1"></i> Master List</button>
+                <button type="button" id="nav-flashcards" class="px-3 py-1.5 rounded-lg transition bg-white text-indigo-600 shadow-sm"><i class="fa-solid fa-clone mr-1"></i> Flashcards</button>
+                <button type="button" id="nav-sarf" class="px-3 py-1.5 rounded-lg transition"><i class="fa-solid fa-table-cells-large mr-1"></i> Sarf Tables</button>
+                <button type="button" id="nav-table" class="px-3 py-1.5 rounded-lg transition"><i class="fa-solid fa-table mr-1"></i> Master List</button>
             </nav>
         </div>
     </header>
@@ -75,7 +75,7 @@
             </div>
 
         <!-- FLASHCARD STUDY MODE -->
-        <section id="mode-flashcards" class="w-full flex flex-col items-center">
+        <section id="mode-flashcards" class="mode-panel w-full flex flex-col items-center">
             <div class="w-full max-w-xl mx-auto flex flex-col items-center">
                 <div class="w-full flex justify-between items-center text-sm font-medium text-slate-500 mb-3 px-1">
                     <div class="flex items-center space-x-3">
@@ -155,7 +155,7 @@
         </section>
 
         <!-- SARF TABLE GENERATOR -->
-        <section id="mode-sarf" class="w-full hidden space-y-5">
+        <section id="mode-sarf" class="mode-panel w-full space-y-5" hidden>
             <div class="sarf-intro">
                 <div>
                     <h2>Sarf table generator <span class="font-arabic" lang="ar" dir="rtl">جَدْوَلُ التَّصْرِيفِ</span></h2>
@@ -193,7 +193,7 @@
         </section>
 
         <!-- MASTER LIST -->
-        <section id="mode-table" class="w-full hidden space-y-4">
+        <section id="mode-table" class="mode-panel w-full space-y-4" hidden>
             <div class="master-list-heading"><h2>Master List</h2><p id="master-list-count"></p></div>
             <div class="master-list-groups" id="terms-list"></div>
         </section>

@@ -43,15 +43,19 @@ function saveMastery() {
 
         window.switchMode = function(mode) {
             ['flashcards', 'sarf', 'table'].forEach(m => {
-                document.getElementById(`mode-${m}`).classList.toggle('hidden', m !== mode);
+                document.getElementById(`mode-${m}`).hidden = m !== mode;
                 const btn = document.getElementById(`nav-${m}`);
                 btn.className = m === mode ? "px-3 py-1.5 rounded-lg transition bg-white text-indigo-600 shadow-sm" : "px-3 py-1.5 rounded-lg transition text-slate-600";
                 btn.setAttribute('aria-current', m === mode ? 'page' : 'false');
             });
-            document.querySelector('.category-browser').classList.toggle('hidden', mode === 'sarf');
+            document.querySelector('.category-browser').hidden = mode === 'sarf';
         }
 
         function init() {
+            ['flashcards', 'sarf', 'table'].forEach(mode => {
+                document.getElementById(`nav-${mode}`).addEventListener('click', () => window.switchMode(mode));
+            });
+            window.switchMode('flashcards');
             renderCategoryList();
             updateCategoryPickerLabel();
             updateDeck();
