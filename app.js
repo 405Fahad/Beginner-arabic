@@ -1,4 +1,5 @@
 const { cards: cardsData, categoryNames } = window.studyData;
+const sarfEngineData = window.sarfEngineData;
 
 const allCategories = [...new Set(cardsData.map(card => card.category))];
 const categoryCardCounts = new Map(allCategories.map(category => [
@@ -41,12 +42,13 @@ function saveMastery() {
         const learningCountEl = document.getElementById('learning-count');
 
         window.switchMode = function(mode) {
-            ['flashcards', 'table'].forEach(m => {
+            ['flashcards', 'sarf', 'table'].forEach(m => {
                 document.getElementById(`mode-${m}`).classList.toggle('hidden', m !== mode);
                 const btn = document.getElementById(`nav-${m}`);
                 btn.className = m === mode ? "px-3 py-1.5 rounded-lg transition bg-white text-indigo-600 shadow-sm" : "px-3 py-1.5 rounded-lg transition text-slate-600";
                 btn.setAttribute('aria-current', m === mode ? 'page' : 'false');
             });
+            document.querySelector('.category-browser').classList.toggle('hidden', mode === 'sarf');
         }
 
         function init() {
@@ -54,6 +56,9 @@ function saveMastery() {
             updateCategoryPickerLabel();
             updateDeck();
             renderTable();
+            populateSarfTypes();
+            document.getElementById('sarf-type').addEventListener('change', populateSarfPatterns);
+            document.getElementById('sarf-form').addEventListener('submit', generateSarfTable);
 
             const picker = document.getElementById('category-picker');
             const pickerToggle = document.getElementById('category-picker-toggle');
@@ -355,6 +360,229 @@ function saveMastery() {
                     </section>
                 `;
             }).join("");
+        }
+
+        function populateSarfTypes() {
+            const select = document.getElementById('sarf-type');
+            select.replaceChildren();
+            Object.entries(sarfEngineData).forEach(([typeId, chapters]) => {
+                const sample = Object.values(chapters).find(chapter => chapter && chapter.type);
+                if (!sample) return;
+                const option = document.createElement('option');
+                option.value = typeId;
+                option.textContent = `${sample.type.transliterated} · ${sample.type.arabic}`;
+                select.append(option);
+            });
+            populateSarfPatterns();
+        }
+
+        function populateSarfPatterns() {
+            const typeId = document.getElementById('sarf-type').value;
+            const select = document.getElementById('sarf-pattern');
+            const chapters = Object.entries(sarfEngineData[typeId] || {})
+                .filter(([, chapter]) => chapter && chapter.exists && chapter.title && chapter['صرف كبير'])
+                .sort(([, first], [, second]) => {
+                    const formOrder = first.form.number - second.form.number;
+                    return formOrder || first.form.english.localeCompare(second.form.english);
+                });
+            select.replaceChildren();
+            chapters.forEach(([key, chapter]) => {
+                const option = document.createElement('option');
+                option.value = key;
+                option.textContent = `${chapter.form.roman} (${chapter.form.english}) · ${chapter.chapter.arabic} · ${chapter.title}`;
+                select.append(option);
+            });
+        }
+
+        function cleanRootLetter(value) {
+            return value.normalize('NFC').trim().replace(/[\u064B-\u065F\u0670\u0640]/g, '');
+        }
+
+        function generateSarfTable(event) {
+            event.preventDefault();
+            const error = document.getElementById('sarf-error');
+            document.getElementById('sarf-output').replaceChildren();
+            const inputIds = ['root-fa', 'root-ayn', 'root-lam'];
+            const letters = inputIds.map(id => cleanRootLetter(document.getElementById(id).value));
+            const validLetters = letters.every(letter => Array.from(letter).length === 1 && /^\p{Script=Arabic}$/u.test(letter));
+            if (!validLetters) {
+                error.textContent = 'Enter one Arabic root letter in each field.';
+                error.classList.remove('hidden');
+                document.getElementById(inputIds[letters.findIndex(letter => Array.from(letter).length !== 1 || !/^\p{Script=Arabic}$/u.test(letter))]).focus();
+                return;
+            }
+
+            const typeId = document.getElementById('sarf-type').value;
+            const chapterKey = document.getElementById('sarf-pattern').value;
+            const template = sarfEngineData[typeId]?.[chapterKey];
+            if (!template) {
+                error.textContent = 'That pattern is not available for this verb type.';
+                error.classList.remove('hidden');
+                return;
+            }
+
+            error.classList.add('hidden');
+            const roots = { ف: letters[0], ع: letters[1], ل: letters[2] };
+            renderSarfResult(replaceSarfRoots(template, roots));
+        }
+
+        // Mirrors @arabiyya/sarf's replaceRoots helper for its browser data bundle.
+        function replaceSarfRoots(chapter, roots) {
+            const replaceValues = value => {
+                if (typeof value === 'string') return value.replace(/[فعل]/g, radical => roots[radical] || radical);
+                if (Array.isArray(value)) return value.map(replaceValues);
+                if (value && typeof value === 'object') {
+                    return Object.fromEntries(Object.entries(value).map(([key, nested]) => [key, replaceValues(nested)]));
+                }
+                return value;
+            };
+            const replaced = replaceValues(chapter);
+            replaced.id = chapter.id;
+            replaced.type = chapter.type;
+            replaced.form = chapter.form;
+            replaced.chapter = chapter.chapter;
+            replaced.root_letters = chapter.root_letters;
+            return replaced;
+        }
+
+        function renderSarfResult(chapter) {
+            const output = document.getElementById('sarf-output');
+            output.replaceChildren();
+            const heading = document.createElement('header');
+            heading.className = 'sarf-result-heading';
+            const headingCopy = document.createElement('div');
+            const verb = document.createElement('h2');
+            verb.className = 'font-arabic';
+            verb.dir = 'rtl';
+            verb.lang = 'ar';
+            verb.textContent = chapter['صرف صغير'].معروف.ماضي;
+            const pattern = document.createElement('p');
+            pattern.textContent = `${chapter.type.transliterated} · Form ${chapter.form.english} · ${chapter.title}`;
+            headingCopy.append(verb, pattern);
+            const printButton = document.createElement('button');
+            printButton.type = 'button';
+            printButton.className = 'sarf-print-button';
+            printButton.textContent = 'Print tables';
+            printButton.addEventListener('click', () => window.print());
+            heading.append(headingCopy, printButton);
+            output.append(heading);
+
+            const small = chapter['صرف صغير'];
+            const large = chapter['صرف كبير'];
+            const active = large.معروف;
+            const passive = large.مجهول;
+            const derived = chapter.مشتق || {};
+
+            const smallHeaders = [
+                'الماضي المعلوم', 'المضارع المعلوم', 'المصدر',
+                'الماضي المجهول', 'المضارع المجهول', 'الأمر', 'النهي',
+                'اسم الفاعل', 'اسم المفعول',
+            ];
+            const smallValues = [
+                small.معروف?.ماضي || '', small.معروف?.مضارع || '', small.مصدر || '',
+                small.مجهول?.ماضي || '', small.مجهول?.مضارع || '', small.أمر || '',
+                small.نهي || '', small.معروف?.فاعل || '', small.مجهول?.مفعول || '',
+            ];
+            appendSarfTable(output, 'الصَّرْفُ الصَّغِيرُ', smallHeaders, [smallValues], { compact: true });
+
+            const pronouns = [
+                ['هُوَ', 'هُوَ'],
+                ['هُمَا_مُذَكَّر', 'هُمَا مُذَكَّر'],
+                ['هُمْ', 'هُمْ'],
+                ['هِيَ', 'هِيَ'],
+                ['هُمَا_مُؤَنَّث', 'هُمَا مُؤَنَّث'],
+                ['هُنَّ', 'هُنَّ'],
+                ['أَنْتَ', 'أَنْتَ'],
+                ['أَنْتُمَا', 'أَنْتُمَا مُذَكَّر'],
+                ['أَنْتُمْ', 'أَنْتُمْ'],
+                ['أَنْتِ', 'أَنْتِ'],
+                ['أَنْتُمَا', 'أَنْتُمَا مُؤَنَّث'],
+                ['أَنْتُنَّ', 'أَنْتُنَّ'],
+                ['أَنَا', 'أَنَا'],
+                ['نَحْنُ', 'نَحْنُ'],
+            ];
+            const headers = [
+                'الماضي المعلوم', 'المضارع المعلوم', 'الماضي المجهول', 'المضارع المجهول',
+                'الأمر', 'النهي', 'اسم الفاعل', 'اسم المفعول',
+            ];
+            // In the RTL table, the final DOM column appears at the far left as the ḍamīr column.
+            headers.push('الضمير');
+
+            const rows = pronouns.map(([key, label], index) => {
+                const row = [
+                    active.ماضي[key], active.مضارع.مرفوع[key],
+                    passive?.ماضي?.[key] || '', passive?.مضارع?.مرفوع?.[key] || '',
+                ];
+                const isSecondPerson = index >= 6 && index <= 11;
+                row.push(isSecondPerson ? active.أمر[key] : '');
+                row.push(isSecondPerson ? `لَا ${active.مضارع.مجزوم[key]}` : '');
+                row.push(isSecondPerson ? getDerivedForm(derived.فاعل, index - 6) : '');
+                row.push(isSecondPerson ? getDerivedForm(derived.مفعول, index - 6) : '');
+                row.push(label);
+                return row;
+            });
+            appendSarfTable(output, 'التَّصْرِيفُ الْكَبِيرُ', headers, rows, {
+                groupBreaks: [3, 6, 9, 12],
+                secondPersonRows: [6, 7, 8, 9, 10, 11],
+                extraColumnIndexes: [4, 5, 6, 7],
+            });
+        }
+
+        function getDerivedForm(derivedNoun, index) {
+            if (!derivedNoun) return '';
+            const forms = [
+                derivedNoun.مُذَكَّر?.مُفْرَد,
+                derivedNoun.مُذَكَّر?.مُثَنَّى,
+                derivedNoun.مُذَكَّر?.جَمْع,
+                derivedNoun.مُؤَنَّث?.مُفْرَد,
+                derivedNoun.مُؤَنَّث?.مُثَنَّى,
+                derivedNoun.مُؤَنَّث?.جَمْع,
+            ];
+            return forms[index] || '';
+        }
+
+        function appendSarfTable(parent, title, headers, rows, options = {}) {
+            const section = document.createElement('section');
+            section.className = 'sarf-result-section';
+            const heading = document.createElement('h3');
+            heading.textContent = title;
+            heading.className = 'sarf-table-title';
+            heading.dir = 'rtl';
+            heading.lang = 'ar';
+            const scroller = document.createElement('div');
+            scroller.className = 'sarf-table-scroll';
+            const table = document.createElement('table');
+            table.className = options.compact ? 'sarf-table sarf-small-table' : 'sarf-table sarf-large-table';
+            table.dir = 'rtl';
+            const thead = document.createElement('thead');
+            const headRow = document.createElement('tr');
+            headers.forEach(label => {
+                const cell = document.createElement('th');
+                cell.scope = 'col';
+                cell.textContent = label;
+                headRow.append(cell);
+            });
+            thead.append(headRow);
+            const tbody = document.createElement('tbody');
+            rows.forEach((row, rowIndex) => {
+                const tableRow = document.createElement('tr');
+                if (options.groupBreaks?.includes(rowIndex)) tableRow.className = 'sarf-group-break';
+                row.forEach((value, index) => {
+                    const isRowHeader = !options.compact && index === row.length - 1;
+                    const cell = document.createElement(isRowHeader ? 'th' : 'td');
+                    if (isRowHeader) cell.scope = 'row';
+                    if (!options.secondPersonRows?.includes(rowIndex) && options.extraColumnIndexes?.includes(index)) {
+                        cell.className = 'sarf-step-empty';
+                    }
+                    cell.textContent = value || '';
+                    tableRow.append(cell);
+                });
+                tbody.append(tableRow);
+            });
+            table.append(thead, tbody);
+            scroller.append(table);
+            section.append(heading, scroller);
+            parent.append(section);
         }
 
         init();

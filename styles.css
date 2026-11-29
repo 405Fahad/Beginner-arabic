@@ -14,7 +14,7 @@
 html { min-width: 320px; scroll-behavior: smooth; }
 body { margin: 0; color: var(--ink); font-family: Inter, system-ui, sans-serif; background: #f5f6fb; }
 button { font: inherit; touch-action: manipulation; }
-.font-arabic { font-family: Amiri, serif; }
+.font-arabic { font-family: Lateef, "Noto Naskh Arabic", serif; }
 .perspective-1000 { perspective: 1200px; }
 .transform-style-3d { transform-style: preserve-3d; }
 .backface-hidden { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
@@ -110,6 +110,54 @@ button { font: inherit; touch-action: manipulation; }
 .master-term-meaning span, .master-term-arabic span { color:var(--muted); font-size:11px; }
 .master-term-arabic { display:flex; flex-direction:column; gap:2px; text-align:right; }
 .master-term-arabic strong { color:var(--accent-dark); font-size:21px; font-weight:700; line-height:1.35; }
+.sarf-intro h2 { display:flex; flex-wrap:wrap; align-items:baseline; gap:9px; margin:0; color:var(--ink); font-size:22px; font-weight:750; }
+.sarf-intro h2 span { color:var(--accent); font-size:24px; }
+.sarf-intro p { margin:6px 0 0; color:var(--muted); font-size:13px; line-height:1.6; }
+.sarf-form { padding:18px; border:1px solid var(--line); border-radius:17px; background:#fff; box-shadow:0 8px 24px rgba(35,43,86,.045); }
+.sarf-form-grid { display:grid; grid-template-columns:1fr 1.4fr; gap:12px; }
+.sarf-field { display:flex; min-width:0; flex-direction:column; gap:6px; }
+.sarf-field > span, .root-fieldset legend { color:var(--ink); font-size:12px; font-weight:700; }
+.sarf-field > span .font-arabic, .root-fieldset legend .font-arabic { margin-inline-start:4px; color:var(--accent-dark); font-size:17px; }
+.sarf-field select, .sarf-field input { width:100%; min-height:42px; padding:9px 11px; border:1px solid var(--line); border-radius:10px; color:var(--ink); background:#fff; font:inherit; font-size:12px; }
+.sarf-field select:focus, .sarf-field input:focus { border-color:#8d84e8; outline:3px solid rgba(101,88,217,.12); }
+.root-fieldset { min-width:0; margin:16px 0 0; padding:0; border:0; }
+.root-fieldset legend { margin-bottom:8px; }
+.root-inputs { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+.root-inputs .sarf-field input { font-family:Lateef,"Noto Naskh Arabic",serif; font-size:28px; line-height:1.2; text-align:center; }
+.sarf-form-footer { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:16px; }
+.sarf-error { margin:0; color:#b54747; font-size:12px; }
+.sarf-generate-button, .sarf-print-button { min-height:40px; padding:9px 14px; border:0; border-radius:10px; color:#fff; background:var(--accent); font-size:12px; font-weight:700; }
+.sarf-generate-button:hover, .sarf-print-button:hover { background:var(--accent-dark); }
+.sarf-output { display:flex; flex-direction:column; gap:15px; }
+.sarf-result-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:17px 19px; border:1px solid #e4e1f6; border-radius:16px; background:linear-gradient(120deg,#fff,#f6f4ff); }
+.sarf-result-heading h2 { margin:0; color:var(--accent-dark); font-size:32px; line-height:1.4; }
+.sarf-result-heading p { margin:5px 0 0; color:var(--muted); font-size:12px; }
+.sarf-result-section { overflow:hidden; border:0; border-radius:0; background:transparent; box-shadow:none; }
+.sarf-result-section > h3 { margin:0; padding:0 0 7px; color:var(--accent); background:transparent; font-family:Lateef,"Noto Naskh Arabic",serif; font-size:24px; font-weight:700; text-align:left; }
+.sarf-table-scroll { overflow-x:auto; overscroll-behavior-x:contain; }
+.sarf-table { width:100%; min-width:980px; border-collapse:collapse; border:1px solid #a7a4c6; background:#fff; text-align:center; }
+.sarf-table th, .sarf-table td { min-width:78px; padding:7px 9px; border:1px solid #d9d7e7; white-space:nowrap; }
+.sarf-table thead th { color:#fff; background:var(--accent-dark); font-family:Lateef,"Noto Naskh Arabic",serif; font-size:20px; font-weight:700; line-height:1.45; }
+.sarf-table tbody th { color:#202020; background:#fff; font-family:Lateef,"Noto Naskh Arabic",serif; font-size:21px; font-weight:700; line-height:1.4; }
+.sarf-table tbody td { color:#151515; font-family:Lateef,"Noto Naskh Arabic",serif; font-size:26px; line-height:1.4; }
+.sarf-table.sarf-large-table tbody th { color:var(--accent-dark); background:#eeeafd; }
+.sarf-table.sarf-large-table .sarf-step-empty { border-color:transparent !important; background:transparent; }
+.sarf-table.sarf-small-table { min-width:880px; }
+.sarf-table.sarf-small-table tbody td { font-size:27px; }
+.sarf-table.sarf-large-table { min-width:960px; }
+.sarf-table thead th { min-width:78px; max-width:118px; white-space:normal; }
+.sarf-table .sarf-group-break > * { border-top:2px solid var(--accent); }
+.sarf-table.sarf-large-table { border:2px solid var(--accent-dark); }
+.sarf-table.sarf-large-table tr > :nth-child(1) { border-right:2px solid var(--accent-dark); }
+.sarf-table.sarf-large-table tr > :nth-child(2) { border-left:2px solid var(--accent-dark); }
+.sarf-table.sarf-large-table tr > :nth-child(4) { border-left:2px solid var(--accent-dark); }
+.sarf-table.sarf-large-table tr > :nth-child(5) { border-right:2px solid var(--accent-dark); }
+.sarf-table.sarf-large-table tr > :nth-child(8) { border-left:2px solid var(--accent-dark); }
+.sarf-table.sarf-large-table tr > :nth-child(9) { border-inline:2px solid var(--accent-dark); }
+.sarf-table.sarf-large-table .sarf-group-break > * { border-top:3px solid var(--accent-dark); }
+.sarf-table.sarf-large-table .sarf-step-empty { border:0 !important; box-shadow:none; }
+.sarf-source { margin:0; color:var(--muted); font-size:10px; text-align:right; }
+.sarf-source code { color:#66718a; }
 footer { color:var(--muted); border-color:var(--line); background:rgba(255,255,255,.8); }
 
 @media (max-width: 700px) {
@@ -139,6 +187,12 @@ footer { color:var(--muted); border-color:var(--line); background:rgba(255,255,2
     .master-category-header { padding:12px 14px; }
     .master-term-row { grid-template-columns:1fr; gap:5px; padding:12px 14px; }
     .master-term-arabic { align-items:flex-end; }
+    .sarf-form { padding:14px; }
+    .sarf-form-grid { grid-template-columns:1fr; }
+    .sarf-result-heading { align-items:flex-start; padding:14px; }
+    .sarf-result-heading h2 { font-size:27px; }
+    .sarf-table.sarf-small-table { min-width:880px; }
+    .sarf-table.sarf-large-table { min-width:960px; }
 }
 @media (max-width: 390px) {
     .site-header h1 { font-size:14px; }
@@ -149,4 +203,16 @@ footer { color:var(--muted); border-color:var(--line); background:rgba(255,255,2
 }
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { scroll-behavior:auto !important; transition-duration:.01ms !important; animation-duration:.01ms !important; }
+}
+
+@media print {
+    body { display:block !important; background:#fff; }
+    .site-header, .page-intro, .category-browser, #mode-flashcards, #mode-table, .sarf-intro, .sarf-form, .sarf-source, footer, .sarf-print-button { display:none !important; }
+    .site-main { width:100%; max-width:none; padding:0; }
+    #mode-sarf { display:block !important; }
+    .sarf-output { gap:8px; }
+    .sarf-result-section { break-inside:avoid; box-shadow:none; }
+    .sarf-table-scroll { overflow:visible; }
+    .sarf-table { min-width:0; font-size:9pt; }
+    .sarf-table th, .sarf-table td { padding:5px 6px; }
 }
