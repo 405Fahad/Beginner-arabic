@@ -1,0 +1,149 @@
+import { el } from '../utils/dom.js';
+import { hasArabicScript } from '../utils/text.js';
+
+/**
+ * Reusable multiple-choice quiz renderer & grader.
+ * Supports stable question IDs, inline per-question feedback, and score/attempt persistence.
+ */
+export function createQuizEngine({ formEl, resultEl, getPriorStats, onAttempt }) {
+    let questions = [];
+    let quizTitle = '';
+
+    function renderPriorSummary() {
+        if (!resultEl) return;
+        const stats = getPriorStats ? getPriorStats() : null;
+        if (stats && stats.attempts > 0) {
+            const pct = stats.total ? Math.round((stats.bestScore / stats.total) * 100) : 0;
+            resultEl.textContent = `Best score: ${stats.bestScore}/${stats.total} (${pct}%) · Attempts: ${stats.attempts}`;
+            resultEl.classList.toggle('is-perfect', stats.total > 0 && stats.bestScore === stats.total);
+            resultEl.hidden = false;
+        } else {
+            resultEl.textContent = '';
+            resultEl.classList.remove('is-perfect');
+        }
+    }
+
+    function render(nextQuestions, title = '') {
+        questions = Array.isArray(nextQuestions) ? nextQuestions : [];
+        quizTitle = title;
+        const fragment = document.createDocumentFragment();
+
+        if (!questions.length) {
+            fragment.append(el('p', { className: 'empty-state', text: 'No quiz questions are available yet.' }));
+            formEl.replaceChildren(fragment);
+            if (resultEl) resultEl.textContent = '';
+            return;
+        }
+
+        questions.forEach((question, index) => {
+            const groupName = `quiz-question-${question.id || index}`;
+            const fieldset = el('fieldset', {
+                className: 'quiz-question',
+                dataset: { questionId: question.id || String(index) }
+            });
+            fieldset.append(el('legend', { text: `${index + 1}. ${question.prompt}` }));
+
+            (question.choices || []).forEach((choice, choiceIndex) => {
+                const radio = el('input', {
+                    attrs: {
+                        type: 'radio',
+                        name: groupName,
+                        value: choiceIndex,
+                        required: 'required'
+                    }
+                });
+                const text = el('span', { text: choice });
+                if (hasArabicScript(choice)) {
+                    text.classList.add('font-arabic');
+                    text.lang = 'ar';
+                    text.dir = 'auto';
+                }
+                fieldset.append(el('label', {}, radio, text));
+            });
+
+            const feedbackBox = el('p', { className: 'quiz-question-feedback', attrs: { hidden: 'hidden' } });
+            fieldset.append(feedbackBox);
+            fragment.append(fieldset);
+        });
+
+        const actions = el('div', { className: 'quiz-actions' },
+            el('button', { className: 'primary-button', text: 'Check answers', attrs: { type: 'submit' } }),
+            el('button', {
+                className: 'secondary-button',
+                text: 'Clear answers',
+                attrs: { type: 'button', 'data-quiz-reset': 'true' }
+            })
+        );
+        fragment.append(actions);
+        formEl.replaceChildren(fragment);
+        renderPriorSummary();
+    }
+
+    function resetAnswers() {
+        formEl.reset();
+        formEl.querySelectorAll('.quiz-question').forEach(fieldset => {
+            fieldset.classList.remove('is-correct', 'is-incorrect');
+            const fb = fieldset.querySelector('.quiz-question-feedback');
+            if (fb) {
+                fb.textContent = '';
+                fb.hidden = true;
+            }
+        });
+        renderPriorSummary();
+    }
+
+    function grade(event) {
+        event.preventDefault();
+        if (!questions.length) return;
+        if (!formEl.reportValidity()) return;
+
+        let score = 0;
+        const fieldsets = formEl.querySelectorAll('.quiz-question');
+        const answers = [];
+
+        questions.forEach((question, index) => {
+            const groupName = `quiz-question-${question.id || index}`;
+            const checked = formEl.querySelector(`input[name="${CSS.escape(groupName)}"]:checked`);
+            const selected = checked ? Number(checked.value) : -1;
+            const correct = selected === question.answer;
+            if (correct) score += 1;
+            answers.push({ questionId: question.id, selected, correct });
+
+            const fieldset = fieldsets[index];
+            if (fieldset) {
+                fieldset.classList.toggle('is-correct', correct);
+                fieldset.classList.toggle('is-incorrect', !correct);
+                const fb = fieldset.querySelector('.quiz-question-feedback');
+                if (fb) {
+                    const prefix = correct ? 'Correct — ' : 'Review — ';
+                    fb.textContent = `${prefix}${question.feedback || ''}`;
+                    fb.hidden = false;
+                }
+            }
+        });
+
+        if (onAttempt) {
+            onAttempt({ score, total: questions.length, answers, title: quizTitle });
+        }
+
+        if (resultEl) {
+            const stats = getPriorStats ? getPriorStats() : null;
+            const bestText = stats ? ` · Best: ${stats.bestScore}/${stats.total} (${stats.attempts} attempt${stats.attempts === 1 ? '' : 's'})` : '';
+            resultEl.textContent = `You got ${score} of ${questions.length} correct${bestText}.`;
+            resultEl.classList.toggle('is-perfect', score === questions.length);
+            resultEl.hidden = false;
+        }
+    }
+
+    formEl.addEventListener('submit', grade);
+    formEl.addEventListener('click', event => {
+        if (event.target.closest('[data-quiz-reset]')) {
+            resetAnswers();
+        }
+    });
+
+    return {
+        render,
+        resetAnswers
+    };
+}

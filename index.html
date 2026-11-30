@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arabic Grammar &amp; Vocabulary</title>
+    <title>Arabic Study Center</title>
     <link rel="icon" type="image/x-icon" href="favicon.ico?v=1">
     <link rel="icon" type="image/png" sizes="48x48" href="favicon.png?v=1">
     <link rel="icon" type="image/svg+xml" href="logo.svg?v=1">
@@ -18,27 +18,138 @@
 
     <header class="site-header bg-white border-b border-slate-200 sticky top-0 z-50">
         <div class="max-w-6xl mx-auto px-4 py-3 flex flex-col sm:flex-row items-center justify-between gap-3">
-            <div class="flex items-center space-x-3">
+            <a href="#home" class="brand-lockup" data-view-link="home">
                 <img class="site-logo" src="logo.svg" alt="" width="44" height="44">
-                <div>
-                    <h1 class="text-lg font-bold text-slate-900 leading-snug">Arabic Grammar & Vocabulary</h1>
-                    <p class="text-xs text-slate-500">Arabic grammar, vocabulary & morphology</p>
-                </div>
-            </div>
-            <nav class="flex bg-slate-100 p-1 rounded-xl text-xs font-semibold text-slate-600 w-full sm:w-auto justify-center gap-1">
-                <button type="button" id="nav-flashcards" class="px-3 py-1.5 rounded-lg transition bg-white text-indigo-600 shadow-sm"><i class="fa-solid fa-clone mr-1"></i> Flashcards</button>
-                <button type="button" id="nav-sarf" class="px-3 py-1.5 rounded-lg transition"><i class="fa-solid fa-table-cells-large mr-1"></i> Sarf Tables</button>
-                <button type="button" id="nav-table" class="px-3 py-1.5 rounded-lg transition"><i class="fa-solid fa-table mr-1"></i> Master List</button>
+                <span class="brand-copy">
+                    <strong>Arabic Study Center</strong>
+                    <small>Arabic grammar, vocabulary &amp; morphology</small>
+                </span>
+            </a>
+            <nav class="primary-nav" aria-label="Primary navigation">
+                <button type="button" id="nav-home" class="is-active" aria-current="page">
+                    <i class="fa-solid fa-house" aria-hidden="true"></i>
+                    <span>Home</span>
+                </button>
+                <button type="button" id="nav-vocabulary">
+                    <i class="fa-solid fa-clone" aria-hidden="true"></i>
+                    <span>Vocabulary</span>
+                    <span class="nav-arabic font-arabic" lang="ar" dir="rtl">المفردات</span>
+                </button>
+                <button type="button" id="nav-terminology">
+                    <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+                    <span>Terminology</span>
+                    <span class="nav-arabic font-arabic" lang="ar" dir="rtl">المصطلحات</span>
+                </button>
+                <button type="button" id="nav-rules">
+                    <i class="fa-solid fa-scroll" aria-hidden="true"></i>
+                    <span>Rules</span>
+                    <span class="nav-arabic font-arabic" lang="ar" dir="rtl">القواعد</span>
+                </button>
+                <button type="button" id="nav-sarf">
+                    <i class="fa-solid fa-table-cells-large" aria-hidden="true"></i>
+                    <span>Sarf Tables</span>
+                    <span class="nav-arabic font-arabic" lang="ar" dir="rtl">الصرف</span>
+                </button>
             </nav>
         </div>
     </header>
 
     <main class="site-main max-w-4xl mx-auto px-4 py-6 w-full flex-grow">
+        <p id="app-error-banner" class="app-error-banner" role="alert" hidden></p>
 
-        <div class="page-intro">
-            <h2>Arabic grammar practice</h2>
-            <p>Study vocabulary, browse categories, or generate Arabic verb conjugation tables.</p>
-        </div>
+        <!-- HOME -->
+        <section id="mode-home" class="mode-panel">
+            <div class="home-hero">
+                <p class="eyebrow">Arabic Study Center</p>
+                <h1>Study Arabic grammar, vocabulary &amp; morphology</h1>
+                <p>Practice vocabulary flashcards, review Arabic grammar terminology, study structured rule lessons with quizzes, or generate verb conjugation tables.</p>
+            </div>
+
+            <div class="study-center-grid">
+                <button type="button" class="study-center-card" data-open-view="vocabulary">
+                    <span class="study-center-icon"><i class="fa-solid fa-clone" aria-hidden="true"></i></span>
+                    <span class="study-center-title">
+                        <span>Vocabulary</span>
+                        <span class="font-arabic" lang="ar" dir="rtl">المفردات</span>
+                    </span>
+                    <span class="study-center-description">Study categorized Arabic words and Sarf verbs with flashcards and a searchable master list.</span>
+                    <span class="study-center-count" id="home-vocabulary-count">Loading vocabulary summary…</span>
+                </button>
+
+                <button type="button" class="study-center-card" data-open-view="terminology">
+                    <span class="study-center-icon"><i class="fa-solid fa-book-open" aria-hidden="true"></i></span>
+                    <span class="study-center-title">
+                        <span>Terminology</span>
+                        <span class="font-arabic" lang="ar" dir="rtl">المصطلحات</span>
+                    </span>
+                    <span class="study-center-description">Review essential Nahw and Sarf terms with Arabic definitions, transliteration, and examples.</span>
+                    <span class="study-center-count" id="home-terminology-count">Loading terminology summary…</span>
+                </button>
+
+                <button type="button" class="study-center-card" data-open-view="rules">
+                    <span class="study-center-icon"><i class="fa-solid fa-scroll" aria-hidden="true"></i></span>
+                    <span class="study-center-title">
+                        <span>Rules</span>
+                        <span class="font-arabic" lang="ar" dir="rtl">القواعد</span>
+                    </span>
+                    <span class="study-center-description">Learn Arabic grammar lessons with reference tables, word breakdowns, flashcards, and quizzes.</span>
+                    <span class="study-center-count" id="home-rules-count">Loading lessons summary…</span>
+                </button>
+            </div>
+
+            <div class="home-tool-link">
+                <div>
+                    <strong>Sarf Table Generator <span class="font-arabic" lang="ar" dir="rtl">جَدْوَلُ التَّصْرِيفِ</span></strong>
+                    <span>Generate complete Arabic verb conjugation tables from any three root letters.</span>
+                </div>
+                <button type="button" class="primary-button" data-open-view="sarf">
+                    <i class="fa-solid fa-table-cells-large" aria-hidden="true"></i>
+                    <span>Open Sarf Generator</span>
+                </button>
+            </div>
+
+            <section class="home-progress-card" aria-label="Local progress and backup">
+                <div class="home-progress-header">
+                    <div>
+                        <strong>Study Progress &amp; Backup</strong>
+                        <p id="home-progress-stats" class="home-progress-stats">0 vocab mastered · 0 terms mastered · 0 lessons completed</p>
+                        <p class="home-progress-note">Saved locally in this browser only. Progress does not sync automatically between browsers or devices.</p>
+                        <p id="home-storage-notice" class="storage-notice" role="status" hidden>Browser storage is currently unavailable; progress will stay active only for this tab session.</p>
+                    </div>
+                    <div class="home-progress-actions">
+                        <button type="button" id="home-resume-btn" class="primary-button" hidden>Resume</button>
+                        <button type="button" id="backup-export-btn" class="secondary-button">
+                            <i class="fa-solid fa-download" aria-hidden="true"></i>
+                            <span>Export JSON</span>
+                        </button>
+                        <button type="button" id="backup-import-btn" class="secondary-button">
+                            <i class="fa-solid fa-upload" aria-hidden="true"></i>
+                            <span>Import JSON</span>
+                        </button>
+                        <input id="backup-import-input" type="file" accept="application/json,.json" hidden>
+                    </div>
+                </div>
+                <p id="backup-status" class="backup-status" role="status" hidden></p>
+                <div id="backup-confirm-panel" class="backup-confirm-panel" hidden>
+                    <p id="backup-confirm-summary"></p>
+                    <div class="backup-confirm-actions">
+                        <button type="button" id="backup-merge-btn" class="primary-button">Merge with existing</button>
+                        <button type="button" id="backup-replace-btn" class="secondary-button">Replace existing</button>
+                        <button type="button" id="backup-cancel-btn" class="secondary-button">Cancel</button>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- VOCABULARY -->
+        <section id="mode-vocabulary" class="mode-panel w-full" hidden>
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Vocabulary</p>
+                    <h1>Vocabulary <span class="font-arabic" lang="ar" dir="rtl">المفردات</span></h1>
+                    <p>Choose categories to practice flashcards or switch to the full categorized word list.</p>
+                </div>
+            </div>
 
             <div class="category-browser" aria-label="Study categories">
                 <button id="category-picker-toggle" class="category-picker-trigger" type="button" aria-expanded="false" aria-controls="category-picker">
@@ -65,8 +176,8 @@
                         <button id="category-clear-all" type="button">Clear selection</button>
                     </div>
                     <div id="category-list" class="category-list" role="group" aria-label="Available categories"></div>
-                    <p id="category-empty" class="category-empty hidden">No categories match that search.</p>
-                    <p id="category-validation" class="category-validation hidden" role="status">Select at least one category.</p>
+                    <p id="category-empty" class="category-empty" hidden>No categories match that search.</p>
+                    <p id="category-validation" class="category-validation" role="status" hidden>Select at least one category.</p>
                     <div class="category-picker-footer">
                         <span id="category-draft-count"></span>
                         <button id="category-apply" type="button">Apply categories</button>
@@ -74,16 +185,22 @@
                 </div>
             </div>
 
-        <!-- FLASHCARD STUDY MODE -->
-        <section id="mode-flashcards" class="mode-panel w-full flex flex-col items-center">
-            <div class="w-full max-w-xl mx-auto flex flex-col items-center">
-                <div class="w-full flex justify-between items-center text-sm font-medium text-slate-500 mb-3 px-1">
+            <div class="section-toolbar">
+                <span id="vocabulary-total" class="section-count">0 vocabulary cards</span>
+                <div class="segmented-control" role="group" aria-label="Vocabulary view">
+                    <button type="button" id="vocabulary-view-cards" class="is-selected" aria-pressed="true">Flashcards</button>
+                    <button type="button" id="vocabulary-view-list" aria-pressed="false">Master List</button>
+                </div>
+            </div>
+
+            <div id="vocabulary-card-view" class="w-full max-w-xl mx-auto flex flex-col items-center">
+                <div class="flashcard-meta w-full">
                     <div class="flex items-center space-x-3">
-                        <span id="card-counter" class="bg-indigo-50 text-indigo-700 px-2.5 py-1 rounded-md text-xs font-bold">Card 1 of 0</span>
-                        <span class="text-xs text-slate-400">Mastered: <strong id="mastered-count" class="text-emerald-600">0</strong> | Review: <strong id="learning-count" class="text-amber-600">0</strong></span>
+                        <span id="card-counter" class="card-counter">Card 1 of 0</span>
+                        <span class="text-xs text-slate-500">Mastered: <strong id="mastered-count" class="text-emerald-600">0</strong> | Review: <strong id="learning-count" class="text-amber-600">0</strong></span>
                     </div>
-                    <button id="speaker-btn" class="hover:text-indigo-600 transition p-2 rounded-full hover:bg-slate-200" title="Listen Audio">
-                        <i class="fa-solid fa-volume-high text-lg"></i>
+                    <button type="button" id="speaker-btn" class="icon-button" title="Listen Audio" aria-label="Listen to Arabic pronunciation">
+                        <i class="fa-solid fa-volume-high"></i>
                     </button>
                 </div>
 
@@ -93,63 +210,285 @@
                 </div>
 
                 <label class="front-language-setting">
-                    <span>Arabic on front</span>
+                    <span>Flip Front With Back</span>
                     <input id="arabic-front-toggle" type="checkbox" role="switch" aria-checked="false">
                     <span class="switch-track" aria-hidden="true"><span></span></span>
                 </label>
 
-                <div class="w-full h-80 sm:h-96 perspective-1000 cursor-pointer" id="flashcard" role="button" tabindex="0" aria-label="Flashcard. Press Enter or Space to flip.">
+                <div class="w-full perspective-1000 cursor-pointer" id="flashcard" role="button" tabindex="0" aria-label="Flashcard. Press Enter or Space to flip.">
                     <div id="card-inner" class="card-inner relative w-full h-full transform-style-3d shadow-xl rounded-2xl bg-white border border-slate-200">
-                        <div class="absolute inset-0 w-full h-full backface-hidden rounded-2xl p-8 flex flex-col justify-between items-center bg-white">
-                            <div class="w-full flex justify-between items-center text-xs font-semibold uppercase tracking-wider text-slate-400">
+                        <div class="flashcard-face flashcard-front backface-hidden">
+                            <div class="flashcard-topline">
                                 <span id="front-category">Category</span>
-                                <span class="text-indigo-500">Click to flip <i class="fa-solid fa-rotate text-xs ml-1"></i></span>
+                                <span>Click to flip <i class="fa-solid fa-rotate ml-1" aria-hidden="true"></i></span>
                             </div>
-                            <div class="text-center my-auto px-4">
-                                <div id="front-text" class="text-2xl sm:text-3xl font-bold text-slate-800">English Text</div>
-                                <div id="front-subtext" class="text-sm text-slate-500 mt-2">Subtext</div>
+                            <div class="flashcard-copy">
+                                <div id="front-text">English Text</div>
+                                <div id="front-subtext">Subtext</div>
                             </div>
-                            <div class="text-xs text-slate-400">Front</div>
+                            <div class="flashcard-foot">Front · Swipe or use arrow keys</div>
                         </div>
 
-                        <div class="absolute inset-0 w-full h-full backface-hidden rotate-y-180 rounded-2xl p-8 flex flex-col justify-between items-center bg-indigo-900 text-white">
-                            <div class="w-full flex justify-between items-center text-xs font-semibold uppercase tracking-wider text-indigo-300">
+                        <div class="flashcard-face flashcard-back backface-hidden rotate-y-180">
+                            <div class="flashcard-topline">
                                 <span id="back-category">Category</span>
-                                <span class="text-indigo-300">Click to flip <i class="fa-solid fa-rotate text-xs ml-1"></i></span>
+                                <span>Click to flip <i class="fa-solid fa-rotate ml-1" aria-hidden="true"></i></span>
                             </div>
-                            <div class="text-center my-auto px-4">
-                                <div id="back-arabic" class="font-arabic text-4xl sm:text-6xl font-bold text-amber-300 leading-relaxed mb-2" dir="rtl">العربية</div>
-                                <div id="back-translit" class="text-base sm:text-lg text-indigo-200 italic font-medium">Transliteration</div>
-                                <div id="back-extra" class="text-xs sm:text-sm text-indigo-100 mt-4 bg-indigo-800/60 p-3 rounded-lg border border-indigo-700/50 max-w-md hidden">Extra</div>
+                            <div class="flashcard-copy">
+                                <div id="back-arabic" class="font-arabic font-bold" dir="rtl">العربية</div>
+                                <div id="back-translit" class="italic font-medium">Transliteration</div>
+                                <div id="back-extra" hidden>Extra</div>
                             </div>
-                            <div class="text-xs text-indigo-300">Back</div>
+                            <div class="flashcard-foot">Back</div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Card review controls -->
-                <div class="flex items-center justify-center space-x-6 w-full mt-6">
-                    <button onclick="markCard(false)" id="still-learning-btn" class="flex-1 max-w-[160px] py-3 px-4 rounded-xl border border-amber-300 bg-amber-50 text-amber-800 hover:bg-amber-100 transition font-semibold flex items-center justify-center space-x-2 shadow-sm">
-                        <i class="fa-solid fa-xmark text-lg"></i>
+                <div class="card-actions w-full">
+                    <button type="button" id="still-learning-btn">
+                        <i class="fa-solid fa-xmark mr-1" aria-hidden="true"></i>
                         <span>Still Learning</span>
                     </button>
-                    <button onclick="markCard(true)" id="know-btn" class="flex-1 max-w-[160px] py-3 px-4 rounded-xl border border-emerald-300 bg-emerald-50 text-emerald-800 hover:bg-emerald-100 transition font-semibold flex items-center justify-center space-x-2 shadow-sm">
-                        <i class="fa-solid fa-check text-lg"></i>
+                    <button type="button" id="know-btn">
+                        <i class="fa-solid fa-check mr-1" aria-hidden="true"></i>
                         <span>Know (Got it)</span>
                     </button>
                 </div>
 
-                <div class="flex items-center justify-between w-full mt-4 px-2">
-                    <button id="prev-btn" class="w-10 h-10 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition flex items-center justify-center shadow-sm">
+                <div class="card-navigation w-full">
+                    <button type="button" id="prev-btn" class="icon-button" aria-label="Previous card">
                         <i class="fa-solid fa-chevron-left"></i>
                     </button>
-                    <div class="flex space-x-2">
-                        <button onclick="shuffleCards()" class="px-3 py-1.5 rounded-lg border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition text-xs font-semibold shadow-sm"><i class="fa-solid fa-shuffle mr-1"></i> Shuffle</button>
-                        <button onclick="resetCards()" class="px-3 py-1.5 rounded-lg border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition text-xs font-semibold shadow-sm"><i class="fa-solid fa-arrow-rotate-right mr-1"></i> Reset</button>
+                    <div>
+                        <button type="button" id="shuffle-btn" class="secondary-button"><i class="fa-solid fa-shuffle" aria-hidden="true"></i> Shuffle</button>
+                        <button type="button" id="reset-btn" class="secondary-button"><i class="fa-solid fa-arrow-rotate-right" aria-hidden="true"></i> Reset</button>
                     </div>
-                    <button id="next-btn" class="w-10 h-10 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition flex items-center justify-center shadow-sm">
+                    <button type="button" id="next-btn" class="icon-button" aria-label="Next card">
                         <i class="fa-solid fa-chevron-right"></i>
                     </button>
+                </div>
+            </div>
+
+            <div id="vocabulary-list-view" class="w-full space-y-4" hidden>
+                <div class="master-list-heading">
+                    <h2>Master List</h2>
+                    <p id="master-list-count"></p>
+                </div>
+                <div class="master-list-toolbar">
+                    <input id="vocabulary-list-search" class="master-list-search" type="search" placeholder="Filter words in selected categories…" autocomplete="off" aria-label="Filter vocabulary list">
+                </div>
+                <div class="master-list-groups" id="terms-list"></div>
+            </div>
+        </section>
+
+        <!-- TERMINOLOGY -->
+        <section id="mode-terminology" class="mode-panel w-full" hidden>
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Terminology</p>
+                    <h1>Terminology <span class="font-arabic" lang="ar" dir="rtl">المصطلحات</span></h1>
+                    <p>Study Arabic grammar and morphology terms with definitions and examples.</p>
+                </div>
+            </div>
+
+            <div class="term-filters">
+                <label>
+                    <span>Group</span>
+                    <select id="term-category-filter">
+                        <option value="all">All groups</option>
+                    </select>
+                </label>
+                <label>
+                    <span>Search terms</span>
+                    <input id="term-search" type="search" placeholder="Search English, Arabic, or definition…" autocomplete="off">
+                </label>
+                <span id="term-count" class="section-count">0 terms</span>
+            </div>
+
+            <div class="section-toolbar">
+                <span class="keyboard-hint">Click card or press Space/Enter to flip · Arrow keys or swipe to navigate</span>
+                <div class="segmented-control" role="group" aria-label="Terminology view">
+                    <button type="button" id="term-view-cards" class="is-selected" aria-pressed="true">Flashcards</button>
+                    <button type="button" id="term-view-list" aria-pressed="false">List</button>
+                </div>
+            </div>
+
+            <div id="term-card-view">
+                <div class="flashcard-meta" style="max-width:720px;">
+                    <div class="flex items-center space-x-3">
+                        <span id="term-card-counter" class="card-counter">Card 1 of 0</span>
+                        <span class="text-xs text-slate-500">Mastered: <strong id="term-mastered-count" class="text-emerald-600">0</strong> | Review: <strong id="term-learning-count" class="text-amber-600">0</strong></span>
+                    </div>
+                    <button type="button" id="term-speaker-btn" class="icon-button" title="Listen Audio" aria-label="Listen to Arabic term">
+                        <i class="fa-solid fa-volume-high"></i>
+                    </button>
+                </div>
+
+                <div class="study-progress" style="max-width:720px;margin-inline:auto;" aria-label="Terminology progress">
+                    <div class="study-progress-track"><span id="term-progress-fill"></span></div>
+                    <span id="term-progress-label">0% mastered</span>
+                </div>
+
+                <div id="term-card" class="term-card" role="button" tabindex="0" aria-label="Terminology flashcard. Press Enter or Space to flip.">
+                    <div class="term-card-front">
+                        <span id="term-card-category" class="term-card-overline">Category</span>
+                        <h2 id="term-question">Term</h2>
+                        <small>Click to reveal Arabic term &amp; definition</small>
+                    </div>
+                    <div class="term-card-back">
+                        <div id="term-arabic" class="font-arabic" lang="ar" dir="rtl"></div>
+                        <p id="term-translit"></p>
+                        <p id="term-definition"></p>
+                        <p id="term-example" class="font-arabic" lang="ar" dir="rtl"></p>
+                    </div>
+                </div>
+
+                <div class="card-actions" style="max-width:720px;">
+                    <button type="button" id="term-review-btn" class="secondary-button">
+                        <i class="fa-solid fa-xmark mr-1" aria-hidden="true"></i>
+                        <span>Still Learning</span>
+                    </button>
+                    <button type="button" id="term-know-btn" class="secondary-button">
+                        <i class="fa-solid fa-check mr-1" aria-hidden="true"></i>
+                        <span>Know (Got it)</span>
+                    </button>
+                </div>
+
+                <div class="card-navigation" style="max-width:720px;">
+                    <button type="button" id="term-prev" class="icon-button" aria-label="Previous term">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <div>
+                        <button type="button" id="term-shuffle-btn" class="secondary-button"><i class="fa-solid fa-shuffle" aria-hidden="true"></i> Shuffle</button>
+                        <button type="button" id="term-reset-btn" class="secondary-button"><i class="fa-solid fa-arrow-rotate-right" aria-hidden="true"></i> Reset</button>
+                    </div>
+                    <button type="button" id="term-next" class="icon-button" aria-label="Next term">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div id="term-list-view" hidden>
+                <div id="terminology-list" class="terminology-list"></div>
+            </div>
+        </section>
+
+        <!-- RULES -->
+        <section id="mode-rules" class="mode-panel w-full" hidden>
+            <div id="rules-catalog">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">Grammar Rules</p>
+                        <h1>Rules <span class="font-arabic" lang="ar" dir="rtl">القواعد</span></h1>
+                        <p>Browse structured Arabic grammar lessons with examples, common mistakes, flashcards, and quizzes.</p>
+                    </div>
+                </div>
+
+                <div class="rules-filters">
+                    <label>
+                        <span>Subject</span>
+                        <select id="rules-subject-filter">
+                            <option value="all">All subjects</option>
+                        </select>
+                    </label>
+                    <label>
+                        <span>Search lessons</span>
+                        <input id="rules-search" type="search" placeholder="Search lesson title or topic…" autocomplete="off">
+                    </label>
+                    <span id="rules-count" class="section-count">0 lessons</span>
+                </div>
+
+                <div id="rules-list" class="rules-grid"></div>
+                <p id="rules-empty" class="empty-state" hidden>No lessons match those filters.</p>
+            </div>
+
+            <div id="rule-detail" class="rule-detail" hidden>
+                <button type="button" id="rules-back" class="text-button">&larr; Back to all rules</button>
+                <div class="rule-detail-heading">
+                    <div class="rule-detail-meta-row">
+                        <p id="rule-subject-label" class="eyebrow"></p>
+                        <button type="button" id="rule-complete-toggle" class="secondary-button rule-complete-toggle" aria-pressed="false">Mark lesson complete</button>
+                    </div>
+                    <h2 id="rule-title"></h2>
+                    <p id="rule-summary"></p>
+                </div>
+
+                <div class="lesson-tabs" role="tablist" aria-label="Lesson activities">
+                    <button type="button" data-lesson-tab="lesson" role="tab" aria-selected="true" class="is-selected">Lesson</button>
+                    <button type="button" data-lesson-tab="flashcards" role="tab" aria-selected="false">Flashcards</button>
+                    <button type="button" data-lesson-tab="quiz" role="tab" aria-selected="false">Quiz</button>
+                </div>
+
+                <div id="lesson-panel-lesson" class="lesson-panel" role="tabpanel">
+                    <section class="lesson-section">
+                        <h3>Explanation</h3>
+                        <p id="rule-explanation"></p>
+                    </section>
+                    <section class="lesson-section">
+                        <h3>Reference Table</h3>
+                        <div class="lesson-table-scroll" id="rule-agreement-table"></div>
+                    </section>
+                    <section class="lesson-section">
+                        <h3>Examples &amp; Word Breakdown</h3>
+                        <div id="rule-examples" class="lesson-examples"></div>
+                    </section>
+                    <section class="lesson-section">
+                        <h3>Common Mistakes</h3>
+                        <div id="rule-mistakes" class="lesson-mistakes"></div>
+                    </section>
+                </div>
+
+                <div id="lesson-panel-flashcards" class="lesson-panel" role="tabpanel" hidden>
+                    <div class="flashcard-meta" style="max-width:760px;">
+                        <div class="flex items-center space-x-3">
+                            <span id="rule-card-counter" class="card-counter">Card 1 of 0</span>
+                            <span class="text-xs text-slate-500">Mastered: <strong id="rule-card-mastered" class="text-emerald-600">0</strong> | Review: <strong id="rule-card-learning" class="text-amber-600">0</strong></span>
+                        </div>
+                    </div>
+
+                    <div class="study-progress" style="max-width:760px;margin-inline:auto;" aria-label="Lesson flashcard progress">
+                        <div class="study-progress-track"><span id="rule-card-progress-fill"></span></div>
+                        <span id="rule-card-progress-label">0% mastered</span>
+                    </div>
+
+                    <div id="rule-flashcard" class="rule-flashcard" role="button" tabindex="0" aria-label="Rule flashcard. Press Enter or Space to flip.">
+                        <span id="rule-card-tag" class="term-card-overline">Rule practice</span>
+                        <p id="rule-card-question"></p>
+                        <div id="rule-card-answer" class="rule-card-answer" hidden>
+                            <span id="rule-card-arabic" class="font-arabic" lang="ar" dir="rtl"></span>
+                            <p id="rule-card-context"></p>
+                        </div>
+                        <small>Click or press Space/Enter to flip</small>
+                    </div>
+
+                    <div class="card-actions" style="max-width:760px;">
+                        <button type="button" id="rule-card-review" class="secondary-button">
+                            <i class="fa-solid fa-xmark mr-1" aria-hidden="true"></i>
+                            <span>Still Learning</span>
+                        </button>
+                        <button type="button" id="rule-card-know" class="secondary-button">
+                            <i class="fa-solid fa-check mr-1" aria-hidden="true"></i>
+                            <span>Know (Got it)</span>
+                        </button>
+                    </div>
+
+                    <div class="card-navigation" style="max-width:760px;">
+                        <button type="button" id="rule-card-prev" class="icon-button" aria-label="Previous rule flashcard">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <div>
+                            <button type="button" id="rule-card-shuffle" class="secondary-button"><i class="fa-solid fa-shuffle" aria-hidden="true"></i> Shuffle</button>
+                            <button type="button" id="rule-card-reset" class="secondary-button"><i class="fa-solid fa-arrow-rotate-right" aria-hidden="true"></i> Reset</button>
+                        </div>
+                        <button type="button" id="rule-card-next" class="icon-button" aria-label="Next rule flashcard">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="lesson-panel-quiz" class="lesson-panel" role="tabpanel" hidden>
+                    <form id="rule-quiz-form" class="rule-quiz"></form>
+                    <div id="rule-quiz-result" class="quiz-result" aria-live="polite"></div>
                 </div>
             </div>
         </section>
@@ -183,7 +522,7 @@
                     </div>
                 </fieldset>
                 <div class="sarf-form-footer">
-                    <p id="sarf-error" class="sarf-error hidden" role="alert"></p>
+                    <p id="sarf-error" class="sarf-error" role="alert" hidden></p>
                     <button type="submit" class="sarf-generate-button"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> Generate tables</button>
                 </div>
             </form>
@@ -192,20 +531,18 @@
             <p class="sarf-source">Patterns and conjugation data: <code>@arabiyya/sarf 6.1.0</code></p>
         </section>
 
-        <!-- MASTER LIST -->
-        <section id="mode-table" class="mode-panel w-full space-y-4" hidden>
-            <div class="master-list-heading"><h2>Master List</h2><p id="master-list-count"></p></div>
-            <div class="master-list-groups" id="terms-list"></div>
-        </section>
-
     </main>
 
-    <footer class="bg-white border-t border-slate-200 py-3 text-center text-xs text-slate-500">
-        Arabic grammar and vocabulary reference
+    <footer class="site-footer">
+        <span>Arabic Study Center · Client-side reference</span>
+        <span>·</span>
+        <a href="#home" data-view-link="home">Home</a>
+        <a href="#vocabulary" data-view-link="vocabulary">Vocabulary</a>
+        <a href="#terminology" data-view-link="terminology">Terminology</a>
+        <a href="#rules" data-view-link="rules">Rules</a>
+        <a href="#sarf" data-view-link="sarf">Sarf Tables</a>
     </footer>
 
-    <script src="data.js" defer></script>
-    <script src="sarf-engine-data.js" defer></script>
-    <script src="app.js" defer></script>
+    <script type="module" src="./src/main.js"></script>
 </body>
 </html>
