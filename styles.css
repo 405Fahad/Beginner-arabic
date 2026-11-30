@@ -17,6 +17,51 @@ button { font: inherit; touch-action: manipulation; }
 .font-arabic { font-family: Lateef, "Noto Naskh Arabic", serif; }
 [hidden], .mode-panel[hidden], .category-browser[hidden] { display:none !important; }
 .hidden { display:none !important; }
+
+/* Keep the page layout self-contained instead of depending on Tailwind's CDN. */
+body.min-h-screen { display:flex; min-height:100vh; flex-direction:column; justify-content:space-between; }
+.flex { display:flex; }
+.flex-col { flex-direction:column; }
+.items-center { align-items:center; }
+.justify-between { justify-content:space-between; }
+.flex-grow { flex-grow:1; }
+.w-full { width:100%; }
+.h-full { height:100%; }
+.relative { position:relative; }
+.sticky { position:sticky; }
+.top-0 { top:0; }
+.z-50 { z-index:50; }
+.mx-auto { margin-inline:auto; }
+.px-4 { padding-inline:1rem; }
+.py-3 { padding-block:.75rem; }
+.py-6 { padding-block:1.5rem; }
+.gap-3 { gap:.75rem; }
+.space-x-3 > :not([hidden]) ~ :not([hidden]) { margin-inline-start:.75rem; }
+.space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-block-start:1rem; }
+.max-w-6xl { max-width:72rem; }
+.max-w-4xl { max-width:56rem; }
+.max-w-xl { max-width:36rem; }
+.bg-white { background-color:#fff; }
+.border { border:1px solid #e2e8f0; }
+.border-b { border-bottom:1px solid #e2e8f0; }
+.border-slate-200 { border-color:#e2e8f0; }
+.rounded-2xl { border-radius:1rem; }
+.shadow-xl { box-shadow:0 20px 25px -5px rgba(15,23,42,.1),0 8px 10px -6px rgba(15,23,42,.1); }
+.cursor-pointer { cursor:pointer; }
+.text-xs { font-size:.75rem; line-height:1rem; }
+.text-slate-800 { color:#1e293b; }
+.text-slate-500 { color:#64748b; }
+.text-emerald-600 { color:#059669; }
+.text-amber-600 { color:#d97706; }
+.font-bold { font-weight:700; }
+.font-medium { font-weight:500; }
+.italic { font-style:italic; }
+.ml-1 { margin-left:.25rem; }
+.mr-1 { margin-right:.25rem; }
+.antialiased { -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; }
+@media (min-width:640px) {
+    .sm\:flex-row { flex-direction:row; }
+}
 .perspective-1000 { perspective: 1200px; }
 .transform-style-3d { transform-style: preserve-3d; }
 .backface-hidden { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
