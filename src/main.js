@@ -8,6 +8,7 @@ import { initTerminologySection } from './sections/terminology.js';
 import { initRulesSection } from './sections/rules.js';
 import { initSarfSection } from './sections/sarf.js';
 import { initCustomSelects } from './components/customSelect.js';
+import { bindAnalyticsConsent, createAnalytics } from './utils/analytics.js';
 
 function showLoadError(view, error) {
     const banner = byId('app-error-banner');
@@ -29,6 +30,9 @@ function clearLoadError() {
 
 function bootstrap() {
     initCustomSelects();
+    const analytics = createAnalytics();
+    analytics.initialize();
+    bindAnalyticsConsent(analytics);
     const progressStore = createProgressStore();
     const contentRegistry = createContentRegistry(progressStore);
     let router = null;
@@ -42,27 +46,32 @@ function bootstrap() {
         vocabulary: initVocabularySection({
             contentRegistry,
             progressStore,
+            analytics,
             isSectionActive: () => router.getActiveView() === 'vocabulary'
         }),
         terminology: initTerminologySection({
             contentRegistry,
             progressStore,
+            analytics,
             isSectionActive: () => router.getActiveView() === 'terminology'
         }),
         rules: initRulesSection({
             contentRegistry,
             progressStore,
+            analytics,
             isSectionActive: () => router.getActiveView() === 'rules',
             onRouteChange: (hash, push) => router.setHashSilently(hash, push)
         }),
         sarf: initSarfSection({
-            contentRegistry
+            contentRegistry,
+            analytics
         })
     };
 
     router = createRouter({
         sections,
         progressStore,
+        onPageView: (view, subRoute) => analytics.trackPageView(view, subRoute),
         onSectionError: showLoadError
     });
 

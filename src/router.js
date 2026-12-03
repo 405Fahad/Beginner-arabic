@@ -20,7 +20,7 @@ export function parseHashRoute(hashString) {
     return { view, subRoute };
 }
 
-export function createRouter({ sections, progressStore, onSectionError }) {
+export function createRouter({ sections, progressStore, onSectionError, onPageView }) {
     let activeView = 'home';
 
     async function navigateTo(view, subRoute = null, { updateUrl = true, push = false } = {}) {
@@ -60,6 +60,8 @@ export function createRouter({ sections, progressStore, onSectionError }) {
                 if (onSectionError) onSectionError(targetView, error);
             }
         }
+        const activeRoute = parseHashRoute(location.hash);
+        if (onPageView) onPageView(activeRoute.view, activeRoute.subRoute);
     }
 
     function syncFromHash() {
@@ -71,6 +73,8 @@ export function createRouter({ sections, progressStore, onSectionError }) {
         if (location.hash === nextHash) return;
         if (push) history.pushState(null, '', nextHash);
         else history.replaceState(null, '', nextHash);
+        const nextRoute = parseHashRoute(nextHash);
+        if (onPageView) onPageView(nextRoute.view, nextRoute.subRoute);
     }
 
     return {

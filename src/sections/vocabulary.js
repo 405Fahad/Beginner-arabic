@@ -3,7 +3,7 @@ import { normalizeSearchQuery } from '../utils/text.js';
 import { createFlashcardSession } from '../components/flashcardSession.js';
 import { renderGroupedList } from '../components/listRenderer.js';
 
-export function initVocabularySection({ contentRegistry, progressStore, isSectionActive }) {
+export function initVocabularySection({ contentRegistry, progressStore, analytics, isSectionActive }) {
     let data = null;
     let loadingPromise = null;
     let initialized = false;
@@ -40,8 +40,19 @@ export function initVocabularySection({ contentRegistry, progressStore, isSectio
         initialArabicFront: progressStore.getPreferences().arabicFront,
         getDeckProgress: () => progressStore.getVocabularyDeckState(),
         onMarkCard: (card, known) => {
+            const eventParams = {
+                module: 'vocabulary',
+                deck_id: 'vocabulary',
+                category: card.category,
+                review_status: known ? 'known' : 'review'
+            };
+            analytics?.track('flashcard_reviewed', eventParams);
+            analytics?.track('vocabulary_reviewed', eventParams);
             progressStore.markVocabularyCard(card.id, known ? 'known' : 'review', card.english);
         },
+        onDeckCompleted: ({ cardCount }) => analytics?.track('flashcard_deck_completed', {
+            module: 'vocabulary', deck_id: 'vocabulary', card_count: cardCount
+        }),
         onResetCards: cards => {
             progressStore.resetVocabularyCards(cards.map(card => card.id));
         },

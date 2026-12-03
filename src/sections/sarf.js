@@ -98,7 +98,7 @@ function appendSarfTable(parent, title, headers, rows, options = {}) {
     );
 }
 
-export function initSarfSection({ contentRegistry }) {
+export function initSarfSection({ contentRegistry, analytics }) {
     let sarfEngineData = null;
     let loadingPromise = null;
     let initialized = false;
@@ -234,6 +234,13 @@ export function initSarfSection({ contentRegistry }) {
         }
         errorEl.hidden = true;
         renderSarfResult(replaceSarfRoots(template, { ف: letters[0], ع: letters[1], ل: letters[2] }));
+        const eventParams = {
+            module: 'sarf',
+            verb_type: typeSelect.value,
+            form_id: patternSelect.value
+        };
+        analytics?.track('sarf_saghir_generated', { ...eventParams, table_type: 'saghir' });
+        analytics?.track('sarf_kabir_generated', { ...eventParams, table_type: 'kabir' });
     }
 
     function bindControls() {

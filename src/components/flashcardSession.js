@@ -22,6 +22,7 @@ export function createFlashcardSession(options) {
         getDeckProgress,
         onMarkCard,
         onResetCards,
+        onDeckCompleted,
         onRenderCard,
         getArabicText = card => card?.arabic || '',
         isSessionActive = () => true
@@ -122,6 +123,9 @@ export function createFlashcardSession(options) {
         currentIndex = activeDeck.length ? currentIndex % activeDeck.length : 0;
         isFlipped = false;
         render();
+        if (known && activeDeck.length === 0 && onDeckCompleted) {
+            onDeckCompleted({ cardCount: allCards.length, lastCard: current });
+        }
     }
 
     function shuffle() {

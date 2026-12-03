@@ -3,7 +3,7 @@ import { normalizeSearchQuery } from '../utils/text.js';
 import { createFlashcardSession } from '../components/flashcardSession.js';
 import { renderGroupedList } from '../components/listRenderer.js';
 
-export function initTerminologySection({ contentRegistry, progressStore, isSectionActive }) {
+export function initTerminologySection({ contentRegistry, progressStore, analytics, isSectionActive }) {
     let data = null;
     let loadingPromise = null;
     let initialized = false;
@@ -31,8 +31,19 @@ export function initTerminologySection({ contentRegistry, progressStore, isSecti
         progressLabelEl: byId('term-progress-label'),
         getDeckProgress: () => progressStore.getTerminologyDeckState(),
         onMarkCard: (card, known) => {
+            const eventParams = {
+                module: 'terminology',
+                deck_id: 'terminology',
+                category: card.category,
+                review_status: known ? 'known' : 'review'
+            };
+            analytics?.track('flashcard_reviewed', eventParams);
+            analytics?.track('terminology_reviewed', eventParams);
             progressStore.markTerminologyCard(card.id, known ? 'known' : 'review', card.english);
         },
+        onDeckCompleted: ({ cardCount }) => analytics?.track('flashcard_deck_completed', {
+            module: 'terminology', deck_id: 'terminology', card_count: cardCount
+        }),
         onResetCards: cards => {
             progressStore.resetTerminologyCards(cards.map(card => card.id));
         },

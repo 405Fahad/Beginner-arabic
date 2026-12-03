@@ -72,3 +72,9 @@ node sarf-main/build-browser-data.mjs
 ## Local development
 
 Because the site uses native ES modules (`<script type="module">`), serve the folder over HTTP locally (for example with VS Code Live Server or `python3 -m http.server 8000`) rather than opening `index.html` directly via `file://`.
+
+## Analytics and privacy
+
+The optional GA4 integration is in `src/utils/analytics.js`. It loads the standard Google tag asynchronously only after the visitor opts in, and is disabled on localhost and `file:` URLs. Analytics consent uses its own `localStorage` key and does not read or modify study progress. The event allowlist sends route and learning-feature counts/IDs only; it excludes answers, scores, search text, Sarf root letters, and progress records. The measurement ID (`G-D93R79Q9L6`) is a public GA4 property identifier, not an API key or credential.
+
+When deploying, check the GA4 web stream's Enhanced Measurement settings: turn off browser-history page changes, form interactions, and site search so GA4 does not add duplicate SPA page views or collect search/form activity outside this integration. Localhost is intentionally excluded, so verify analytics on the deployed site.

@@ -5,9 +5,10 @@ import { hasArabicScript, stripArabicDiacritics } from '../utils/text.js';
  * Reusable quiz renderer & grader for choice and short free-response items.
  * Supports stable question IDs, inline feedback, and score/attempt persistence.
  */
-export function createQuizEngine({ formEl, resultEl, getPriorStats, onAttempt }) {
+export function createQuizEngine({ formEl, resultEl, getPriorStats, onAttempt, onStart }) {
     let questions = [];
     let quizTitle = '';
+    let hasStarted = false;
 
     function normalizeFreeAnswer(value) {
         return stripArabicDiacritics(String(value || ''))
@@ -35,6 +36,7 @@ export function createQuizEngine({ formEl, resultEl, getPriorStats, onAttempt })
     function render(nextQuestions, title = '') {
         questions = Array.isArray(nextQuestions) ? nextQuestions : [];
         quizTitle = title;
+        hasStarted = false;
         const fragment = document.createDocumentFragment();
 
         if (!questions.length) {
@@ -107,6 +109,12 @@ export function createQuizEngine({ formEl, resultEl, getPriorStats, onAttempt })
         renderPriorSummary();
     }
 
+    function markStarted() {
+        if (hasStarted || !questions.length) return;
+        hasStarted = true;
+        if (onStart) onStart({ total: questions.length, title: quizTitle });
+    }
+
     function resetAnswers() {
         formEl.reset();
         formEl.querySelectorAll('.quiz-question').forEach(fieldset => {
@@ -176,6 +184,8 @@ export function createQuizEngine({ formEl, resultEl, getPriorStats, onAttempt })
     }
 
     formEl.addEventListener('submit', grade);
+    formEl.addEventListener('change', markStarted);
+    formEl.addEventListener('input', markStarted);
     formEl.addEventListener('click', event => {
         if (event.target.closest('[data-quiz-reset]')) {
             resetAnswers();

@@ -4,7 +4,7 @@ import { createFlashcardSession } from '../components/flashcardSession.js';
 import { createQuizEngine } from '../components/quizEngine.js';
 import { renderGroupedList } from '../components/listRenderer.js';
 
-export function initRulesSection({ contentRegistry, progressStore, isSectionActive, onRouteChange }) {
+export function initRulesSection({ contentRegistry, progressStore, analytics, isSectionActive, onRouteChange }) {
     let catalog = null;
     let activeRule = null;
     let catalogPromise = null;
@@ -38,7 +38,25 @@ export function initRulesSection({ contentRegistry, progressStore, isSectionActi
             : { masteredIds: [], reviewIds: [] },
         onMarkCard: (card, known) => {
             if (!activeRule) return;
+            const eventParams = {
+                module: activeRule.subject || 'nahw',
+                deck_id: activeRule.id,
+                topic: activeRule.id,
+                category: card.category || card.tag || 'rule',
+                review_status: known ? 'known' : 'review'
+            };
+            analytics?.track('flashcard_reviewed', eventParams);
+            analytics?.track('grammar_rule_reviewed', eventParams);
             progressStore.markRuleCard(activeRule.id, card.id, known ? 'known' : 'review', card.question);
+        },
+        onDeckCompleted: ({ cardCount }) => {
+            if (!activeRule) return;
+            analytics?.track('flashcard_deck_completed', {
+                module: activeRule.subject || 'nahw',
+                deck_id: activeRule.id,
+                topic: activeRule.id,
+                card_count: cardCount
+            });
         },
         onResetCards: cards => {
             if (!activeRule) return;
@@ -76,8 +94,35 @@ export function initRulesSection({ contentRegistry, progressStore, isSectionActi
         formEl: byId('rule-quiz-form'),
         resultEl: byId('rule-quiz-result'),
         getPriorStats: () => activeRule ? progressStore.getRuleQuizStats(activeRule.id) : null,
+        onStart: ({ total }) => {
+            if (!activeRule) return;
+            analytics?.track('quiz_started', {
+                module: activeRule.subject || 'nahw',
+                topic: activeRule.id,
+                deck_id: activeRule.id,
+                question_count: total
+            });
+        },
         onAttempt: ({ score, total }) => {
             if (!activeRule) return;
+            const eventParams = {
+                module: activeRule.subject || 'nahw',
+                topic: activeRule.id,
+                deck_id: activeRule.id,
+                question_count: total
+            };
+            analytics?.track('quiz_completed', eventParams);
+            const tarkibQuestionCount = (activeRule.quiz || []).filter(question =>
+                /tark[iī]b|تركيب/i.test(question.prompt || '')
+            ).length;
+            if (tarkibQuestionCount) {
+                analytics?.track('tarkib_practiced', {
+                    module: activeRule.subject || 'nahw',
+                    topic: activeRule.id,
+                    deck_id: activeRule.id,
+                    question_count: tarkibQuestionCount
+                });
+            }
             progressStore.recordRuleQuizAttempt(activeRule.id, score, total, activeRule.title);
             renderCatalog();
         }
@@ -417,6 +462,11 @@ export function initRulesSection({ contentRegistry, progressStore, isSectionActi
             return;
         }
         activeRule = lesson;
+        if (lesson.subject === 'nahw') {
+            analytics?.track('nahw_topic_opened', {
+                module: 'nahw', topic: lesson.id, deck_id: lesson.id
+            });
+        }
         byId('rules-catalog').hidden = true;
         byId('rule-detail').hidden = false;
 
