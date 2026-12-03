@@ -1,6 +1,9 @@
 // Modular terminology dataset. Add new entries with a stable unique `id`.
 export default {
   "categoryNames": {
+    "Jumla Ismiyyah": "جُمْلَةٌ اسْمِيَّةٌ",
+    "Jumla Fi'liyyah": "جُمْلَةٌ فِعْلِيَّةٌ",
+    "Non-rational plural agreement": "جَمْعُ غَيْرِ الْعَاقِلِ",
     "Grammar Terms": "مُصْطَلَحَاتٌ نَحْوِيَّةٌ",
     "Sarf Patterns": "أَبْوَابُ الصَّرْفِ"
   },
@@ -241,12 +244,12 @@ export default {
     },
     {
       "id": "term-grammar-terms-the-topic-of-a-nominal-sentence",
-      "category": "Grammar Terms",
-      "english": "The topic of a nominal sentence",
+      "category": "Jumla Ismiyyah",
+      "english": "Subject",
       "subtext": "Grammar Term",
       "arabic": "مُبْتَدَأ",
       "translit": "Mubtadaʾ",
-      "extra": "The noun or phrase that a nominal sentence is about. It is commonly in the nominative case. Example: الطَّالِبُ مُجْتَهِدٌ — The student is diligent.",
+      "extra": "The thing you are talking about; in a sentence on its own it is مَعْرِفَةٌ and مَرْفُوعٌ. Example: الرَّجُلُ صَادِقٌ.",
       "tags": [
         "grammar-terms"
       ],
@@ -254,12 +257,12 @@ export default {
     },
     {
       "id": "term-grammar-terms-the-predicate-of-a-nominal-sentence",
-      "category": "Grammar Terms",
-      "english": "The predicate of a nominal sentence",
+      "category": "Jumla Ismiyyah",
+      "english": "Information",
       "subtext": "Grammar Term",
       "arabic": "خَبَر",
       "translit": "Khabar",
-      "extra": "The part of a nominal sentence that gives information about the mubtadaʾ. Example: الطَّالِبُ مُجْتَهِدٌ — مُجْتَهِدٌ is the khabar.",
+      "extra": "The information regarding the مُبْتَدَأ; in a sentence on its own it is نَكِرَةٌ and مَرْفُوعٌ. Example: الرَّجُلُ صَادِقٌ.",
       "tags": [
         "grammar-terms"
       ],

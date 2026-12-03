@@ -34,7 +34,8 @@ export function createDefaultProgressState() {
             arabicFront: false,
             lastVisited: 'home',
             lastRuleId: null,
-            vocabCategories: null
+            vocabCategories: null,
+            termCategories: null
         },
         vocabulary: {
             masteredIds: [],
@@ -100,6 +101,9 @@ export function normalizeProgressState(raw) {
     base.preferences.lastRuleId = typeof prefs.lastRuleId === 'string' ? prefs.lastRuleId : null;
     base.preferences.vocabCategories = Array.isArray(prefs.vocabCategories)
         ? uniqueStringList(prefs.vocabCategories)
+        : null;
+    base.preferences.termCategories = Array.isArray(prefs.termCategories)
+        ? uniqueStringList(prefs.termCategories)
         : null;
 
     const vocabDeck = normalizeDeckState(raw.vocabulary);

@@ -1,4 +1,4 @@
-import { byId, el } from '../utils/dom.js';
+import { byId, el, setMixedScriptText } from '../utils/dom.js';
 import { normalizeSearchQuery } from '../utils/text.js';
 import { createFlashcardSession } from '../components/flashcardSession.js';
 import { renderGroupedList } from '../components/listRenderer.js';
@@ -81,7 +81,7 @@ export function initVocabularySection({ contentRegistry, progressStore, isSectio
             backArabic.classList.toggle('font-arabic', !arabicFront);
             backArabic.dir = arabicFront ? 'ltr' : 'rtl';
             backTranslit.textContent = arabicFront ? (card.subtext || '') : (card.translit || '');
-            backExtra.textContent = card.extra || '';
+            setMixedScriptText(backExtra, card.extra || '');
             backExtra.hidden = !card.extra;
         }
     });

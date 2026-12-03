@@ -22,6 +22,8 @@ A lightweight, static client-side Arabic study site compatible with GitHub Pages
 - `data/terminology.js`: Grammar and morphology term cards.
 - `data/rules/index.js`: Grammar subjects and lesson catalog metadata.
 - `data/rules/lessons/*.js`: Individual lazy-loaded grammar lesson modules.
+- `data/rules/lessons/nominal-sentence-mastery.js`: The FSTU Nahw Unit 2 Section 1 course data in one file: 72 flashcards, 30 quiz exercises (including free-response Tarkīb), 13 worked examples, and the 14-form pronoun table (pp. 33–44, with relevant particle terms from p. 27).
+- `data/rules/lessons/unit-3-phrases-mastery.js`: Selected FSTU Nahw Unit 3 material in one file: Introduction, Parts 1–5, and Part 8 only (pp. 64–75, 83–88), with 85 flashcards, 18 quiz questions, worked Tarkīb examples, reference tables, and lesson terminology collected into Terminology. Parts 6 and 7 are omitted.
 - `sarf-engine-data.js`: Generated Sarf conjugation engine data (lazy-loaded when Sarf Tables is opened).
 
 ### Add a vocabulary card
@@ -52,7 +54,12 @@ Add an object to `cards` in `data/terminology.js` with a unique `id`, `category`
 
 1. Create `data/rules/lessons/<lesson-id>.js` exporting a default lesson object (follow `data/rules/lessons/non-rational-plural-agreement.js` and give each example, mistake, flashcard, and quiz question a unique `id`).
 2. Add its metadata entry (including `modulePath: "./lessons/<lesson-id>.js"`) to `lessons` in `data/rules/index.js`.
-3. Update `rules.lessonCount` in `data/manifest.js`.
+3. Assign a `categoryId` to the lesson and add it to a leaf in `taxonomy` in `data/rules/index.js`. Taxonomy nodes can contain `children` to create nested subject and topic groups; empty leaves appear as places to add future lessons.
+4. Update `rules.lessonCount` in `data/manifest.js`.
+
+Keep `sourceReferences` with the lesson whenever its material comes from a textbook. The verbal-sentence slot matrix in `data/rules/lessons/verbal-sentence-slots.js` shows the supported bilingual table format and cites its printed pages.
+
+If a Rules lesson includes standalone grammatical term cards, add them to that lesson's `terminologyCards` array using the standard terminology-card fields (`category`, optional `categoryArabic`, `english`, `arabic`, and `extra`). The Terminology section collects these from all registered Rules lessons, adds each category to its filters and grouped list, and skips Arabic terms already present there.
 
 ## Sarf tables
 

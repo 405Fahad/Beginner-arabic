@@ -112,6 +112,20 @@ export default {
       "explanation": "The lesson’s common agreement pattern uses the feminine singular demonstrative هَذِهِ with a non-human plural."
     }
   ],
+  "terminologyCards": [
+    {
+      "id": "term-rules-non-rational-plural",
+      "category": "Non-rational plural agreement",
+      "categoryArabic": "جَمْعُ غَيْرِ الْعَاقِلِ",
+      "english": "Non-rational plural",
+      "subtext": "Nahw Term",
+      "arabic": "جَمْعُ غَيْرِ الْعَاقِلِ",
+      "extra": "A plural noun referring to non-human things; this lesson describes its common feminine singular agreement pattern.",
+      "exampleArabic": "هَذِهِ الْكُتُبُ الْجَدِيدَةُ",
+      "tags": ["grammar-terms", "rules"],
+      "difficulty": "beginner"
+    }
+  ],
   "flashcards": [
     {
       "id": "non-rational-plural-agreement-fc-what-is",

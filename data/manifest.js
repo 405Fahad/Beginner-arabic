@@ -5,11 +5,11 @@ export default {
     "categoryCount": 14
   },
   "terminology": {
-    "cardCount": 25,
-    "groupCount": 2
+    "cardCount": 82,
+    "groupCount": 15
   },
   "rules": {
-    "lessonCount": 1,
+    "lessonCount": 4,
     "subjectCount": 2
   }
 };

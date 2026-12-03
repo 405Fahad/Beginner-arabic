@@ -1,4 +1,4 @@
-import { slugifyId } from '../utils/text.js';
+import { slugifyId, stripArabicDiacritics } from '../utils/text.js';
 
 function ensureUniqueIds(items, prefix, fallbackFields) {
     const used = new Set();
@@ -16,6 +16,36 @@ function ensureUniqueIds(items, prefix, fallbackFields) {
         used.add(id);
         return item.id === id ? item : { ...item, id };
     });
+}
+
+function mergeTerminologyCards(baseCards, ruleCards) {
+    const cards = baseCards.map(card => ({ ...card }));
+    const cardsByArabic = new Map();
+    cards.forEach(card => {
+        const key = normalizeArabicTerm(card.arabic);
+        if (key && !cardsByArabic.has(key)) cardsByArabic.set(key, card);
+    });
+    const additions = [];
+    ruleCards.forEach(card => {
+        const key = normalizeArabicTerm(card.arabic);
+        const existing = key ? cardsByArabic.get(key) : null;
+        if (existing) {
+            // Let a rule's textbook section organize an existing terminology card.
+            if (card.category) existing.category = card.category;
+            if (card.categoryArabic) existing.categoryArabic = card.categoryArabic;
+            return;
+        }
+        additions.push(card);
+        if (key) cardsByArabic.set(key, card);
+    });
+    return ensureUniqueIds([...cards, ...additions], 'term', ['category', 'english']);
+}
+
+function normalizeArabicTerm(value) {
+    return stripArabicDiacritics(value)
+        .replace(/[أإآٱ]/g, 'ا')
+        .replace(/\s+/g, ' ')
+        .trim();
 }
 
 export function createContentRegistry(progressStore) {
@@ -70,9 +100,20 @@ export function createContentRegistry(progressStore) {
             return loadCached('terminology', async () => {
                 const mod = await import('../../data/terminology.js');
                 const raw = mod.default;
-                const cards = ensureUniqueIds(raw.cards || [], 'term', ['category', 'english']);
+                const catalog = await this.loadRulesCatalog();
+                const ruleTerminology = (await Promise.all(catalog.lessons.map(async lessonMeta => {
+                    const lesson = await this.loadRuleLesson(lessonMeta.id);
+                    return lesson?.terminologyCards || [];
+                }))).flat();
+                const cards = mergeTerminologyCards(raw.cards || [], ruleTerminology);
+                const categoryNames = { ...(raw.categoryNames || {}) };
+                ruleTerminology.forEach(card => {
+                    if (card.category && !categoryNames[card.category]) {
+                        categoryNames[card.category] = card.categoryArabic || card.category;
+                    }
+                });
                 return {
-                    categoryNames: raw.categoryNames || {},
+                    categoryNames,
                     cards
                 };
             });
@@ -84,6 +125,7 @@ export function createContentRegistry(progressStore) {
                 const raw = mod.default;
                 return {
                     subjects: raw.subjects || [],
+                    taxonomy: raw.taxonomy || [],
                     lessons: raw.lessons || []
                 };
             });

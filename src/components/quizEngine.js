@@ -1,13 +1,22 @@
 import { el } from '../utils/dom.js';
-import { hasArabicScript } from '../utils/text.js';
+import { hasArabicScript, stripArabicDiacritics } from '../utils/text.js';
 
 /**
- * Reusable multiple-choice quiz renderer & grader.
- * Supports stable question IDs, inline per-question feedback, and score/attempt persistence.
+ * Reusable quiz renderer & grader for choice and short free-response items.
+ * Supports stable question IDs, inline feedback, and score/attempt persistence.
  */
 export function createQuizEngine({ formEl, resultEl, getPriorStats, onAttempt }) {
     let questions = [];
     let quizTitle = '';
+
+    function normalizeFreeAnswer(value) {
+        return stripArabicDiacritics(String(value || ''))
+            .replace(/[أإآٱ]/g, 'ا')
+            .toLocaleLowerCase()
+            .replace(/[^\p{L}\p{N}]+/gu, ' ')
+            .trim()
+            .replace(/\s+/g, ' ');
+    }
 
     function renderPriorSummary() {
         if (!resultEl) return;
@@ -43,23 +52,42 @@ export function createQuizEngine({ formEl, resultEl, getPriorStats, onAttempt })
             });
             fieldset.append(el('legend', { text: `${index + 1}. ${question.prompt}` }));
 
-            (question.choices || []).forEach((choice, choiceIndex) => {
-                const radio = el('input', {
+            if (question.type === 'text') {
+                const input = el('input', {
+                    className: 'quiz-text-answer',
                     attrs: {
-                        type: 'radio',
+                        type: 'text',
                         name: groupName,
-                        value: choiceIndex,
-                        required: 'required'
+                        required: 'required',
+                        autocomplete: 'off',
+                        autocapitalize: 'off',
+                        spellcheck: 'false',
+                        'aria-label': question.answerLabel || 'Type your answer'
                     }
                 });
-                const text = el('span', { text: choice });
-                if (hasArabicScript(choice)) {
-                    text.classList.add('font-arabic');
-                    text.lang = 'ar';
-                    text.dir = 'auto';
-                }
-                fieldset.append(el('label', {}, radio, text));
-            });
+                input.lang = 'ar';
+                input.dir = 'auto';
+                fieldset.append(el('label', { className: 'quiz-text-answer-label' },
+                    el('span', { text: question.answerLabel || 'Your answer' }), input));
+            } else {
+                (question.choices || []).forEach((choice, choiceIndex) => {
+                    const radio = el('input', {
+                        attrs: {
+                            type: 'radio',
+                            name: groupName,
+                            value: choiceIndex,
+                            required: 'required'
+                        }
+                    });
+                    const text = el('span', { text: choice });
+                    if (hasArabicScript(choice)) {
+                        text.classList.add('font-arabic');
+                        text.lang = 'ar';
+                        text.dir = 'auto';
+                    }
+                    fieldset.append(el('label', {}, radio, text));
+                });
+            }
 
             const feedbackBox = el('p', { className: 'quiz-question-feedback', attrs: { hidden: 'hidden' } });
             fieldset.append(feedbackBox);
@@ -103,9 +131,18 @@ export function createQuizEngine({ formEl, resultEl, getPriorStats, onAttempt })
 
         questions.forEach((question, index) => {
             const groupName = `quiz-question-${question.id || index}`;
-            const checked = formEl.querySelector(`input[name="${CSS.escape(groupName)}"]:checked`);
-            const selected = checked ? Number(checked.value) : -1;
-            const correct = selected === question.answer;
+            let selected;
+            let correct;
+            if (question.type === 'text') {
+                selected = formEl.querySelector(`input[name="${CSS.escape(groupName)}"]`)?.value || '';
+                const normalized = normalizeFreeAnswer(selected);
+                const accepted = question.acceptedAnswers || [question.answerText || ''];
+                correct = accepted.some(answer => normalizeFreeAnswer(answer) === normalized);
+            } else {
+                const checked = formEl.querySelector(`input[name="${CSS.escape(groupName)}"]:checked`);
+                selected = checked ? Number(checked.value) : -1;
+                correct = selected === question.answer;
+            }
             if (correct) score += 1;
             answers.push({ questionId: question.id, selected, correct });
 
@@ -116,7 +153,10 @@ export function createQuizEngine({ formEl, resultEl, getPriorStats, onAttempt })
                 const fb = fieldset.querySelector('.quiz-question-feedback');
                 if (fb) {
                     const prefix = correct ? 'Correct — ' : 'Review — ';
-                    fb.textContent = `${prefix}${question.feedback || ''}`;
+                    const answerText = question.type === 'text' && !correct && question.answerText
+                        ? ` Answer: ${question.answerText}.`
+                        : '';
+                    fb.textContent = `${prefix}${question.feedback || ''}${answerText}`;
                     fb.hidden = false;
                 }
             }

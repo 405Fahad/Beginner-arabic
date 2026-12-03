@@ -1,4 +1,4 @@
-import { byId, el } from '../utils/dom.js';
+import { byId, el, setMixedScriptText } from '../utils/dom.js';
 import { normalizeSearchQuery } from '../utils/text.js';
 import { createFlashcardSession } from '../components/flashcardSession.js';
 import { renderGroupedList } from '../components/listRenderer.js';
@@ -8,10 +8,11 @@ export function initTerminologySection({ contentRegistry, progressStore, isSecti
     let loadingPromise = null;
     let initialized = false;
     let activeTerms = [];
+    let activeCategories = new Set();
+    let draftCategories = new Set();
     let currentSubview = 'cards';
 
     const termCard = byId('term-card');
-    const categorySelect = byId('term-category-filter');
     const searchInput = byId('term-search');
 
     const session = createFlashcardSession({
@@ -37,33 +38,128 @@ export function initTerminologySection({ contentRegistry, progressStore, isSecti
         },
         isSessionActive: () => isSectionActive() && !byId('term-card-view').hidden,
         onRenderCard: ({ card, isComplete, isEmpty, isFlipped }) => {
-            termCard.classList.toggle('is-flipped', isFlipped);
+            byId('term-card-inner').classList.toggle('flipped', isFlipped);
             if (isEmpty || isComplete || !card) {
                 byId('term-card-category').textContent = isComplete ? 'Set complete' : 'No matching terms';
-                byId('term-question').textContent = isComplete
+                byId('term-card-back-category').textContent = isComplete ? 'Complete' : 'Answer';
+                setMixedScriptText(byId('term-question'), isComplete
                     ? 'All terms mastered in this filter!'
-                    : 'Try another category or search.';
+                    : 'Try another category or search.');
                 byId('term-arabic').textContent = isComplete ? 'مُمْتَاز' : '';
-                byId('term-definition').textContent = isComplete ? 'Reset progress to review these terms again.' : '';
+                setMixedScriptText(byId('term-definition'), isComplete ? 'Reset progress to review these terms again.' : '');
                 byId('term-example').textContent = '';
-                byId('term-translit').textContent = '';
+                setMixedScriptText(byId('term-translit'), '');
                 return;
             }
             byId('term-card-category').textContent = card.category;
-            byId('term-question').textContent = card.english;
+            byId('term-card-back-category').textContent = card.category;
+            setMixedScriptText(byId('term-question'), card.english);
             byId('term-arabic').textContent = card.arabic;
-            byId('term-definition').textContent = card.extra || '';
+            setMixedScriptText(byId('term-definition'), card.extra || '');
             byId('term-example').textContent = card.exampleArabic || '';
-            byId('term-translit').textContent = card.translit || '';
+            setMixedScriptText(byId('term-translit'), card.translit || '');
         }
     });
 
+    function getActiveCategoryCount() {
+        if (!data) return 0;
+        return data.cards.filter(card => activeCategories.has(card.category)).length;
+    }
+
+    function updateDraftCount() {
+        if (!data) return;
+        const count = data.cards.filter(card => draftCategories.has(card.category)).length;
+        byId('term-category-draft-count').textContent = `${draftCategories.size} selected · ${count} terms`;
+    }
+
+    function renderCategoryPicker() {
+        if (!data) return;
+        const query = normalizeSearchQuery(byId('term-category-search').value);
+        const matches = data.categories.filter(category => category.toLocaleLowerCase().includes(query));
+        const fragment = document.createDocumentFragment();
+
+        matches.forEach((category, index) => {
+            const checkbox = el('input', {
+                attrs: { type: 'checkbox', id: `term-category-option-${index}` },
+                dataset: { category }
+            });
+            checkbox.checked = draftCategories.has(category);
+            fragment.append(el('label', { className: 'category-list-row' },
+                checkbox,
+                el('span', { className: 'category-list-copy' },
+                    el('span', { className: 'category-list-name', text: category }),
+                    el('span', {
+                        className: 'category-list-arabic font-arabic',
+                        text: data.categoryNames[category] || '',
+                        attrs: { dir: 'rtl', lang: 'ar' }
+                    })
+                ),
+                el('span', { className: 'category-list-count', text: `${data.counts.get(category) || 0} terms` })
+            ));
+        });
+
+        byId('term-category-list').replaceChildren(fragment);
+        byId('term-category-count').textContent = query
+            ? `${matches.length} of ${data.categories.length} categories`
+            : `${data.categories.length} categories`;
+        byId('term-category-empty').hidden = matches.length > 0;
+        updateDraftCount();
+    }
+
+    function updateCategoryPickerLabel() {
+        if (!data) return;
+        const categoryCount = activeCategories.size;
+        const label = categoryCount === data.categories.length
+            ? 'All categories'
+            : `${categoryCount} ${categoryCount === 1 ? 'category' : 'categories'}`;
+        byId('term-category-selection-label').textContent = `${label} · ${getActiveCategoryCount()} terms`;
+    }
+
+    function closeCategoryPicker(returnFocus = true) {
+        byId('term-category-picker').classList.add('hidden');
+        byId('term-category-picker-toggle').setAttribute('aria-expanded', 'false');
+        if (returnFocus) byId('term-category-picker-toggle').focus();
+    }
+
+    function toggleCategoryPicker() {
+        const picker = byId('term-category-picker');
+        if (picker.classList.contains('hidden')) {
+            draftCategories = new Set(activeCategories);
+            byId('term-category-search').value = '';
+            renderCategoryPicker();
+            picker.classList.remove('hidden');
+            byId('term-category-picker-toggle').setAttribute('aria-expanded', 'true');
+            byId('term-category-search').focus();
+        } else {
+            closeCategoryPicker();
+        }
+    }
+
+    function setDraftCategories(categories) {
+        draftCategories = new Set(categories);
+        byId('term-category-validation').hidden = true;
+        renderCategoryPicker();
+    }
+
+    function applyCategorySelection() {
+        if (!data) return;
+        if (!draftCategories.size) {
+            byId('term-category-validation').hidden = false;
+            return;
+        }
+        activeCategories = new Set(draftCategories);
+        const allSelected = activeCategories.size === data.categories.length;
+        progressStore.setPreference('termCategories', allSelected ? null : [...activeCategories]);
+        updateCategoryPickerLabel();
+        filterTerminology();
+        closeCategoryPicker();
+    }
+
     function filterTerminology() {
         if (!data) return;
-        const category = categorySelect.value;
         const query = normalizeSearchQuery(searchInput.value);
         activeTerms = data.cards.filter(card => {
-            const categoryMatches = category === 'all' || card.category === category;
+            const categoryMatches = activeCategories.has(card.category);
             const searchable = `${card.english} ${card.arabic} ${card.extra || ''} ${card.translit || ''}`.toLocaleLowerCase();
             return categoryMatches && (!query || searchable.includes(query));
         });
@@ -114,7 +210,30 @@ export function initTerminologySection({ contentRegistry, progressStore, isSecti
     function bindControls() {
         if (initialized) return;
         initialized = true;
-        categorySelect.addEventListener('change', filterTerminology);
+        byId('term-category-picker-toggle').addEventListener('click', toggleCategoryPicker);
+        byId('term-category-picker-close').addEventListener('click', () => closeCategoryPicker());
+        byId('term-category-search').addEventListener('input', renderCategoryPicker);
+        byId('term-category-select-all').addEventListener('click', () => data && setDraftCategories(data.categories));
+        byId('term-category-clear-all').addEventListener('click', () => setDraftCategories([]));
+        byId('term-category-apply').addEventListener('click', applyCategorySelection);
+        byId('term-category-list').addEventListener('change', event => {
+            const checkbox = event.target.closest('input[data-category]');
+            if (!checkbox) return;
+            if (checkbox.checked) draftCategories.add(checkbox.dataset.category);
+            else draftCategories.delete(checkbox.dataset.category);
+            updateDraftCount();
+            byId('term-category-validation').hidden = true;
+        });
+        document.addEventListener('click', event => {
+            const picker = byId('term-category-picker');
+            if (!picker.classList.contains('hidden') && !event.target.closest('.term-category-browser')) {
+                closeCategoryPicker(false);
+            }
+        });
+        document.addEventListener('keydown', event => {
+            const picker = byId('term-category-picker');
+            if (event.key === 'Escape' && !picker.classList.contains('hidden')) closeCategoryPicker();
+        });
         searchInput.addEventListener('input', filterTerminology);
         byId('term-view-cards').addEventListener('click', () => setTerminologySubview('cards'));
         byId('term-view-list').addEventListener('click', () => setTerminologySubview('list'));
@@ -126,12 +245,18 @@ export function initTerminologySection({ contentRegistry, progressStore, isSecti
         if (!loadingPromise) {
             loadingPromise = contentRegistry.loadTerminology().then(loaded => {
                 data = loaded;
-                Object.keys(data.categoryNames).forEach(category => {
-                    categorySelect.append(el('option', {
-                        text: `${category} · ${data.categoryNames[category]}`,
-                        attrs: { value: category }
-                    }));
-                });
+                data.categories = [...new Set(data.cards.map(card => card.category))];
+                data.counts = new Map(data.categories.map(category => [
+                    category,
+                    data.cards.filter(card => card.category === category).length
+                ]));
+                const saved = progressStore.getPreferences().termCategories;
+                const savedCategories = Array.isArray(saved)
+                    ? saved.filter(category => data.categories.includes(category))
+                    : [];
+                activeCategories = new Set(savedCategories.length ? savedCategories : data.categories);
+                renderCategoryPicker();
+                updateCategoryPickerLabel();
                 filterTerminology();
                 return loaded;
             }).catch(err => {

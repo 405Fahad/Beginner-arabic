@@ -7,6 +7,7 @@ import { initVocabularySection } from './sections/vocabulary.js';
 import { initTerminologySection } from './sections/terminology.js';
 import { initRulesSection } from './sections/rules.js';
 import { initSarfSection } from './sections/sarf.js';
+import { initCustomSelects } from './components/customSelect.js';
 
 function showLoadError(view, error) {
     const banner = byId('app-error-banner');
@@ -27,6 +28,7 @@ function clearLoadError() {
 }
 
 function bootstrap() {
+    initCustomSelects();
     const progressStore = createProgressStore();
     const contentRegistry = createContentRegistry(progressStore);
     let router = null;

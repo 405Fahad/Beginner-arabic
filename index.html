@@ -37,7 +37,7 @@
                 <button type="button" id="nav-terminology">
                     <i class="fa-solid fa-book-open" aria-hidden="true"></i>
                     <span>Terminology</span>
-                    <span class="nav-arabic font-arabic" lang="ar" dir="rtl">المصطلحات</span>
+                    <span class="nav-arabic font-arabic" lang="ar" dir="rtl">المُصْطَلَحَات</span>
                 </button>
                 <button type="button" id="nav-rules">
                     <i class="fa-solid fa-scroll" aria-hidden="true"></i>
@@ -79,7 +79,7 @@
                     <span class="study-center-icon"><i class="fa-solid fa-book-open" aria-hidden="true"></i></span>
                     <span class="study-center-title">
                         <span>Terminology</span>
-                        <span class="font-arabic" lang="ar" dir="rtl">المصطلحات</span>
+                        <span class="font-arabic" lang="ar" dir="rtl">المُصْطَلَحَات</span>
                     </span>
                     <span class="study-center-description">Review essential Nahw and Sarf terms with Arabic definitions, transliteration, and examples.</span>
                     <span class="study-center-count" id="home-terminology-count">Loading terminology summary…</span>
@@ -192,7 +192,7 @@
                 </div>
             </div>
 
-            <div id="vocabulary-card-view" class="w-full max-w-xl mx-auto flex flex-col items-center">
+            <div id="vocabulary-card-view" class="vocabulary-card-stage w-full mx-auto flex flex-col items-center">
                 <div class="flashcard-meta w-full">
                     <div class="flex items-center space-x-3">
                         <span id="card-counter" class="card-counter">Card 1 of 0</span>
@@ -225,7 +225,7 @@
                                 <div id="front-text">English Text</div>
                                 <div id="front-subtext">Subtext</div>
                             </div>
-                            <div class="flashcard-foot">Front · Swipe or use arrow keys</div>
+                            <div class="flashcard-foot">Front · Tap, swipe, or use arrow keys</div>
                         </div>
 
                         <div class="flashcard-face flashcard-back backface-hidden rotate-y-180">
@@ -285,18 +285,46 @@
             <div class="section-heading">
                 <div>
                     <p class="eyebrow">Terminology</p>
-                    <h1>Terminology <span class="font-arabic" lang="ar" dir="rtl">المصطلحات</span></h1>
+                    <h1>Terminology <span class="font-arabic" lang="ar" dir="rtl">المُصْطَلَحَات</span></h1>
                     <p>Study Arabic grammar and morphology terms with definitions and examples.</p>
                 </div>
             </div>
 
+            <div class="category-browser term-category-browser" aria-label="Terminology categories">
+                <button id="term-category-picker-toggle" class="category-picker-trigger" type="button" aria-expanded="false" aria-controls="term-category-picker">
+                    <span class="category-picker-trigger-copy">
+                        <span class="category-picker-title">Categories</span>
+                        <span id="term-category-selection-label">All categories</span>
+                    </span>
+                    <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                </button>
+                <div id="term-category-picker" class="category-picker hidden" role="dialog" aria-label="Choose terminology categories">
+                    <div class="category-picker-heading">
+                        <div>
+                            <h2>Choose categories</h2>
+                            <p id="term-category-count" aria-live="polite"></p>
+                        </div>
+                        <button id="term-category-picker-close" class="category-picker-close" type="button" aria-label="Close category list">&times;</button>
+                    </div>
+                    <div class="category-search-wrap">
+                        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                        <input id="term-category-search" class="category-search-input" type="search" placeholder="Find a category" autocomplete="off">
+                    </div>
+                    <div class="category-list-actions">
+                        <button id="term-category-select-all" type="button">Select all</button>
+                        <button id="term-category-clear-all" type="button">Clear selection</button>
+                    </div>
+                    <div id="term-category-list" class="category-list" role="group" aria-label="Available terminology categories"></div>
+                    <p id="term-category-empty" class="category-empty" hidden>No categories match that search.</p>
+                    <p id="term-category-validation" class="category-validation" role="status" hidden>Select at least one category.</p>
+                    <div class="category-picker-footer">
+                        <span id="term-category-draft-count"></span>
+                        <button id="term-category-apply" type="button">Apply categories</button>
+                    </div>
+                </div>
+            </div>
+
             <div class="term-filters">
-                <label>
-                    <span>Group</span>
-                    <select id="term-category-filter">
-                        <option value="all">All groups</option>
-                    </select>
-                </label>
                 <label>
                     <span>Search terms</span>
                     <input id="term-search" type="search" placeholder="Search English, Arabic, or definition…" autocomplete="off">
@@ -313,7 +341,7 @@
             </div>
 
             <div id="term-card-view">
-                <div class="flashcard-meta" style="max-width:720px;">
+                <div class="flashcard-meta study-card-width">
                     <div class="flex items-center space-x-3">
                         <span id="term-card-counter" class="card-counter">Card 1 of 0</span>
                         <span class="text-xs text-slate-500">Mastered: <strong id="term-mastered-count" class="text-emerald-600">0</strong> | Review: <strong id="term-learning-count" class="text-amber-600">0</strong></span>
@@ -323,26 +351,38 @@
                     </button>
                 </div>
 
-                <div class="study-progress" style="max-width:720px;margin-inline:auto;" aria-label="Terminology progress">
+                <div class="study-progress study-card-width" aria-label="Terminology progress">
                     <div class="study-progress-track"><span id="term-progress-fill"></span></div>
                     <span id="term-progress-label">0% mastered</span>
                 </div>
 
-                <div id="term-card" class="term-card" role="button" tabindex="0" aria-label="Terminology flashcard. Press Enter or Space to flip.">
-                    <div class="term-card-front">
-                        <span id="term-card-category" class="term-card-overline">Category</span>
-                        <h2 id="term-question">Term</h2>
-                        <small>Click to reveal Arabic term &amp; definition</small>
-                    </div>
-                    <div class="term-card-back">
-                        <div id="term-arabic" class="font-arabic" lang="ar" dir="rtl"></div>
-                        <p id="term-translit"></p>
-                        <p id="term-definition"></p>
-                        <p id="term-example" class="font-arabic" lang="ar" dir="rtl"></p>
+                <div id="term-card" class="term-card perspective-1000" role="button" tabindex="0" aria-label="Terminology flashcard. Press Enter or Space to flip.">
+                    <div id="term-card-inner" class="card-inner relative w-full h-full transform-style-3d">
+                        <div class="flashcard-face flashcard-front backface-hidden">
+                            <div class="flashcard-topline">
+                                <span id="term-card-category" class="term-card-overline">Category</span>
+                                <span>Click to flip <i class="fa-solid fa-rotate ml-1" aria-hidden="true"></i></span>
+                            </div>
+                            <div class="flashcard-copy"><h2 id="term-question">Term</h2></div>
+                            <div class="flashcard-foot">Front · Tap, swipe, or use arrow keys</div>
+                        </div>
+                        <div class="flashcard-face flashcard-back backface-hidden rotate-y-180">
+                            <div class="flashcard-topline">
+                                <span id="term-card-back-category">Category</span>
+                                <span>Click to flip <i class="fa-solid fa-rotate ml-1" aria-hidden="true"></i></span>
+                            </div>
+                            <div class="flashcard-copy">
+                                <div id="term-arabic" class="font-arabic" lang="ar" dir="rtl"></div>
+                                <p id="term-translit"></p>
+                                <p id="term-definition"></p>
+                                <p id="term-example" class="font-arabic" lang="ar" dir="rtl"></p>
+                            </div>
+                            <div class="flashcard-foot">Back</div>
+                        </div>
                     </div>
                 </div>
 
-                <div class="card-actions" style="max-width:720px;">
+                <div class="card-actions">
                     <button type="button" id="term-review-btn" class="secondary-button">
                         <i class="fa-solid fa-xmark mr-1" aria-hidden="true"></i>
                         <span>Still Learning</span>
@@ -353,7 +393,7 @@
                     </button>
                 </div>
 
-                <div class="card-navigation" style="max-width:720px;">
+                <div class="card-navigation">
                     <button type="button" id="term-prev" class="icon-button" aria-label="Previous term">
                         <i class="fa-solid fa-chevron-left"></i>
                     </button>
@@ -397,7 +437,16 @@
                     <span id="rules-count" class="section-count">0 lessons</span>
                 </div>
 
+                <div class="section-toolbar rules-catalog-toolbar">
+                    <span class="keyboard-hint">Browse lessons or review every Rules flashcard in one list.</span>
+                    <div class="segmented-control" role="group" aria-label="Rules catalog view">
+                        <button type="button" id="rules-view-lessons" class="is-selected" aria-pressed="true">Lessons</button>
+                        <button type="button" id="rules-view-master-list" aria-pressed="false">Flashcard Master List</button>
+                    </div>
+                </div>
+
                 <div id="rules-list" class="rules-grid"></div>
+                <div id="rules-master-list" class="rules-master-list" hidden></div>
                 <p id="rules-empty" class="empty-state" hidden>No lessons match those filters.</p>
             </div>
 
@@ -438,29 +487,50 @@
                 </div>
 
                 <div id="lesson-panel-flashcards" class="lesson-panel" role="tabpanel" hidden>
-                    <div class="flashcard-meta" style="max-width:760px;">
+                    <label id="rule-card-category-control" class="lesson-flashcard-filter" hidden>
+                        <span>Study group</span>
+                        <select id="rule-card-category-filter" aria-label="Filter lesson flashcards by study group">
+                            <option value="all">All study groups</option>
+                        </select>
+                    </label>
+                    <div class="flashcard-meta study-card-width">
                         <div class="flex items-center space-x-3">
                             <span id="rule-card-counter" class="card-counter">Card 1 of 0</span>
                             <span class="text-xs text-slate-500">Mastered: <strong id="rule-card-mastered" class="text-emerald-600">0</strong> | Review: <strong id="rule-card-learning" class="text-amber-600">0</strong></span>
                         </div>
                     </div>
 
-                    <div class="study-progress" style="max-width:760px;margin-inline:auto;" aria-label="Lesson flashcard progress">
+                    <div class="study-progress study-card-width" aria-label="Lesson flashcard progress">
                         <div class="study-progress-track"><span id="rule-card-progress-fill"></span></div>
                         <span id="rule-card-progress-label">0% mastered</span>
                     </div>
 
-                    <div id="rule-flashcard" class="rule-flashcard" role="button" tabindex="0" aria-label="Rule flashcard. Press Enter or Space to flip.">
-                        <span id="rule-card-tag" class="term-card-overline">Rule practice</span>
-                        <p id="rule-card-question"></p>
-                        <div id="rule-card-answer" class="rule-card-answer" hidden>
-                            <span id="rule-card-arabic" class="font-arabic" lang="ar" dir="rtl"></span>
-                            <p id="rule-card-context"></p>
+                    <div id="rule-flashcard" class="rule-flashcard perspective-1000" role="button" tabindex="0" aria-label="Rule flashcard. Press Enter or Space to flip.">
+                        <div id="rule-card-inner" class="card-inner relative w-full h-full transform-style-3d">
+                            <div class="flashcard-face flashcard-front backface-hidden">
+                                <div class="flashcard-topline">
+                                    <span id="rule-card-tag">Rule practice</span>
+                                    <span>Click to flip <i class="fa-solid fa-rotate ml-1" aria-hidden="true"></i></span>
+                                </div>
+                                <div class="flashcard-copy"><p id="rule-card-question"></p></div>
+                                <div class="flashcard-foot">Front · Tap, swipe, or use arrow keys</div>
+                            </div>
+                            <div class="flashcard-face flashcard-back backface-hidden rotate-y-180">
+                                <div class="flashcard-topline">
+                                    <span id="rule-card-back-tag">Answer</span>
+                                    <span>Click to flip <i class="fa-solid fa-rotate ml-1" aria-hidden="true"></i></span>
+                                </div>
+                                <div id="rule-card-answer" class="flashcard-copy rule-card-answer">
+                                    <p id="rule-card-answer-text" class="rule-card-answer-text" dir="auto"></p>
+                                    <span id="rule-card-arabic" class="font-arabic" lang="ar" dir="rtl"></span>
+                                    <p id="rule-card-context"></p>
+                                </div>
+                                <div class="flashcard-foot">Back</div>
+                            </div>
                         </div>
-                        <small>Click or press Space/Enter to flip</small>
                     </div>
 
-                    <div class="card-actions" style="max-width:760px;">
+                    <div class="card-actions study-card-width">
                         <button type="button" id="rule-card-review" class="secondary-button">
                             <i class="fa-solid fa-xmark mr-1" aria-hidden="true"></i>
                             <span>Still Learning</span>
@@ -471,7 +541,7 @@
                         </button>
                     </div>
 
-                    <div class="card-navigation" style="max-width:760px;">
+                    <div class="card-navigation study-card-width">
                         <button type="button" id="rule-card-prev" class="icon-button" aria-label="Previous rule flashcard">
                             <i class="fa-solid fa-chevron-left"></i>
                         </button>

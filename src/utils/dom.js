@@ -26,6 +26,22 @@ export function el(tag, options = {}, ...children) {
     return node;
 }
 
+const ARABIC_RUN_RE = /([\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]+)/g;
+
+export function setMixedScriptText(container, value) {
+    const parts = String(value || '').split(ARABIC_RUN_RE);
+    container.replaceChildren(...parts.filter(Boolean).map(part => {
+        if (!/[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/.test(part)) {
+            return document.createTextNode(part);
+        }
+        return el('span', {
+            className: 'font-arabic arabic-answer-fragment',
+            text: part,
+            attrs: { lang: 'ar', dir: 'rtl' }
+        });
+    }));
+}
+
 export function clearAndAppend(container, nodes) {
     const fragment = document.createDocumentFragment();
     nodes.forEach(node => fragment.append(node));

@@ -1,17 +1,24 @@
-import { byId, el } from '../utils/dom.js';
+import { byId, el, setMixedScriptText } from '../utils/dom.js';
 import { normalizeSearchQuery } from '../utils/text.js';
 import { createFlashcardSession } from '../components/flashcardSession.js';
 import { createQuizEngine } from '../components/quizEngine.js';
+import { renderGroupedList } from '../components/listRenderer.js';
 
 export function initRulesSection({ contentRegistry, progressStore, isSectionActive, onRouteChange }) {
     let catalog = null;
     let activeRule = null;
     let catalogPromise = null;
     let initialized = false;
+    let catalogView = 'lessons';
+    let lessonsWithCards = null;
+    let masterListLoad = null;
+    let masterListRenderVersion = 0;
 
     const subjectSelect = byId('rules-subject-filter');
     const searchInput = byId('rules-search');
     const completeToggleBtn = byId('rule-complete-toggle');
+    const cardCategoryControl = byId('rule-card-category-control');
+    const cardCategorySelect = byId('rule-card-category-filter');
 
     const flashcardSession = createFlashcardSession({
         cardElement: byId('rule-flashcard'),
@@ -39,26 +46,29 @@ export function initRulesSection({ contentRegistry, progressStore, isSectionActi
         },
         isSessionActive: () => isSectionActive() && Boolean(activeRule) && !byId('lesson-panel-flashcards').hidden,
         onRenderCard: ({ card, isComplete, isEmpty, isFlipped }) => {
-            const cardEl = byId('rule-flashcard');
-            const answerEl = byId('rule-card-answer');
-            cardEl.classList.toggle('is-flipped', isFlipped);
+            byId('rule-card-inner').classList.toggle('flipped', isFlipped);
 
             if (isEmpty || isComplete || !card) {
                 byId('rule-card-tag').textContent = isComplete ? 'Lesson complete' : 'Rule practice';
-                byId('rule-card-question').textContent = isComplete
+                byId('rule-card-back-tag').textContent = isComplete ? 'Complete' : 'Answer';
+                setMixedScriptText(byId('rule-card-question'), isComplete
                     ? 'All flashcards mastered in this lesson!'
-                    : 'No flashcards available in this lesson.';
+                    : 'No flashcards available in this lesson.');
                 byId('rule-card-arabic').textContent = isComplete ? 'مُمْتَاز' : '';
-                byId('rule-card-context').textContent = isComplete ? 'Reset lesson flashcards to review them again.' : '';
-                answerEl.hidden = !isComplete;
+                byId('rule-card-arabic').hidden = !isComplete;
+                byId('rule-card-answer-text').textContent = '';
+                byId('rule-card-answer-text').hidden = true;
+                setMixedScriptText(byId('rule-card-context'), isComplete ? 'Reset lesson flashcards to review them again.' : '');
                 return;
             }
 
             byId('rule-card-tag').textContent = card.tag || 'Rule practice';
-            byId('rule-card-question').textContent = card.question;
+            byId('rule-card-back-tag').textContent = 'Answer';
+            setMixedScriptText(byId('rule-card-question'), card.question);
+            setMixedScriptText(byId('rule-card-answer-text'), card.answer || '');
             byId('rule-card-arabic').textContent = card.arabic || '';
-            byId('rule-card-context').textContent = [card.translit, card.context].filter(Boolean).join(' · ');
-            answerEl.hidden = !isFlipped;
+            byId('rule-card-arabic').hidden = !card.arabic;
+            setMixedScriptText(byId('rule-card-context'), [card.translit, card.context, card.page ? `p. ${card.page}` : ''].filter(Boolean).join(' · '));
         }
     });
 
@@ -85,6 +95,30 @@ export function initRulesSection({ contentRegistry, progressStore, isSectionActi
         completeToggleBtn.textContent = completed ? '✓ Lesson completed' : 'Mark lesson complete';
     }
 
+    function loadRuleFlashcards(lesson) {
+        const cards = lesson.flashcards || [];
+        const categories = [...new Set(cards.map(card => card.category).filter(Boolean))];
+        cardCategorySelect.replaceChildren(el('option', {
+            text: 'All study groups',
+            attrs: { value: 'all' }
+        }));
+        categories.forEach(category => cardCategorySelect.append(el('option', {
+            text: category,
+            attrs: { value: category }
+        })));
+        cardCategoryControl.hidden = categories.length < 2;
+        flashcardSession.setCards(cards);
+    }
+
+    function filterRuleFlashcards() {
+        if (!activeRule) return;
+        const category = cardCategorySelect.value;
+        const cards = activeRule.flashcards || [];
+        flashcardSession.setCards(category === 'all'
+            ? cards
+            : cards.filter(card => card.category === category));
+    }
+
     function renderCatalog() {
         if (!catalog) return;
         const subjectFilter = subjectSelect.value;
@@ -92,16 +126,27 @@ export function initRulesSection({ contentRegistry, progressStore, isSectionActi
         const matches = catalog.lessons.filter(lesson => {
             const subjectMatches = subjectFilter === 'all' || lesson.subject === subjectFilter;
             const subject = subjectFor(lesson.subject);
-            const text = `${lesson.title} ${lesson.arabicTitle} ${lesson.summary} ${subject.english}`.toLocaleLowerCase();
-            return subjectMatches && (!query || text.includes(query));
+            const text = `${lesson.title} ${lesson.arabicTitle} ${lesson.summary} ${subject.english} ${(lesson.tags || []).join(' ')}`.toLocaleLowerCase();
+            const cardTextMatches = catalogView === 'master-list' && lessonsWithCards?.some(loaded => loaded.id === lesson.id
+                && loaded.flashcards?.some(card => `${card.question} ${card.answer || ''} ${card.arabic || ''} ${card.context || ''} ${card.tag || ''} ${card.category || ''}`.toLocaleLowerCase().includes(query)));
+            return subjectMatches && (!query || text.includes(query) || (catalogView === 'master-list' && (!lessonsWithCards || cardTextMatches)));
         });
 
         const list = byId('rules-list');
-        const fragment = document.createDocumentFragment();
         byId('rules-count').textContent = `${matches.length} lesson${matches.length === 1 ? '' : 's'}`;
-        byId('rules-empty').hidden = matches.length > 0;
+        byId('rules-empty').hidden = catalogView === 'master-list' || matches.length > 0;
+        list.hidden = catalogView !== 'lessons';
+        byId('rules-master-list').hidden = catalogView !== 'master-list';
+        if (catalogView === 'master-list') renderRulesMasterList(matches, query);
 
-        matches.forEach(lesson => {
+        const lessonsForCategory = node => {
+            const ids = new Set(node.lessonIds || []);
+            const lessons = matches.filter(lesson => lesson.categoryId === node.id || ids.has(lesson.id));
+            (node.children || []).forEach(child => lessonsForCategory(child).forEach(lesson => lessons.push(lesson)));
+            return [...new Map(lessons.map(lesson => [lesson.id, lesson])).values()];
+        };
+
+        function renderLessonCard(lesson) {
             const subject = subjectFor(lesson.subject);
             const completed = progressStore.isRuleCompleted(lesson.id);
             const quizStats = progressStore.getRuleQuizStats(lesson.id);
@@ -127,80 +172,222 @@ export function initRulesSection({ contentRegistry, progressStore, isSectionActi
                 el('span', { text: lesson.summary }),
                 el('span', {
                     className: 'rule-card-activities',
-                    text: `${lesson.counts.examples} examples · ${lesson.counts.flashcards} flashcards · ${lesson.counts.quiz} quiz questions`
+                    text: [
+                        lesson.catalogLabel,
+                        lesson.counts.examples && `${lesson.counts.examples} examples`,
+                        lesson.counts.flashcards && `${lesson.counts.flashcards} flashcards`,
+                        lesson.counts.quiz && `${lesson.counts.quiz} quiz questions`
+                    ].filter(Boolean).join(' · ')
                 })
             );
             card.addEventListener('click', () => openRule(lesson.id));
-            fragment.append(card);
-        });
+            return card;
+        }
 
-        list.replaceChildren(fragment);
+        function renderCategory(node) {
+            const nodeLessons = lessonsForCategory(node);
+            if (query && nodeLessons.length === 0) return null;
+
+            const summary = el('summary', { className: 'rule-category-summary' },
+                el('span', { className: 'rule-category-title', text: node.title }),
+                el('span', { className: 'font-arabic rule-category-arabic', text: node.arabicTitle, attrs: { lang: 'ar', dir: 'rtl' } }),
+                el('span', { className: 'rule-category-count', text: `${nodeLessons.length} lesson${nodeLessons.length === 1 ? '' : 's'}` })
+            );
+            const details = el('details', {
+                className: node.children?.length ? 'rule-category-group' : 'rule-topic-category',
+                attrs: { open: '' }
+            }, summary);
+            if (node.description) details.append(el('p', { className: 'rule-category-description', text: node.description }));
+
+            if (node.children?.length) {
+                const children = node.children.map(renderCategory).filter(Boolean);
+                details.append(...children);
+            } else if (nodeLessons.length) {
+                details.append(el('div', { className: 'rules-grid' }, ...nodeLessons.map(renderLessonCard)));
+            } else {
+                details.append(el('p', { className: 'rule-category-empty', text: 'No lessons have been added yet.' }));
+            }
+            return details;
+        }
+
+        const taxonomy = catalog.taxonomy || [];
+        const roots = taxonomy.filter(node => subjectFilter === 'all' || node.subject === subjectFilter);
+        const renderedRoots = roots.map(renderCategory).filter(Boolean);
+        if (taxonomy.length) {
+            list.replaceChildren(...renderedRoots);
+        } else {
+            list.replaceChildren(...matches.map(renderLessonCard));
+        }
+
+    }
+
+    async function renderRulesMasterList(matchingLessons, query) {
+        const container = byId('rules-master-list');
+        const version = ++masterListRenderVersion;
+        if (!lessonsWithCards) {
+            if (!masterListLoad) {
+                container.replaceChildren(el('p', { className: 'empty-state', text: 'Loading all Rules flashcards…' }));
+                masterListLoad = Promise.all(catalog.lessons.map(async meta => {
+                    const lesson = await contentRegistry.loadRuleLesson(meta.id);
+                    return lesson ? { ...lesson, subject: meta.subject } : null;
+                })).then(lessons => { lessonsWithCards = lessons.filter(Boolean); });
+            }
+            try {
+                await masterListLoad;
+            } catch (error) {
+                masterListLoad = null;
+                container.replaceChildren(el('p', { className: 'empty-state', text: 'Could not load the Rules flashcards. Please try again.' }));
+                return;
+            }
+        }
+        if (version !== masterListRenderVersion || catalogView !== 'master-list') return;
+
+        const matchingIds = new Set(matchingLessons.map(lesson => lesson.id));
+        const lessons = lessonsWithCards.filter(lesson => matchingIds.has(lesson.id));
+        const groups = lessons.map(lesson => {
+            const cards = (lesson.flashcards || []).filter(card => {
+                if (!query) return true;
+                const searchable = `${lesson.title} ${lesson.arabicTitle} ${lesson.summary} ${card.question} ${card.answer || ''} ${card.arabic || ''} ${card.context || ''} ${card.tag || ''} ${card.category || ''}`.toLocaleLowerCase();
+                return searchable.includes(query);
+            });
+            return { title: lesson.title, arabicTitle: lesson.arabicTitle, items: cards.map(card => ({ ...card, lessonTitle: lesson.title })) };
+        }).filter(group => group.items.length);
+        const total = groups.reduce((sum, group) => sum + group.items.length, 0);
+        byId('rules-count').textContent = `${total} flashcard${total === 1 ? '' : 's'}`;
+        byId('rules-empty').hidden = true;
+        renderGroupedList(container, groups, {
+            emptyMessage: 'No Rules flashcards match those filters.',
+            itemNoun: 'flashcards',
+            renderRow: card => el('article', { className: 'rules-master-card' },
+                el('div', { className: 'rules-master-card-heading' },
+                    el('span', { className: 'rules-master-card-tag', text: card.category || card.tag || 'Rule practice' }),
+                    card.page ? el('span', { className: 'rules-master-card-page', text: `p. ${card.page}` }) : null
+                ),
+                el('h4', { text: card.question || 'Flashcard' }),
+                card.arabic ? el('p', { className: 'font-arabic rules-master-arabic', text: card.arabic, attrs: { lang: 'ar', dir: 'rtl' } }) : null,
+                el('p', { className: 'rules-master-answer', text: card.answer || '' }),
+                card.context ? el('p', { className: 'rules-master-context', text: card.context }) : null
+            )
+        });
+    }
+
+    function setCatalogView(view) {
+        catalogView = view;
+        const lessonsView = view === 'lessons';
+        byId('rules-view-lessons').classList.toggle('is-selected', lessonsView);
+        byId('rules-view-master-list').classList.toggle('is-selected', !lessonsView);
+        byId('rules-view-lessons').setAttribute('aria-pressed', String(lessonsView));
+        byId('rules-view-master-list').setAttribute('aria-pressed', String(!lessonsView));
+        renderCatalog();
     }
 
     function switchLessonTab(tab) {
         ['lesson', 'flashcards', 'quiz'].forEach(name => {
-            const selected = name === tab;
-            byId(`lesson-panel-${name}`).hidden = !selected;
+            const hasContent = name === 'lesson'
+                || (name === 'flashcards' && Boolean(activeRule?.flashcards?.length))
+                || (name === 'quiz' && Boolean(activeRule?.quiz?.length));
+            const selected = name === tab && hasContent;
+            byId(`lesson-panel-${name}`).hidden = !hasContent || !selected;
             const button = document.querySelector(`[data-lesson-tab="${name}"]`);
             if (button) {
+                button.hidden = !hasContent;
                 button.classList.toggle('is-selected', selected);
                 button.setAttribute('aria-selected', String(selected));
             }
         });
     }
 
-    function renderAgreementTable(tableData) {
+    function renderAgreementTable(tableData, additionalTables = []) {
         const container = byId('rule-agreement-table');
-        if (!tableData) {
+        const tables = [tableData, ...additionalTables].filter(Boolean);
+        if (!tables.length) {
             container.replaceChildren();
             return;
         }
-        const headRow = el('tr', {},
-            ...(tableData.headers || []).map(label => el('th', { text: label, attrs: { scope: 'col' } }))
-        );
-        const rows = (tableData.rows || []).map(row => el('tr', {},
-            ...row.map((value, index) => {
-                const isLast = index === row.length - 1;
-                return el('td', {
-                    className: isLast ? 'font-arabic' : '',
-                    text: value,
-                    attrs: { lang: isLast ? 'ar' : undefined, dir: 'auto' }
-                });
-            })
-        ));
-        container.replaceChildren(
-            el('table', { className: 'lesson-table' },
-                el('thead', {}, headRow),
-                el('tbody', {}, ...rows)
-            )
-        );
+        const renderedTables = tables.map(data => {
+            const table = el('table', {
+                className: `lesson-table ${data.className || ''}`.trim(),
+                attrs: { dir: data.direction || 'ltr' }
+            });
+            if (data.caption) table.append(el('caption', { className: 'lesson-table-caption', text: data.caption }));
+            const headRow = el('tr', {}, ...(data.headers || []).map(label => {
+                const cell = el('th', { attrs: { scope: 'col' } });
+                appendTableValue(cell, label);
+                return cell;
+            }));
+            const rows = (data.rows || []).map(row => el('tr', {},
+                ...row.map((value, index) => {
+                    const isLegacyArabicCell = typeof value === 'string' && index === row.length - 1;
+                    const cell = el('td', {
+                        className: isLegacyArabicCell ? 'font-arabic' : '',
+                        attrs: { lang: isLegacyArabicCell ? 'ar' : undefined, dir: isLegacyArabicCell ? 'rtl' : 'auto' }
+                    });
+                    appendTableValue(cell, value);
+                    return cell;
+                })
+            ));
+            table.append(el('thead', {}, headRow), el('tbody', {}, ...rows));
+            return table;
+        });
+        container.replaceChildren(...renderedTables);
+    }
+
+    function appendTableValue(cell, value) {
+        if (typeof value === 'string') {
+            cell.textContent = value;
+            if (/[\u0600-\u06ff]/i.test(value)) {
+                cell.classList.add('font-arabic');
+                cell.lang = 'ar';
+                cell.dir = 'auto';
+            }
+            return;
+        }
+        if (!value || typeof value !== 'object') return;
+        if (value.code) cell.append(el('strong', { className: 'slot-matrix-code', text: value.code }));
+        if (value.arabic) {
+            cell.append(el('span', {
+                className: 'font-arabic slot-matrix-arabic',
+                text: value.arabic,
+                attrs: { lang: 'ar', dir: 'rtl' }
+            }));
+        }
+        if (value.english) {
+            cell.append(el('span', {
+                className: value.code ? 'slot-matrix-detail' : 'slot-matrix-english',
+                text: value.english
+            }));
+        }
+        if (value.detail) cell.append(el('span', { className: 'slot-matrix-detail', text: value.detail }));
+        if (value.text) cell.append(el('span', { className: 'slot-matrix-text', text: value.text }));
     }
 
     function renderRuleExamples(examples = []) {
         const container = byId('rule-examples');
+        container.closest('.lesson-section').hidden = examples.length === 0;
         const fragment = document.createDocumentFragment();
         examples.forEach(example => {
             const breakdownRows = (example.breakdown || []).map(part => el('div', {},
                 el('dt', { className: 'font-arabic', text: part.word, attrs: { lang: 'ar', dir: 'rtl' } }),
                 el('dd', { text: `${part.role} · ${part.meaning}` })
             ));
-            fragment.append(
-                el('article', { className: 'lesson-example' },
-                    el('p', {
-                        className: 'lesson-example-arabic font-arabic',
-                        text: example.arabic,
-                        attrs: { lang: 'ar', dir: 'rtl' }
-                    }),
-                    el('p', { className: 'lesson-example-translation', text: example.english }),
-                    el('dl', { className: 'lesson-breakdown' }, ...breakdownRows)
-                )
+            const article = el('article', { className: 'lesson-example' },
+                el('p', {
+                    className: 'lesson-example-arabic font-arabic',
+                    text: example.arabic,
+                    attrs: { lang: 'ar', dir: 'rtl' }
+                }),
+                el('p', { className: 'lesson-example-translation', text: example.english })
             );
+            if (example.page) article.append(el('p', { className: 'lesson-example-source', text: `Textbook p. ${example.page}` }));
+            article.append(el('dl', { className: 'lesson-breakdown' }, ...breakdownRows));
+            fragment.append(article);
         });
         container.replaceChildren(fragment);
     }
 
     function renderRuleMistakes(mistakes = []) {
         const container = byId('rule-mistakes');
+        container.closest('.lesson-section').hidden = mistakes.length === 0;
         const fragment = document.createDocumentFragment();
         mistakes.forEach(mistake => {
             fragment.append(
@@ -238,11 +425,11 @@ export function initRulesSection({ contentRegistry, progressStore, isSectionActi
         byId('rule-subject-label').textContent = `${subject.english} · ${subject.arabic}`;
         byId('rule-summary').textContent = lesson.summary;
         byId('rule-explanation').textContent = lesson.explanation;
-        renderAgreementTable(lesson.agreementTable);
+        renderAgreementTable(lesson.agreementTable, lesson.referenceTables || []);
         renderRuleExamples(lesson.examples);
         renderRuleMistakes(lesson.commonMistakes);
         updateCompletionButton();
-        flashcardSession.setCards(lesson.flashcards || []);
+        loadRuleFlashcards(lesson);
         quizEngine.render(lesson.quiz || [], lesson.title);
         switchLessonTab('lesson');
         progressStore.setLastVisited('rules', id);
@@ -267,7 +454,10 @@ export function initRulesSection({ contentRegistry, progressStore, isSectionActi
         initialized = true;
         subjectSelect.addEventListener('change', renderCatalog);
         searchInput.addEventListener('input', renderCatalog);
+        byId('rules-view-lessons').addEventListener('click', () => setCatalogView('lessons'));
+        byId('rules-view-master-list').addEventListener('click', () => setCatalogView('master-list'));
         byId('rules-back').addEventListener('click', () => closeRule(true));
+        cardCategorySelect.addEventListener('change', filterRuleFlashcards);
         document.querySelectorAll('[data-lesson-tab]').forEach(button => {
             button.addEventListener('click', () => switchLessonTab(button.dataset.lessonTab));
         });
