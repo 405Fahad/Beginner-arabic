@@ -49,6 +49,10 @@
                     <span>Sarf Tables</span>
                     <span class="nav-arabic font-arabic" lang="ar" dir="rtl">الصرف</span>
                 </button>
+                <button type="button" id="nav-feedback">
+                    <i class="fa-regular fa-comment-dots" aria-hidden="true"></i>
+                    <span>Feedback</span>
+                </button>
             </nav>
         </div>
     </header>
@@ -600,6 +604,103 @@
             <p class="sarf-source">Patterns and conjugation data: <code>@arabiyya/sarf 6.1.0</code></p>
         </section>
 
+        <!-- FEEDBACK & REQUESTS -->
+        <section id="mode-feedback" class="mode-panel w-full" hidden>
+            <div class="feedback-page">
+                <div class="feedback-wip-banner" role="note">
+                    <span class="feedback-wip-icon" aria-hidden="true"><i class="fa-solid fa-sparkles"></i></span>
+                    <p><strong>This study center is a work in progress.</strong> I’ll keep adding and improving lessons over time. If you spot a mistake or have an idea for what would help you learn, please share it here—your suggestions help shape what comes next.</p>
+                </div>
+
+                <div class="section-heading feedback-heading">
+                    <p class="eyebrow">Help us improve</p>
+                    <h1>Feedback &amp; Requests</h1>
+                    <p>Report an issue, request new learning material, or share a suggestion. You can submit anonymously; no account is needed.</p>
+                </div>
+
+                <div class="feedback-layout">
+                    <aside class="feedback-aside">
+                        <div class="feedback-aside-icon"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></div>
+                        <h2>Your feedback makes a difference</h2>
+                        <p>Use this form for grammar, vocabulary, translation, flashcard, Sarf, or website issues, as well as ideas for new features and content.</p>
+                        <div class="feedback-privacy-note">
+                            <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                            <p><strong>Privacy</strong><br>Submissions are delivered to the website administrator through Formspree, a third-party form service. An email address lets the administrator reply directly.</p>
+                        </div>
+                    </aside>
+
+                    <form id="feedback-form" class="feedback-form" novalidate>
+                        <div id="feedback-config-notice" class="feedback-config-notice" role="status" hidden>
+                            Feedback delivery has not been connected yet. The form owner needs to add a Formspree endpoint before submissions can be delivered.
+                        </div>
+                        <div class="feedback-fields-grid">
+                            <label class="feedback-field">
+                                <span>Submission category <b aria-hidden="true">*</b></span>
+                                <select id="feedback-category" name="category" required>
+                                    <option value="">Choose a category</option>
+                                    <option>Report an Arabic error</option>
+                                    <option>Report a website bug</option>
+                                    <option>Request a feature</option>
+                                    <option>Request learning content</option>
+                                    <option>Suggest an improvement</option>
+                                    <option>General feedback</option>
+                                    <option>Other</option>
+                                </select>
+                                <small class="feedback-field-error" data-error-for="category"></small>
+                            </label>
+                            <label class="feedback-field">
+                                <span>Related section <small>Optional</small></span>
+                                <select id="feedback-section" name="related_section">
+                                    <option value="">Not sure / not specific to a section</option>
+                                    <option value="Home">Home</option>
+                                    <option value="Vocabulary">Vocabulary</option>
+                                    <option value="Terminology">Terminology</option>
+                                    <option value="Grammar Rules">Grammar Rules</option>
+                                    <option value="Sarf Tables">Sarf Tables</option>
+                                    <option value="Feedback & Requests">Feedback &amp; Requests</option>
+                                </select>
+                            </label>
+                            <label class="feedback-field">
+                                <span>Name </span>
+                                <input id="feedback-name" name="name" type="text" maxlength="120" autocomplete="name" placeholder="Your name">
+                            </label>
+                            <label class="feedback-field">
+                                <span>Email address </span>
+                                <input id="feedback-email" name="email" type="email" maxlength="254" autocomplete="email" placeholder="you@example.com" aria-describedby="feedback-email-hint">
+                                <small id="feedback-email-hint">Only used if the administrator needs to reply.</small>
+                                <small class="feedback-field-error" data-error-for="email"></small>
+                            </label>
+                        </div>
+                        <label class="feedback-field">
+                            <span>Subject <small>Optional</small></span>
+                            <input id="feedback-subject" name="subject" type="text" maxlength="180" placeholder="A short summary">
+                        </label>
+                        <label class="feedback-field">
+                            <span>Message <b aria-hidden="true">*</b></span>
+                            <textarea id="feedback-message" name="message" rows="7" maxlength="10000" required placeholder="Tell us what happened or what you’d like to see…"></textarea>
+                            <small class="feedback-field-error" data-error-for="message"></small>
+                        </label>
+
+                        <input id="feedback-submitted-at" name="submitted_at" type="hidden">
+                        <input id="feedback-source-page" name="source_page" type="hidden">
+                        <label class="feedback-honeypot" aria-hidden="true" tabindex="-1">
+                            Leave this field empty
+                            <input name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+                        </label>
+
+                        <div class="feedback-form-footer">
+                            <p class="feedback-required-note"><b aria-hidden="true">*</b> Required fields</p>
+                            <button id="feedback-submit" class="primary-button feedback-submit" type="submit">
+                                <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+                                <span>Send feedback</span>
+                            </button>
+                        </div>
+                        <p id="feedback-status" class="feedback-status" role="status" aria-live="polite" tabindex="-1" hidden></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <aside id="analytics-consent" class="analytics-consent" aria-labelledby="analytics-consent-title" hidden>
@@ -614,13 +715,14 @@
     </aside>
 
     <footer class="site-footer">
-        <span>Arabic Study Center · Client-side reference</span>
+        <span>Syed Fahad Ali · Arabic Study Center · Client-side reference</span>
         <span>·</span>
         <a href="#home" data-view-link="home">Home</a>
         <a href="#vocabulary" data-view-link="vocabulary">Vocabulary</a>
         <a href="#terminology" data-view-link="terminology">Terminology</a>
         <a href="#rules" data-view-link="rules">Rules</a>
         <a href="#sarf" data-view-link="sarf">Sarf Tables</a>
+        <a href="#feedback" data-view-link="feedback">Feedback &amp; Requests</a>
         <button id="analytics-settings" class="analytics-settings-button" type="button">Analytics settings</button>
     </footer>
 

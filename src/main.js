@@ -7,6 +7,7 @@ import { initVocabularySection } from './sections/vocabulary.js';
 import { initTerminologySection } from './sections/terminology.js';
 import { initRulesSection } from './sections/rules.js';
 import { initSarfSection } from './sections/sarf.js';
+import { initFeedbackSection } from './sections/feedback.js';
 import { initCustomSelects } from './components/customSelect.js';
 import { bindAnalyticsConsent, createAnalytics } from './utils/analytics.js';
 
@@ -65,13 +66,17 @@ function bootstrap() {
         sarf: initSarfSection({
             contentRegistry,
             analytics
-        })
+        }),
+        feedback: initFeedbackSection({ analytics })
     };
 
     router = createRouter({
         sections,
         progressStore,
-        onPageView: (view, subRoute) => analytics.trackPageView(view, subRoute),
+        onPageView: (view, subRoute) => {
+            analytics.trackPageView(view, subRoute);
+            if (view === 'feedback') analytics.track('feedback_page_opened');
+        },
         onSectionError: showLoadError
     });
 

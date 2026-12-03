@@ -1,18 +1,18 @@
 # Arabic Study Center
 
-A lightweight, static client-side Arabic study site compatible with GitHub Pages. It provides Home, Vocabulary, Terminology, Grammar Rules, and a Sarf Verb Conjugation Table Generator with local browser persistence and JSON backup/restore.
+A lightweight, static client-side Arabic study site compatible with GitHub Pages. It provides Home, Vocabulary, Terminology, Grammar Rules, a Sarf Verb Conjugation Table Generator, and a Feedback & Requests page with local browser persistence and JSON backup/restore.
 
 ## Architecture overview
 
 - `index.html` & `styles.css`: Static shell, navigation, section panels, and responsive styles.
-- `src/main.js` & `src/router.js`: ES-module bootstrap and hash routing (`#home`, `#vocabulary`, `#terminology`, `#rules`, `#rules/<id>`, `#sarf`).
+- `src/main.js` & `src/router.js`: ES-module bootstrap and hash routing (`#home`, `#vocabulary`, `#terminology`, `#rules`, `#rules/<id>`, `#sarf`, `#feedback`).
 - `src/data/contentRegistry.js`: Lazy-loads section modules and `sarf-engine-data.js` on demand, caches loaded modules, and normalizes stable item IDs.
 - `src/storage/progressStore.js` & `src/storage/backup.js`: Centralized versioned `localStorage` persistence (`arabic-study-center:progress:v2` with automatic migration from legacy `arabic-grammar-mastered-v1`), study statistics/streaks, and validated JSON export/import (merge or replace).
 - `src/components/`: Reusable study systems:
   - `flashcardSession.js` (flip, keyboard, swipe, audio, review status, shuffle, reset)
   - `quizEngine.js` (multiple-choice rendering, grading, inline feedback, score & attempt persistence)
   - `listRenderer.js` (grouped, searchable, paginated list rendering)
-- `src/sections/`: Section controllers (`home.js`, `vocabulary.js`, `terminology.js`, `rules.js`, `sarf.js`).
+- `src/sections/`: Section controllers (`home.js`, `vocabulary.js`, `terminology.js`, `rules.js`, `sarf.js`, `feedback.js`).
 - `src/utils/`: Focused helpers (`dom.js`, `text.js`, `speech.js`).
 
 ## Content files
@@ -78,3 +78,7 @@ Because the site uses native ES modules (`<script type="module">`), serve the fo
 The optional GA4 integration is in `src/utils/analytics.js`. It loads the standard Google tag asynchronously only after the visitor opts in, and is disabled on localhost and `file:` URLs. Analytics consent uses its own `localStorage` key and does not read or modify study progress. The event allowlist sends route and learning-feature counts/IDs only; it excludes answers, scores, search text, Sarf root letters, and progress records. The measurement ID (`G-D93R79Q9L6`) is a public GA4 property identifier, not an API key or credential.
 
 When deploying, check the GA4 web stream's Enhanced Measurement settings: turn off browser-history page changes, form interactions, and site search so GA4 does not add duplicate SPA page views or collect search/form activity outside this integration. Localhost is intentionally excluded, so verify analytics on the deployed site.
+
+## Feedback form setup
+
+The Feedback & Requests page uses Formspree's hosted form endpoint and does not need a backend. Create a form in Formspree, set the notification recipient to the website administrator's address in the Formspree dashboard, then replace `FORMSPREE_ENDPOINT` in `src/config/feedback.js` with the public endpoint (`https://formspree.io/f/<form-id>`). The recipient email must not be placed in this public repository. The provided placeholder deliberately prevents submissions and displays a not-connected message until a real endpoint is configured; no success is simulated. Formspree uses the visitor's optional `email` field as the notification reply-to address. A `_gotcha` honeypot and Formspree's built-in spam filtering are enabled. The free plan currently allows 50 submissions per month; Formspree stores submissions in its dashboard and sends notification emails. See [Formspree pricing](https://formspree.io/plans/), [reply-to field setup](https://help.formspree.io/articles/building-your-form/email-reply-to-address), and [honeypot documentation](https://help.formspree.io/articles/building-your-form/honeypot-spam-filtering/).

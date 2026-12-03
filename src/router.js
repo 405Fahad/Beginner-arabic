@@ -1,6 +1,6 @@
 import { byId } from './utils/dom.js';
 
-export const SUPPORTED_VIEWS = ['home', 'vocabulary', 'terminology', 'rules', 'sarf'];
+export const SUPPORTED_VIEWS = ['home', 'vocabulary', 'terminology', 'rules', 'sarf', 'feedback'];
 
 export function parseHashRoute(hashString) {
     const cleaned = String(hashString || '').replace(/^#/, '');
@@ -22,8 +22,10 @@ export function parseHashRoute(hashString) {
 
 export function createRouter({ sections, progressStore, onSectionError, onPageView }) {
     let activeView = 'home';
+    let lastRoute = parseHashRoute(location.hash);
 
     async function navigateTo(view, subRoute = null, { updateUrl = true, push = false } = {}) {
+        const previousRoute = lastRoute;
         const targetView = SUPPORTED_VIEWS.includes(view) ? view : 'home';
         activeView = targetView;
 
@@ -48,19 +50,20 @@ export function createRouter({ sections, progressStore, onSectionError, onPageVi
             }
         }
 
-        if (progressStore && targetView !== 'home') {
+        if (progressStore && targetView !== 'home' && targetView !== 'feedback') {
             progressStore.setLastVisited(targetView, targetView === 'rules' ? subRoute : null);
         }
 
         const controller = sections[targetView];
         if (controller?.onEnter) {
             try {
-                await controller.onEnter(subRoute);
+                await controller.onEnter(subRoute, { previousRoute });
             } catch (error) {
                 if (onSectionError) onSectionError(targetView, error);
             }
         }
         const activeRoute = parseHashRoute(location.hash);
+        lastRoute = activeRoute;
         if (onPageView) onPageView(activeRoute.view, activeRoute.subRoute);
     }
 
@@ -74,6 +77,7 @@ export function createRouter({ sections, progressStore, onSectionError, onPageVi
         if (push) history.pushState(null, '', nextHash);
         else history.replaceState(null, '', nextHash);
         const nextRoute = parseHashRoute(nextHash);
+        lastRoute = nextRoute;
         if (onPageView) onPageView(nextRoute.view, nextRoute.subRoute);
     }
 

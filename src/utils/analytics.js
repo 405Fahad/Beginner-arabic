@@ -7,7 +7,8 @@ const EVENT_PARAMETER_ALLOWLIST = new Set([
 const EVENT_NAME_ALLOWLIST = new Set([
     'page_view', 'flashcard_reviewed', 'flashcard_deck_completed', 'quiz_started', 'quiz_completed',
     'sarf_kabir_generated', 'sarf_saghir_generated', 'nahw_topic_opened', 'vocabulary_reviewed',
-    'grammar_rule_reviewed', 'terminology_reviewed', 'tarkib_practiced', 'study_session_completed'
+    'grammar_rule_reviewed', 'terminology_reviewed', 'tarkib_practiced', 'study_session_completed',
+    'feedback_page_opened', 'feedback_submission_started', 'feedback_submitted', 'feedback_submission_failed'
 ]);
 const STUDY_EVENTS = new Set([
     'flashcard_reviewed', 'flashcard_deck_completed', 'quiz_started', 'quiz_completed',
@@ -44,7 +45,7 @@ function writeConsent(storage, value) {
 }
 
 function safeRoute(view, subRoute) {
-    const supportedViews = new Set(['home', 'vocabulary', 'terminology', 'rules', 'sarf']);
+    const supportedViews = new Set(['home', 'vocabulary', 'terminology', 'rules', 'sarf', 'feedback']);
     const safeView = supportedViews.has(view) ? view : 'home';
     const safeSubRoute = safeView === 'rules' && typeof subRoute === 'string'
         && /^[a-z0-9-]{1,80}$/i.test(subRoute)
@@ -53,7 +54,7 @@ function safeRoute(view, subRoute) {
     const route = safeSubRoute ? `/${safeView}/${safeSubRoute}` : `/${safeView}`;
     const viewTitles = {
         home: 'Home', vocabulary: 'Vocabulary', terminology: 'Terminology',
-        rules: 'Rules', sarf: 'Sarf Tables'
+        rules: 'Rules', sarf: 'Sarf Tables', feedback: 'Feedback & Requests'
     };
     const title = safeSubRoute
         ? `Rules · ${safeSubRoute} | Arabic Study Center`
