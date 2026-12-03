@@ -2,6 +2,7 @@ import {
     RESOURCE_TYPES,
     RESOURCE_TYPE_EMPTY_STATES,
     SARF_AUDIO_RECORDINGS,
+    SARF_AUDIO_VIDEOS,
     SARF_GAMES_SOURCE
 } from '../data/externalResources.js';
 
@@ -16,34 +17,57 @@ function activityCount() {
     return SARF_GAMES_SOURCE.units.reduce((total, group) => total + group.games.length, 0);
 }
 
-function buildAudioCard(record) {
-    const card = makeElement('article', 'resource-audio-card');
-    const topLine = makeElement('div', 'resource-audio-topline');
+function buildAudioUnit(record, index) {
+    const details = makeElement('details', 'resource-audio-unit-card');
+    if (index === 0) details.open = true;
+
+    const summary = makeElement('summary', 'resource-audio-unit-summary');
     const icon = makeElement('span', 'resource-audio-icon');
     const iconGlyph = makeElement('i', 'fa-solid fa-headphones');
     iconGlyph.setAttribute('aria-hidden', 'true');
     icon.append(iconGlyph);
-    topLine.append(icon, makeElement('span', 'resource-audio-unit', record.unit));
-
-    const copy = makeElement('div', 'resource-audio-copy');
-    const title = makeElement('h3', '', record.topic);
+    const copy = makeElement('span', 'resource-audio-copy');
+    const title = makeElement('span', 'resource-audio-title', record.topic);
+    const subtitle = makeElement('span', 'resource-audio-subtitle');
+    subtitle.append(makeElement('span', 'resource-audio-unit', record.unit));
+    subtitle.append(document.createTextNode(` · ${record.matchingVideos.length} recordings`));
     if (record.arabic) {
         const arabicTitle = makeElement('span', 'font-arabic', record.arabic);
         arabicTitle.lang = 'ar';
         arabicTitle.dir = 'rtl';
         title.append(arabicTitle);
     }
-    copy.append(title, makeElement('p', '', record.description));
+    copy.append(title, subtitle, makeElement('span', 'resource-audio-description', record.description));
+    const chevron = makeElement('i', 'fa-solid fa-chevron-down resource-topic-chevron');
+    chevron.setAttribute('aria-hidden', 'true');
+    summary.append(icon, copy, chevron);
+    details.append(summary);
 
-    const link = makeElement('a', 'resource-audio-link', 'Open recordings');
-    link.href = record.url;
-    link.target = '_blank';
-    link.rel = 'noopener noreferrer';
-    const linkIcon = makeElement('i', 'fa-solid fa-arrow-up-right-from-square');
-    linkIcon.setAttribute('aria-hidden', 'true');
-    link.append(linkIcon);
-    card.append(topLine, copy, link);
-    return card;
+    const videos = makeElement('div', 'resource-video-list');
+    record.matchingVideos.forEach(video => {
+        const card = makeElement('article', 'resource-video-card');
+        const player = makeElement('div', 'resource-video-player');
+        const playButton = makeElement('button', 'resource-video-load');
+        playButton.type = 'button';
+        playButton.dataset.videoId = video.id;
+        playButton.setAttribute('aria-label', `Play ${video.title} on this page`);
+        const playIcon = makeElement('i', 'fa-solid fa-play');
+        playIcon.setAttribute('aria-hidden', 'true');
+        playButton.append(playIcon, document.createTextNode('Play recording'));
+        player.append(playButton);
+        const videoTitle = makeElement('h4', 'resource-video-title', video.title);
+        const youtubeLink = makeElement('a', 'resource-video-youtube-link', 'Open on YouTube');
+        youtubeLink.href = `https://www.youtube.com/watch?v=${encodeURIComponent(video.id)}`;
+        youtubeLink.target = '_blank';
+        youtubeLink.rel = 'noopener noreferrer';
+        const externalIcon = makeElement('i', 'fa-solid fa-arrow-up-right-from-square');
+        externalIcon.setAttribute('aria-hidden', 'true');
+        youtubeLink.append(externalIcon);
+        card.append(player, videoTitle, youtubeLink);
+        videos.append(card);
+    });
+    details.append(videos);
+    return details;
 }
 
 export function initResourcesSection() {
@@ -65,7 +89,8 @@ export function initResourcesSection() {
     let query = '';
     const totalActivities = activityCount();
     if (countBadge) countBadge.textContent = String(totalActivities);
-    if (audioCount) audioCount.textContent = `${SARF_AUDIO_RECORDINGS.length} recording sets`;
+    const totalAudioVideos = Object.values(SARF_AUDIO_VIDEOS).reduce((count, videos) => count + videos.length, 0);
+    if (audioCount) audioCount.textContent = `${totalAudioVideos} videos · ${SARF_AUDIO_RECORDINGS.length} units`;
 
     function buildTopic(group, games, index) {
         const details = makeElement('details', 'resource-topic-card');
@@ -127,17 +152,27 @@ export function initResourcesSection() {
             ? SARF_AUDIO_RECORDINGS.filter(record => {
                 if (selectedUnit !== 'all' && record.unit !== selectedUnit) return false;
                 if (!query) return true;
-                return `${record.unit} ${record.topic} ${record.arabic} ${record.description} FSTU Sarf audio recordings`.toLocaleLowerCase().includes(query);
+                const unitText = `${record.unit} ${record.topic} ${record.arabic} ${record.description} FSTU Sarf audio recordings`.toLocaleLowerCase();
+                return unitText.includes(query) || (SARF_AUDIO_VIDEOS[record.unit] || []).some(([, title]) => title.toLocaleLowerCase().includes(query));
             })
+                .map(record => {
+                    const videos = (SARF_AUDIO_VIDEOS[record.unit] || []).map(([id, title]) => ({ id, title }));
+                    const unitMatches = `${record.unit} ${record.topic} ${record.arabic} ${record.description}`.toLocaleLowerCase().includes(query);
+                    const matchingVideos = !query || unitMatches
+                        ? videos
+                        : videos.filter(video => video.title.toLocaleLowerCase().includes(query));
+                    return { ...record, matchingVideos };
+                })
             : [];
 
         groupsContainer.replaceChildren();
         matchingGroups.forEach((group, index) => {
             groupsContainer.append(buildTopic(group, group.matchingGames, index));
         });
-        audioContainer.replaceChildren(...matchingAudio.map(buildAudioCard));
+        audioContainer.replaceChildren(...matchingAudio.map(buildAudioUnit));
 
         const visibleActivities = matchingGroups.reduce((sum, group) => sum + group.matchingGames.length, 0);
+        const matchingVideoCount = matchingAudio.reduce((sum, record) => sum + record.matchingVideos.length, 0);
         const isEmpty = matchingGroups.length === 0 && matchingAudio.length === 0;
         groupsContainer.hidden = matchingGroups.length === 0;
         if (audioSection) audioSection.hidden = matchingAudio.length === 0;
@@ -172,11 +207,11 @@ export function initResourcesSection() {
 
         if (resultCount) {
             if (selectedType === 'audio') {
-                resultCount.textContent = `${matchingAudio.length} recording ${matchingAudio.length === 1 ? 'set' : 'sets'}`;
+                resultCount.textContent = `${matchingVideoCount} recordings · ${matchingAudio.length} units`;
             } else if (selectedType === 'games') {
                 resultCount.textContent = `${visibleActivities} ${visibleActivities === 1 ? 'activity' : 'activities'} · ${matchingGroups.length} topics`;
             } else {
-                resultCount.textContent = `${visibleActivities} game activities · ${matchingAudio.length} audio recording sets`;
+                resultCount.textContent = `${visibleActivities} game activities · ${matchingVideoCount} audio recordings`;
             }
         }
 
@@ -210,6 +245,21 @@ export function initResourcesSection() {
         if (!button) return;
         selectedUnit = button.dataset.resourceUnit;
         render();
+    });
+
+    audioContainer.addEventListener('click', event => {
+        const button = event.target.closest('[data-video-id]');
+        if (!button) return;
+        const videoId = button.dataset.videoId;
+        const iframe = makeElement('iframe', 'resource-video-iframe');
+        const title = button.getAttribute('aria-label').replace(/^Play | on this page$/g, '');
+        iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0`;
+        iframe.title = title;
+        iframe.loading = 'lazy';
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+        iframe.allowFullscreen = true;
+        button.replaceWith(iframe);
     });
 
     searchInput.addEventListener('input', () => {

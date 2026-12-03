@@ -606,18 +606,29 @@ footer { color:var(--muted); border-color:var(--line); background:rgba(255,255,2
 .resource-collection-heading h2 { margin:0; color:var(--ink); font-size:18px; font-weight:790; letter-spacing:-.03em; }
 .resource-collection-heading p:last-child { margin:4px 0 0; color:var(--muted); font-size:10px; }
 .resource-audio-count { flex:0 0 auto; padding:6px 9px; border:1px solid #e4e0fa; border-radius:999px; color:#6558c8; background:#f7f6ff; font-size:9px; font-weight:750; }
-.resource-audio-groups { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
-.resource-audio-card { display:grid; min-width:0; grid-template-columns:auto 1fr auto; align-items:start; gap:11px; padding:13px; border:1px solid var(--line); border-radius:13px; background:#fff; box-shadow:0 4px 15px rgba(35,43,86,.035); }
-.resource-audio-topline { display:flex; flex-direction:column; align-items:center; gap:7px; }
+.resource-audio-groups { display:grid; grid-template-columns:1fr; gap:9px; }
+.resource-audio-unit-card { min-width:0; overflow:hidden; border:1px solid var(--line); border-radius:13px; background:#fff; box-shadow:0 4px 15px rgba(35,43,86,.035); }
+.resource-audio-unit-card[open] { border-color:#d8d4f4; box-shadow:0 7px 20px rgba(52,45,135,.065); }
+.resource-audio-unit-summary { display:flex; min-height:67px; align-items:center; gap:11px; padding:11px 13px; list-style:none; cursor:pointer; }
+.resource-audio-unit-summary::-webkit-details-marker { display:none; }
 .resource-audio-icon { display:grid; width:32px; height:32px; place-items:center; border:1px solid #e2defe; border-radius:10px; color:#695bd2; background:#f5f3ff; font-size:12px; }
-.resource-audio-unit { color:#8892a7; font-size:8px; font-weight:750; text-align:center; }
-.resource-audio-copy { min-width:0; }
-.resource-audio-copy h3 { display:flex; flex-wrap:wrap; align-items:baseline; gap:3px 8px; margin:1px 0 4px; color:var(--ink); font-size:10px; line-height:1.4; }
-.resource-audio-copy h3 .font-arabic { color:#6558c8; font-size:17px; }
-.resource-audio-copy p { margin:0; color:#78839a; font-size:8px; line-height:1.5; }
-.resource-audio-link { display:inline-flex; align-items:center; gap:6px; align-self:center; padding:7px 9px; border:1px solid #e6e3f8; border-radius:8px; color:var(--accent-dark); background:#fbfaff; font-size:8px; font-weight:750; text-decoration:none; white-space:nowrap; }
-.resource-audio-link:hover { border-color:#c9c3f1; background:#f4f2ff; }
-.resource-audio-link i { font-size:8px; }
+.resource-audio-copy { display:flex; min-width:0; flex:1; flex-direction:column; gap:3px; }
+.resource-audio-title { display:flex; flex-wrap:wrap; align-items:baseline; gap:3px 8px; color:var(--ink); font-size:10px; font-weight:780; line-height:1.4; }
+.resource-audio-title .font-arabic { color:#6558c8; font-size:17px; }
+.resource-audio-subtitle { color:#8892a7; font-size:8px; font-weight:700; }
+.resource-audio-unit { color:#6558c8; }
+.resource-audio-description { color:#78839a; font-size:8px; line-height:1.45; }
+.resource-video-list { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:9px; padding:0 11px 11px; }
+.resource-video-card { min-width:0; overflow:hidden; padding:8px; border:1px solid #ececf3; border-radius:11px; background:#fbfbfd; }
+.resource-video-player { display:grid; width:100%; aspect-ratio:16/9; overflow:hidden; place-items:center; border-radius:8px; background:linear-gradient(145deg,#292451,#554bb5); }
+.resource-video-load { display:flex; align-items:center; gap:8px; padding:9px 13px; border:1px solid rgba(255,255,255,.35); border-radius:999px; color:#fff; background:rgba(255,255,255,.13); font:inherit; font-size:9px; font-weight:750; cursor:pointer; transition:background .15s ease,transform .15s ease; }
+.resource-video-load:hover { background:rgba(255,255,255,.24); transform:translateY(-1px); }
+.resource-video-load i { font-size:9px; }
+.resource-video-iframe { display:block; width:100%; height:100%; border:0; }
+.resource-video-title { min-height:30px; margin:8px 1px 4px; color:#303953; font-size:9px; line-height:1.45; }
+.resource-video-youtube-link { display:inline-flex; align-items:center; gap:5px; margin:0 1px 2px; color:var(--accent-dark); font-size:8px; font-weight:750; text-decoration:none; }
+.resource-video-youtube-link:hover { text-decoration:underline; }
+.resource-video-youtube-link i { font-size:8px; }
 
 @media (max-width: 700px) {
     .resources-page { padding-top:2px; }
@@ -636,8 +647,10 @@ footer { color:var(--muted); border-color:var(--line); background:rgba(255,255,2
     .resource-search-field { width:100%; }
     .resource-game-groups { grid-template-columns:1fr; }
     .resource-audio-groups { grid-template-columns:1fr; }
-    .resource-audio-card { grid-template-columns:auto 1fr; }
-    .resource-audio-link { grid-column:2; justify-self:start; }
+    .resource-video-list { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 420px) {
+    .resource-video-list { grid-template-columns:1fr; }
 }
 @media (max-width: 420px) {
     .resources-hero-mark { display:none; }

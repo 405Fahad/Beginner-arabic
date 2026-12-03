@@ -199,6 +199,67 @@ export const SARF_AUDIO_RECORDINGS = [
     }
 ];
 
+export const SARF_AUDIO_VIDEOS = {
+    'Unit 1': [
+        ['tNccgjNx2-c', 'الْمَاضِي · Past tense'], ['I3u9hCw72n0', 'الْمُضَارِع · Present tense'],
+        ['uLXlkMVKOvE', 'فَتَحَ يَفْتَحُ'], ['Em-23oflalc', 'سَمِعَ يَسْمَعُ'], ['SAX6dp8SnbI', 'ضَرَبَ يَضْرِبُ'],
+        ['j0dqU6N_YDA', 'نَصَرَ يَنْصُرُ'], ['oZjsiOmxDys', 'كَرُمَ يَكْرُمُ'], ['nGvqCUmTK0o', 'حَسِبَ يَحْسِبُ'],
+        ['p7-wIR27pcQ', 'الْمَاضِي الْمَجْهُول · Passive past'], ['0rK7q18bwWg', 'الْمُضَارِع الْمَجْهُول · Passive present'],
+        ['h6Jn0dOqD4I', 'الأَمْر · Command'], ['aoPVP68H5O8', 'النَّهْي · Prohibition'],
+        ['qWi0N1uDvWs', 'اسْمُ الْفَاعِل · Active participle'], ['IlZFN7vKZU8', 'اسْمُ الْمَفْعُول · Passive participle'],
+        ['M_Ys5O3Xmnk', 'التَّصْرِيفُ الصَّغِير · Small conjugation'], ['AF8hR4G0Ugs', 'التَّصْرِيفُ الْكَبِير · Large conjugation']
+    ],
+    'Unit 2': [
+        ['bw1f_FtPqVs', 'باب تفعيل · Form II'], ['LObdtBnbS98', 'باب مفاعلة · Form III'], ['7VCtmAF4A90', 'باب إفعال · Form IV'],
+        ['1ErT7-tKvEg', 'باب تفعل · Form V'], ['93cIxlQNWx4', 'باب تفاعل · Form VI'], ['c7ks5Mx0AWM', 'باب انفعال · Form VII'],
+        ['5CX5BOxy6Vc', 'باب افتعال · Form VIII'], ['eCjAOrvPC3M', 'باب استفعال · Form X'], ['oLYs_3nRERI', 'باب فعللة · Quadriliteral form']
+    ],
+    'Unit 3': [
+        ['XJvL4SkEfV4', 'فَتَحَ يَفْتَحُ'], ['jEnC3y8vedk', 'سَمِعَ يَسْمَعُ'], ['gtK9zpiVMS8', 'ضَرَبَ يَضْرِبُ'], ['xJEHJMUhcCY', 'نَصَرَ يَنْصُرُ'],
+        ['wau0OUTutlk', 'باب تفعيل · Form II'], ['GbYAscRvGgQ', 'باب مفاعلة · Form III'], ['ydaI2Pc7HHc', 'باب إفعال · Form IV'],
+        ['qqq_S4g3VDI', 'باب تفعل · Form V'], ['fZSenxyl7bw', 'باب تفاعل · Form VI'], ['Pmk_HAKhQF8', 'باب افتعال · Form VIII'], ['K1VK_Vp9chQ', 'باب استفعال · Form X']
+    ],
+    'Unit 4 · Section 1': [
+        ['4mXpvjilUpQ', 'فَتَحَ يَفْتَحُ'], ['DQeHomofL8k', 'سَمِعَ يَسْمَعُ'], ['N1z03jiL2Qg', 'ضَرَبَ يَضْرِبُ'], ['ngkV99enjiE', 'حَسِبَ يَحْسِبُ'],
+        ['uc0hevug0WA', 'باب تفعيل · Form II'], ['Raj7gMShw-I', 'باب مفاعلة · Form III'], ['RLmLu15U6V8', 'باب إفعال · Form IV'],
+        ['TsPdXBmWL7c', 'باب تفعل · Form V'], ['3VLfpbLolFA', 'باب تفاعل · Form VI'], ['28c15PC9T64', 'باب افتعال · Form VIII'], ['UzWsMNfbZr0', 'باب استفعال · Form X']
+    ],
+    'Unit 4 · Section 2': [
+        ['XbxOVkL0M_E', 'فَتَحَ يَفْتَحُ'], ['AfldP7Lq8Bw', 'سَمِعَ يَسْمَعُ'], ['QQBBm1C1wK0', 'ضَرَبَ يَضْرِبُ'],
+        ['ffMPuVSCKhA', 'باب تفعيل · Form II'], ['06-BS0SOHQU', 'باب مفاعلة · Form III'], ['rnPKQArRYgg', 'باب إفعال · Form IV'],
+        ['JQoLW8H4egE', 'باب تفعل · Form V'], ['jo1-DAtz0Hg', 'باب تفاعل · Form VI'], ['QJG4K9MJdFw', 'باب استفعال · Form X']
+    ],
+    'Unit 5': [
+        ['s0-PL8P6S5w', 'سَمِعَ يَسْمَعُ'], ['AIDktiUA7s8', 'ضَرَبَ يَضْرِبُ'], ['R_7P4UKKtZ4', 'نَصَرَ يَنْصُرُ'],
+        ['VKO9azrVl_s', 'باب تفعيل · Form II'], ['Eo3eAoqvj5c', 'باب مفاعلة · Form III'], ['iAmRgb-gylY', 'باب إفعال · Form IV'],
+        ['BhheC9Ua18A', 'باب تفعل · Form V'], ['tpoVBzqvS_E', 'باب تفاعل · Form VI'], ['jinZ1StpbGg', 'باب انفعال · Form VII'],
+        ['iH_pKaHw3ng', 'باب افتعال · Form VIII'], ['E8IIw7U-rSY', 'باب استفعال · Form X']
+    ],
+    'Unit 6': [
+        ['588k90fW7WA', 'فَتَحَ يَفْتَحُ'], ['Av64Ax2emgs', 'سَمِعَ يَسْمَعُ'], ['niSCPR1xeOQ', 'ضَرَبَ يَضْرِبُ'], ['azwb0lX78Xs', 'نَصَرَ يَنْصُرُ'],
+        ['iZsndfWR6jc', 'باب تفعيل · Form II'], ['ieTvJYdRNqs', 'باب مفاعلة · Form III'], ['AfWe6SI0fwg', 'باب إفعال · Form IV'],
+        ['u-W1pcHzaCY', 'باب تفعل · Form V'], ['JzbR5xxBC-8', 'باب تفاعل · Form VI'], ['bpaGKsj5aJ4', 'باب انفعال · Form VII'],
+        ['qs2i0Uzqhls', 'باب افتعال · Form VIII'], ['g_85erFi2iA', 'باب استفعال · Form X']
+    ],
+    'Unit 7': [
+        ['LB42GwotnX4', 'سَمِعَ يَسْمَعُ'], ['lzcoVPZrmo8', 'ضَرَبَ يَضْرِبُ · مفروق'], ['CG8VeacBm-4', 'ضَرَبَ يَضْرِبُ · مقرون'], ['EF-hO4BKka0', 'حَسِبَ يَحْسِبُ'],
+        ['0CFOSZh1vYQ', 'باب تفعيل · Form II'], ['ILpFjcuPkYQ', 'باب مفاعلة · Form III'], ['LhTZloh7t9Y', 'باب إفعال · Form IV'],
+        ['JY7dnH2PehM', 'باب تفعل · مفروق'], ['NKHX9WG5FDI', 'باب تفعل · مقرون'], ['Q_B80hp9zi8', 'باب تفاعل · Form VI'],
+        ['Vz1Ie7dCkms', 'باب انفعال · Form VII'], ['sPi05b7L_9E', 'باب افتعال · Form VIII'], ['VOfOZ_tZho0', 'باب استفعال · Form X']
+    ],
+    'Unit 8': [
+        ['15adp4CzWVI', 'سَمِعَ يَسْمَعُ'], ['C7TRvbqliJ0', 'ضَرَبَ يَضْرِبُ'], ['OM-niv-GPzE', 'نَصَرَ يَنْصُرُ'],
+        ['OoHt_c2jJWw', 'باب تفعيل · Form II'], ['4m29diPfDMw', 'باب مفاعلة · Form III'], ['d5Qiu2N4uyw', 'باب إفعال · Form IV'],
+        ['sbTAR12QSjY', 'باب تفعل · Form V'], ['gMtvgomTYvY', 'باب تفاعل · Form VI'], ['ZEsQk9LqR2c', 'باب انفعال · Form VII'],
+        ['a8-SwE_CIkA', 'باب افتعال · Form VIII'], ['QIuydHHCHVE', 'باب افعلال · Form IX'], ['_PDFBsV8HMI', 'باب استفعال · Form X']
+    ],
+    'Unit 9': [
+        ['BAY2GQrGE-o', 'ضَرَبَ يَضْرِبُ · Practice 1'], ['yniDOhRDEiM', 'سَمِعَ يَسْمَعُ'], ['8zufzYKzkfo', 'ضَرَبَ يَضْرِبُ · Practice 2'],
+        ['6W0VzUHz0_w', 'نَصَرَ يَنْصُرُ'], ['LA9BbMfHxaA', 'فَتَحَ يَفْتَحُ'], ['aDyug1Ae43E', 'ضَرَبَ يَضْرِبُ · Practice 3'],
+        ['RTz6CtK7e9c', 'نَصَرَ يَنْصُرُ · Practice 2'], ['xaCSPIVYLyc', 'ضَرَبَ يَضْرِبُ · Practice 4'], ['ETA6loGlj4I', 'المركّب · Complete Unit']
+    ]
+};
+
 export const RESOURCE_TYPE_EMPTY_STATES = {
     textbooks: 'Textbooks and reference links will be organized here.',
     'drill-books': 'Printable and digital drill books will be added here.',

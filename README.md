@@ -82,7 +82,7 @@ When deploying, check the GA4 web stream's Enhanced Measurement settings: turn o
 
 ## External resources
 
-The `#resources` page groups companion links by resource type and topic. It includes 41 FSTU Sarf Wordwall activities and ten unit audio recording collections in `src/data/externalResources.js`. Add textbook links, drill books, and other practice sites to that catalog as they are selected. External resources open in a new tab.
+The `#resources` page groups companion links by resource type and topic. It includes 41 FSTU Sarf Wordwall activities and 113 unit recordings from YouTube in `src/data/externalResources.js`. Recordings load in an embedded player after the learner selects Play; each also has a direct YouTube link. Add textbook links, drill books, and other practice sites to that catalog as they are selected.
 
 ## Feedback form
 
