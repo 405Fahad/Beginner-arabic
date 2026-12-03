@@ -9,7 +9,7 @@ export const RESOURCE_TYPES = [
 
 export const SARF_GAMES_SOURCE = {
     title: 'FSTU Sarf Games',
-    provider: 'Al-Qalam Institute',
+    provider: 'FSTU Sarf',
     description: 'Interactive Wordwall practice for recognizing forms, working through conjugation tables, and translating common Sarf patterns.',
     units: [
         {
@@ -132,70 +132,60 @@ export const SARF_AUDIO_RECORDINGS = [
         topic: 'Al-Mujarrad · Basic Forms',
         arabic: 'الْمُجَرَّد',
         description: 'Past and present forms, the six basic patterns, passive forms, commands, prohibitions, participles, and conjugation tables.',
-        url: 'https://www.alqalaminstitute.org/resources/sarf-resources/fstu-sarf-resources/unit-1'
     },
     {
         unit: 'Unit 2',
         topic: 'Al-Mazīd Fīh · Derived Forms',
         arabic: 'الْمَزِيدُ فِيه',
         description: 'Recitations for the derived verb patterns, from Form II through the quadriliteral pattern.',
-        url: 'https://www.alqalaminstitute.org/resources/sarf-resources/fstu-sarf-resources/unit-2'
     },
     {
         unit: 'Unit 3',
         topic: 'Al-Mahmūz · Hamzated Verbs',
         arabic: 'الْمَهْمُوز',
         description: 'Practice reciting hamzated verbs across basic and derived patterns.',
-        url: 'https://www.alqalaminstitute.org/resources/sarf-resources/fstu-sarf-resources/unit-3'
     },
     {
         unit: 'Unit 4 · Section 1',
         topic: 'Al-Mithāl al-Wāwī · Initial Wāw',
         arabic: 'الْمِثَالُ الْوَاوِيّ',
         description: 'Recitations for verbs with an initial wāw, including selected derived patterns.',
-        url: 'https://www.alqalaminstitute.org/resources/sarf-resources/fstu-sarf-resources/unit-4-section-1'
     },
     {
         unit: 'Unit 4 · Section 2',
         topic: 'Al-Mithāl al-Yāʾī · Initial Yāʾ',
         arabic: 'الْمِثَالُ الْيَائِيّ',
         description: 'Recitations for verbs with an initial yāʾ and related derived patterns.',
-        url: 'https://www.alqalaminstitute.org/resources/sarf-resources/fstu-sarf-resources/unit-4-section-2'
     },
     {
         unit: 'Unit 5',
         topic: 'Al-Ajwaf · Hollow Verbs',
         arabic: 'الأَجْوَف',
         description: 'Practice conjugation recitations for hollow verbs and their patterns.',
-        url: 'https://www.alqalaminstitute.org/resources/sarf-resources/fstu-sarf-resources/unit-5'
     },
     {
         unit: 'Unit 6',
         topic: 'Al-Nāqiṣ · Weak-Final Verbs',
         arabic: 'النَّاقِص',
         description: 'Recite weak-final verbs and selected derived patterns.',
-        url: 'https://www.alqalaminstitute.org/resources/sarf-resources/fstu-sarf-resources/unit-6'
     },
     {
         unit: 'Unit 7',
         topic: 'Lafīf · Combined Weak Letters',
         arabic: 'اللَّفِيف',
         description: 'Practice lafīf maq­rūn and lafīf mafrūq patterns.',
-        url: 'https://www.alqalaminstitute.org/resources/sarf-resources/fstu-sarf-resources/unit-7'
     },
     {
         unit: 'Unit 8',
         topic: 'Al-Muḍāʿaf · Doubled Roots',
         arabic: 'الْمُضَاعَف',
         description: 'Recitations for doubled-root verbs and their derived forms.',
-        url: 'https://www.alqalaminstitute.org/resources/sarf-resources/fstu-sarf-resources/unit-8'
     },
     {
         unit: 'Unit 9',
         topic: 'Unit 9 Recordings',
         arabic: '',
         description: 'Open the FSTU Sarf audio recordings page for Unit 9.',
-        url: 'https://www.alqalaminstitute.org/resources/sarf-resources/fstu-sarf-resources/unit-9'
     }
 ];
 
