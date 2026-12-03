@@ -630,19 +630,13 @@
                         <div class="resource-featured-copy">
                             <p class="resource-kicker">FSTU Sarf Resources</p>
                             <h2>Sarf Games <span class="font-arabic" lang="ar" dir="rtl">أَلْعَابُ الصَّرْف</span></h2>
-                            <p>Interactive Wordwall drills for conjugation forms, verb patterns, translations, and the FSTU Sarf units. Browse by unit and topic below, or open the original directory.</p>
+                            <p>Interactive Wordwall drills for conjugation forms, verb patterns, translations, and the FSTU Sarf units. Browse the activities by unit and topic below.</p>
                             <div class="resource-badges">
                                 <span><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i> <b id="sarf-games-count">41</b> activities</span>
                                 <span><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Units 1–2</span>
-                                <span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Opens Wordwall</span>
+                                <span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Individual drills open on Wordwall</span>
                             </div>
                         </div>
-                    </div>
-                    <div class="resource-featured-actions">
-                        <a id="sarf-games-directory-link" class="primary-button" href="https://www.alqalaminstitute.org/resources/sarf-resources/fstu-sarf-resources/sarf-games_1" target="_blank" rel="noopener noreferrer">
-                            Browse original Sarf Games page <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                        </a>
-                        <a id="sarf-games-instructions-link" class="resource-instructions-link" href="https://www.alqalaminstitute.org/resources/sarf-resources/fstu-sarf-resources/sarf-games_1/instructions" target="_blank" rel="noopener noreferrer">How to use the games</a>
                     </div>
                     <p class="resource-practice-tip"><i class="fa-regular fa-lightbulb" aria-hidden="true"></i><span>Tip: open a game, choose a Wordwall activity format, then switch themes if you want a different way to practice.</span></p>
                 </article>
@@ -667,15 +661,23 @@
                     <button type="button" class="resource-filter" data-resource-type="practice-sites" aria-pressed="false"><i class="fa-solid fa-laptop" aria-hidden="true"></i> Practice websites</button>
                 </div>
 
-                <div id="resource-game-filters" class="resource-unit-filters" aria-label="Filter Sarf games by unit">
-                    <span>Unit:</span>
-                    <button type="button" class="resource-unit-filter is-active" data-resource-unit="all" aria-pressed="true">All</button>
-                    <button type="button" class="resource-unit-filter" data-resource-unit="Unit 1" aria-pressed="false">Unit 1</button>
-                    <button type="button" class="resource-unit-filter" data-resource-unit="Unit 2" aria-pressed="false">Unit 2</button>
+                <div class="resource-filter-meta">
+                    <div id="resource-game-filters" class="resource-unit-filters" aria-label="Filter resources by unit"></div>
                     <span id="resource-results-count" class="resource-results-count" aria-live="polite"></span>
                 </div>
 
                 <div id="resource-game-groups" class="resource-game-groups"></div>
+                <section id="resource-audio-section" class="resource-audio-section" aria-labelledby="resource-audio-heading">
+                    <div class="resource-collection-heading">
+                        <div>
+                            <p class="eyebrow">Listen and recite</p>
+                            <h2 id="resource-audio-heading">Sarf Audio Recordings</h2>
+                            <p>Unit-by-unit recitations of conjugation tables and patterns.</p>
+                        </div>
+                        <span id="resource-audio-count" class="resource-audio-count">10 recording sets</span>
+                    </div>
+                    <div id="resource-audio-groups" class="resource-audio-groups"></div>
+                </section>
                 <div id="resource-empty-state" class="resource-empty-state" hidden>
                     <span class="resource-empty-icon"><i class="fa-solid fa-box-open" aria-hidden="true"></i></span>
                     <h3 id="resource-empty-title">More resources are on the way</h3>

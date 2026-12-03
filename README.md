@@ -82,7 +82,7 @@ When deploying, check the GA4 web stream's Enhanced Measurement settings: turn o
 
 ## External resources
 
-The `#resources` page groups companion links by resource type and topic. Sarf Games is the first collection; its FSTU activities are in `src/data/externalResources.js`. Add future audio recordings, textbook links, drill books, and other practice sites to this catalog and add the matching resource type when needed. Activity links open the original host in a new tab.
+The `#resources` page groups companion links by resource type and topic. It includes 41 FSTU Sarf Wordwall activities and ten unit audio recording collections in `src/data/externalResources.js`. Add textbook links, drill books, and other practice sites to that catalog as they are selected. External resources open in a new tab.
 
 ## Feedback form
 
