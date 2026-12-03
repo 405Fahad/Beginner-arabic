@@ -1,18 +1,19 @@
 # Arabic Study Center
 
-A lightweight, static client-side Arabic study site compatible with GitHub Pages. It provides Home, Vocabulary, Terminology, Grammar Rules, a Sarf Verb Conjugation Table Generator, and a Feedback & Requests page with local browser persistence and JSON backup/restore.
+A lightweight, static client-side Arabic study site compatible with GitHub Pages. It provides Home, Vocabulary, Terminology, Grammar Rules, a Sarf Verb Conjugation Table Generator, an External Resources library, and a Feedback & Requests page with local browser persistence and JSON backup/restore.
 
 ## Architecture overview
 
 - `index.html` & `styles.css`: Static shell, navigation, section panels, and responsive styles.
-- `src/main.js` & `src/router.js`: ES-module bootstrap and hash routing (`#home`, `#vocabulary`, `#terminology`, `#rules`, `#rules/<id>`, `#sarf`, `#feedback`).
-- `src/data/contentRegistry.js`: Lazy-loads section modules and `sarf-engine-data.js` on demand, caches loaded modules, and normalizes stable item IDs.
+- `src/main.js` & `src/router.js`: ES-module bootstrap and hash routing (`#home`, `#vocabulary`, `#terminology`, `#rules`, `#rules/<id>`, `#sarf`, `#resources`, `#feedback`).
+- `src/data/contentRegistry.js`: Lazy-loads study section modules and `sarf-engine-data.js` on demand, caches loaded modules, and normalizes stable item IDs.
+- `src/data/externalResources.js`: Curated external-resource types and the FSTU Sarf Games catalog; add future audio, books, drill books, and practice sites here.
 - `src/storage/progressStore.js` & `src/storage/backup.js`: Centralized versioned `localStorage` persistence (`arabic-study-center:progress:v2` with automatic migration from legacy `arabic-grammar-mastered-v1`), study statistics/streaks, and validated JSON export/import (merge or replace).
 - `src/components/`: Reusable study systems:
   - `flashcardSession.js` (flip, keyboard, swipe, audio, review status, shuffle, reset)
   - `quizEngine.js` (multiple-choice rendering, grading, inline feedback, score & attempt persistence)
   - `listRenderer.js` (grouped, searchable, paginated list rendering)
-- `src/sections/`: Section controllers (`home.js`, `vocabulary.js`, `terminology.js`, `rules.js`, `sarf.js`, `feedback.js`).
+- `src/sections/`: Section controllers (`home.js`, `vocabulary.js`, `terminology.js`, `rules.js`, `sarf.js`, `resources.js`, `feedback.js`).
 - `src/utils/`: Focused helpers (`dom.js`, `text.js`, `speech.js`).
 
 ## Content files
@@ -78,6 +79,10 @@ Because the site uses native ES modules (`<script type="module">`), serve the fo
 The optional GA4 integration is in `src/utils/analytics.js`. It loads the standard Google tag asynchronously only after the visitor opts in, and is disabled on localhost and `file:` URLs. Analytics consent uses its own `localStorage` key and does not read or modify study progress. The event allowlist sends route and learning-feature counts/IDs only; it excludes answers, scores, search text, Sarf root letters, and progress records. The measurement ID (`G-D93R79Q9L6`) is a public GA4 property identifier, not an API key or credential.
 
 When deploying, check the GA4 web stream's Enhanced Measurement settings: turn off browser-history page changes, form interactions, and site search so GA4 does not add duplicate SPA page views or collect search/form activity outside this integration. Localhost is intentionally excluded, so verify analytics on the deployed site.
+
+## External resources
+
+The `#resources` page groups companion links by resource type and topic. Sarf Games is the first collection; its FSTU activities are in `src/data/externalResources.js`. Add future audio recordings, textbook links, drill books, and other practice sites to this catalog and add the matching resource type when needed. Activity links open the original host in a new tab.
 
 ## Feedback form
 

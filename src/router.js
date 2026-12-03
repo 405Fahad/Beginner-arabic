@@ -1,6 +1,6 @@
 import { byId } from './utils/dom.js';
 
-export const SUPPORTED_VIEWS = ['home', 'vocabulary', 'terminology', 'rules', 'sarf', 'feedback'];
+export const SUPPORTED_VIEWS = ['home', 'vocabulary', 'terminology', 'rules', 'sarf', 'resources', 'feedback'];
 
 export function parseHashRoute(hashString) {
     const cleaned = String(hashString || '').replace(/^#/, '');
@@ -50,7 +50,7 @@ export function createRouter({ sections, progressStore, onSectionError, onPageVi
             }
         }
 
-        if (progressStore && targetView !== 'home' && targetView !== 'feedback') {
+        if (progressStore && targetView !== 'home' && targetView !== 'feedback' && targetView !== 'resources') {
             progressStore.setLastVisited(targetView, targetView === 'rules' ? subRoute : null);
         }
 

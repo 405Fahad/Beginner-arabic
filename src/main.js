@@ -8,6 +8,7 @@ import { initTerminologySection } from './sections/terminology.js';
 import { initRulesSection } from './sections/rules.js';
 import { initSarfSection } from './sections/sarf.js';
 import { initFeedbackSection } from './sections/feedback.js';
+import { initResourcesSection } from './sections/resources.js';
 import { initCustomSelects } from './components/customSelect.js';
 import { bindAnalyticsConsent, createAnalytics } from './utils/analytics.js';
 
@@ -67,7 +68,8 @@ function bootstrap() {
             contentRegistry,
             analytics
         }),
-        feedback: initFeedbackSection({ analytics })
+        feedback: initFeedbackSection({ analytics }),
+        resources: initResourcesSection()
     };
 
     router = createRouter({

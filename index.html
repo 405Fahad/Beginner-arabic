@@ -49,6 +49,10 @@
                     <span>Sarf Tables</span>
                     <span class="nav-arabic font-arabic" lang="ar" dir="rtl">الصرف</span>
                 </button>
+                <button type="button" id="nav-resources">
+                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    <span>Resources</span>
+                </button>
                 <button type="button" id="nav-feedback">
                     <i class="fa-regular fa-comment-dots" aria-hidden="true"></i>
                     <span>Feedback</span>
@@ -604,6 +608,83 @@
             <p class="sarf-source">Patterns and conjugation data: <code>@arabiyya/sarf 6.1.0</code></p>
         </section>
 
+        <!-- EXTERNAL RESOURCES -->
+        <section id="mode-resources" class="mode-panel w-full" hidden>
+            <div class="resources-page">
+                <div class="resources-hero">
+                    <div>
+                        <p class="eyebrow">A growing study library</p>
+                        <h1>External Resources</h1>
+                        <p>Games, recordings, books, and practice tools to support your Arabic studies—all organized by what you’re learning.</p>
+                    </div>
+                    <div class="resources-hero-mark" aria-hidden="true"><i class="fa-solid fa-book-open-reader"></i></div>
+                </div>
+
+                <article class="resource-featured-card">
+                    <div class="resource-featured-topline">
+                        <span class="resource-featured-label"><i class="fa-solid fa-star" aria-hidden="true"></i> First featured resource</span>
+                        <span class="resource-source-pill">Al-Qalam Institute</span>
+                    </div>
+                    <div class="resource-featured-content">
+                        <div class="resource-featured-icon"><i class="fa-solid fa-gamepad" aria-hidden="true"></i></div>
+                        <div class="resource-featured-copy">
+                            <p class="resource-kicker">FSTU Sarf Resources</p>
+                            <h2>Sarf Games <span class="font-arabic" lang="ar" dir="rtl">أَلْعَابُ الصَّرْف</span></h2>
+                            <p>Interactive Wordwall drills for conjugation forms, verb patterns, translations, and the FSTU Sarf units. Browse by unit and topic below, or open the original directory.</p>
+                            <div class="resource-badges">
+                                <span><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i> <b id="sarf-games-count">41</b> activities</span>
+                                <span><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Units 1–2</span>
+                                <span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Opens Wordwall</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="resource-featured-actions">
+                        <a id="sarf-games-directory-link" class="primary-button" href="https://www.alqalaminstitute.org/resources/sarf-resources/fstu-sarf-resources/sarf-games_1" target="_blank" rel="noopener noreferrer">
+                            Browse original Sarf Games page <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                        <a id="sarf-games-instructions-link" class="resource-instructions-link" href="https://www.alqalaminstitute.org/resources/sarf-resources/fstu-sarf-resources/sarf-games_1/instructions" target="_blank" rel="noopener noreferrer">How to use the games</a>
+                    </div>
+                    <p class="resource-practice-tip"><i class="fa-regular fa-lightbulb" aria-hidden="true"></i><span>Tip: open a game, choose a Wordwall activity format, then switch themes if you want a different way to practice.</span></p>
+                </article>
+
+                <div class="resource-library-toolbar">
+                    <div>
+                        <h2>Browse the library</h2>
+                        <p>Use a resource type, unit, or search term to narrow the list.</p>
+                    </div>
+                    <label class="resource-search-field" for="resource-search">
+                        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                        <input id="resource-search" type="search" autocomplete="off" placeholder="Search resources or topics…">
+                    </label>
+                </div>
+
+                <div class="resource-filters" aria-label="Filter resource types">
+                    <button type="button" class="resource-filter is-active" data-resource-type="all" aria-pressed="true">All resources</button>
+                    <button type="button" class="resource-filter" data-resource-type="games" aria-pressed="false"><i class="fa-solid fa-gamepad" aria-hidden="true"></i> Games</button>
+                    <button type="button" class="resource-filter" data-resource-type="audio" aria-pressed="false"><i class="fa-solid fa-headphones" aria-hidden="true"></i> Audio</button>
+                    <button type="button" class="resource-filter" data-resource-type="textbooks" aria-pressed="false"><i class="fa-solid fa-book" aria-hidden="true"></i> Textbooks</button>
+                    <button type="button" class="resource-filter" data-resource-type="drill-books" aria-pressed="false"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Drill books</button>
+                    <button type="button" class="resource-filter" data-resource-type="practice-sites" aria-pressed="false"><i class="fa-solid fa-laptop" aria-hidden="true"></i> Practice websites</button>
+                </div>
+
+                <div id="resource-game-filters" class="resource-unit-filters" aria-label="Filter Sarf games by unit">
+                    <span>Unit:</span>
+                    <button type="button" class="resource-unit-filter is-active" data-resource-unit="all" aria-pressed="true">All</button>
+                    <button type="button" class="resource-unit-filter" data-resource-unit="Unit 1" aria-pressed="false">Unit 1</button>
+                    <button type="button" class="resource-unit-filter" data-resource-unit="Unit 2" aria-pressed="false">Unit 2</button>
+                    <span id="resource-results-count" class="resource-results-count" aria-live="polite"></span>
+                </div>
+
+                <div id="resource-game-groups" class="resource-game-groups"></div>
+                <div id="resource-empty-state" class="resource-empty-state" hidden>
+                    <span class="resource-empty-icon"><i class="fa-solid fa-box-open" aria-hidden="true"></i></span>
+                    <h3 id="resource-empty-title">More resources are on the way</h3>
+                    <p id="resource-empty-copy">This shelf is ready for audio recordings, textbooks, drill books, and more practice websites.</p>
+                    <a href="#feedback" data-view-link="feedback">Suggest a resource <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </section>
+
         <!-- FEEDBACK & REQUESTS -->
         <section id="mode-feedback" class="mode-panel w-full" hidden>
             <div class="feedback-page">
@@ -672,6 +753,7 @@
         <a href="#terminology" data-view-link="terminology">Terminology</a>
         <a href="#rules" data-view-link="rules">Rules</a>
         <a href="#sarf" data-view-link="sarf">Sarf Tables</a>
+        <a href="#resources" data-view-link="resources">External Resources</a>
         <a href="#feedback" data-view-link="feedback">Feedback &amp; Requests</a>
         <button id="analytics-settings" class="analytics-settings-button" type="button">Analytics settings</button>
     </footer>

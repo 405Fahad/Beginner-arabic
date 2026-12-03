@@ -45,7 +45,7 @@ function writeConsent(storage, value) {
 }
 
 function safeRoute(view, subRoute) {
-    const supportedViews = new Set(['home', 'vocabulary', 'terminology', 'rules', 'sarf', 'feedback']);
+    const supportedViews = new Set(['home', 'vocabulary', 'terminology', 'rules', 'sarf', 'resources', 'feedback']);
     const safeView = supportedViews.has(view) ? view : 'home';
     const safeSubRoute = safeView === 'rules' && typeof subRoute === 'string'
         && /^[a-z0-9-]{1,80}$/i.test(subRoute)
@@ -54,7 +54,7 @@ function safeRoute(view, subRoute) {
     const route = safeSubRoute ? `/${safeView}/${safeSubRoute}` : `/${safeView}`;
     const viewTitles = {
         home: 'Home', vocabulary: 'Vocabulary', terminology: 'Terminology',
-        rules: 'Rules', sarf: 'Sarf Tables', feedback: 'Feedback & Requests'
+        rules: 'Rules', sarf: 'Sarf Tables', resources: 'External Resources', feedback: 'Feedback & Requests'
     };
     const title = safeSubRoute
         ? `Rules · ${safeSubRoute} | Arabic Study Center`
