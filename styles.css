@@ -200,6 +200,23 @@ details[open] > .rule-category-summary::after { content:"−"; }
 .rule-category-count { margin-left:auto; color:var(--muted); font-size:10px; font-weight:650; }
 .rule-category-description { margin:0; padding:0 14px 10px; color:var(--muted); font-size:11px; line-height:1.5; }
 .rule-category-empty { margin:0; padding:5px 14px 15px; color:var(--muted); font-size:11px; }
+.curriculum-root { border-color:#cfcaf6; background:linear-gradient(145deg,#fbfaff,#fff 60%); }
+.curriculum-summary { min-height:56px; padding:14px 17px; }
+.curriculum-summary .rule-category-title { font-size:17px; }
+.curriculum-progress { margin-left:auto; color:var(--muted); font-size:11px; font-weight:650; }
+.curriculum-actions { display:flex; justify-content:flex-end; padding:0 16px 12px; }
+.curriculum-study-button { padding:8px 13px; border:1px solid #d8d4f8; border-radius:10px; color:var(--accent-dark); background:#f7f5ff; font-size:11px; font-weight:750; cursor:pointer; }
+.curriculum-study-button:hover { border-color:var(--accent); background:#f0edff; }
+.curriculum-part { position:relative; margin:0 14px 8px 28px; overflow:visible; border:0; border-left:1px solid #d9d6f1; border-radius:0; background:transparent; }
+.curriculum-part::before { position:absolute; top:23px; left:-1px; width:13px; border-top:1px solid #d9d6f1; content:""; }
+.curriculum-part-summary { display:flex; min-height:45px; flex-wrap:wrap; align-items:center; gap:5px 10px; padding:10px 10px 10px 18px; color:var(--ink); cursor:pointer; list-style:none; }
+.curriculum-part-summary::-webkit-details-marker { display:none; }
+.curriculum-part-summary::after { order:-1; color:var(--accent); content:"+"; font-size:16px; font-weight:600; }
+.curriculum-part[open] > .curriculum-part-summary::after { content:"−"; }
+.curriculum-part-title { font-size:13px; font-weight:750; }
+.curriculum-part-arabic { color:var(--accent-dark); font-size:17px; }
+.curriculum-part-description { margin:0; padding:0 12px 10px 38px; color:var(--muted); font-size:11px; line-height:1.5; }
+.curriculum-part > .curriculum-actions { padding:0 12px 12px 38px; }
 .rule-catalog-card { display:flex; min-height:210px; flex-direction:column; align-items:flex-start; padding:18px; border:1px solid var(--line); border-radius:16px; color:var(--ink); background:#fff; text-align:left; box-shadow:0 7px 22px rgba(35,43,86,.04); cursor:pointer; }
 .rule-catalog-card:hover { border-color:#bdb7ef; box-shadow:0 12px 28px rgba(35,43,86,.09); transform:translateY(-1px); }
 .rule-card-subject { color:var(--accent); font-size:10px; font-weight:750; }
@@ -419,6 +436,9 @@ footer { color:var(--muted); border-color:var(--line); background:rgba(255,255,2
     .section-heading { margin-bottom:14px; }
     .term-filters, .rules-filters { grid-template-columns:1fr; gap:9px; padding:12px; }
     .term-filters .section-count, .rules-filters .section-count { justify-self:start; }
+    .curriculum-summary .curriculum-progress { flex-basis:100%; margin-left:0; padding-left:2px; }
+    .curriculum-part-summary .curriculum-progress { flex-basis:100%; margin-left:27px; }
+    .curriculum-part { margin-right:7px; margin-left:18px; }
     .section-toolbar { align-items:flex-start; flex-direction:column; }
     .section-toolbar .keyboard-hint { display:none; }
     .category-browser { margin-bottom:12px; }

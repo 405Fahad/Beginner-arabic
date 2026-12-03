@@ -41,7 +41,8 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
             const eventParams = {
                 module: activeRule.subject || 'nahw',
                 deck_id: activeRule.id,
-                topic: activeRule.id,
+                topic: activeRule.curriculumPartId || activeRule.id,
+                ...(activeRule.curriculumPartId ? { curriculum_part: activeRule.curriculumPartId } : {}),
                 category: card.category || card.tag || 'rule',
                 review_status: known ? 'known' : 'review'
             };
@@ -54,7 +55,8 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
             analytics?.track('flashcard_deck_completed', {
                 module: activeRule.subject || 'nahw',
                 deck_id: activeRule.id,
-                topic: activeRule.id,
+                topic: activeRule.curriculumPartId || activeRule.id,
+                ...(activeRule.curriculumPartId ? { curriculum_part: activeRule.curriculumPartId } : {}),
                 card_count: cardCount
             });
         },
@@ -93,13 +95,14 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
     const quizEngine = createQuizEngine({
         formEl: byId('rule-quiz-form'),
         resultEl: byId('rule-quiz-result'),
-        getPriorStats: () => activeRule ? progressStore.getRuleQuizStats(activeRule.id) : null,
+        getPriorStats: () => activeRule ? progressStore.getRuleQuizStats(activeRule.quizProgressId || activeRule.id) : null,
         onStart: ({ total }) => {
             if (!activeRule) return;
             analytics?.track('quiz_started', {
                 module: activeRule.subject || 'nahw',
-                topic: activeRule.id,
+                topic: activeRule.curriculumPartId || activeRule.id,
                 deck_id: activeRule.id,
+                ...(activeRule.curriculumPartId ? { curriculum_part: activeRule.curriculumPartId } : {}),
                 question_count: total
             });
         },
@@ -107,8 +110,9 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
             if (!activeRule) return;
             const eventParams = {
                 module: activeRule.subject || 'nahw',
-                topic: activeRule.id,
+                topic: activeRule.curriculumPartId || activeRule.id,
                 deck_id: activeRule.id,
+                ...(activeRule.curriculumPartId ? { curriculum_part: activeRule.curriculumPartId } : {}),
                 question_count: total
             };
             analytics?.track('quiz_completed', eventParams);
@@ -123,7 +127,7 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
                     question_count: tarkibQuestionCount
                 });
             }
-            progressStore.recordRuleQuizAttempt(activeRule.id, score, total, activeRule.title);
+            progressStore.recordRuleQuizAttempt(activeRule.quizProgressId || activeRule.id, score, total, activeRule.title);
             renderCatalog();
         }
     });
@@ -134,10 +138,10 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
 
     function updateCompletionButton() {
         if (!completeToggleBtn || !activeRule) return;
-        const completed = progressStore.isRuleCompleted(activeRule.id);
+        const completed = progressStore.isRuleCompleted(activeRule.completionProgressId || activeRule.id);
         completeToggleBtn.classList.toggle('is-completed', completed);
         completeToggleBtn.setAttribute('aria-pressed', String(completed));
-        completeToggleBtn.textContent = completed ? '✓ Lesson completed' : 'Mark lesson complete';
+        completeToggleBtn.textContent = completed ? '✓ Section completed' : 'Mark section complete';
     }
 
     function loadRuleFlashcards(lesson) {
@@ -233,6 +237,11 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
             const nodeLessons = lessonsForCategory(node);
             if (query && nodeLessons.length === 0) return null;
 
+            if (node.curriculumLessonId) {
+                const lesson = nodeLessons.find(item => item.id === node.curriculumLessonId);
+                return lesson ? renderCurriculumCategory(node, lesson) : null;
+            }
+
             const summary = el('summary', { className: 'rule-category-summary' },
                 el('span', { className: 'rule-category-title', text: node.title }),
                 el('span', { className: 'font-arabic rule-category-arabic', text: node.arabicTitle, attrs: { lang: 'ar', dir: 'rtl' } }),
@@ -240,7 +249,6 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
             );
             const details = el('details', {
                 className: node.children?.length ? 'rule-category-group' : 'rule-topic-category',
-                attrs: { open: '' }
             }, summary);
             if (node.description) details.append(el('p', { className: 'rule-category-description', text: node.description }));
 
@@ -264,6 +272,67 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
             list.replaceChildren(...matches.map(renderLessonCard));
         }
 
+    }
+
+    function renderCurriculumCategory(node, lesson) {
+        const totalCardCount = (node.curriculumNodes || []).reduce((total, part) => total + (part.cardCount || 0), 0);
+        const summary = el('summary', { className: 'rule-category-summary curriculum-summary' },
+            el('span', { className: 'rule-category-title', text: node.title }),
+            el('span', { className: 'font-arabic rule-category-arabic', text: node.arabicTitle, attrs: { lang: 'ar', dir: 'rtl' } }),
+            el('span', { className: 'curriculum-progress', text: `${totalCardCount} flashcards` })
+        );
+        const details = el('details', { className: 'rule-category-group curriculum-root' }, summary);
+        if (node.description) details.append(el('p', { className: 'rule-category-description', text: node.description }));
+
+        const actions = el('div', { className: 'curriculum-actions' },
+            el('button', {
+                className: 'curriculum-study-button',
+                text: `Study all ${node.title}`,
+                attrs: { type: 'button' }
+            })
+        );
+        actions.querySelector('button').addEventListener('click', () => openRule(lesson.id, true));
+        details.append(actions);
+
+        const nodes = (node.curriculumNodes || []).map(part => {
+            const partSummary = el('summary', { className: 'curriculum-part-summary' },
+                el('span', { className: 'curriculum-part-title', text: part.title }),
+                el('span', { className: 'font-arabic curriculum-part-arabic', text: part.arabicTitle, attrs: { lang: 'ar', dir: 'rtl' } }),
+                el('span', { className: 'curriculum-progress', text: `${part.cardCount} cards · ${part.quizCount} questions` })
+            );
+            const partDetails = el('details', {
+                className: 'curriculum-part',
+                dataset: { curriculumPartId: part.id }
+            }, partSummary);
+            partDetails.append(el('p', { className: 'curriculum-part-description', text: part.summary || '' }));
+            const button = el('button', {
+                className: 'curriculum-study-button',
+                text: `Study ${part.title}`,
+                attrs: { type: 'button' }
+            });
+            button.addEventListener('click', () => openRule(lesson.id, true, part.id));
+            partDetails.append(el('div', { className: 'curriculum-actions' }, button));
+            partDetails.addEventListener('toggle', () => {
+                if (partDetails.open) updateCurriculumProgress(partDetails.querySelector('.curriculum-progress'), lesson.id, part.id);
+            });
+            return partDetails;
+        });
+        details.append(...nodes);
+        details.addEventListener('toggle', () => {
+            if (details.open) updateCurriculumProgress(summary.querySelector('.curriculum-progress'), lesson.id);
+        });
+        return details;
+    }
+
+    function updateCurriculumProgress(target, lessonId, curriculumPartId = null) {
+        if (!target) return;
+        contentRegistry.loadRuleLesson(lessonId).then(lesson => {
+            if (!lesson) return;
+            const cards = (lesson.flashcards || []).filter(card => !curriculumPartId || card.curriculumPartId === curriculumPartId);
+            const mastered = new Set(progressStore.getRuleDeckState(lessonId).masteredIds);
+            const count = cards.filter(card => mastered.has(card.id)).length;
+            target.textContent = `${count}/${cards.length} mastered · ${cards.length} cards`;
+        }).catch(() => {});
     }
 
     async function renderRulesMasterList(matchingLessons, query) {
@@ -345,6 +414,7 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
     function renderAgreementTable(tableData, additionalTables = []) {
         const container = byId('rule-agreement-table');
         const tables = [tableData, ...additionalTables].filter(Boolean);
+        container.closest('.lesson-section').hidden = tables.length === 0;
         if (!tables.length) {
             container.replaceChildren();
             return;
@@ -454,17 +524,39 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
         container.replaceChildren(fragment);
     }
 
-    async function openRule(id, updateUrl = true) {
+    async function openRule(id, updateUrl = true, curriculumPartId = null) {
         await ensureCatalogLoaded();
         const lesson = await contentRegistry.loadRuleLesson(id);
         if (!lesson) {
             closeRule(false);
             return;
         }
-        activeRule = lesson;
+        const part = curriculumPartId
+            ? (lesson.curriculumParts || []).find(item => item.id === curriculumPartId)
+            : null;
+        if (curriculumPartId && !part) {
+            closeRule(false);
+            return;
+        }
+        activeRule = part ? {
+            ...lesson,
+            title: part.title,
+            summary: part.summary,
+            explanation: part.explanation || part.summary,
+            curriculumPartId,
+            completionProgressId: `${lesson.id}::${curriculumPartId}`,
+            quizProgressId: `${lesson.id}::${curriculumPartId}`,
+            agreementTable: lesson.agreementTable?.curriculumPartId === curriculumPartId ? lesson.agreementTable : null,
+            referenceTables: (lesson.referenceTables || []).filter(table => table.curriculumPartId === curriculumPartId),
+            examples: (lesson.examples || []).filter(example => example.curriculumPartId === curriculumPartId),
+            commonMistakes: (lesson.commonMistakes || []).filter(mistake => mistake.curriculumPartId === curriculumPartId),
+            flashcards: (lesson.flashcards || []).filter(card => card.curriculumPartId === curriculumPartId),
+            quiz: (lesson.quiz || []).filter(question => question.curriculumPartId === curriculumPartId)
+        } : lesson;
         if (lesson.subject === 'nahw') {
             analytics?.track('nahw_topic_opened', {
-                module: 'nahw', topic: lesson.id, deck_id: lesson.id
+                module: 'nahw', topic: curriculumPartId || lesson.id, deck_id: lesson.id,
+                ...(curriculumPartId ? { curriculum_part: curriculumPartId } : {})
             });
         }
         byId('rules-catalog').hidden = true;
@@ -475,17 +567,19 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
         byId('rule-subject-label').textContent = `${subject.english} · ${subject.arabic}`;
         byId('rule-summary').textContent = lesson.summary;
         byId('rule-explanation').textContent = lesson.explanation;
-        renderAgreementTable(lesson.agreementTable, lesson.referenceTables || []);
-        renderRuleExamples(lesson.examples);
-        renderRuleMistakes(lesson.commonMistakes);
+        const tables = [activeRule.agreementTable, ...(activeRule.referenceTables || [])].filter(Boolean);
+        renderAgreementTable(tables[0], tables.slice(1));
+        renderRuleExamples(activeRule.examples);
+        renderRuleMistakes(activeRule.commonMistakes);
         updateCompletionButton();
-        loadRuleFlashcards(lesson);
-        quizEngine.render(lesson.quiz || [], lesson.title);
+        loadRuleFlashcards(activeRule);
+        quizEngine.render(activeRule.quiz || [], activeRule.title);
         switchLessonTab('lesson');
         progressStore.setLastVisited('rules', id);
 
         if (updateUrl && onRouteChange) {
-            onRouteChange(`#rules/${encodeURIComponent(id)}`, true);
+            const routeId = curriculumPartId ? `${id}~${curriculumPartId}` : id;
+            onRouteChange(`#rules/${encodeURIComponent(routeId)}`, true);
         }
     }
 
@@ -514,8 +608,9 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
         if (completeToggleBtn) {
             completeToggleBtn.addEventListener('click', () => {
                 if (!activeRule) return;
-                const next = !progressStore.isRuleCompleted(activeRule.id);
-                progressStore.setRuleCompleted(activeRule.id, next, activeRule.title);
+                const completionId = activeRule.completionProgressId || activeRule.id;
+                const next = !progressStore.isRuleCompleted(completionId);
+                progressStore.setRuleCompleted(completionId, next, activeRule.title);
                 updateCompletionButton();
                 renderCatalog();
             });
@@ -556,7 +651,8 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
         async onEnter(lessonId) {
             await ensureCatalogLoaded();
             if (lessonId) {
-                await openRule(lessonId, false);
+                const [id, curriculumPartId] = lessonId.split('~', 2);
+                await openRule(id, false, curriculumPartId || null);
             } else {
                 closeRule(false);
             }

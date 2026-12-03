@@ -1,7 +1,7 @@
 const MEASUREMENT_ID = 'G-D93R79Q9L6';
 const CONSENT_STORAGE_KEY = 'arabic-study-center:analytics-consent:v1';
 const EVENT_PARAMETER_ALLOWLIST = new Set([
-    'module', 'category', 'topic', 'deck_id', 'review_status', 'question_count',
+    'module', 'category', 'topic', 'deck_id', 'curriculum_part', 'review_status', 'question_count',
     'card_count', 'verb_type', 'form_id', 'table_type'
 ]);
 const EVENT_NAME_ALLOWLIST = new Set([
@@ -48,7 +48,7 @@ function safeRoute(view, subRoute) {
     const supportedViews = new Set(['home', 'vocabulary', 'terminology', 'rules', 'sarf', 'resources', 'feedback']);
     const safeView = supportedViews.has(view) ? view : 'home';
     const safeSubRoute = safeView === 'rules' && typeof subRoute === 'string'
-        && /^[a-z0-9-]{1,80}$/i.test(subRoute)
+        && /^[a-z0-9~-]{1,80}$/i.test(subRoute)
         ? subRoute.toLowerCase()
         : null;
     const route = safeSubRoute ? `/${safeView}/${safeSubRoute}` : `/${safeView}`;

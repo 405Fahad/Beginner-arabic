@@ -22,16 +22,37 @@ export default {
       "children": [
         {
           "id": "verbal-sentences",
-          "title": "Verbal Sentences",
+          "title": "Jumla Fi‘liyya",
           "arabicTitle": "الْجُمْلَةُ الْفِعْلِيَّةُ",
-          "description": "Sentences beginning with a verb.",
-          "lessonIds": ["verbal-sentence-slots"]
+          "description": "The textbook’s Introduction, Parts 1–9, and Pronouns supplement, shown in book order.",
+          "lessonIds": ["verbal-sentence-slots"],
+          "curriculumLessonId": "verbal-sentence-slots",
+          "curriculumNodes": [
+            { "id": "introduction", "title": "Introduction", "arabicTitle": "جُمْلَةٌ فِعْلِيَّةٌ", "summary": "Essential and non-essential slots, plus the PROSPECT mnemonic.", "cardCount": 5, "quizCount": 2 },
+            { "id": "part-1", "title": "Part 1 — Subject", "arabicTitle": "الْفَاعِلُ", "summary": "فِعْل and فَاعِل, feminine agreement, word order, and translation.", "cardCount": 14, "quizCount": 3 },
+            { "id": "part-2", "title": "Part 2 — Objects (Direct and Indirect)", "arabicTitle": "الْمَفْعُولُ بِهِ", "summary": "One or two objects, their مَنْصُوب status, order, and Tarkīb.", "cardCount": 11, "quizCount": 3 },
+            { "id": "part-3", "title": "Part 3 — Deputy Subject", "arabicTitle": "نَائِبُ الْفَاعِلِ", "summary": "Passive forms and how a مَفْعُولٌ بِهِ becomes نَائِبُ الْفَاعِلِ.", "cardCount": 9, "quizCount": 3 },
+            { "id": "part-4", "title": "Part 4 — Adverbs of Place and Time", "arabicTitle": "الْمَفْعُولُ فِيهِ", "summary": "Time and place information, sentence position, and translation.", "cardCount": 5, "quizCount": 2 },
+            { "id": "part-5", "title": "Part 5 — Adverbs of Degree and Frequency", "arabicTitle": "الْمَفْعُولُ الْمُطْلَقُ", "summary": "Degree and frequency forms, including مَصْدَر patterns.", "cardCount": 14, "quizCount": 3 },
+            { "id": "part-6", "title": "Part 6 — Adverbs of Reason", "arabicTitle": "الْمَفْعُولُ لَهُ", "summary": "Reason, its مَصْدَر form, and translation.", "cardCount": 5, "quizCount": 2 },
+            { "id": "part-7", "title": "Part 7 — State", "arabicTitle": "الْحَالُ", "summary": "ذُو الْحَال and الْحَال, agreement, and Tarkīb.", "cardCount": 6, "quizCount": 2 },
+            { "id": "part-8", "title": "Part 8 — Clarification", "arabicTitle": "التَّمْيِيزُ", "summary": "How تَمْيِيز resolves ambiguity and is used in sentences.", "cardCount": 6, "quizCount": 2 },
+            { "id": "part-9", "title": "Part 9 — Exclusion", "arabicTitle": "الِاسْتِثْنَاءُ", "summary": "مُسْتَثْنًى مِنْهُ, حَرْفُ الِاسْتِثْنَاءِ, and مُسْتَثْنًى.", "cardCount": 8, "quizCount": 2 },
+            { "id": "supplement-pronouns", "title": "Supplement — Pronouns", "arabicTitle": "الضَّمَائِرُ", "summary": "Pronouns as subjects and objects, attached and separate forms, and translation notes.", "cardCount": 7, "quizCount": 3 }
+          ]
         },
         {
           "id": "nominal-sentences",
-          "title": "Nominal Sentences",
+          "title": "Jumla Ismiyyah",
           "arabicTitle": "الْجُمْلَةُ الِاسْمِيَّةُ",
-          "description": "Mubtadaʾ, khabar, and related nominal-sentence rules."
+          "description": "The textbook’s Part 1, Part 2, and Pronouns supplement, organized in book order.",
+          "lessonIds": ["nominal-sentence-mastery"],
+          "curriculumLessonId": "nominal-sentence-mastery",
+          "curriculumNodes": [
+            { "id": "part-1", "title": "Part 1 — Subject and Information", "arabicTitle": "الْمُبْتَدَأُ وَالْخَبَرُ", "summary": "The nominal sentence on its own: مُبْتَدَأ, خَبَر, ING agreement, translation, and a second خَبَر.", "cardCount": 21, "quizCount": 6 },
+            { "id": "part-2", "title": "Part 2 — Prefixes", "arabicTitle": "النَّوَاسِخُ", "summary": "فِعْلٌ نَاقِصٌ (كَانَ and لَيْسَ) and حَرْفٌ مُشَبَّهٌ بِالْفِعْلِ (إِنَّ), including their rules and Tarkīb.", "cardCount": 25, "quizCount": 18 },
+            { "id": "supplement-pronouns", "title": "Supplement — Pronouns", "arabicTitle": "الضَّمَائِرُ", "summary": "Pronoun forms with مُبْتَدَأ, كَانَ / لَيْسَ, and إِنَّ, including ضَمِيرٌ بَارِزٌ and ضَمِيرٌ مُسْتَتِرٌ.", "cardCount": 26, "quizCount": 6 }
+          ]
         }
       ]
     },
@@ -42,9 +63,68 @@ export default {
       "arabicTitle": "بِنْيَةُ الْجُمْلَةِ",
       "children": [
         {
-          "id": "phrases-fragments",
-          "title": "Phrases and Fragments",
-          "arabicTitle": "الْعِبَارَاتُ وَأَشْبَاهُ الْجُمَلِ"
+          "id": "phrases",
+          "title": "Phrases",
+          "arabicTitle": "الْعِبَارَاتُ",
+          "description": "The phrase introduction and Parts 1–5, organized by the textbook’s part numbering.",
+          "lessonIds": ["unit-3-phrases-mastery"],
+          "curriculumLessonId": "unit-3-phrases-mastery",
+          "curriculumNodes": [
+            {
+              "id": "introduction",
+              "title": "Introduction: Phrases",
+              "arabicTitle": "الْعِبَارَاتُ",
+              "cardCategory": "Introduction and phrase classification",
+              "summary": "Phrase definition, types, and sentence slots.",
+              "cardCount": 8,
+              "quizCount": 2
+            },
+            {
+              "id": "part-1",
+              "title": "Part 1 — Descriptive Phrases",
+              "arabicTitle": "الْمَنْعُوتُ وَالنَّعْتُ",
+              "cardCategory": "Part 1: Descriptive Phrases",
+              "summary": "مَنْعُوْت and نَعْت, agreement, translation, and Tarkīb.",
+              "cardCount": 12,
+              "quizCount": 3
+            },
+            {
+              "id": "part-2",
+              "title": "Part 2 — Demonstrative Phrases",
+              "arabicTitle": "اِسْمُ الْإِشَارَةِ",
+              "cardCategory": "Part 2: Demonstrative Phrases",
+              "summary": "اِسْمُ الْإِشَارَة, مُشَار إِلَيْهِ, forms, and rules.",
+              "cardCount": 12,
+              "quizCount": 3
+            },
+            {
+              "id": "part-3",
+              "title": "Part 3 — Conjunction Phrases",
+              "arabicTitle": "حُرُوفُ الْعَطْفِ",
+              "cardCategory": "Part 3: Conjunction Phrases",
+              "summary": "Phrase elements, conjunction particles, and Tarkīb.",
+              "cardCount": 12,
+              "quizCount": 2
+            },
+            {
+              "id": "part-4",
+              "title": "Part 4 — Appositive Phrases",
+              "arabicTitle": "الْبَدَلُ",
+              "cardCategory": "Part 4: Appositive Phrases",
+              "summary": "مُبْدَل مِنْه and بَدَل, agreement, and Tarkīb.",
+              "cardCount": 10,
+              "quizCount": 2
+            },
+            {
+              "id": "part-5",
+              "title": "Part 5 — Possessive Phrases",
+              "arabicTitle": "الْمُضَافُ وَالْمُضَافُ إِلَيْهِ",
+              "cardCategory": "Part 5: Possessive Phrases",
+              "summary": "مُضَاف and مُضَاف إِلَيْهِ, rules, translation, and pronouns.",
+              "cardCount": 11,
+              "quizCount": 2
+            }
+          ]
         },
         {
           "id": "nested-sentences",
@@ -122,26 +202,26 @@ export default {
       "id": "nominal-sentence-mastery",
       "subject": "nahw",
       "categoryId": "nominal-sentences",
-      "title": "Nominal Sentence Mastery",
+      "title": "Jumla Ismiyyah",
       "arabicTitle": "جُمْلَة اِسْمِيَّة",
-      "summary": "The nominal sentence on its own, with a فِعْل نَاقِص, and with إِنَّ, including the pronoun supplement.",
+      "summary": "The textbook’s Part 1, Part 2, and Pronouns supplement, with focused rules, examples, flashcards, and quizzes.",
       "difficulty": "beginner",
       "tags": ["nahw", "nominal-sentence", "pronouns", "tarkib"],
-      "catalogLabel": "Sentence forms and pronouns",
+      "catalogLabel": "Part 1 · Part 2 · Pronouns supplement",
       "counts": { "examples": 13, "flashcards": 72, "quiz": 30 },
       "modulePath": "./lessons/nominal-sentence-mastery.js"
     },
     {
       "id": "unit-3-phrases-mastery",
       "subject": "nahw",
-      "categoryId": "phrases-fragments",
-      "title": "Unit 3: Phrases Mastery",
+      "categoryId": "phrases",
+      "title": "Phrases",
       "arabicTitle": "الْعِبَارَاتُ",
-      "summary": "The phrase definition, five included phrase types, possessive constructions, and Part 8 prepositional phrases, with textbook examples and Tarkīb.",
+      "summary": "The phrase introduction and Parts 1–5, with textbook rules, examples, flashcards, and Tarkīb.",
       "difficulty": "beginner",
-      "tags": ["nahw", "phrases", "tarkib", "unit-3"],
-      "catalogLabel": "Unit 3 · Parts 1–5 and 8",
-      "counts": { "examples": 7, "flashcards": 85, "quiz": 18 },
+      "tags": ["nahw", "phrases", "tarkib"],
+      "catalogLabel": "Introduction · Parts 1–5",
+      "counts": { "examples": 6, "flashcards": 65, "quiz": 15 },
       "modulePath": "./lessons/unit-3-phrases-mastery.js"
     },
     {
@@ -167,20 +247,20 @@ export default {
       "id": "verbal-sentence-slots",
       "subject": "nahw",
       "categoryId": "verbal-sentences",
-      "title": "Verbal Sentence Slots",
+      "title": "Jumla Fi‘liyya",
       "arabicTitle": "جُمْلَةٌ فِعْلِيَّةٌ",
-      "summary": "The essential and non-essential slots of a جملة فعلية, organized by DING.",
+      "summary": "The textbook’s Introduction, Parts 1–9, and Pronouns supplement, with focused rules, examples, cards, and practice.",
       "difficulty": "beginner",
       "tags": [
         "nahw",
         "sentence-slots",
         "tarkib"
       ],
-      "catalogLabel": "Slot matrix",
+      "catalogLabel": "Introduction · Parts 1–9 · Pronouns supplement",
       "counts": {
-        "examples": 11,
-        "flashcards": 83,
-        "quiz": 0
+        "examples": 13,
+        "flashcards": 90,
+        "quiz": 27
       },
       "modulePath": "./lessons/verbal-sentence-slots.js"
     }

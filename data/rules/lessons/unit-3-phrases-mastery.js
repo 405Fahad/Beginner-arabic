@@ -1,5 +1,5 @@
-// Unit 3, selected portions only, transcribed from FSTU Nahw, pp. 64–75, 83–88.
-// Parts 6 and 7 are intentionally excluded. Keep card IDs stable for saved progress.
+// Phrases curriculum: Introduction and Parts 1–5, transcribed from FSTU Nahw, pp. 64–75.
+// Keep existing card IDs stable for saved progress.
 const groups = [
   ["Introduction and phrase classification", [
     ["intro-definition", "Define a phrase as the textbook does.", "A phrase is two words joined together to take the place of a slot.", "جَاءَ الْوَلَدُ الصَّالِحُ — [the pious boy] came.", 64, "beginner"],
@@ -78,33 +78,19 @@ const groups = [
     ["poss-nested", "How are the middle words treated in a nested possessive phrase?", "Each middle word is مُضَاف إِلَيْهِ to the previous word and مُضَاف to the next; it is مَجْرُور and has neither اَلْ nor تَنْوِين.", "صَحَابَةُ رَسُولِ اللهِ — companion of Allah’s messenger. p. 73.", 73, "advanced"],
     ["poss-pronoun", "Can a مُضَاف إِلَيْهِ be a pronoun?", "Yes. The textbook lists attached possessive pronoun forms for singular, dual, and plural persons.", "Examples include رَبُّهُ (his Lord), رَبُّهَا (her Lord), رَبِّي (my Lord), and رَبُّنَا (our Lord). p. 74.", 74, "intermediate"]
   ]],
-  ["Part 8: Prepositional Phrases", [
-    ["prep-definition", "What is a prepositional phrase made of, and what is it called?", "A preposition and a noun; it is called شِبْهُ الْجُمْلَة.", "فِي الْمَسْجِدِ — in the masjid. p. 84.", 84, "beginner"],
-    ["prep-types", "What are the two textbook types of prepositions?", "ظَرْف (noun prepositions) and حَرْف جَار (particle prepositions).", "Both can form a شِبْهُ الْجُمْلَة. p. 84.", 84, "beginner"],
-    ["prep-zarf", "What is ظَرْف?", "A noun preposition.", "Examples include أَمَامَ (in front of), خَلْفَ (behind), and بَعْدَ (after). p. 84.", 84, "beginner"],
-    ["prep-harf", "What is حَرْف جَار?", "A particle preposition.", "Examples include فِي (in), عَلَى (on), مِنْ (from), and إِلَى (to/towards). p. 84.", 84, "beginner"],
-    ["prep-zarf-tarkib", "Tarkīb: analyze أَمَامَ الْمَسْجِدِ internally.", "أَمَامَ: ظَرْف labelled مُضَاف; الْمَسْجِدِ: مُضَاف إِلَيْهِ. Together: شِبْهُ الْجُمْلَة.", "In a sentence, the ظَرْف and its مُضَاف إِلَيْهِ occupy a مَفْعُول فِيهِ slot. p. 85–86.", 86, "advanced"],
-    ["prep-harf-tarkib", "Tarkīb: analyze فِي الْمَسْجِدِ internally.", "فِي: حَرْف جَار (مَبْنِي); الْمَسْجِدِ: مَجْرُور. The pair is شِبْهُ الْجُمْلَة.", "The phrase has إِعْرَاب مَحَلِّي in the sentence. p. 85–86.", 86, "advanced"],
-    ["prep-pronoun", "Can the مُضَاف إِلَيْهِ after a ظَرْف or the مَجْرُور after a حَرْف جَار be a pronoun?", "Yes. The textbook says these can occur as pronouns.", "عِنْدَهُ — by him; إِلَيْهِ — towards him. p. 85.", 85, "intermediate"],
-    ["prep-pronoun-vowel", "What vowel adjustment does the book note for attached pronouns after a kasrah or ياء?", "The ضَمَّة on هُ, هُمَا, هُمْ, and هُنَّ changes to a كَسْرَة for easier pronunciation.", "The book illustrates فِيهِ، فِيهِمَا، فِيهِمْ، فِيهِنَّ. p. 85.", 85, "advanced"],
-    ["prep-slots", "What sentence slot do a ظَرْف and its مُضَاف إِلَيْهِ occupy?", "مَفْعُول فِيهِ.", "صَلَّى الرَّجُلُ قَبْلَ الْفَجْرِ — the man prayed before Fajr. pp. 86.", 86, "intermediate"],
-    ["prep-mahall", "How does a جَار–مَجْرُور phrase function in a sentence?", "The pair occupies the place of a مَنْصُوب slot; the حَرْف جَار is مَبْنِي, the following word is مَجْرُور, and the phrase has إِعْرَاب مَحَلِّي مَنْصُوب.", "فِي اللَّيْلِ in صَلَّى الرَّجُلُ فِي اللَّيْلِ. p. 86.", 86, "advanced"],
-    ["prep-mutacalliq", "What label does Tarkīb use for a شِبْهُ الْجُمْلَة made of جَار–مَجْرُور?", "مُتَعَلِّق, with بِمَعْنَى الْـ added to show its function.", "The textbook gives مُتَعَلِّق بِمَعْنَى الْمَفْعُولِ فِيهِ for فِي اللَّيْلِ. p. 87.", 87, "advanced"],
-    ["prep-slot-meanings", "What functions can مُتَعَلِّق بِمَعْنَى الْمَفْعُولِ فِيهِ express beyond a regular مَفْعُول فِيهِ?", "It can show the origin or starting point of an action, and its destination or ending point.", "مِنْ مَكَّةَ إِلَى الْمَدِينَةِ — from Makkah to Madinah. p. 87.", 87, "advanced"],
-    ["prep-additional-slots", "Name the four additional شِبْهُ الْجُمْلَة slots in Part 8.", "آلَة (tool), مَادَّة (material), عِوَض (compensation), and مُفَضَّل عَلَيْهِ (object of comparison).", "Examples: بِالْقَلَمِ (with the pen), مِنْ تُرَابٍ (from clay), بِدِرْهَمٍ (for a dirham), مِنْ خَالِدٍ (than Khalid). p. 88.", 88, "advanced"],
-    ["prep-literal", "Must a حَرْف جَار always be translated literally?", "No. The textbook says prepositions are translated to convey the intended meaning; the حرف used may be particular to the verb.", "آمَنَ النَّاسُ بِاللهِ means “The people believed in Allah,” not “believed with Allah.” p. 87.", 87, "advanced"],
-    ["prep-kadh", "What function does كَذَلِكَ have in the Part 8 notes?", "It is used as a مُتَعَلِّق بِمَعْنَى الْمَفْعُولِ الْمُطْلَق.", "The book gives كَذَلِكَ يَجْزِي اللهُ الْمُتَّقِينَ. p. 87.", 87, "advanced"],
-    ["prep-object", "What does مُتَعَلِّق بِمَعْنَى الْمَفْعُولِ بِهِ describe?", "A preposition used in a verb’s object-related construction; the preposition used is specific to the verb.", "The book gives أَحْسَنَ الْوَلَدُ إِلَى الْأَبِ and آمَنَ النَّاسُ بِاللهِ. p. 87.", 87, "advanced"],
-    ["prep-object-second", "What does Part 8 say about مُتَعَلِّق بِمَعْنَى الْمَفْعُولِ بِهِ الثَّانِي?", "Its حَرْف جَار is unique to each verb, as with the first object-related construction.", "The book explains that prepositions should convey the intended meaning, not always be translated literally. p. 87.", 87, "advanced"],
-    ["prep-cause", "What two meanings can مُتَعَلِّق بِمَعْنَى الْمَفْعُولِ لَهُ express?", "The cause of an action that occurred before the verb, or the goal of an action occurring after it.", "The examples include بِعِلْمِهِ (because of his knowledge) and لِلْحَجِّ (for Hajj). p. 87.", 87, "advanced"],
-    ["prep-mansub-note", "What form does a regular مَفْعُول مُطْلَق or مَفْعُول لَهُ take according to the Part 8 note?", "It must be a مَصْدَر in the نَكِرَة form.", "The book says this is not necessary when it occurs as a شِبْهُ الْجُمْلَة. p. 87.", 87, "advanced"],
-    ["prep-irab-types", "What is the difference between إِعْرَاب لَفْظِي and إِعْرَاب مَحَلِّي?", "إِعْرَاب لَفْظِي is the إِعْرَاب of the word itself; إِعْرَاب مَحَلِّي is the إِعْرَاب of its sentence slot.", "A مَبْنِي demonstrative may lack apparent word-level إِعْرَاب yet have a sentence-slot إِعْرَاب. p. 86.", 86, "advanced"]
-  ]]
 ];
 
 const flashcards = groups.flatMap(([category, rows]) => rows.map(([id, question, answer, context, page, difficulty]) => ({
   id: `unit3-phrase-${id}`, category, question, answer, context, page, difficulty,
-  arabic: (context.match(/[\u0600-\u06ff][\u0600-\u06ff\sًٌٍَُِّْٰٓـ،؛؟. ﷺ]+/) || [""])[0].trim()
+  arabic: (context.match(/[\u0600-\u06ff][\u0600-\u06ff\sًٌٍَُِّْٰٓـ،؛؟. ﷺ]+/) || [""])[0].trim(),
+  curriculumPartId: ({
+    "Introduction and phrase classification": "introduction",
+    "Part 1: Descriptive Phrases": "part-1",
+    "Part 2: Demonstrative Phrases": "part-2",
+    "Part 3: Conjunction Phrases": "part-3",
+    "Part 4: Appositive Phrases": "part-4",
+    "Part 5: Possessive Phrases": "part-5"
+  })[category]
 })));
 
 const terminologyCards = [
@@ -124,25 +110,29 @@ const terminologyCards = [
   ["badal", "Appositive Phrases", "Appositive noun", "بَدَل", "The word that gives more information regarding the مُبْدَل مِنْه.", 71],
   ["mudaf", "Possessive Phrases", "Possessed or owned item", "مُضَاف", "The first word of a possessive phrase; drops اَلْ and تَنْوِين.", 72],
   ["mudaf-ilayh", "Possessive Phrases", "Possessor or owner", "مُضَاف إِلَيْهِ", "The second word of a possessive phrase; it is مَجْرُور.", 72],
-  ["zarf", "Prepositional Phrases · Part 8", "Noun preposition", "ظَرْف", "A noun preposition; with its مُضَاف إِلَيْهِ it forms شِبْهُ الْجُمْلَة.", 84],
-  ["harf-jar", "Prepositional Phrases · Part 8", "Particle preposition", "حَرْف جَار", "A particle preposition; the following word is مَجْرُور.", 84],
-  ["majrur", "Prepositional Phrases · Part 8", "Genitive", "مَجْرُور", "The state of a noun after a حَرْف جَار, and of a مُضَاف إِلَيْهِ.", 85],
-  ["shibh", "Prepositional Phrases · Part 8", "Prepositional phrase", "شِبْهُ الْجُمْلَة", "The textbook’s name for a prepositional phrase.", 84],
-  ["mutacalliq", "Prepositional Phrases · Part 8", "Related / attached in Tarkīb", "مُتَعَلِّق", "The Tarkīb label for a جَار–مَجْرُور شِبْهُ الْجُمْلَة, followed by بِمَعْنَى الْـ to show its function.", 87]
 ].map(([id, category, english, arabic, extra, page]) => ({
-  id: `term-rules-unit3-${id}`, category, categoryArabic: "عِبَارَاتُ الْوَحْدَةِ الثَّالِثَةِ",
-  english, arabic, extra: `${extra} (FSTU Nahw, p. ${page}.)`, tags: ["grammar-terms", "rules", "unit-3"], difficulty: "beginner"
+  id: `term-rules-unit3-${id}`, category, categoryArabic: "الْعِبَارَاتُ",
+  english, arabic, extra: `${extra} (FSTU Nahw, p. ${page}.)`, tags: ["grammar-terms", "rules", "phrases"], difficulty: "beginner"
 }));
 
 export default {
   id: "unit-3-phrases-mastery",
   subject: "nahw",
-  title: "Unit 3: Phrases Mastery",
+  title: "Phrases",
   arabicTitle: "الْعِبَارَاتُ",
-  summary: "Study the textbook’s phrase definition, selected phrase types, rules, examples, and Tarkīb.",
-  explanation: "FSTU Nahw defines a phrase as two words joined together to take the place of a slot. Its first word receives إِعْرَاب according to its sentence slot. In a تَابِع phrase, the second word matches the first in إِعْرَاب; in a Non-تَابِع phrase, the second word follows its own rule. This course includes the Introduction, Parts 1–5, and Part 8 only. Textbook Parts 6 and 7 are intentionally omitted; Part 8 retains its original number.",
-  sourceReferences: ["FSTU Nahw, Unit 3: Introduction, p. 64; Part 1, pp. 65–66; Part 2, pp. 67–68; Part 3, pp. 69–70; Part 4, p. 71; Part 5, pp. 72–75; Part 8, pp. 83–88."],
+  summary: "Study the phrase introduction and Parts 1–5 with textbook rules, examples, flashcards, and Tarkīb.",
+  explanation: "FSTU Nahw defines a phrase as two words joined together to take the place of a slot. Its first word receives إِعْرَاب according to its sentence slot. In a تَابِع phrase, the second word matches the first in إِعْرَاب; in a Non-تَابِع phrase, the second word follows its own rule. This Phrases section includes the Introduction and Parts 1–5.",
+  curriculumParts: [
+    { id: "introduction", title: "Introduction: Phrases", summary: "Phrase definition, types, and sentence slots.", explanation: "A phrase is two words joined together to take the place of a slot. The first word’s إِعْرَاب depends on its sentence slot. In a تَابِع phrase, the second word matches the first; a Non-تَابِع phrase follows its own rule. (p. 64)" },
+    { id: "part-1", title: "Part 1 — Descriptive Phrases", summary: "مَنْعُوْت and نَعْت, agreement, translation, and Tarkīb.", explanation: "A descriptive phrase contains a noun being described (مَنْعُوْت) and an adjective (نَعْت). It is تَابِع. The adjective agrees in all of DING; the textbook also explains the treatment of جَمْعُ غَيْرِ الْعُقَلَاءِ. (pp. 65–66)" },
+    { id: "part-2", title: "Part 2 — Demonstrative Phrases", summary: "اِسْمُ الْإِشَارَة, مُشَار إِلَيْهِ, forms, and rules.", explanation: "The demonstrative phrase contains اِسْمُ الْإِشَارَة and مُشَار إِلَيْهِ. The demonstrative forms are مَعْرِفَة and مَبْنِي; the مُشَار إِلَيْهِ must have اَلْ, and the phrase follows the textbook’s تَابِع and DING rules. (pp. 67–68)" },
+    { id: "part-3", title: "Part 3 — Conjunction Phrases", summary: "Phrase elements, conjunction particles, and Tarkīb.", explanation: "The phrase consists of مَعْطُوف عَلَيْهِ, حَرْفُ عَطْف, and مَعْطُوف. The second word follows the first in إِعْرَاب. The textbook lists وَ, فَ, ثُمَّ, and أَوْ and explains how multiple conjunctions are translated. (pp. 69–70)" },
+    { id: "part-4", title: "Part 4 — Appositive Phrases", summary: "مُبْدَل مِنْه and بَدَل, agreement, and Tarkīb.", explanation: "The بَدَل gives more information about the مُبْدَل مِنْه. They form a تَابِع phrase and agree in إِعْرَاب. The textbook notes English comma punctuation and that the phrase can occupy any main sentence slot. (p. 71)" },
+    { id: "part-5", title: "Part 5 — Possessive Phrases", summary: "مُضَاف and مُضَاف إِلَيْهِ, rules, translation, and pronouns.", explanation: "The مُضَاف drops اَلْ and تَنْوِين; a dual or plural مُضَاف drops ن. The مُضَاف إِلَيْهِ is مَجْرُور. This part also covers translation, nested possessive phrases, and attached possessive pronouns. (pp. 72–75)" }
+  ],
+  sourceReferences: ["FSTU Nahw, Introduction, p. 64; Part 1, pp. 65–66; Part 2, pp. 67–68; Part 3, pp. 69–70; Part 4, p. 71; Part 5, pp. 72–75."],
   agreementTable: {
+    curriculumPartId: "part-2",
     caption: "All twelve أَسْمَاءُ الْإِشَارَة from the textbook table (FSTU Nahw, p. 67).",
     headers: ["Gender and number", "Close", "Far", "Meaning"],
     rows: [
@@ -156,6 +146,7 @@ export default {
   },
   referenceTables: [
     {
+      curriculumPartId: "part-8",
       caption: "ظَرْف: noun prepositions listed by the textbook (FSTU Nahw, p. 84).",
       headers: ["English", "Arabic"],
       rows: [
@@ -166,6 +157,7 @@ export default {
       ]
     },
     {
+      curriculumPartId: "part-8",
       caption: "حَرْف جَار: particle prepositions listed by the textbook (FSTU Nahw, p. 84).",
       headers: ["English", "Arabic"],
       rows: [
@@ -175,6 +167,7 @@ export default {
       ]
     },
     {
+      curriculumPartId: "introduction",
       caption: "Phrase types included in this course and their internal relationships.",
       headers: ["Scope", "Phrase type", "Internal elements", "Phrase class"],
       rows: [
@@ -183,11 +176,11 @@ export default {
         ["Part 2", "Demonstrative", "اِسْمُ الْإِشَارَة – مُشَار إِلَيْهِ", "تَابِع"],
         ["Part 3", "Conjunction", "مَعْطُوف عَلَيْهِ – حَرْفُ عَطْف – مَعْطُوف", "تَابِع"],
         ["Part 4", "Appositive", "مُبْدَل مِنْه – بَدَل", "تَابِع"],
-        ["Part 5", "Possessive", "مُضَاف – مُضَاف إِلَيْهِ", "Non-تَابِع"],
-        ["Part 8", "Prepositional", "ظَرْف or حَرْف جَار construction", "Non-تَابِع"]
+        ["Part 5", "Possessive", "مُضَاف – مُضَاف إِلَيْهِ", "Non-تَابِع"]
       ]
     },
     {
+      curriculumPartId: "part-5",
       caption: "Possessive pronoun suffixes shown in the textbook (FSTU Nahw, p. 74).",
       headers: ["Person / number", "Suffix", "Example with رَبّ", "English"],
       rows: [
@@ -199,37 +192,40 @@ export default {
         ["First person singular", "ـي", "رَبِّي", "my"], ["First person plural", "ـنَا", "رَبُّنَا", "our"]
       ]
     }
-  ],
+  ].filter(table => table.curriculumPartId !== "part-8"),
   examples: [
-    { id: "u3-ex-descriptive", arabic: "يُصَلِّي الرَّجُلُ الصَّالِحُ وَقْتًا طَوِيلًا", english: "The pious man prays (salah) for a long time.", page: 66, breakdown: [
+    { id: "u3-ex-introduction", curriculumPartId: "introduction", arabic: "جَاءَ الْوَلَدُ الصَّالِحُ", english: "[The pious boy] came.", page: 64, breakdown: [
+      { word: "جَاءَ", role: "فِعْل", meaning: "came" }, { word: "الْوَلَدُ", role: "First sub-slot of the فَاعِل", meaning: "the boy" }, { word: "الصَّالِحُ", role: "Second sub-slot of the فَاعِل", meaning: "pious" }
+    ]},
+    { id: "u3-ex-descriptive", curriculumPartId: "part-1", arabic: "يُصَلِّي الرَّجُلُ الصَّالِحُ وَقْتًا طَوِيلًا", english: "The pious man prays (salah) for a long time.", page: 66, breakdown: [
       { word: "يُصَلِّي", role: "فِعْل", meaning: "prays" }, { word: "الرَّجُلُ", role: "فَاعِل · مَنْعُوْت", meaning: "the man" }, { word: "الصَّالِحُ", role: "نَعْت", meaning: "pious" }, { word: "وَقْتًا", role: "مَفْعُول فِيهِ · مَنْعُوْت", meaning: "a time" }, { word: "طَوِيلًا", role: "نَعْت", meaning: "long" }
     ]},
-    { id: "u3-ex-demonstrative", arabic: "صَامَتْ هَذِهِ الْبِنْتُ ذَلِكَ الْيَوْمَ", english: "This girl fasted on that day.", page: 68, breakdown: [
+    { id: "u3-ex-demonstrative", curriculumPartId: "part-2", arabic: "صَامَتْ هَذِهِ الْبِنْتُ ذَلِكَ الْيَوْمَ", english: "This girl fasted on that day.", page: 68, breakdown: [
       { word: "صَامَتْ", role: "فِعْل", meaning: "fasted" }, { word: "هَذِهِ", role: "اِسْمُ الْإِشَارَة", meaning: "this" }, { word: "الْبِنْتُ", role: "مُشَار إِلَيْهِ · فَاعِل", meaning: "the girl" }, { word: "ذَلِكَ", role: "اِسْمُ الْإِشَارَة", meaning: "that" }, { word: "الْيَوْمَ", role: "مُشَار إِلَيْهِ · مَفْعُول فِيهِ", meaning: "the day" }
     ]},
-    { id: "u3-ex-conjunction", arabic: "جَاءَ خَالِدٌ وَأَحْمَدُ", english: "Khalid and Ahmad came.", page: 70, breakdown: [
+    { id: "u3-ex-conjunction", curriculumPartId: "part-3", arabic: "جَاءَ خَالِدٌ وَأَحْمَدُ", english: "Khalid and Ahmad came.", page: 70, breakdown: [
       { word: "جَاءَ", role: "فِعْل", meaning: "came" }, { word: "خَالِدٌ", role: "فَاعِل · مَعْطُوف عَلَيْهِ", meaning: "Khalid" }, { word: "وَ", role: "حَرْفُ عَطْف", meaning: "and" }, { word: "أَحْمَدُ", role: "مَعْطُوف · within فَاعِل", meaning: "Ahmad" }
     ]},
-    { id: "u3-ex-appositive", arabic: "أَرْسَلَ اللهُ النَّبِيَّ مُحَمَّدًا", english: "Allah sent the Prophet Muhammad.", page: 71, breakdown: [
+    { id: "u3-ex-appositive", curriculumPartId: "part-4", arabic: "أَرْسَلَ اللهُ النَّبِيَّ مُحَمَّدًا", english: "Allah sent the Prophet Muhammad.", page: 71, breakdown: [
       { word: "أَرْسَلَ", role: "فِعْل", meaning: "sent" }, { word: "اللهُ", role: "فَاعِل", meaning: "Allah" }, { word: "النَّبِيَّ", role: "مَفْعُول بِهِ · مُبْدَل مِنْه", meaning: "the Prophet" }, { word: "مُحَمَّدًا", role: "بَدَل", meaning: "Muhammad" }
     ]},
-    { id: "u3-ex-possessive", arabic: "صَامَ ابْنُ الرَّجُلِ يَوْمَ الْخَمِيسِ", english: "The man’s son fasted on Thursday.", page: 73, breakdown: [
+    { id: "u3-ex-possessive", curriculumPartId: "part-5", arabic: "صَامَ ابْنُ الرَّجُلِ يَوْمَ الْخَمِيسِ", english: "The man’s son fasted on Thursday.", page: 73, breakdown: [
       { word: "صَامَ", role: "فِعْل", meaning: "fasted" }, { word: "ابْنُ", role: "فَاعِل · مُضَاف", meaning: "son" }, { word: "الرَّجُلِ", role: "مُضَاف إِلَيْهِ", meaning: "the man" }, { word: "يَوْمَ", role: "مَفْعُول فِيهِ · مُضَاف", meaning: "day" }, { word: "الْخَمِيسِ", role: "مُضَاف إِلَيْهِ", meaning: "Thursday" }
     ]},
-    { id: "u3-ex-zarf", arabic: "صَلَّى الرَّجُلُ قَبْلَ الْفَجْرِ", english: "The man performed salah before Fajr.", page: 86, breakdown: [
+    { id: "u3-ex-zarf", curriculumPartId: "part-8", arabic: "صَلَّى الرَّجُلُ قَبْلَ الْفَجْرِ", english: "The man performed salah before Fajr.", page: 86, breakdown: [
       { word: "صَلَّى", role: "فِعْل", meaning: "performed salah" }, { word: "الرَّجُلُ", role: "فَاعِل", meaning: "the man" }, { word: "قَبْلَ", role: "مَفْعُول فِيهِ · ظَرْف / مُضَاف", meaning: "before" }, { word: "الْفَجْرِ", role: "مُضَاف إِلَيْهِ", meaning: "Fajr" }
     ]},
-    { id: "u3-ex-harf-jar", arabic: "صَلَّى الرَّجُلُ فِي اللَّيْلِ", english: "The man performed salah at night.", page: 86, breakdown: [
+    { id: "u3-ex-harf-jar", curriculumPartId: "part-8", arabic: "صَلَّى الرَّجُلُ فِي اللَّيْلِ", english: "The man performed salah at night.", page: 86, breakdown: [
       { word: "صَلَّى", role: "فِعْل", meaning: "performed salah" }, { word: "الرَّجُلُ", role: "فَاعِل", meaning: "the man" }, { word: "فِي", role: "حَرْف جَار · مُتَعَلِّق بِمَعْنَى الْمَفْعُولِ فِيهِ", meaning: "in / at" }, { word: "اللَّيْلِ", role: "مَجْرُور", meaning: "the night" }
     ]}
-  ],
+  ].filter(example => example.curriculumPartId !== "part-8"),
   commonMistakes: [
-    { id: "u3-mistake-tarkib", incorrect: "Counting both words in every phrase as separate main sentence slots.", correct: "Treat the complete phrase as one slot, then label the phrase’s internal words.", explanation: "A phrase is two words joined together to take the place of a slot. Its internal Tarkīb and its overall sentence function are distinct. (p. 64)" },
-    { id: "u3-mistake-ding", incorrect: "A نَعْت agrees with its مَنْعُوْت only in إِعْرَاب.", correct: "The نَعْت agrees in all four DING characteristics.", explanation: "The book requires agreement in Definiteness, إِعْرَاب, Number, and Gender, with its stated treatment of non-human plurals. (pp. 65–66)" },
-    { id: "u3-mistake-demonstrative", incorrect: "Treat هَذَا رَجُلٌ as one demonstrative phrase.", correct: "Treat هَذَا as its own slot when رَجُلٌ has no اَلْ and the meaning is not demonstrative.", explanation: "A مُشَار إِلَيْهِ in a demonstrative phrase must have اَلْ. Otherwise, when the meaning is not that of a demonstrative phrase, the اِسْمُ الْإِشَارَة is treated as its own slot. (p. 68)" },
-    { id: "u3-mistake-possessive", incorrect: "الْبَيْتُ الرَّجُلِ for “the man’s house.”", correct: "بَيْتُ الرَّجُلِ.", explanation: "The مُضَاف drops اَلْ and تَنْوِين; the مُضَاف إِلَيْهِ is مَجْرُور. (p. 72)" },
-    { id: "u3-mistake-preposition", incorrect: "فِي الْمَسْجِدُ.", correct: "فِي الْمَسْجِدِ.", explanation: "After a حَرْف جَار, the following word is مَجْرُور. (p. 86)" }
-  ],
+    { id: "u3-mistake-tarkib", curriculumPartId: "introduction", incorrect: "Counting both words in every phrase as separate main sentence slots.", correct: "Treat the complete phrase as one slot, then label the phrase’s internal words.", explanation: "A phrase is two words joined together to take the place of a slot. Its internal Tarkīb and its overall sentence function are distinct. (p. 64)" },
+    { id: "u3-mistake-ding", curriculumPartId: "part-1", incorrect: "A نَعْت agrees with its مَنْعُوْت only in إِعْرَاب.", correct: "The نَعْت agrees in all four DING characteristics.", explanation: "The book requires agreement in Definiteness, إِعْرَاب, Number, and Gender, with its stated treatment of non-human plurals. (pp. 65–66)" },
+    { id: "u3-mistake-demonstrative", curriculumPartId: "part-2", incorrect: "Treat هَذَا رَجُلٌ as one demonstrative phrase.", correct: "Treat هَذَا as its own slot when رَجُلٌ has no اَلْ and the meaning is not demonstrative.", explanation: "A مُشَار إِلَيْهِ in a demonstrative phrase must have اَلْ. Otherwise, when the meaning is not that of a demonstrative phrase, the اِسْمُ الْإِشَارَة is treated as its own slot. (p. 68)" },
+    { id: "u3-mistake-possessive", curriculumPartId: "part-5", incorrect: "الْبَيْتُ الرَّجُلِ for “the man’s house.”", correct: "بَيْتُ الرَّجُلِ.", explanation: "The مُضَاف drops اَلْ and تَنْوِين; the مُضَاف إِلَيْهِ is مَجْرُور. (p. 72)" },
+    { id: "u3-mistake-preposition", curriculumPartId: "part-8", incorrect: "فِي الْمَسْجِدُ.", correct: "فِي الْمَسْجِدِ.", explanation: "After a حَرْف جَار, the following word is مَجْرُور. (p. 86)" }
+  ].filter(mistake => mistake.curriculumPartId !== "part-8"),
   terminologyCards,
   flashcards,
   quiz: [
@@ -247,9 +243,17 @@ export default {
     { id: "u3-q12", prompt: "Which statement about an appositive phrase is in the book?", choices: ["It is usually punctuated with commas", "It must be inside parentheses", "It is always a subject"], answer: "It is usually punctuated with commas", feedback: "The appositive phrase can occupy any main slot (p. 71)." },
     { id: "u3-q13", prompt: "In بَيْتُ الرَّجُلِ, which word is مُضَاف إِلَيْهِ?", choices: ["بَيْتُ", "الرَّجُلِ", "Neither"], answer: "الرَّجُلِ", feedback: "The مُضَاف إِلَيْهِ is the possessor and is مَجْرُور (p. 72)." },
     { id: "u3-q14", prompt: "What does a مُضَاف drop?", choices: ["اَلْ and تَنْوِين", "Only its final vowel", "Its مُضَاف إِلَيْهِ"], answer: "اَلْ and تَنْوِين", feedback: "The book also says a dual or plural مُضَاف drops its ن (p. 72)." },
-    { id: "u3-q15", prompt: "What is the textbook’s term for a prepositional phrase?", choices: ["شِبْهُ الْجُمْلَة", "جُمْلَة اِسْمِيَّة", "تَابِع"], answer: "شِبْهُ الْجُمْلَة", feedback: "Part 8 calls the prepositional phrase شِبْهُ الْجُمْلَة (p. 84)." },
-    { id: "u3-q16", prompt: "What follows a حَرْف جَار?", choices: ["A مَجْرُور noun", "A مَرْفُوع verb", "A نَعْت only"], answer: "A مَجْرُور noun", feedback: "The preposition is مَبْنِي and the following word is مَجْرُور (p. 86)." },
-    { id: "u3-q17", prompt: "What Tarkīb label is used for a جار–مجرور شِبْهُ الْجُمْلَة?", choices: ["مُتَعَلِّق", "مُبْدَل مِنْه", "مَعْطُوف عَلَيْهِ"], answer: "مُتَعَلِّق", feedback: "The function is added as بِمَعْنَى الْـ (p. 87)." },
-    { id: "u3-q18", prompt: "Which course parts are included here?", choices: ["Introduction, Parts 1–5, and Part 8", "Parts 1–8", "Parts 1–5 only"], answer: "Introduction, Parts 1–5, and Part 8", feedback: "The selected scope omits Parts 6 and 7 and preserves the Part 8 number."}
-  ].map(question => ({ ...question, answer: question.choices.indexOf(question.answer) }))
+    { id: "u3-q18", prompt: "Which sections are included in Phrases?", choices: ["The Introduction and Parts 1–5", "Parts 1–8", "Parts 1–5 only"], answer: "The Introduction and Parts 1–5", feedback: "This Phrases section covers the Introduction and Parts 1–5."}
+  ].map(question => ({
+    ...question,
+    answer: question.choices.indexOf(question.answer),
+    curriculumPartId: ({
+      "u3-q1": "introduction", "u3-q2": "introduction",
+      "u3-q3": "part-1", "u3-q4": "part-1", "u3-q5": "part-1",
+      "u3-q6": "part-2", "u3-q7": "part-2", "u3-q8": "part-2",
+      "u3-q9": "part-3", "u3-q10": "part-3",
+      "u3-q11": "part-4", "u3-q12": "part-4",
+      "u3-q13": "part-5", "u3-q14": "part-5"
+    })[question.id]
+  }))
 };

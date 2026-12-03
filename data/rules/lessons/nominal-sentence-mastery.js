@@ -91,6 +91,9 @@ const flashcards = [
   return {
   id: `nominal-sentence-mastery-fc-${id}`,
   category,
+  curriculumPartId: page === 44
+    ? (id === "summary-own" ? "part-1" : id === "summary-pronoun-visible-hidden" ? "supplement-pronouns" : "part-2")
+    : page >= 38 && page <= 43 ? "supplement-pronouns" : page === 27 || page >= 36 ? "part-2" : "part-1",
   question,
   answer,
   context,
@@ -131,7 +134,12 @@ const quiz = [
   { id: "tarkib-free-own", type: "text", prompt: "Blank Tarkīb: enter the role and state of each word in الرَّجُلُ صَادِقٌ, in order.", answerLabel: "Your Tarkīb (Arabic labels)", answerText: "مُبْتَدَأ مَرْفُوعٌ؛ خَبَر مَرْفُوعٌ", acceptedAnswers: ["مبتدأ مرفوع خبر مرفوع", "مبتدأ مرفوع خبر مرفوع", "mubtada marfoo khabar marfoo"], feedback: "The مُبْتَدَأ comes first; both it and خَبَر are مَرْفُوعٌ. (p. 34)", page: 34 },
   { id: "tarkib-free-kana", type: "text", prompt: "Blank Tarkīb: enter the role and state of each word in كَانَ زَيْدٌ مَرِيضًا, in order.", answerLabel: "Your Tarkīb (Arabic labels)", answerText: "فِعْلٌ نَاقِصٌ؛ اِسْمُ كَانَ مَرْفُوعٌ؛ خَبَرُ كَانَ مَنْصُوبٌ", acceptedAnswers: ["فعل ناقص اسم كان مرفوع خبر كان منصوب", "فعل ناقص اسم كان مرفوع خبر كان منصوب"], feedback: "The original مُبْتَدَأ remains مَرْفُوعٌ; خَبَر becomes مَنْصُوبٌ. (p. 36)", page: 36 },
   { id: "tarkib-free-inna", type: "text", prompt: "Blank Tarkīb: enter the role and state of each part in إِنَّ اللَّهَ غَفُورٌ, in order.", answerLabel: "Your Tarkīb (Arabic labels)", answerText: "حَرْفٌ مُشَبَّهٌ بِالْفِعْلِ؛ اِسْمُ إِنَّ مَنْصُوبٌ؛ خَبَرُ إِنَّ مَرْفُوعٌ", acceptedAnswers: ["حرف مشبه بالفعل اسم ان منصوب خبر ان مرفوع", "حرف مشبه بالفعل اسم إن منصوب خبر إن مرفوع"], feedback: "إِنَّ makes its اِسْم مَنْصُوبٌ; خَبَرُ إِنَّ remains مَرْفُوعٌ. (p. 37)", page: 37 }
-].map(question => ({ ...question, feedback: `${question.feedback}` }));
+].map(question => ({
+  ...question,
+  curriculumPartId: question.page >= 38 && question.page <= 43 ? "supplement-pronouns"
+    : question.page <= 35 ? "part-1" : "part-2",
+  feedback: `${question.feedback}`
+}));
 
 const examples = [
   { id: "nominal-ex-man", arabic: "الرَّجُلُ صَادِقٌ", english: "The man is truthful.", page: 34, breakdown: [{ word: "الرَّجُلُ", role: "مُبْتَدَأ", meaning: "Subject · مَعْرِفَةٌ · مَرْفُوعٌ" }, { word: "صَادِقٌ", role: "خَبَر", meaning: "Information · نَكِرَةٌ · مَرْفُوعٌ" }] },
@@ -147,16 +155,27 @@ const examples = [
   { id: "nominal-ex-ana", arabic: "أَنَا يُوسُفُ", english: "I am Yusuf.", page: 40, breakdown: [{ word: "أَنَا", role: "مُبْتَدَأ", meaning: "ضَمِيرٌ" }, { word: "يُوسُفُ", role: "خَبَر", meaning: "مَعْرِفَةٌ" }] },
   { id: "nominal-ex-kana-hidden", arabic: "كَانَ صَادِقًا", english: "He was truthful.", page: 42, breakdown: [{ word: "كَانَ", role: "فِعْلٌ نَاقِصٌ", meaning: "Its اِسْم is ضَمِيرٌ مُسْتَتِرٌ (هُوَ) when no مَرْفُوعٌ اِسْمٌ ظَاهِرٌ follows" }, { word: "صَادِقًا", role: "خَبَرُ كَانَ", meaning: "مَنْصُوبٌ" }] },
   { id: "nominal-ex-kana-bariz", arabic: "كُنْتُ صَادِقًا", english: "I was truthful.", page: 42, breakdown: [{ word: "كُنْتُ", role: "فِعْلٌ نَاقِصٌ + ضَمِيرٌ بَارِزٌ", meaning: "تُ is اِسْمُ كَانَ" }, { word: "صَادِقًا", role: "خَبَرُ كَانَ", meaning: "مَنْصُوبٌ" }] }
-];
+].map(example => ({ ...example, curriculumPartId: example.page >= 38 ? "supplement-pronouns" : example.page <= 35 ? "part-1" : "part-2" }));
+
+const commonMistakes = [
+  { id: "nominal-mistake-khabar-state", incorrect: "كَانَ زَيْدٌ مَرِيضٌ", correct: "كَانَ زَيْدٌ مَرِيضًا", explanation: "With a فِعْلٌ نَاقِصٌ, خَبَرُ كَانَ is مَنْصُوبٌ. The book’s example is on p. 36.", page: 36 },
+  { id: "nominal-mistake-inna-state", incorrect: "إِنَّ اللَّهُ غَفُورٌ", correct: "إِنَّ اللَّهَ غَفُورٌ", explanation: "With إِنَّ, اِسْمُ إِنَّ is مَنْصُوبٌ and خَبَرُ إِنَّ remains مَرْفُوعٌ. (p. 37)", page: 37 },
+  { id: "nominal-mistake-kana-gender", incorrect: "كَانَ فَاطِمَةُ صَائِمَةً", correct: "كَانَتْ فَاطِمَةُ صَائِمَةً", explanation: "The gender of a فِعْلٌ نَاقِصٌ agrees with its اِسْم. The textbook gives كَانَتْ فَاطِمَةُ صَائِمَةً. (p. 36)", page: 36 }
+].map(mistake => ({ ...mistake, curriculumPartId: "part-2" }));
 
 export default {
   id: "nominal-sentence-mastery",
   subject: "nahw",
-  title: "Nominal Sentence Mastery",
+  title: "Jumla Ismiyyah",
   arabicTitle: "جُمْلَة اِسْمِيَّة",
-  summary: "The textbook’s nominal sentence on its own, with a فِعْل نَاقِص, and with إِنَّ, plus its pronoun supplement.",
+  summary: "The textbook’s Part 1, Part 2, and Pronouns supplement, with focused rules, examples, flashcards, Tarkīb, and quizzes.",
   explanation: "UNIT 2, Section 1: Sentences. On its own, a جُمْلَة اِسْمِيَّة has two slots: مُبْتَدَأ (the subject / thing being discussed) followed by خَبَر (information about it). Both are مَرْفُوعٌ; مُبْتَدَأ is مَعْرِفَةٌ and خَبَر is نَكِرَةٌ; خَبَر matches مُبْتَدَأ in I‘rāb, Number, and Gender (ING). A second خَبَر is possible. When a فِعْلٌ نَاقِصٌ such as كَانَ or لَيْسَ precedes it, the مُبْتَدَأ becomes its اِسْم and stays مَرْفُوعٌ, while خَبَر becomes its خَبَر and is مَنْصُوبٌ; the verb’s gender agrees with its اِسْم. كَانَ gives past meaning (“was”); لَيْسَ makes the present negative (“is/are not”). مَا الْمُشَبَّهَةُ بِلَيْسَ follows the same rule and translation as لَيْسَ. When إِنَّ, a حَرْفٌ مُشَبَّهٌ بِالْفِعْلِ, precedes the sentence, the مُبْتَدَأ becomes اِسْمُ إِنَّ and مَنْصُوبٌ; خَبَر becomes خَبَرُ إِنَّ and stays مَرْفُوعٌ. إِنَّ adds emphasis (“indeed,” “surely,” or “certainly”). The pronoun supplement covers the book’s pronoun forms, ضَمِير بَارِز / مُسْتَتِر for كَانَ and لَيْسَ, and attached or separate ضَمِير forms with إِنَّ.",
-  sourceReferences: ["FSTU Nahw, UNIT 2 Section 1: Sentences, pp. 33–44. The relevant Unit 1, Part 3: Particles terminology is on p. 27; مَا الْمُشَبَّهَةُ بِلَيْسَ is treated on p. 37."],
+  curriculumParts: [
+    { id: "part-1", title: "Part 1 — Subject and Information", summary: "The nominal sentence on its own: مُبْتَدَأ, خَبَر, ING agreement, translation, and a second خَبَر.", explanation: "A جُمْلَة اِسْمِيَّة on its own has مُبْتَدَأ followed by خَبَر. The textbook’s rules cover their i‘rāb, definiteness, ING matching, translation, Tarkīb, and a possible second خَبَر. (pp. 34–35)" },
+    { id: "part-2", title: "Part 2 — Prefixes", summary: "فِعْلٌ نَاقِصٌ and حَرْفٌ مُشَبَّهٌ بِالْفِعْلِ, including their rules and Tarkīb.", explanation: "The textbook presents two types of نَوَاسِخُ: a فِعْلٌ نَاقِصٌ, including كَانَ and لَيْسَ, and a حَرْفٌ مُشَبَّهٌ بِالْفِعْلِ, including إِنَّ. مَا الْمُشَبَّهَةُ بِلَيْسَ is also covered. (pp. 36–37; supporting particle terminology p. 27)" },
+    { id: "supplement-pronouns", title: "Supplement — Pronouns", summary: "Pronouns with مُبْتَدَأ, كَانَ / لَيْسَ, and إِنَّ, including apparent and hidden pronouns.", explanation: "The supplement reviews pronoun forms and their use as مُبْتَدَأ, the اِسْم of كَانَ / لَيْسَ, and the اِسْم of إِنَّ. It covers ضَمِيرٌ بَارِزٌ and ضَمِيرٌ مُسْتَتِرٌ and the textbook’s translations and tables. (pp. 38–43)" }
+  ],
+  sourceReferences: ["FSTU Nahw, UNIT 2 Section 1: Sentences, Part 1, Part 2, Pronouns supplement, and Summary, pp. 33–44. The relevant UNIT 1, Part 3: Particles terminology is on p. 27; مَا الْمُشَبَّهَةُ بِلَيْسَ is treated on p. 37."],
   terminologyCards: [
     { id: "term-rules-nominal-jumla-ismiyyah", category: "Jumla Ismiyyah", categoryArabic: "جُمْلَة اِسْمِيَّة", english: "Nominal sentence", arabic: "جُمْلَة اِسْمِيَّة", extra: "The textbook says it is made up of two slots: مُبْتَدَأ and خَبَر.", exampleArabic: "الرَّجُلُ صَادِقٌ", difficulty: "beginner", tags: ["grammar-terms", "rules"] },
     { id: "term-rules-nominal-mubtada", category: "Jumla Ismiyyah", categoryArabic: "جُمْلَة اِسْمِيَّة", english: "Subject", arabic: "مُبْتَدَأ", extra: "The thing you are talking about; in the sentence on its own it is مَعْرِفَةٌ and مَرْفُوعٌ.", exampleArabic: "الرَّجُلُ صَادِقٌ", difficulty: "beginner", tags: ["grammar-terms", "rules"] },
@@ -179,6 +198,7 @@ export default {
     { id: "term-rules-nominal-dameer-mustatir", category: "Supplement: Pronouns", categoryArabic: "ضَمِيرٌ", english: "Hidden pronoun", arabic: "ضَمِيرٌ مُسْتَتِرٌ", extra: "A pronoun without a visible form at the end of كَانَ or لَيْسَ.", exampleArabic: "كَانَ (هُوَ)", difficulty: "intermediate", tags: ["grammar-terms", "rules"] }
   ],
   agreementTable: {
+    curriculumPartId: "supplement-pronouns",
     className: "nominal-pronoun-table",
     caption: "Pronoun forms shown in the textbook for مُبْتَدَأ, اِسْمُ كَانَ / لَيْسَ, and اِسْمُ إِنَّ (pp. 39, 41, 43). The book’s alternate layouts are represented by the same listed forms.",
     headers: ["صِيغَة / Person", "ضَمِيرُ الْمُبْتَدَأ", "كَانَ / لَيْسَ + ضَمِير", "ضَمِيرُ اِسْمِ إِنَّ (attached)"],
@@ -200,11 +220,7 @@ export default {
     ]
   },
   examples,
-  commonMistakes: [
-    { id: "nominal-mistake-khabar-state", incorrect: "كَانَ زَيْدٌ مَرِيضٌ", correct: "كَانَ زَيْدٌ مَرِيضًا", explanation: "With a فِعْلٌ نَاقِصٌ, خَبَرُ كَانَ is مَنْصُوبٌ. The book’s example is on p. 36.", page: 36 },
-    { id: "nominal-mistake-inna-state", incorrect: "إِنَّ اللَّهُ غَفُورٌ", correct: "إِنَّ اللَّهَ غَفُورٌ", explanation: "With إِنَّ, اِسْمُ إِنَّ is مَنْصُوبٌ and خَبَرُ إِنَّ remains مَرْفُوعٌ. (p. 37)", page: 37 },
-    { id: "nominal-mistake-kana-gender", incorrect: "كَانَ فَاطِمَةُ صَائِمَةً", correct: "كَانَتْ فَاطِمَةُ صَائِمَةً", explanation: "The gender of a فِعْلٌ نَاقِصٌ agrees with its اِسْم. The textbook gives كَانَتْ فَاطِمَةُ صَائِمَةً. (p. 36)", page: 36 }
-  ],
+  commonMistakes,
   flashcards,
   quiz
 };
