@@ -625,78 +625,28 @@
                         <p>Use this form for grammar, vocabulary, translation, flashcard, Sarf, or website issues, as well as ideas for new features and content.</p>
                         <div class="feedback-privacy-note">
                             <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
-                            <p><strong>Privacy</strong><br>Submissions are delivered to the website administrator through Formspree, a third-party form service. An email address lets the administrator reply directly.</p>
+                            <p><strong>Privacy</strong><br>Submissions are handled by Google Forms and delivered to the form owner. Name and email are optional. An email address lets the administrator reply directly.</p>
                         </div>
                     </aside>
 
-                    <form id="feedback-form" class="feedback-form" novalidate>
-                        <div id="feedback-config-notice" class="feedback-config-notice" role="status" hidden>
-                            Feedback delivery has not been connected yet. The form owner needs to add a Formspree endpoint before submissions can be delivered.
+                    <div class="feedback-google-card">
+                        <div class="feedback-google-heading">
+                            <strong>Share your feedback</strong>
+                            <span>Leave your name and email blank to respond anonymously.</span>
                         </div>
-                        <div class="feedback-fields-grid">
-                            <label class="feedback-field">
-                                <span>Submission category <b aria-hidden="true">*</b></span>
-                                <select id="feedback-category" name="category" required>
-                                    <option value="">Choose a category</option>
-                                    <option>Report an Arabic error</option>
-                                    <option>Report a website bug</option>
-                                    <option>Request a feature</option>
-                                    <option>Request learning content</option>
-                                    <option>Suggest an improvement</option>
-                                    <option>General feedback</option>
-                                    <option>Other</option>
-                                </select>
-                                <small class="feedback-field-error" data-error-for="category"></small>
-                            </label>
-                            <label class="feedback-field">
-                                <span>Related section <small>Optional</small></span>
-                                <select id="feedback-section" name="related_section">
-                                    <option value="">Not sure / not specific to a section</option>
-                                    <option value="Home">Home</option>
-                                    <option value="Vocabulary">Vocabulary</option>
-                                    <option value="Terminology">Terminology</option>
-                                    <option value="Grammar Rules">Grammar Rules</option>
-                                    <option value="Sarf Tables">Sarf Tables</option>
-                                    <option value="Feedback & Requests">Feedback &amp; Requests</option>
-                                </select>
-                            </label>
-                            <label class="feedback-field">
-                                <span>Name </span>
-                                <input id="feedback-name" name="name" type="text" maxlength="120" autocomplete="name" placeholder="Your name">
-                            </label>
-                            <label class="feedback-field">
-                                <span>Email address </span>
-                                <input id="feedback-email" name="email" type="email" maxlength="254" autocomplete="email" placeholder="you@example.com" aria-describedby="feedback-email-hint">
-                                <small id="feedback-email-hint">Only used if the administrator needs to reply.</small>
-                                <small class="feedback-field-error" data-error-for="email"></small>
-                            </label>
-                        </div>
-                        <label class="feedback-field">
-                            <span>Subject <small>Optional</small></span>
-                            <input id="feedback-subject" name="subject" type="text" maxlength="180" placeholder="A short summary">
-                        </label>
-                        <label class="feedback-field">
-                            <span>Message <b aria-hidden="true">*</b></span>
-                            <textarea id="feedback-message" name="message" rows="7" maxlength="10000" required placeholder="Tell us what happened or what you’d like to see…"></textarea>
-                            <small class="feedback-field-error" data-error-for="message"></small>
-                        </label>
-
-                        <input id="feedback-submitted-at" name="submitted_at" type="hidden">
-                        <input id="feedback-source-page" name="source_page" type="hidden">
-                        <label class="feedback-honeypot" aria-hidden="true" tabindex="-1">
-                            Leave this field empty
-                            <input name="_gotcha" type="text" tabindex="-1" autocomplete="off">
-                        </label>
-
-                        <div class="feedback-form-footer">
-                            <p class="feedback-required-note"><b aria-hidden="true">*</b> Required fields</p>
-                            <button id="feedback-submit" class="primary-button feedback-submit" type="submit">
-                                <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
-                                <span>Send feedback</span>
-                            </button>
-                        </div>
-                        <p id="feedback-status" class="feedback-status" role="status" aria-live="polite" tabindex="-1" hidden></p>
-                    </form>
+                        <iframe
+                            id="feedback-google-form"
+                            class="feedback-google-form"
+                            src="https://docs.google.com/forms/d/e/1FAIpQLSeQgMEccG2b5HtGG0vzF8OXgTQy8DV9pmCE1_cgzaJ7J8jAAw/viewform?embedded=true"
+                            title="Arabic Study Center Feedback &amp; Requests form"
+                            width="640"
+                            height="1297"
+                            loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin">
+                            Loading feedback form…
+                        </iframe>
+                        <p class="feedback-google-footnote">Google Forms will show its confirmation after your response is submitted. The response timestamp is recorded automatically by Google Forms.</p>
+                    </div>
                 </div>
             </div>
         </section>

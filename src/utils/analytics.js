@@ -8,7 +8,7 @@ const EVENT_NAME_ALLOWLIST = new Set([
     'page_view', 'flashcard_reviewed', 'flashcard_deck_completed', 'quiz_started', 'quiz_completed',
     'sarf_kabir_generated', 'sarf_saghir_generated', 'nahw_topic_opened', 'vocabulary_reviewed',
     'grammar_rule_reviewed', 'terminology_reviewed', 'tarkib_practiced', 'study_session_completed',
-    'feedback_page_opened', 'feedback_submission_started', 'feedback_submitted', 'feedback_submission_failed'
+    'feedback_page_opened', 'feedback_submission_started'
 ]);
 const STUDY_EVENTS = new Set([
     'flashcard_reviewed', 'flashcard_deck_completed', 'quiz_started', 'quiz_completed',
