@@ -1,0 +1,143 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPages": [
+      40
+    ],
+    "sourceTextStatus": "page-image-checked-source-transcription",
+    "fullyVowelledTextStatus": "full-reading-candidates-grammar-reviewed",
+    "translationStatus": "translations-reviewed",
+    "note": "Review-only drafts transcribed from PDF page 40. Exercise 92 is headed Practice and has no separate printed direction; do not assume a task beyond the book. Exercise 93 explicitly requests English translation. The sourceTextCandidate fields preserve the marks visible in print, with fuller learning vowelization kept separate; source wording, vowelization, and English translation candidates are reviewed but remain excluded from the website pending the required rights clearance."
+  },
+  "unit": "Unit 7 — Miscellaneous",
+  "exercises": [
+    {
+      "number": 92,
+      "title": "Exercise 92 — Practice",
+      "direction": null,
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "أكَل الصّائمون السَّحور قبل الفجر وأفطروا بعد المغرب",
+          "translationCandidate": "The fasting people ate the pre-dawn meal before Fajr and broke their fast after sunset.",
+          "fullyVowelledTextCandidate": "أَكَلَ الصَّائِمُونَ السَّحُورَ قَبْلَ الْفَجْرِ وَأَفْطَرُوا بَعْدَ الْمَغْرِبِ.",
+          "sourcePdfPage": 40,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source marks checked against the page image; only the marks printed in the book are retained in sourceTextCandidate."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "إنّ الصِّدْق طُمَأْنِينَة، فنصدُق، وإنَّ الكَذِب ريبَة فلا نكذِب",
+          "translationCandidate": "Truthfulness is reassuring, so we tell the truth; lying brings doubt, so we do not lie.",
+          "fullyVowelledTextCandidate": "إِنَّ الصِّدْقَ طُمَأْنِينَةٌ، فَنَصْدُقُ، وَإِنَّ الْكَذِبَ رِيبَةٌ فَلَا نَكْذِبُ.",
+          "sourcePdfPage": 40,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "The page reads فنصدق (we are truthful), not the imperative فصدق. The printed partial marks are retained separately."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "الله رَزَّاق، يرزق العباد، يُنزل عليهم المطر ويخرج لهم من الأرض النّبات ويطعمهم ويسقيهم",
+          "translationCandidate": "Allah is the Provider: He provides for His servants, sends down rain, brings plants forth from the earth, feeds them, and gives them drink.",
+          "fullyVowelledTextCandidate": "اللَّهُ رَزَّاقٌ، يَرْزُقُ الْعِبَادَ، يُنْزِلُ عَلَيْهِمُ الْمَطَرَ وَيُخْرِجُ لَهُمْ مِنَ الْأَرْضِ النَّبَاتَ وَيُطْعِمُهُمْ وَيَسْقِيهِمْ.",
+          "sourcePdfPage": 40,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "The source prints partial marks on رزاق, ينزل, and النبات; all other added marks are kept in the separate reading version."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "يعبُد المسلمون الله ويسجدون له، ولا يسجدون للأصنام، ويسجد المشركون للأصنام ويعبدونها، ولا يسجدون لله ولا يعبدونه.",
+          "translationCandidate": "The Muslims worship Allah and prostrate to Him; they do not prostrate to idols. The polytheists prostrate to idols and worship them; they do not prostrate to Allah or worship Him.",
+          "fullyVowelledTextCandidate": "يَعْبُدُ الْمُسْلِمُونَ اللَّهَ وَيَسْجُدُونَ لَهُ، وَلَا يَسْجُدُونَ لِلْأَصْنَامِ، وَيَسْجُدُ الْمُشْرِكُونَ لِلْأَصْنَامِ وَيَعْبُدُونَهَا، وَلَا يَسْجُدُونَ لِلَّهِ وَلَا يَعْبُدُونَهُ.",
+          "sourcePdfPage": 40,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Only the printed mark in يعبد is in the source-text field; the rest of the marks are added in the reading version."
+          }
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "أَرْسَل الله إلينا الأنبياء والرُّسُل، وعرَّفَنا الرّبّ وعَلَّمَنا الدِّيْن، فعرفنا الله آمنّا به وأسلمنا له، ونُصَلِّي له ونصوم له ونحج له.",
+          "translationCandidate": "Allah sent the prophets and messengers to us, introduced us to the Lord, and taught us the religion. We came to know Allah, believed in Him, and submitted to Him; we pray to Him, fast for Him, and perform pilgrimage for Him.",
+          "fullyVowelledTextCandidate": "أَرْسَلَ اللَّهُ إِلَيْنَا الْأَنْبِيَاءَ وَالرُّسُلَ، وَعَرَّفَنَا الرَّبَّ وَعَلَّمَنَا الدِّينَ، فَعَرَفْنَا اللَّهَ آمَنَّا بِهِ وَأَسْلَمْنَا لَهُ، وَنُصَلِّي لَهُ وَنَصُومُ لَهُ وَنَحُجُّ لَهُ.",
+          "sourcePdfPage": 40,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Preserves the printed distinction between وَعَرَّفَنَا الرَّبَّ (introduced us to the Lord) and فَعَرَفْنَا اللَّهَ (we came to know Allah)."
+          }
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "رَبَّتْنَا الْأُمَّهَات صِغارا، أَطْعَمْنَنا وَسَقَيْنَنا وعلَّمْنَنا الدّين والقرآن، وحبّبنا إلينا الله والرّسول، فنُطِيْعُهنّ كبارا ونخدُمهنّ وندعوْ لهنّ ونقول لهنّ حُسْنا",
+          "translationCandidate": "Our mothers raised us when we were young: they fed us, gave us drink, and taught us the religion and the Qur’an. They made Allah and the Messenger beloved to us, so when we are grown, we obey and serve them, pray for them, and speak kindly to them.",
+          "fullyVowelledTextCandidate": "رَبَّتْنَا الْأُمَّهَاتُ صِغَارًا، أَطْعَمْنَنَا وَسَقَيْنَنَا وَعَلَّمْنَنَا الدِّينَ وَالْقُرْآنَ، وَحَبَّبْنَ إِلَيْنَا اللَّهَ وَالرَّسُولَ، فَنُطِيعُهُنَّ كِبَارًا وَنَخْدِمُهُنَّ وَنَدْعُو لَهُنَّ وَنَقُولُ لَهُنَّ حُسْنًا.",
+          "sourcePdfPage": 40,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Checked the doubled ن sequence in أطعمننا/سقيننا/علمننا against the print; full case and verb endings are in the separate reading version."
+          }
+        }
+      ],
+      "sourcePdfPage": 40,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "All six numbered examples, visible printed harakat, punctuation, and translations were checked against the page image. Added full vocalization is stored separately."
+      }
+    },
+    {
+      "number": 93,
+      "title": "Exercise 93 — Practice",
+      "direction": "Translate into English.",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "صَلَّى خالد ومحمّد العِشاء بجماعة في المسجد، وتَلوَا القرآن بعد العشا، ثمّ ناما مُبكِّرين، واستيقظا مبكرين قبل الفجر على اسم الله، واسْتَعَدّا للصّلاة، لبِسا ثِيابهما واسْتاكا وتَوَضَّئا ثمّ ذهبا إلی المسجد ماشيَين، وصلّیا الفجر خلف الإمام خاشعين، وذكرا الله حتّی طُلوع الشّمْس، ثم عادا إلی البيت وأكلا الفطور.",
+          "translationCandidate": "Khalid and Muhammad performed the ʿIshāʾ prayer in congregation at the mosque and recited the Qur’an afterward. They went to sleep early and woke early before dawn, invoking Allah’s name. They prepared for prayer, put on their clothes, cleaned their teeth, performed ablution, and walked to the mosque. They prayed Fajr behind the imam humbly and remembered Allah until sunrise. Then they returned home and ate breakfast.",
+          "fullyVowelledTextCandidate": "صَلَّى خَالِدٌ وَمُحَمَّدٌ الْعِشَاءَ بِجَمَاعَةٍ فِي الْمَسْجِدِ، وَتَلَوَا الْقُرْآنَ بَعْدَ الْعِشَاءِ، ثُمَّ نَامَا مُبَكِّرَيْنِ، وَاسْتَيْقَظَا مُبَكِّرَيْنِ قَبْلَ الْفَجْرِ عَلَى اسْمِ اللَّهِ، وَاسْتَعَدَّا لِلصَّلَاةِ، لَبِسَا ثِيَابَهُمَا وَاسْتَاكَا وَتَوَضَّآ ثُمَّ ذَهَبَا إِلَى الْمَسْجِدِ مَاشِيَيْنِ، وَصَلَّيَا الْفَجْرَ خَلْفَ الْإِمَامِ خَاشِعَيْنِ، وَذَكَرَا اللَّهَ حَتَّى طُلُوعِ الشَّمْسِ، ثُمَّ عَادَا إِلَى الْبَيْتِ وَأَكَلَا الْفُطُورَ.",
+          "sourcePdfPage": 40,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "The continuous passage, all visible printed marks, punctuation, and final sentence were checked against PDF page 40. The source field preserves the workbook’s partial marks and letter forms; the separate reading candidate supplies full grammatical vocalization. The direct object الفطور is accusative in the fully vowelled reading."
+          }
+        }
+      ],
+      "sourcePdfPage": 40,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "One continuous translation passage. Source text and partial printed harakat were checked against the page image."
+      }
+    }
+  ]
+}

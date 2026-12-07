@@ -1,0 +1,321 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 38,
+    "sourceType": "image-only Arabic content",
+    "status": "review-only; not imported by the website",
+    "note": "Unit 7 begins on this page. The opening narrative, prose, hadith lines, three fully marked Quran excerpts, and the Abu Hurayrah quotation continued on page 39 are retained in page order. A fresh image/text-layer comparison found partial printed marks on prose entries 1, 2, 5, 6, 7, 11, and 12; entries 3 and 4 are unmarked, while the Qur’anic excerpts and final hadith are marked. The two appearances of قال الكافرون ما أنزل الله على بشر من شيء are separately retained with the same partial marks on بَشَر and شَيْء. They are not exact Quran quotations, so Quran 6:91 remains a textual parallel only, not an attribution."
+  },
+  "unit": "Unit 7",
+  "entries": [
+    {
+      "visualOrder": 1,
+      "kind": "narrative",
+      "sourceTextCandidate": "إن الصحابة حزنوا حزنا شديدا يوم توفي حبيبنا محمد صلى الله عليه وسلم وجعل بعضهم يبكون وما زالوا يحزنون عليه لمدة طويلة",
+      "printedTextCandidate": "إنّ الصّحابة حزِنوا حُزْنا شَديدا يوم تُوُفِّيَ حبيبنا محمد ﷺ وجعل بَعْضهم يبْكُون وما زالوا يحزنون عليه ﷺ لمُدَّة طويلة",
+      "fullyVowelledTextCandidate": "إِنَّ الصَّحَابَةَ حَزِنُوا حُزْنًا شَدِيدًا يَوْمَ تُوُفِّيَ حَبِيبُنَا مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَجَعَلَ بَعْضُهُمْ يَبْكُونَ وَمَا زَالُوا يَحْزَنُونَ عَلَيْهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لِمُدَّةٍ طَوِيلَةٍ",
+      "translationCandidate": "The Companions grieved deeply on the day our beloved Muhammad ﷺ died. Some began to weep, and they continued to grieve for him ﷺ for a long time.",
+      "sourcePdfPage": 38,
+      "printedVowelizationObservation": "Compared word by word with the page image and extracted text layer. The source has partial marks only: إنّ, الصّحابة, حزِنوا, حُزْنا, شَديدا, تُوُفِّيَ, بَعْضهم, يبْكُون, and لمُدَّة. The enlarged page image resolves the fatha/shadda placement in تُوُفِّيَ; the extracted glyph layer had displaced combining marks. Keep the source marks separate from the fully vocalized learning line. The two compact ﷺ glyphs are printed after محمد and عليه.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "not-applicable",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the page passage. Both printed honorific ligatures are represented in the English rendering; source attribution is not asserted."
+    },
+    {
+      "visualOrder": 2,
+      "kind": "quotation-with-quranic-parallel",
+      "sourceTextCandidate": "قال الكافرون ما أنزل الله على بشر من شيء",
+      "printedTextCandidate": "قال الكافرون ما أنزل الله على بَشَر من شَيْء",
+      "fullyVowelledTextCandidate": "قَالَ الْكَافِرُونَ مَا أَنْزَلَ اللَّهُ عَلَى بَشَرٍ مِنْ شَيْءٍ",
+      "translationCandidate": "The disbelievers said, ‘Allah has not sent down anything to any human being.’",
+      "sourcePdfPage": 38,
+      "printedVowelizationObservation": "The image and text layer show partial marks on بَشَر and شَيْء only; the rest of the line is unmarked. The separate learning form supplies its full vocalization.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "not-applicable",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+      "vowelizationReviewNote": "Reviewed the separate learning text for word form, case, and sentence syntax against the line context.",
+      "sourceTextReviewNote": "No source citation is printed beside this wording. It parallels the statement in Quran 6:91 but is not an exact Quran quotation: the verse says إِذْ قَالُوا مَا أَنْزَلَ اللَّهُ عَلَى بَشَرٍ مِنْ شَيْءٍ, while the workbook wording begins قال الكافرون. Keep the workbook wording and do not label it as a verbatim verse.",
+      "textualParallelCandidate": "Quran 6:91",
+      "externalReferenceCandidate": "https://quran.com/6/91"
+    },
+    {
+      "visualOrder": 3,
+      "kind": "hadith",
+      "sourceTextCandidate": "إن الرجل ليحرم الرزق بالذنب يصيبه",
+      "printedTextCandidate": "إن الرجل ليحرم الرزق بالذنب يصيبه. [ابن ماجة]",
+      "fullyVowelledTextCandidate": "إِنَّ الرَّجُلَ لَيُحْرَمُ الرِّزْقَ بِالذَّنْبِ يُصِيبُهُ",
+      "translationCandidate": "A person may be deprived of provision because of a sin he commits.",
+      "sourcePdfPage": 38,
+      "printedVowelizationObservation": "The page image shows this example without printed harakat; the separate learning version supplies them.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "checked",
+        "printedHarakat": "checked"
+      },
+      "sourceAttributionCandidate": "ابن ماجة",
+      "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+      "vowelizationReviewNote": "The accusative ending الرِّزْقَ is supported by the vowelled parallel wording; keep it separate from the unvowelled source-page text.",
+      "sourceVerificationEvidence": {
+        "references": [
+          "https://sunnah.com/ibnmajah:4022",
+          "https://dorar.net/h/GQu16PNY"
+        ],
+        "note": "The cited Ibn Majah report contains the workbook excerpt. The vowelled parallel displays الرِّزْقَ with fatḥah; the workbook page’s unvowelled form remains separately preserved."
+      }
+    },
+    {
+      "visualOrder": 4,
+      "kind": "hadith",
+      "sourceTextCandidate": "اتق الله حيث ما كنت، وأتبع السيئة الحسنة تمحها",
+      "printedTextCandidate": "اتق الله حيث ما كنت، وأتبع السيئة الحسنة تمحها. [أحمد والترمذي]",
+      "fullyVowelledTextCandidate": "اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ وَأَتْبِعِ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا",
+      "translationCandidate": "Be mindful of Allah wherever you are, and follow a bad deed with a good deed; it will erase it.",
+      "sourcePdfPage": 38,
+      "printedVowelizationObservation": "The page image shows this example without printed harakat; the separate learning version supplies them.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "checked",
+        "printedHarakat": "checked"
+      },
+      "sourceAttributionCandidate": "أحمد والترمذي",
+      "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+      "vowelizationReviewNote": "Reviewed the separate learning text for word form, case, and sentence syntax against the line context.",
+      "sourceVerificationEvidence": {
+        "references": [
+          "https://sunnah.com/tirmidhi:1987",
+          "https://hadithprophet.com/hadith-25025.html"
+        ],
+        "note": "The workbook excerpt matches the wording in Jamiʿ al-Tirmidhi 1987 and Musnad Ahmad 21354. The longer hadith continues with وخالق الناس بخلق حسن, which is not printed in this workbook excerpt."
+      }
+    },
+    {
+      "visualOrder": 5,
+      "kind": "narrative",
+      "sourceTextCandidate": "تاب أولئك الشباب إلى ربهم من ذنوبهم كلها وجعلوا يصلون الصلوات كلها في المسجد ويتلون القرآن وانتهوا عن عقوقهم لأمهاتهم",
+      "printedTextCandidate": "تَاب أولئك الشّباب إلى ربّهم من ذنوبهم كلّها وجعلوا يُصَلّون الصّلوات كلها في المسجد ويتلون القرآن وانْتَهَوْا عن عُقُوقهم لأُمّهاتهم",
+      "fullyVowelledTextCandidate": "تَابَ أُولَئِكَ الشَّبَابُ إِلَى رَبِّهِمْ مِنْ ذُنُوبِهِمْ كُلِّهَا وَجَعَلُوا يُصَلُّونَ الصَّلَوَاتِ كُلَّهَا فِي الْمَسْجِدِ وَيَتْلُونَ الْقُرْآنَ وَانْتَهَوْا عَنْ عُقُوقِهِمْ لِأُمَّهَاتِهِمْ",
+      "translationCandidate": "Those young men repented to their Lord for all their sins. They began to perform all the prayers in the mosque, recite the Qur’an, and stop disobeying their mothers.",
+      "sourcePdfPage": 38,
+      "printedVowelizationObservation": "Compared with the high-resolution page image and text layer. This prose line is partially marked: تَاب, الشّباب, ربّهم, كلّها, يُصَلّون, الصّلوات, انْتَهَوْا, عُقُوقهم, and لأُمّهاتهم show printed marks; the remaining words do not. Preserve the line break before وانتهوا in layout metadata if rendered.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "not-applicable",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+      "vowelizationReviewNote": "Reviewed the separate learning text for word form, case, and sentence syntax against the line context."
+    },
+    {
+      "visualOrder": 6,
+      "kind": "narrative",
+      "sourceTextCandidate": "لما سمع الصائمون أذان المغرب من ذلك المسجد أخذوا يفطرون على التمرة والماء",
+      "printedTextCandidate": "لمّا سمع الصّائمون أذان المغرب من ذلك المسجد أخذوا يفطرون على التّمرة و الماء",
+      "fullyVowelledTextCandidate": "لَمَّا سَمِعَ الصَّائِمُونَ أَذَانَ الْمَغْرِبِ مِنْ ذَلِكَ الْمَسْجِدِ أَخَذُوا يُفْطِرُونَ عَلَى التَّمْرَةِ وَالْمَاءِ",
+      "translationCandidate": "When the fasting people heard the sunset call to prayer from that mosque, they began breaking their fast with a date and water.",
+      "sourcePdfPage": 38,
+      "printedVowelizationObservation": "The page image shows partial marks on لمّا, الصّائمون, and التّمرة; the rest of this prose line is unmarked. The printed spacing before و الماء is retained in this source transcription; the learning text may normalize the conjunction spacing.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "not-applicable",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+      "vowelizationReviewNote": "Reviewed the separate learning text for word form, case, and sentence syntax against the line context."
+    },
+    {
+      "visualOrder": 7,
+      "kind": "repeated-quotation-with-quranic-parallel",
+      "sourceTextCandidate": "قال الكافرون ما أنزل الله على بشر من شيء",
+      "printedTextCandidate": "قال الكافرون ما أنزل الله على بَشَر من شَيْء",
+      "fullyVowelledTextCandidate": "قَالَ الْكَافِرُونَ مَا أَنْزَلَ اللَّهُ عَلَى بَشَرٍ مِنْ شَيْءٍ",
+      "translationCandidate": "The disbelievers said, ‘Allah has not sent down anything to any human being.’",
+      "sourcePdfPage": 38,
+      "printedVowelizationObservation": "The repeated line has the same partial marks as its earlier appearance: بَشَر and شَيْء are marked; the remaining words are not. The repeated occurrence remains a separate record.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "not-applicable",
+        "printedHarakat": "checked"
+      },
+      "reviewNote": "This phrase appears again later on the page; preserve the repeated occurrence and confirm whether the two instances serve different exercises.",
+      "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+      "vowelizationReviewNote": "Reviewed the separate learning text for word form, case, and sentence syntax against the line context.",
+      "sourceTextReviewNote": "No source citation is printed beside this wording. It parallels the statement in Quran 6:91 but is not an exact Quran quotation: the verse says إِذْ قَالُوا مَا أَنْزَلَ اللَّهُ عَلَى بَشَرٍ مِنْ شَيْءٍ, while the workbook wording begins قال الكافرون. Keep the workbook wording and do not label it as a verbatim verse.",
+      "textualParallelCandidate": "Quran 6:91",
+      "externalReferenceCandidate": "https://quran.com/6/91"
+    },
+    {
+      "visualOrder": 8,
+      "kind": "quran",
+      "sourceTextCandidate": "إن الذين يكتمون ما أنزلنا من البينات والهدى من بعد ما بيناه للناس في الكتاب أولئك يلعنهم الله ويلعنهم اللاعنون",
+      "printedTextCandidate": "إِنَّ الَّذِينَ يَكْتُمُونَ مَا أَنْزَلْنَا مِنَ الْبَيِّنَاتِ وَالْهُدَى مِنْ بَعْدِ مَا بَيَّنَّاهُ لِلنَّاسِ فِي الْكِتَابِ أُولَئِكَ يَلْعَنُهُمُ اللَّهُ وَيَلْعَنُهُمُ اللَّاعِنُونَ",
+      "fullyVowelledTextCandidate": "إِنَّ الَّذِينَ يَكْتُمُونَ مَا أَنْزَلْنَا مِنَ الْبَيِّنَاتِ وَالْهُدَى مِنْ بَعْدِ مَا بَيَّنَّاهُ لِلنَّاسِ فِي الْكِتَابِ أُولَئِكَ يَلْعَنُهُمُ اللَّهُ وَيَلْعَنُهُمُ اللَّاعِنُونَ",
+      "translationCandidate": "Indeed, those who conceal the clear proofs and guidance We sent down, after We made them clear to people in the Book, are cursed by Allah and by those who curse.",
+      "sourcePdfPage": 38,
+      "printedVowelizationObservation": "Arabic letters and printed harakat compared with the page image. The printed Qur’anic rosette markers are layout ornaments and are documented separately; this field transcribes the excerpt wording.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "checked",
+        "printedHarakat": "checked"
+      },
+      "sourceReferenceCandidate": "Quran 2:159",
+      "externalReferenceCandidate": "https://quran.com/2/159",
+      "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+      "reviewNote": "The Qur’anic rosette markers visible on the page are omitted from this word-level text field; the exact Arabic wording and vowel marks are transcribed.",
+      "sourceVerificationEvidence": {
+        "references": [
+          "https://quran.com/2/159"
+        ],
+        "note": "The printed excerpt corresponds to Quran 2:159. The workbook page image remains authoritative for its exact excerpt boundary and printed marks."
+      }
+    },
+    {
+      "visualOrder": 9,
+      "kind": "quran",
+      "sourceTextCandidate": "عسى ربكم أن يكفر عنكم سيئاتكم ويدخلكم جنات تجري من تحتها الأنهار يوم لا يخزي الله النبي والذين آمنوا معه",
+      "printedTextCandidate": "عَسَى رَبُّكُمْ أَنْ يُكَفِّرَ عَنْكُمْ سَيِّئَاتِكُمْ وَيُدْخِلَكُمْ جَنَّاتٍ تَجْرِي مِنْ تَحْتِهَا الْأَنْهَارُ يَوْمَ لَا يُخْزِي اللَّهُ النَّبِيَّ وَالَّذِينَ آمَنُوا مَعَهُ",
+      "fullyVowelledTextCandidate": "عَسَى رَبُّكُمْ أَنْ يُكَفِّرَ عَنْكُمْ سَيِّئَاتِكُمْ وَيُدْخِلَكُمْ جَنَّاتٍ تَجْرِي مِنْ تَحْتِهَا الْأَنْهَارُ يَوْمَ لَا يُخْزِي اللَّهُ النَّبِيَّ وَالَّذِينَ آمَنُوا مَعَهُ",
+      "translationCandidate": "Your Lord may erase your misdeeds and admit you into gardens beneath which rivers flow, on the Day when Allah will not disgrace the Prophet and those who believed with him.",
+      "sourcePdfPage": 38,
+      "printedVowelizationObservation": "Arabic letters and printed harakat compared with the page image. The printed Qur’anic rosette markers are layout ornaments and are documented separately; this field transcribes the excerpt wording.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "checked",
+        "printedHarakat": "checked"
+      },
+      "sourceReferenceCandidate": "Quran 66:8",
+      "externalReferenceCandidate": "https://quran.com/66/8",
+      "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+      "reviewNote": "The Qur’anic rosette markers visible on the page are omitted from this word-level text field; the exact Arabic wording and vowel marks are transcribed.",
+      "sourceVerificationEvidence": {
+        "references": [
+          "https://quran.com/66/8"
+        ],
+        "note": "The printed excerpt corresponds to Quran 66:8. The workbook page image remains authoritative for its exact excerpt boundary and printed marks."
+      }
+    },
+    {
+      "visualOrder": 10,
+      "kind": "quran-with-editorial-parenthesis",
+      "sourceTextCandidate": "تكاد السماوات يتفطرن منه (من قول الكافرين: اتخذ الله ولدا) وتنشق الأرض وتخر الجبال هدا",
+      "printedTextCandidate": "تَكَادُ السَّمَاوَاتُ يَتَفَطَّرْنَ مِنْهُ (مِنْ قَوْلِ الْكَافِرِينَ: اتَّخَذَ اللَّهُ وَلَدًا) وَتَنْشَقُّ الْأَرْضُ وَتَخِرُّ الْجِبَالُ هَدًّا",
+      "fullyVowelledTextCandidate": "تَكَادُ السَّمَاوَاتُ يَتَفَطَّرْنَ مِنْهُ (مِنْ قَوْلِ الْكَافِرِينَ: اتَّخَذَ اللَّهُ وَلَدًا) وَتَنْشَقُّ الْأَرْضُ وَتَخِرُّ الْجِبَالُ هَدًّا",
+      "translationCandidate": "The heavens almost rupture because of it, the earth splits, and the mountains collapse utterly—the disbelievers’ saying, ‘Allah has taken a child.’",
+      "sourcePdfPage": 38,
+      "printedVowelizationObservation": "Arabic letters and printed harakat compared with the page image. The printed Qur’anic rosette markers are layout ornaments and are documented separately; this field transcribes the excerpt wording.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "checked",
+        "printedHarakat": "checked"
+      },
+      "sourceReferenceCandidate": "Quran 19:90 (with workbook parenthetical gloss)",
+      "externalReferenceCandidate": "https://quran.com/19/90-91",
+      "reviewNote": "The Qur’anic rosette markers visible on the page are omitted from this word-level text field; the exact Arabic wording and vowel marks are transcribed.",
+      "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+      "sourceVerificationEvidence": {
+        "references": [
+          "https://quran.com/19/90",
+          "https://quran.com/19/91"
+        ],
+        "note": "The quoted Qur’anic wording is from 19:90. The parenthetical (من قول الكافرين: اتخذ الله ولدا) is the workbook’s explanatory gloss, not Quran wording; 19:91 should not be listed as part of the excerpt."
+      },
+      "sourceTextReviewNote": "The printed verse wording matches Quran 19:90 around a workbook-supplied parenthetical explanation. Preserve the parenthetical as print, but do not treat it as Quran wording or extend the verse reference to 19:91."
+    },
+    {
+      "visualOrder": 11,
+      "kind": "narrative",
+      "sourceTextCandidate": "جعل الطلاب كلهم يتلون القرآن بعد صلاة العصر وما زالوا يتلون حتى صلاة المغرب",
+      "printedTextCandidate": "جعل الطّلاب كلّهم يتلون القرآن بعد صلاة العصر وما زالوا يتلون حتى صلاة المغرب",
+      "fullyVowelledTextCandidate": "جَعَلَ الطُّلَّابُ كُلُّهُمْ يَتْلُونَ الْقُرْآنَ بَعْدَ صَلَاةِ الْعَصْرِ وَمَا زَالُوا يَتْلُونَ حَتَّى صَلَاةِ الْمَغْرِبِ",
+      "translationCandidate": "All the students began reciting the Qur’an after the afternoon prayer and continued until the sunset prayer.",
+      "sourcePdfPage": 38,
+      "printedVowelizationObservation": "Compared with the high-resolution image and text layer. Only الطّلاب and كلّهم carry ordinary printed marks in this prose line; other words are unmarked.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "not-applicable",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+      "vowelizationReviewNote": "Reviewed the separate learning text for word form, case, and sentence syntax against the line context."
+    },
+    {
+      "visualOrder": 12,
+      "kind": "narrative",
+      "sourceTextCandidate": "أحب أن أصلي صلاة التهجد كل ليلة ما دمت حيا",
+      "printedTextCandidate": "أُحِبّ أن أصلّي صلاة التهجد كل ليلة ما دمت حيّا",
+      "fullyVowelledTextCandidate": "أُحِبُّ أَنْ أُصَلِّيَ صَلَاةَ التَّهَجُّدِ كُلَّ لَيْلَةٍ مَا دُمْتُ حَيًّا",
+      "translationCandidate": "I would like to pray the night vigil every night for as long as I live.",
+      "sourcePdfPage": 38,
+      "printedVowelizationObservation": "The sentence is only partially marked in print. The visible marks occur in أُحِبّ, the shadda in أصلّي, and the shadda on ي in حيّا; the remaining words are not fully vowelled. Keep the complete learning vowelization separate.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "not-applicable",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+      "vowelizationReviewNote": "The subjunctive أُصَلِّيَ follows أَنْ; the remaining endings follow the sentence syntax and are visible in the print."
+    },
+    {
+      "visualOrder": 13,
+      "kind": "hadith-continuation",
+      "sourceTextCandidate": "قال أبو هريرة رضي الله عنه أوصاني حبيبي صلى الله عليه وسلم بثلاث لن أدعهن ما عشت بصيام ثلاثة أيام من كل شهر",
+      "printedTextCandidate": "قَالَ أَبُو هُرَيْرَةَ ؓ: أَوْصَانِي حَبِيبِي ﷺ بِثَلَاثٍ لَنْ أَدَعَهُنَّ مَا عِشْتُ: بِصِيَامِ ثَلَاثَةِ أَيَّامٍ مِنْ كُلِّ شَهْرٍ",
+      "fullyVowelledTextCandidate": "قَالَ أَبُو هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ: أَوْصَانِي حَبِيبِي صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِثَلَاثٍ لَنْ أَدَعَهُنَّ مَا عِشْتُ: بِصِيَامِ ثَلَاثَةِ أَيَّامٍ مِنْ كُلِّ شَهْرٍ",
+      "translationCandidate": "Abu Hurayrah said, ‘My beloved ﷺ instructed me in three practices that I will not abandon as long as I live: fasting three days each month…’",
+      "sourcePdfPage": 38,
+      "printedVowelizationObservation": "Compared with the page image. The line is printed with vowel marks and compact honorific glyphs: ؓ after Abu Hurayrah and ﷺ after حبيبي. The learning version expands the salawat.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "reviewNote": "The passage continues on PDF page 39; keep this partial boundary and join only after reviewing the continuation.",
+      "continuesToPdfPage": 39,
+      "continuationNote": "The quotation continues on PDF page 39; this record contains only the page 38 fragment.",
+      "translationReviewNote": "Translation follows the page’s printed narrator and wording. The close Sahih Muslim 722 parallel is attributed to Abu al-Darda, not Abu Hurayrah; the discrepancy is documented and the page’s attribution is preserved pending review.",
+      "vowelizationReviewNote": "The case endings in the narration and the phrase بِصِيَامِ ثَلَاثَةِ أَيَّامٍ مِنْ كُلِّ شَهْرٍ were reviewed in context; honorific symbols are expanded only in the learning version.",
+      "sourceAttributionReviewNote": "The page image prints أبو هريرة رضي الله عنه, but the distinctive continuation أوصاني حبيبي بثلاث لن أدعهن ما عشت ... matches Sahih Muslim 722 narrated from Abu al-Darda, while Abu Hurayrah has similar خليلي wordings. Preserve the workbook narrator exactly and leave attribution unresolved; do not silently replace it.",
+      "textualParallelCandidate": "Sahih Muslim 722, reported from Abu al-Darda (distinctive wording parallel)",
+      "externalReferenceCandidate": "https://sunnah.com/muslim:722",
+      "sourceVerificationEvidence": {
+        "references": [
+          "https://sunnah.com/muslim:722",
+          "https://sunnah.com/bukhari:1981"
+        ],
+        "note": "The phrase لن أدعهن ما عشت and continuation on page 39 occur in Sahih Muslim 722 from Abu al-Darda. Abu Hurayrah reports similar three-practice narrations, including Bukhari 1981, but with different wording. The workbook’s printed Abu Hurayrah attribution therefore remains unresolved."
+      }
+    }
+  ],
+  "releaseGate": "Do not import until each page-image line, Quran excerpt boundary, printed harakat, translation, attribution, and continuation to page 39 is reviewed."
+}

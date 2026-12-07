@@ -1,0 +1,350 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 37,
+    "sourceType": "image-only Arabic content",
+    "status": "review-only; not imported by the website",
+    "note": "Page 37 completes Unit 6 Part 6 and begins Part 7 — Result Sentence. Full-resolution image and glyph comparison confirms partial printed marks in Part 6 items 1, 2, 4, and 6: shadda in فخلّل; kasra in تستحِ; damma in أحدُكم in items 4 and 6; and tanwin-fatha in ليلاً. Part 6 items 3, 5, and 7 are unmarked. Part 7 print and learning forms remain separate; item 1 visibly prints إشفعوا with hamza below, while its highlighted response verb is marked. Translations and attribution review states are retained per item; no page text is imported into the website."
+  },
+  "unit": "Unit 6",
+  "parts": [
+    {
+      "partNumber": 6,
+      "titleCandidate": "Conditional Sentence",
+      "continuation": true,
+      "entries": [
+        {
+          "visualOrder": 1,
+          "kind": "conditional-sentence-example",
+          "sourceTextCandidate": "إذا توضأت، فخلل أصابع يديك ورجليك.",
+          "printedTextCandidate": "إذا توضأت، فخلّل أصابع يديك ورجليك.",
+          "fullyVowelledTextCandidate": "إِذَا تَوَضَّأْتَ فَخَلِّلْ أَصَابِعَ يَدَيْكَ وَرِجْلَيْكَ",
+          "sourceAttributionCandidate": "الترمذي",
+          "translationCandidate": "When you perform ablution, work water between the fingers of your hands and feet.",
+          "sourcePdfPage": 37,
+          "printedVowelizationObservation": "The image and glyph text show a shadda on ل in فخلّل; the remaining words are unmarked.",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "pending-source-verification",
+            "printedHarakat": "checked"
+          },
+          "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://sunnah.com/tirmidhi:39",
+              "https://sunnah.com/mishkat:406",
+              "https://sunnah.com/urn/6806060"
+            ],
+            "note": "The image text omits بين found in the indexed Tirmidhi wording; the printed attribution is preserved pending exact-variant review."
+          },
+          "printedHarakatReviewNote": "Compared the individual marked glyphs and punctuation against the full-resolution page image and PDF glyph text. The literal printed marks are recorded separately from the learning form."
+        },
+        {
+          "visualOrder": 2,
+          "kind": "conditional-sentence-example",
+          "sourceTextCandidate": "إذا لم تستح، فاصنع ما شئت.",
+          "printedTextCandidate": "إذا لم تستحِ، فاصنع ما شئت.",
+          "fullyVowelledTextCandidate": "إِذَا لَمْ تَسْتَحِ فَاصْنَعْ مَا شِئْتَ",
+          "sourceAttributionCandidate": "رواه البخاري",
+          "translationCandidate": "If you feel no shame, then do as you wish.",
+          "sourcePdfPage": 37,
+          "printedVowelizationObservation": "The image and glyph text show kasra under ح in تستحِ; the remaining words are unmarked.",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "checked",
+            "printedHarakat": "checked"
+          },
+          "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://sunnah.com/bukhari:6120"
+            ],
+            "note": "The workbook excerpt and its Bukhari label match the cited report."
+          },
+          "printedHarakatReviewNote": "Compared the individual marked glyphs and punctuation against the full-resolution page image and PDF glyph text. The literal printed marks are recorded separately from the learning form."
+        },
+        {
+          "visualOrder": 3,
+          "kind": "conditional-sentence-example",
+          "sourceTextCandidate": "إذا أكل أحدكم، فليأكل بيمينه، وإذا شرب، فليشرب بيمينه.",
+          "printedTextCandidate": "إذا أكل أحدكم، فليأكل بيمينه، وإذا شرب، فليشرب بيمينه.",
+          "fullyVowelledTextCandidate": "إِذَا أَكَلَ أَحَدُكُمْ فَلْيَأْكُلْ بِيَمِينِهِ وَإِذَا شَرِبَ فَلْيَشْرَبْ بِيَمِينِهِ",
+          "sourceAttributionCandidate": "رواه مسلم",
+          "translationCandidate": "When one of you eats, let him eat with his right hand; and when he drinks, let him drink with his right hand.",
+          "sourcePdfPage": 37,
+          "printedVowelizationObservation": "Compared against the enlarged page image: the Arabic line is printed without ordinary vowel marks; learning vowelization is supplied separately.",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "checked",
+            "printedHarakat": "checked"
+          },
+          "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://sunnah.com/muslim:2020"
+            ],
+            "note": "The excerpt and Muslim label match the cited report."
+          }
+        },
+        {
+          "visualOrder": 4,
+          "kind": "conditional-sentence-example",
+          "sourceTextCandidate": "إذا انتعل أحدكم، فليبدأ باليمين، وإذا نزع فليبدأ بالشمال لتكن اليمنى أولهما تنعل، وآخرهما تنزع.",
+          "printedTextCandidate": "إذا انتعل أحدُكم، فليبدأ باليمين، وإذا نزع فليبدأ بالشمال لتكن اليمنى أولهما تنعل، وآخرهما تنزع.",
+          "fullyVowelledTextCandidate": "إِذَا انْتَعَلَ أَحَدُكُمْ فَلْيَبْدَأْ بِالْيَمِينِ وَإِذَا نَزَعَ فَلْيَبْدَأْ بِالشِّمَالِ لِتَكُنِ الْيُمْنَى أَوَّلَهُمَا تَنْعَلُ وَآخِرَهُمَا تُنْزَعُ",
+          "sourceAttributionCandidate": "رواه البخاري ومسلم",
+          "translationCandidate": "When one of you puts on footwear, let him begin with the right; when taking it off, let him begin with the left. The right should be first to put on and last to take off.",
+          "sourcePdfPage": 37,
+          "printedVowelizationObservation": "The image and glyph text show a damma on د in أحدُكم. The source has commas after أحدكم and باليمين, but none after نزع or بالشمال; a comma separates تنعل from وآخرهما.",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "checked",
+            "printedHarakat": "checked"
+          },
+          "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+          "notes": [
+            "The image prints this line without harakat. The separate learning form preserves الْيُمْنَى and the verb تَنْعَلُ."
+          ],
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://sunnah.com/bukhari:5855",
+              "https://sunnah.com/muslim:2097"
+            ],
+            "note": "The wording is a cross-collection rendering: the complete closing clause appears in Bukhari; Muslim carries the opening instruction in a related wording."
+          },
+          "printedHarakatReviewNote": "Compared the individual marked glyphs and punctuation against the full-resolution page image and PDF glyph text. The literal printed marks are recorded separately from the learning form."
+        },
+        {
+          "visualOrder": 5,
+          "kind": "conditional-sentence-example",
+          "sourceTextCandidate": "إذا دخل أحدكم المسجد، فليركع ركعتين قبل أن يجلس.",
+          "printedTextCandidate": "إذا دخل أحدكم المسجد، فليركع ركعتين قبل أن يجلس.",
+          "fullyVowelledTextCandidate": "إِذَا دَخَلَ أَحَدُكُمُ الْمَسْجِدَ فَلْيَرْكَعْ رَكْعَتَيْنِ قَبْلَ أَنْ يَجْلِسَ",
+          "sourceAttributionCandidate": "رواه البخاري ومسلم",
+          "translationCandidate": "When one of you enters the mosque, let him pray two rak‘ahs before sitting.",
+          "sourcePdfPage": 37,
+          "printedVowelizationObservation": "Compared against the enlarged page image: the Arabic line is printed without ordinary vowel marks; learning vowelization is supplied separately.",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "checked",
+            "printedHarakat": "checked"
+          },
+          "notes": [
+            "An enlarged page-image crop reads فليركع (not فلا يركع); the proposed translation is consistent with praying before sitting. Mark-level printed transcription remains pending.",
+            "An enlarged page-image crop confirms the reading فليركع (not فلا يركع)."
+          ],
+          "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://sunnah.com/bukhari:444",
+              "https://sunnah.com/muslim:714"
+            ],
+            "note": "The excerpt and Bukhari/Muslim attribution match the two collections."
+          }
+        },
+        {
+          "visualOrder": 6,
+          "kind": "conditional-sentence-example",
+          "sourceTextCandidate": "إذا أطال أحدكم الغيبة، فلا يطرق أهله ليلا.",
+          "printedTextCandidate": "إذا أطال أحدُكم الغيبة، فلا يطرق أهله ليلاً.",
+          "fullyVowelledTextCandidate": "إِذَا أَطَالَ أَحَدُكُمُ الْغَيْبَةَ فَلَا يَطْرُقْ أَهْلَهُ لَيْلًا",
+          "sourceAttributionCandidate": "رواه البخاري ومسلم",
+          "translationCandidate": "If one of you has been away for a long time, let him not arrive unexpectedly at his family at night.",
+          "sourcePdfPage": 37,
+          "printedVowelizationObservation": "The image and glyph text show a damma on د in أحدُكم and tanwin-fatha on ليلاً; the remaining words are unmarked.",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "pending-source-verification",
+            "printedHarakat": "checked"
+          },
+          "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://sunnah.com/bukhari:5244"
+            ],
+            "note": "The Bukhari wording matches. The printed combined Bukhari/Muslim label remains pending direct confirmation of the parallel Muslim wording."
+          },
+          "printedHarakatReviewNote": "Compared the individual marked glyphs and punctuation against the full-resolution page image and PDF glyph text. The literal printed marks are recorded separately from the learning form."
+        },
+        {
+          "visualOrder": 7,
+          "kind": "conditional-sentence-example",
+          "sourceTextCandidate": "إذا دخلتم على المريض، فنفسوا له في أجله، فإن ذلك لا يرد شيئا ويطيب نفسه.",
+          "printedTextCandidate": "إذا دخلتم على المريض، فنفسوا له في أجله، فإن ذلك لا يرد شيئا ويطيب نفسه.",
+          "fullyVowelledTextCandidate": "إِذَا دَخَلْتُمْ عَلَى الْمَرِيضِ فَنَفِّسُوا لَهُ فِي أَجَلِهِ فَإِنَّ ذَلِكَ لَا يَرُدُّ شَيْئًا وَيُطَيِّبُ نَفْسَهُ",
+          "sourceAttributionCandidate": "رواه الترمذي",
+          "translationCandidate": "When you visit someone who is ill, give him hope about his lifespan; this will not change anything, but it will comfort him.",
+          "sourcePdfPage": 37,
+          "printedVowelizationObservation": "Compared against the enlarged page image: the Arabic line is printed without ordinary vowel marks; learning vowelization is supplied separately.",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "checked",
+            "printedHarakat": "checked"
+          },
+          "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://sunnah.com/tirmidhi:2087"
+            ],
+            "note": "The workbook text, including ويطيب نفسه, matches Jami` at-Tirmidhi 2087."
+          }
+        }
+      ]
+    },
+    {
+      "partNumber": 7,
+      "titleCandidate": "Result Sentence",
+      "entries": [
+        {
+          "visualOrder": 1,
+          "kind": "conditional-sentence-example",
+          "sourceTextCandidate": "إشفعوا فتؤجروا.",
+          "printedTextCandidate": "إشفعوا فَتُؤْجَرُوا.",
+          "fullyVowelledTextCandidate": "اِشْفَعُوا فَتُؤْجَرُوا",
+          "sourceAttributionCandidate": "البخاري ومسلم",
+          "translationCandidate": "Intercede, and you will be rewarded.",
+          "sourcePdfPage": 37,
+          "printedVowelizationObservation": "Image check: the highlighted response verb is printed with vowel marks; اشفعوا is unmarked. Both states are retained in printedTextCandidate.",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "pending-source-verification",
+            "printedHarakat": "checked"
+          },
+          "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+          "sourceVerificationNote": "The printed attribution is preserved. Primary parallels in Abu Dawud 5132 and an-Nasa’i 2557 have تُؤْجَرُوا without the prefixed fa; this workbook’s فَتُؤْجَرُوا variant remains pending exact-source verification.",
+          "sourceTextReviewNote": "The page image prints an alif with hamza below in إشفعوا. That visible source spelling is preserved even though the normalized imperative is ordinarily written with hamzat wasl; the learning candidate remains separate.",
+          "printedHarakatReviewNote": "The highlighted response verb is printed with fatha, damma, sukun, and damma marks as فَتُؤْجَرُوا; the preceding إشفعوا carries the visibly printed hamza-below spelling but no vowel marks."
+        },
+        {
+          "visualOrder": 2,
+          "kind": "conditional-sentence-example",
+          "sourceTextCandidate": "لا تتخذوا الضيعة فترغبوا في الدنيا",
+          "printedTextCandidate": "لَا تَتَّخِذُوا الضَّيْعَةَ فَتَرْغَبُوا فِي الدُّنْيَا.",
+          "fullyVowelledTextCandidate": "لَا تَتَّخِذُوا الضَّيْعَةَ فَتَرْغَبُوا فِي الدُّنْيَا",
+          "sourceAttributionCandidate": "الترمذي",
+          "translationCandidate": "Do not take up a farm, lest you grow attached to worldly life.",
+          "sourcePdfPage": 37,
+          "printedVowelizationObservation": "Compared against the enlarged page image. Printed marks are transcribed in printedTextCandidate; the learning form is maintained separately.",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "checked",
+            "printedHarakat": "checked"
+          },
+          "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://sunnah.com/tirmidhi:2328"
+            ],
+            "note": "The excerpt and Tirmidhi attribution match Jami` at-Tirmidhi 2328."
+          }
+        },
+        {
+          "visualOrder": 3,
+          "kind": "conditional-sentence-example",
+          "sourceTextCandidate": "لا تظهر الشماتة لأخيك فيرحمه الله ويبتليك",
+          "printedTextCandidate": "لَا تُظْهِرِ الشَّمَاتَةَ لِأَخِيكَ فَيَرْحَمَهُ اللَّهُ وَيَبْتَلِيكَ.",
+          "fullyVowelledTextCandidate": "لَا تُظْهِرِ الشَّمَاتَةَ لِأَخِيكَ فَيَرْحَمَهُ اللَّهُ وَيَبْتَلِيَكَ",
+          "sourceAttributionCandidate": "الترمذي",
+          "translationCandidate": "Do not gloat over your brother’s misfortune; Allah may show him mercy and test you instead.",
+          "sourcePdfPage": 37,
+          "printedVowelizationObservation": "Compared against the enlarged page image. Printed marks are transcribed in printedTextCandidate; the learning form is maintained separately.",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "checked",
+            "printedHarakat": "checked"
+          },
+          "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://sunnah.com/tirmidhi:2506"
+            ],
+            "note": "The excerpt and Tirmidhi attribution match Jami` at-Tirmidhi 2506."
+          }
+        },
+        {
+          "visualOrder": 4,
+          "kind": "conditional-sentence-example",
+          "sourceTextCandidate": "((الراحمون يرحمهم الرحمن، ارحموا من في الأرض يرحمكم من في السماء))",
+          "printedTextCandidate": "((الرَّاحِمُونَ يَرْحَمُهُمُ الرَّحْمَنُ، اِرْحَمُوا مَنْ فِي الْأَرْضِ يَرْحَمْكُمْ مَنْ فِي السَّمَاءِ))",
+          "fullyVowelledTextCandidate": "الرَّاحِمُونَ يَرْحَمُهُمُ الرَّحْمَنُ، اِرْحَمُوا مَنْ فِي الْأَرْضِ يَرْحَمْكُمْ مَنْ فِي السَّمَاءِ",
+          "translationCandidate": "The Most Merciful shows mercy to those who are merciful. Show mercy to those on earth, and the One in heaven will show you mercy.",
+          "sourcePdfPage": 37,
+          "printedVowelizationObservation": "Compared against the enlarged page image. Printed marks are transcribed in printedTextCandidate; the learning form is maintained separately.",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "printedHarakat": "checked"
+          },
+          "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://sunnah.com/tirmidhi:1924"
+            ],
+            "note": "No source citation is printed beside this quotation on workbook page 37. This primary parallel is kept as research metadata only and is not inserted into the transcription."
+          }
+        },
+        {
+          "visualOrder": 5,
+          "kind": "conditional-sentence-example",
+          "sourceTextCandidate": "ازهد في الدنيا، يحبك الله وازهد فيما عند الناس، يحبك الناس.",
+          "printedTextCandidate": "اِزْهَدْ فِي الدُّنْيَا، يُحِبُّكَ اللَّهُ وَازْهَدْ فِيمَا عِنْدَ النَّاسِ، يُحِبُّكَ النَّاسُ.",
+          "fullyVowelledTextCandidate": "اِزْهَدْ فِي الدُّنْيَا، يُحِبُّكَ اللَّهُ وَازْهَدْ فِيمَا عِنْدَ النَّاسِ، يُحِبُّكَ النَّاسُ",
+          "sourceAttributionCandidate": "رواه الترمذي وابن ماجه",
+          "translationCandidate": "Renounce worldly life and Allah will love you; renounce what people possess and people will love you.",
+          "sourcePdfPage": 37,
+          "printedVowelizationObservation": "Compared against the enlarged page image. Printed marks are transcribed in printedTextCandidate; the learning form is maintained separately.",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "pending-source-verification",
+            "printedHarakat": "checked"
+          },
+          "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+          "sourceVerificationNote": "The printed attribution is preserved. The “what people possess” wording is attested in Riyad as-Salihin 471 with Ibn Majah and other chains noted; the exact workbook label naming al-Tirmidhi and Ibn Majah remains pending verification."
+        },
+        {
+          "visualOrder": 6,
+          "kind": "conditional-sentence-example",
+          "sourceTextCandidate": "قال رسول الله صلى الله عليه وسلم ((ازهد في الدنيا يحبك الله وازهد فيما في أيدي الناس يحبك الناس))",
+          "printedTextCandidate": "قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ((اِزْهَدْ فِي الدُّنْيَا يُحِبُّكَ اللَّهُ وَازْهَدْ فِيمَا فِي أَيْدِي النَّاسِ يُحِبُّكَ النَّاسُ))",
+          "fullyVowelledTextCandidate": "قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ اِزْهَدْ فِي الدُّنْيَا يُحِبُّكَ اللَّهُ وَازْهَدْ فِيمَا فِي أَيْدِي النَّاسِ يُحِبُّكَ النَّاسُ",
+          "translationCandidate": "The Messenger of Allah said, ‘Renounce worldly life and Allah will love you; renounce what is in people’s hands and people will love you.’",
+          "sourcePdfPage": 37,
+          "printedVowelizationObservation": "Compared against the enlarged page image. Printed marks are transcribed in printedTextCandidate; the learning form is maintained separately.",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "printedHarakat": "checked"
+          },
+          "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution."
+        }
+      ]
+    }
+  ],
+  "releaseGate": "Do not import until all exact printed marks, source spellings, full vowelization, translations, and pending source-attribution questions on page 37 and the workbook-wide release gates are resolved."
+}

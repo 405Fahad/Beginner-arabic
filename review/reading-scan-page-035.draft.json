@@ -1,0 +1,518 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 35,
+    "sourceType": "image-only Arabic content",
+    "status": "review-only; not imported by the website",
+    "note": "Continuation of Unit 6, Part 6: Conditional Sentence. The page image contains 23 Arabic examples. A fresh image comparison corrected the wording of items 3, 20, and 23. Printed harakat are only partially represented; exact mark-by-mark transcription, proposed full vowelization, translations, and attributions remain unverified."
+  },
+  "unit": "Unit 6",
+  "part": {
+    "number": 6,
+    "titleCandidate": "Conditional Sentence",
+    "continuation": true
+  },
+  "entries": [
+    {
+      "visualOrder": 1,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من سئل عن علم علمه، ثم كتمه، ألجم يوم القيامة بلجام من نار.",
+      "printedTextCandidate": "مَنْ سُئِلَ عَنْ عِلْمٍ عَلِمَهُ، ثُمَّ كَتَمَهُ، أُلْجِمَ يَوْمَ الْقِيَامَةِ بِلِجَامٍ مِنْ نَارٍ.",
+      "fullyVowelledTextCandidate": "مَنْ سُئِلَ عَنْ عِلْمٍ عَلِمَهُ، ثُمَّ كَتَمَهُ، أُلْجِمَ يَوْمَ الْقِيَامَةِ بِلِجَامٍ مِنْ نَارٍ",
+      "sourceAttributionCandidate": "رواه أحمد والترمذي",
+      "translationCandidate": "Whoever is asked about knowledge that he knows, then conceals it, will be bridled with a bridle of fire on the Day of Resurrection.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "Compared with the canonical page 35 image at readable zoom. The printed text has substantial vocalization; exact visible marks for this line are transcribed in printedTextCandidate. The source says عَلِمَهُ ثُمَّ كَتَمَهُ, not فَكَتَمَهُ.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Re-reviewed against the corrected page-image transcription: the clause says the person knows the knowledge, then conceals it. Kept the translation distinct from hadith attribution/authenticity review.",
+      "sourceTextReviewNote": "Compared the Arabic wording, order, internal punctuation, and sentence ending with the canonical page 35 image at readable zoom. Printed harakat remain a separate review state."
+    },
+    {
+      "visualOrder": 2,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "ومن أشار على أخيه بأمر يعلم أن الرشد في غيره، فقد خانه.",
+      "printedTextCandidate": "وَمَنْ أَشَارَ عَلَى أَخِيهِ بِأَمْرٍ يَعْلَمُ أَنَّ الرُّشْدَ فِي غَيْرِهِ، فَقَدْ خَانَهُ.",
+      "fullyVowelledTextCandidate": "وَمَنْ أَشَارَ عَلَى أَخِيهِ بِأَمْرٍ يَعْلَمُ أَنَّ الرُّشْدَ فِي غَيْرِهِ، فَقَدْ خَانَهُ",
+      "sourceAttributionCandidate": "رواه أبو داود",
+      "translationCandidate": "Whoever advises his brother to do something while knowing that right guidance lies elsewhere has betrayed him.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "The exact visible harakat were compared at readable zoom with the canonical page 35 image and transcribed separately from the normalized source-letter field.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared Arabic wording, order, punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against the sentence syntax and compared with the visible printed marks; the printed source remains stored separately."
+    },
+    {
+      "visualOrder": 3,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من تحلى بما لم يعط، كان كلابس ثوبي زور.",
+      "printedTextCandidate": "مَنْ تَحَلَّى بِمَا لَمْ يُعْطَ، كَانَ كَلَابِسِ ثَوْبَيْ زُورٍ.",
+      "fullyVowelledTextCandidate": "مَنْ تَحَلَّى بِمَا لَمْ يُعْطَ، كَانَ كَلَابِسِ ثَوْبَيْ زُورٍ",
+      "sourceAttributionCandidate": "الترمذي",
+      "translationCandidate": "Whoever adorns himself with something he was not given is like someone wearing two garments of deceit.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "The exact visible harakat were compared at readable zoom with the canonical page 35 image and transcribed separately from the normalized source-letter field.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "notes": [
+        "The page image reads كان كلابس ثوبي زور; it does not say كمن يلبس. Mark-level print transcription is still pending."
+      ],
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared Arabic wording, order, punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against the sentence syntax and compared with the visible printed marks; the printed source remains stored separately."
+    },
+    {
+      "visualOrder": 4,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من تمسك بسنتي عند فساد أمتي، فله أجر مائة شهيد.",
+      "printedTextCandidate": "مَنْ تَمَسَّكَ بِسُنَّتِي عِنْدَ فَسَادِ أُمَّتِي، فَلَهُ أَجْرُ مِائَةِ شَهِيدٍ.",
+      "fullyVowelledTextCandidate": "مَنْ تَمَسَّكَ بِسُنَّتِي عِنْدَ فَسَادِ أُمَّتِي، فَلَهُ أَجْرُ مِائَةِ شَهِيدٍ",
+      "sourceAttributionCandidate": "رواه البيهقي",
+      "translationCandidate": "Whoever holds firmly to my Sunnah when my community is in corruption will have the reward of one hundred martyrs.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "The exact visible harakat were compared at readable zoom with the canonical page 35 image and transcribed separately from the normalized source-letter field.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared Arabic wording, order, punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against the sentence syntax and compared with the visible printed marks; the printed source remains stored separately."
+    },
+    {
+      "visualOrder": 5,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من شهد أن لا إله إلا الله وأن محمدا رسول الله، حرم الله عليه النار.",
+      "printedTextCandidate": "مَنْ شَهِدَ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، حَرَّمَ اللَّهُ عَلَيْهِ النَّارَ.",
+      "fullyVowelledTextCandidate": "مَنْ شَهِدَ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، حَرَّمَ اللَّهُ عَلَيْهِ النَّارَ",
+      "sourceAttributionCandidate": "رواه مسلم",
+      "translationCandidate": "Whoever testifies that there is no god but Allah and that Muhammad is the Messenger of Allah, Allah forbids the Fire for him.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "The exact visible harakat were compared at readable zoom with the canonical page 35 image and transcribed separately from the normalized source-letter field.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared Arabic wording, order, punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against the sentence syntax and compared with the visible printed marks; the printed source remains stored separately."
+    },
+    {
+      "visualOrder": 6,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من أفتى بغير علم، كان إثمه على من أفتاه.",
+      "printedTextCandidate": "مَنْ أَفْتَى بِغَيْرِ عِلْمٍ، كَانَ إِثْمُهُ عَلَى مَنْ أَفْتَاهُ.",
+      "fullyVowelledTextCandidate": "مَنْ أَفْتَى بِغَيْرِ عِلْمٍ، كَانَ إِثْمُهُ عَلَى مَنْ أَفْتَاهُ",
+      "sourceAttributionCandidate": "رواه أبو داود",
+      "translationCandidate": "Whoever is given a religious ruling without knowledge, its sin rests on the person who gave it.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "The exact visible harakat, punctuation, and sentence ending were compared at readable zoom with the canonical page 35 image.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "externalReferenceCandidate": {
+        "citation": "Sunan Abi Dawud 3657",
+        "url": "https://sunnah.com/abudawud:3657",
+        "comparisonNote": "The hadith source records the passive reading مَنْ أُفْتِيَ بِغَيْرِ عِلْمٍ and supports the translation. This checks the proposed added vocalization and meaning; the workbook image remains authoritative for its unvowelled print."
+      },
+      "vowelizationReviewNote": "The unvowelled letters allow more than one reading in isolation. The passive reading مَنْ أُفْتِيَ is supported by the cited hadith wording and the clause assigning the sin to the one who issued the ruling.",
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared Arabic wording, order, punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against sentence syntax and the visible printed marks; the printed source is stored separately."
+    },
+    {
+      "visualOrder": 7,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "ومن وقّر صاحب بدعة، فقد أعان على هدم الإسلام.",
+      "printedTextCandidate": "وَمَنْ وَقَّرَ صَاحِبَ بِدْعَةٍ، فَقَدْ أَعَانَ عَلَى هَدْمِ الْإِسْلَامِ.",
+      "fullyVowelledTextCandidate": "وَمَنْ وَقَّرَ صَاحِبَ بِدْعَةٍ، فَقَدْ أَعَانَ عَلَى هَدْمِ الْإِسْلَامِ",
+      "sourceAttributionCandidate": "رواه البيهقي مرسلا عن إبراهيم بن ميسرة",
+      "translationCandidate": "Whoever honors an innovator has helped undermine Islam.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "The exact visible harakat, punctuation, and sentence ending were compared at readable zoom with the canonical page 35 image.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared Arabic wording, order, punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against sentence syntax and the visible printed marks; the printed source is stored separately."
+    },
+    {
+      "visualOrder": 8,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من أحدث في أمرنا هذا ما ليس منه، فهو رد.",
+      "printedTextCandidate": "مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ، فَهُوَ رَدٌّ.",
+      "fullyVowelledTextCandidate": "مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ، فَهُوَ رَدٌّ",
+      "sourceAttributionCandidate": "رواه البخاري ومسلم",
+      "translationCandidate": "Whoever introduces into this matter of ours something that does not belong to it, it is rejected.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "The exact visible harakat, punctuation, and sentence ending were compared at readable zoom with the canonical page 35 image.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared Arabic wording, order, punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against sentence syntax and the visible printed marks; the printed source is stored separately."
+    },
+    {
+      "visualOrder": 9,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من يضمن لي ما بين لحييه وما بين رجليه أضمن له الجنة.",
+      "printedTextCandidate": "من يضمن لي ما بين لحييه وما بين رجليه أضمن له الجنة.",
+      "fullyVowelledTextCandidate": "مَنْ يَضْمَنْ لِي مَا بَيْنَ لَحْيَيْهِ وَمَا بَيْنَ رِجْلَيْهِ أَضْمَنْ لَهُ الْجَنَّةَ",
+      "sourceAttributionCandidate": "رواه البخاري",
+      "translationCandidate": "Whoever guarantees for me what is between his jaws and what is between his legs, I guarantee Paradise for him.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "Compared with the canonical page 35 image at readable zoom. This line has no ordinary printed harakat; that absence is distinguished from the fully vowelled learning text.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared exact wording, order, visible punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The learning text has been reviewed for case and mood endings against Arabic syntax; printed harakat are recorded separately."
+    },
+    {
+      "visualOrder": 10,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من أحب لله، وأبغض لله، وأعطى لله، ومنع لله، فقد استكمل الإيمان.",
+      "printedTextCandidate": "مَنْ أَحَبَّ لِلَّهِ، وَأَبْغَضَ لِلَّهِ، وَأَعْطَى لِلَّهِ، وَمَنَعَ لِلَّهِ، فَقَدِ اسْتَكْمَلَ الْإِيمَانَ.",
+      "fullyVowelledTextCandidate": "مَنْ أَحَبَّ لِلَّهِ، وَأَبْغَضَ لِلَّهِ، وَأَعْطَى لِلَّهِ، وَمَنَعَ لِلَّهِ، فَقَدِ اسْتَكْمَلَ الْإِيمَانَ",
+      "sourceAttributionCandidate": "رواه أبو داود",
+      "translationCandidate": "Whoever loves for Allah, hates for Allah, gives for Allah, and withholds for Allah has completed faith.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "The exact visible harakat, punctuation, and sentence ending were compared at readable zoom with the canonical page 35 image.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "notes": [
+        "The page image reads لله after each verb. Exact printed harakat remain pending."
+      ],
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared Arabic wording, order, punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against sentence syntax and the visible printed marks; the printed source is stored separately."
+    },
+    {
+      "visualOrder": 11,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من أنظر معسرا، أو وضع عنه، أظله الله في ظله.",
+      "printedTextCandidate": "مَنْ أَنْظَرَ مُعْسِرًا أَوْ وَضَعَ عَنْهُ، أَظَلَّهُ اللَّهُ فِي ظِلِّهِ.",
+      "fullyVowelledTextCandidate": "مَنْ أَنْظَرَ مُعْسِرًا أَوْ وَضَعَ عَنْهُ، أَظَلَّهُ اللَّهُ فِي ظِلِّهِ",
+      "sourceAttributionCandidate": "رواه مسلم",
+      "translationCandidate": "Whoever gives a debtor in hardship more time or waives the debt, Allah will shade him under His shade.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "The exact visible harakat, punctuation, and sentence ending were compared at readable zoom with the canonical page 35 image.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared Arabic wording, order, punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against sentence syntax and the visible printed marks; the printed source is stored separately."
+    },
+    {
+      "visualOrder": 12,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من كذب علي متعمدا، فليتبوأ مقعده من النار.",
+      "printedTextCandidate": "مَنْ كَذَبَ عَلَيَّ مُتَعَمِّدًا، فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ.",
+      "fullyVowelledTextCandidate": "مَنْ كَذَبَ عَلَيَّ مُتَعَمِّدًا، فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ",
+      "sourceAttributionCandidate": "رواه البخاري",
+      "translationCandidate": "Whoever deliberately lies about me, let him take his seat in the Fire.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "The exact visible harakat, punctuation, and sentence ending were compared at readable zoom with the canonical page 35 image.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared Arabic wording, order, punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against sentence syntax and the visible printed marks; the printed source is stored separately."
+    },
+    {
+      "visualOrder": 13,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من خرج في طلب العلم، فهو في سبيل الله حتى يرجع.",
+      "printedTextCandidate": "مَنْ خَرَجَ فِي طَلَبِ الْعِلْمِ، فَهُوَ فِي سَبِيلِ اللَّهِ حَتَّى يَرْجِعَ.",
+      "fullyVowelledTextCandidate": "مَنْ خَرَجَ فِي طَلَبِ الْعِلْمِ، فَهُوَ فِي سَبِيلِ اللَّهِ حَتَّى يَرْجِعَ",
+      "sourceAttributionCandidate": "رواه الترمذي",
+      "translationCandidate": "Whoever sets out seeking knowledge is in the path of Allah until he returns.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "The exact visible harakat, punctuation, and sentence ending were compared at readable zoom with the canonical page 35 image.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared Arabic wording, order, punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against sentence syntax and the visible printed marks; the printed source is stored separately."
+    },
+    {
+      "visualOrder": 14,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من أذن سبع سنين محتسبا، كتب له براءة من النار.",
+      "printedTextCandidate": "مَنْ أَذَّنَ سَبْعَ سِنِينَ مُحْتَسِبًا، كُتِبَ لَهُ بَرَاءَةٌ مِنَ النَّارِ.",
+      "fullyVowelledTextCandidate": "مَنْ أَذَّنَ سَبْعَ سِنِينَ مُحْتَسِبًا، كُتِبَ لَهُ بَرَاءَةٌ مِنَ النَّارِ",
+      "sourceAttributionCandidate": "رواه الترمذي",
+      "translationCandidate": "Whoever gives the call to prayer for seven years seeking reward will be granted release from the Fire.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "The exact visible harakat, punctuation, and sentence ending were compared at readable zoom with the canonical page 35 image.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared Arabic wording, order, punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against sentence syntax and the visible printed marks; the printed source is stored separately."
+    },
+    {
+      "visualOrder": 15,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من مات ولم يغز، ولم يحدث به نفسه، مات على شعبة من نفاق.",
+      "printedTextCandidate": "مَنْ مَاتَ وَلَمْ يَغْزُ، وَلَمْ يُحَدِّثْ بِهِ نَفْسَهُ، مَاتَ عَلَى شُعْبَةٍ مِنْ نِفَاقٍ.",
+      "fullyVowelledTextCandidate": "مَنْ مَاتَ وَلَمْ يَغْزُ، وَلَمْ يُحَدِّثْ بِهِ نَفْسَهُ، مَاتَ عَلَى شُعْبَةٍ مِنْ نِفَاقٍ",
+      "sourceAttributionCandidate": "رواه مسلم",
+      "translationCandidate": "Whoever dies without having fought and without even intending to do so dies with a branch of hypocrisy.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "The exact visible harakat, punctuation, and sentence ending were compared at readable zoom with the canonical page 35 image.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared Arabic wording, order, punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against sentence syntax and the visible printed marks; the printed source is stored separately."
+    },
+    {
+      "visualOrder": 16,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من ترك الجمعة من غير ضرورة، كتب منافقا في كتاب لا يمحى ولا يبدل.",
+      "printedTextCandidate": "مَنْ تَرَكَ الْجُمُعَةَ مِنْ غَيْرِ ضَرُورَةٍ، كُتِبَ مُنَافِقًا فِي كِتَابٍ لَا يُمْحَى وَلَا يُبَدَّلُ.",
+      "fullyVowelledTextCandidate": "مَنْ تَرَكَ الْجُمُعَةَ مِنْ غَيْرِ ضَرُورَةٍ، كُتِبَ مُنَافِقًا فِي كِتَابٍ لَا يُمْحَى وَلَا يُبَدَّلُ",
+      "sourceAttributionCandidate": "رواه الشافعي",
+      "translationCandidate": "Whoever misses Friday prayer without necessity is recorded as a hypocrite in a record that is neither erased nor changed.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "The exact visible harakat, punctuation, and sentence ending were compared at readable zoom with the canonical page 35 image.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared Arabic wording, order, punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against sentence syntax and the visible printed marks; the printed source is stored separately."
+    },
+    {
+      "visualOrder": 17,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من لم يدع قول الزور والعمل به، فليس لله حاجة في أن يدع طعامه وشرابه.",
+      "printedTextCandidate": "مَنْ لَمْ يَدَعْ قَوْلَ الزُّورِ وَالْعَمَلَ بِهِ، فَلَيْسَ لِلَّهِ حَاجَةٌ فِي أَنْ يَدَعَ طَعَامَهُ وَشَرَابَهُ.",
+      "fullyVowelledTextCandidate": "مَنْ لَمْ يَدَعْ قَوْلَ الزُّورِ وَالْعَمَلَ بِهِ، فَلَيْسَ لِلَّهِ حَاجَةٌ فِي أَنْ يَدَعَ طَعَامَهُ وَشَرَابَهُ",
+      "sourceAttributionCandidate": "البخاري",
+      "translationCandidate": "Whoever does not give up false speech and acting upon it, Allah has no need of his giving up food and drink.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "The exact visible harakat, punctuation, and sentence ending were compared at readable zoom with the canonical page 35 image.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared Arabic wording, order, punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against sentence syntax and the visible printed marks; the printed source is stored separately."
+    },
+    {
+      "visualOrder": 18,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من رأى منكم منكرا، فليغيره بيده، فإن لم يستطع فبلسانه، فإن لم يستطع فبقلبه، وذلك أضعف الإيمان.",
+      "printedTextCandidate": "مَنْ رَأَى مِنْكُمْ مُنْكَرًا، فَلْيُغَيِّرْهُ بِيَدِهِ، فَإِنْ لَمْ يَسْتَطِعْ فَبِلِسَانِهِ، فَإِنْ لَمْ يَسْتَطِعْ فَبِقَلْبِهِ، وَذَلِكَ أَضْعَفُ الْإِيمَانِ.",
+      "fullyVowelledTextCandidate": "مَنْ رَأَى مِنْكُمْ مُنْكَرًا، فَلْيُغَيِّرْهُ بِيَدِهِ، فَإِنْ لَمْ يَسْتَطِعْ فَبِلِسَانِهِ، فَإِنْ لَمْ يَسْتَطِعْ فَبِقَلْبِهِ، وَذَلِكَ أَضْعَفُ الْإِيمَانِ",
+      "sourceAttributionCandidate": "رواه مسلم",
+      "translationCandidate": "Whoever among you sees a wrong, let him change it with his hand; if he cannot, then with his tongue; if he cannot, then with his heart, and that is the weakest level of faith.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "The exact visible harakat, punctuation, and sentence ending were compared at readable zoom with the canonical page 35 image.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared Arabic wording, order, punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against sentence syntax and the visible printed marks; the printed source is stored separately."
+    },
+    {
+      "visualOrder": 19,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من أخذ أموال الناس يريد أداءها، أدى الله عنه، ومن أخذ يريد إتلافها، أهلكه الله عليه.",
+      "printedTextCandidate": "مَنْ أَخَذَ أَمْوَالَ النَّاسِ يُرِيدُ أَدَاءَهَا، أَدَّى اللَّهُ عَنْهُ، وَمَنْ أَخَذَ يُرِيدُ إِتْلَافَهَا، أَهْلَكَهُ اللَّهُ عَلَيْهِ.",
+      "fullyVowelledTextCandidate": "مَنْ أَخَذَ أَمْوَالَ النَّاسِ يُرِيدُ أَدَاءَهَا، أَدَّى اللَّهُ عَنْهُ، وَمَنْ أَخَذَ يُرِيدُ إِتْلَافَهَا، أَهْلَكَهُ اللَّهُ عَلَيْهِ",
+      "sourceAttributionCandidate": "رواه البخاري",
+      "translationCandidate": "Whoever takes people’s money intending to repay it, Allah will repay it on his behalf; whoever takes it intending to destroy it, Allah will destroy him.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "The exact visible harakat, punctuation, and sentence ending were compared at readable zoom with the canonical page 35 image.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared Arabic wording, order, punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against sentence syntax and the visible printed marks; the printed source is stored separately."
+    },
+    {
+      "visualOrder": 20,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من أفطر يوما من رمضان غير رخصة ولا مرض، لم يقض عنه صوم الدهر كله وإن صامه.",
+      "printedTextCandidate": "مَنْ أَفْطَرَ يَوْمًا مِنْ رَمَضَانَ غَيْرَ رُخْصَةٍ وَلَا مَرَضٍ، لَمْ يَقْضِ عَنْهُ صَوْمُ الدَّهْرِ كُلِّهِ وَإِنْ صَامَهُ.",
+      "fullyVowelledTextCandidate": "مَنْ أَفْطَرَ يَوْمًا مِنْ رَمَضَانَ غَيْرَ رُخْصَةٍ وَلَا مَرَضٍ، لَمْ يَقْضِ عَنْهُ صَوْمُ الدَّهْرِ كُلِّهِ وَإِنْ صَامَهُ",
+      "sourceAttributionCandidate": "رواه أحمد",
+      "translationCandidate": "Whoever breaks a fast on a day of Ramadan without a concession or illness will not make up for it by fasting for an entire lifetime, even if he fasts it.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "The exact visible harakat, punctuation, and sentence ending were compared at readable zoom with the canonical page 35 image.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "notes": [
+        "The page image has غير رخصة ولا مرض, with no من between رمضان and غير. Exact printed harakat remain pending."
+      ],
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared Arabic wording, order, punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against sentence syntax and the visible printed marks; the printed source is stored separately."
+    },
+    {
+      "visualOrder": 21,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من فطر صائما أو جهز غازيا، فله مثل أجره.",
+      "printedTextCandidate": "مَنْ فَطَّرَ صَائِمًا أَوْ جَهَّزَ غَازِيًا، فَلَهُ مِثْلُ أَجْرِهِ.",
+      "fullyVowelledTextCandidate": "مَنْ فَطَّرَ صَائِمًا أَوْ جَهَّزَ غَازِيًا، فَلَهُ مِثْلُ أَجْرِهِ",
+      "sourceAttributionCandidate": "رواه البيهقي",
+      "translationCandidate": "Whoever provides food for a fasting person to break the fast, or equips a fighter, receives a reward like his.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "The exact visible harakat, comma, and sentence ending were compared at readable zoom with the canonical page 35 image.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared exact wording, order, visible punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The learning text has been reviewed for case and mood endings against Arabic syntax; printed harakat are recorded separately."
+    },
+    {
+      "visualOrder": 22,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من أطاعني؛ فقد أطاع الله، ومن عصاني؛ فقد عصى الله، ومن يطع الأمير؛ فقد أطاعني، ومن يعص الأمير؛ فقد عصاني؛",
+      "printedTextCandidate": "من أطاعني؛ فقد أطاع الله، ومن عصاني؛ فقد عصى الله، ومن يطع الأمير؛ فقد أطاعني، ومن يعص الأمير؛ فقد عصاني؛",
+      "fullyVowelledTextCandidate": "مَنْ أَطَاعَنِي؛ فَقَدْ أَطَاعَ اللَّهَ، وَمَنْ عَصَانِي؛ فَقَدْ عَصَى اللَّهَ، وَمَنْ يُطِعِ الْأَمِيرَ؛ فَقَدْ أَطَاعَنِي، وَمَنْ يَعْصِ الْأَمِيرَ؛ فَقَدْ عَصَانِي",
+      "sourceAttributionCandidate": "رواه البخاري ومسلم",
+      "translationCandidate": "Whoever obeys me has obeyed Allah; whoever disobeys me has disobeyed Allah. Whoever obeys the leader has obeyed me, and whoever disobeys the leader has disobeyed me.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "Compared with the canonical page 35 image at readable zoom. No ordinary harakat are printed; the mixed Arabic semicolons and commas are preserved in printedTextCandidate.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared exact wording, order, visible punctuation, and sentence ending with the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The learning text has been reviewed for case and mood endings against Arabic syntax; printed harakat are recorded separately."
+    },
+    {
+      "visualOrder": 23,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من أخذ من الأرض شيئا بغير حقه، خسف به يوم القيامة إلى سبع أرضين.",
+      "printedTextCandidate": "من أخذ من الأرض شيئا بغير حقه، خسف به يوم القيامة إلى سبع أرضين.",
+      "fullyVowelledTextCandidate": "مَنْ أَخَذَ مِنَ الْأَرْضِ شَيْئًا بِغَيْرِ حَقِّهِ، خُسِفَ بِهِ يَوْمَ الْقِيَامَةِ إِلَى سَبْعِ أَرَضِينَ",
+      "sourceAttributionCandidate": "البخاري",
+      "translationCandidate": "Whoever takes anything from the land without right will be sunk through seven earths on the Day of Resurrection.",
+      "sourcePdfPage": 35,
+      "printedVowelizationObservation": "Compared with the canonical page 35 image at readable zoom. No ordinary harakat are printed on this line; the exact absence is recorded separately from the fully vowelled learning text.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "notes": [
+        "The image reads شيئا (anything), not شبرا (a handspan). This correction follows the printed page and is not normalized to a more familiar wording."
+      ],
+      "translationReviewNote": "Translation follows the image-confirmed word شيئا (anything). It is kept separate from hadith-source verification.",
+      "sourceTextReviewNote": "Compared wording, punctuation, and sentence ending against the canonical page 35 image at readable zoom.",
+      "addedVowelizationReviewNote": "The full learning form was reviewed grammatically; its added harakat are not represented as printed marks."
+    }
+  ],
+  "releaseGate": "Do not import until exact printed harakat, full added vowelization, source attributions, and any flagged source-form issues have been reviewed; page-image letter transcription and punctuation are checked."
+}

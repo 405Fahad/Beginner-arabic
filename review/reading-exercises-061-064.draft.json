@@ -1,0 +1,187 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 20,
+    "sourceTextStatus": "page-image-checked; printed marks recorded separately; one printed wording anomaly remains flagged in Exercise 61 item 3",
+    "fullyVowelledTextStatus": "Exercises 61 items 1–2 and 4–6 plus Exercises 62–64 checked; Exercise 61 item 3 remains instructor-review",
+    "translationStatus": "Exercise 61 items 1–2 and 4–6 plus Exercises 62–64 reviewed; Exercise 61 item 3 remains instructor-review",
+    "note": "PDF page 20 was compared at high resolution with the page image and glyph layer. Exercise 61 now distinguishes each printed partial-mark string from its learning vowelization. Item 3 preserves the apparent printed حبيبه الله wording and flags the mismatch with the likely intended phrase. Exercise 63 is Qur’an 2:133; the verse reference is comparison metadata only. Exercise 64’s printed Tirmidhi label is transcribed but not authenticated. Exercise 60 remains only in its existing single draft file."
+  },
+  "unit": "Unit 3 — Appositive Phrases",
+  "exercises": [
+    {
+      "number": 61,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "ترَك لنا حَبيبنا محمد ﷺ أمرين عظيمين: كتاب الله وسنته.",
+          "translationCandidate": "Our beloved Muhammad ﷺ left us two great matters: the Book of Allah and his Sunnah.",
+          "sourcePdfPage": 20,
+          "printedTextCandidate": "ترَك لنا حَبيبنا محمد ﷺ أمرين عظيمين: كتاب الله وسنته.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Page 20 image and glyph layer show only the fatha in ترَك and حَبيبنا; all other source words are unmarked. The ﷺ ligature and the printed colon/period are retained. The full-vowelled learning form is separate."
+          },
+          "fullyVowelledTextCandidate": "تَرَكَ لَنَا حَبِيبُنَا مُحَمَّدٌ ﷺ أَمْرَيْنِ عَظِيمَيْنِ: كِتَابَ اللَّهِ وَسُنَّتَهُ."
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "آمَنْتُ بالله ومَلائكتِه وكُتُبه ورُسُله واليوم الآخر والبعث والقدر خيره وشرّه",
+          "translationCandidate": "I believe in Allah, His angels, His books, His messengers, the Last Day, resurrection, and divine decree, its good and its bad.",
+          "sourcePdfPage": 20,
+          "printedTextCandidate": "آمَنْتُ بالله ومَلائكتِه وكُتُبه ورُسُله واليوم الآخر والبعث والقدر خيره وشرّه",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Page 20 image and glyph layer confirm the partial marks in آمَنْتُ, مَلائكتِه, كُتُبه, رُسُله, and شرّه; other visible words remain unmarked. The fully vowelled learning form is separate."
+          },
+          "fullyVowelledTextCandidate": "آمَنْتُ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الْآخِرِ وَالْبَعْثِ وَالْقَدَرِ خَيْرِهِ وَشَرِّهِ"
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "كان النّبيّ إبراهيم خليل الله والنّبيّ موسى كليم الله والنّبيّ محمد ﷺ حبيبه الله وصفيّه",
+          "translationCandidate": "The Prophet Ibrahim was the close friend of Allah, the Prophet Musa was the one spoken to by Allah, and the Prophet Muhammad ﷺ was Allah’s beloved and chosen one.",
+          "sourcePdfPage": 20,
+          "printedTextCandidate": "كان النّبيّ إبراهيم خليل الله والنّبيّ موسى كليم الله والنّبيّ محمد ﷺ حبيبه الله وصفيّه",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "The page 20 image and glyph layer confirm the printed حبيبه الله, including the final ه. It is retained verbatim above. The separate learning correction removes that apparent extra ه; it is supported by the parallel خليل الله and كليم الله phrases and by item 5 on this same page, which prints حبيبه وصفيه. The fully vowelled form distinguishes the accusative predicate after كان from the later nominative nominal predicates. The English translation follows this clearly labeled learning reading.",
+            "editorialCorrection": "checked"
+          },
+          "sourceReviewNote": "The page image/glyph layer appear to include a final ه in حبيبه. Preserve it in the print transcription; do not silently remove it to match a familiar phrase.",
+          "fullyVowelledReviewNote": "The current candidate follows the likely intended phrase حبيب الله and therefore differs by one source letter; instructor review is needed before accepting it as a learning version.",
+          "fullyVowelledTextCandidate": "كَانَ النَّبِيُّ إِبْرَاهِيمُ خَلِيلَ اللَّهِ، وَالنَّبِيُّ مُوسَى كَلِيمُ اللَّهِ، وَالنَّبِيُّ مُحَمَّدٌ ﷺ حَبِيبُ اللَّهِ وَصَفِيُّهُ.",
+          "learningTextRelationCandidate": "editorial-correction",
+          "learningTextLabelCandidate": "Editorially corrected learning Arabic",
+          "learningTextNoteCandidate": "The workbook prints حبيبه الله. This learning form removes the apparent extra ه to read حبيب الله, matching the parallel خليل الله / كليم الله phrases and Exercise 61 item 5, which prints حبيبه وصفيه. The printed wording above is unchanged."
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "كانت الصِّدِّيقة عائشة بنت الصِّدِّيق أَبي بَكْر بن أبي قُحَافَة ﭬ زَوجَة رسول الله ﷺ وبِنْت خليفة رسول الله ﷺ",
+          "translationCandidate": "The truthful Aishah, daughter of the truthful Abu Bakr ibn Abi Quhafah (may Allah be pleased with them both), was the wife of the Messenger of Allah ﷺ and the daughter of the Messenger of Allah’s ﷺ caliph.",
+          "sourcePdfPage": 20,
+          "printedTextCandidate": "كانت الصِّدِّيقة عائشة بنت الصِّدِّيق أَبي بَكْر بن أبي قُحَافَة ﭬ زَوجَة رسول الله ﷺ وبِنْت خليفة رسول الله ﷺ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Exact visible marks, the compact printed honorific glyph ﭬ, both ﷺ glyphs, and the page line break were checked against the enlarged page image. The learning version expands the honorific in ordinary Arabic."
+          },
+          "fullyVowelledTextCandidate": "كَانَتِ الصِّدِّيقَةُ عَائِشَةُ بِنْتُ الصِّدِّيقِ أَبِي بَكْرِ بْنِ أَبِي قُحَافَةَ (رَضِيَ اللَّهُ عَنْهُمَا) زَوْجَةَ رَسُولِ اللَّهِ ﷺ وَبِنْتَ خَلِيفَةِ رَسُولِ اللَّهِ ﷺ"
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "أنزل الله على رسوله موسى كَليم الله التَّوراة وعلى نبيه داود الزَّبُور وعلى عيسى ابن مريم كلمته وروحه الإنجيل وعلى حبيبه وصفيّه محمد ﷺ القرآن الكريم",
+          "translationCandidate": "Allah sent down the Torah to His messenger Musa, the one spoken to by Allah; the Psalms to His prophet Dawud; the Gospel to Isa son of Maryam, His word and spirit; and the Noble Qur’an to His beloved and chosen one, Muhammad ﷺ.",
+          "sourcePdfPage": 20,
+          "printedTextCandidate": "أنزل الله على رسوله موسى كَليم الله التَّوراة وعلى نبيه داود الزَّبُور وعلى عيسى ابن مريم كلمته وروحه الإنجيل وعلى حبيبه وصفيّه محمد ﷺ القرآن الكريم",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the enlarged PDF page 20 image and glyph layer. Exact visible marks and honorific glyphs are retained in printedTextCandidate; the fully vowelled learning candidate remains separate."
+          },
+          "fullyVowelledTextCandidate": "أَنْزَلَ اللَّهُ عَلَى رَسُولِهِ مُوسَى كَلِيمِ اللَّهِ التَّوْرَاةَ وَعَلَى نَبِيِّهِ دَاوُدَ الزَّبُورَ وَعَلَى عِيسَى ابْنِ مَرْيَمَ كَلِمَتِهِ وَرُوحِهِ الْإِنْجِيلَ وَعَلَى حَبِيبِهِ وَصَفِيِّهِ مُحَمَّدٍ ﷺ الْقُرْآنَ الْكَرِيمَ"
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "إنّ أَزْواج النّبيّ ﷺ خَديجَة بِنْت خُوَيلِد وسَوْدَة بنت زَمْعَة وعائِشَة بنت أبي بكر وحَفْصَة بنت عُمَر بن الخَطَّاب وزَيْنَب بنت خُزَيمة أُمّ المساكين وَأُمّ سلمة هِنْد بنت أبي أُمَيّة وزينب بنت جَحَشٍ وجُوَيرِيّة بنت الحارث وأُمّ حَبِيْبَة رَمْلة بنت أبي سفيان وصَفِيّة بنت حُيَيِّ بن أَخْطَب ومَيْمونة بنت الحارث أُمّهَات الْمؤمنين (رضي الله عنهنّ)",
+          "translationCandidate": "The wives of the Prophet ﷺ are Khadijah daughter of Khuwaylid, Sawdah daughter of Zam‘ah, Aishah daughter of Abu Bakr, Hafsah daughter of Umar ibn al-Khattab, Zaynab daughter of Khuzaymah (Mother of the Poor), Umm Salamah Hind daughter of Abu Umayyah, Zaynab daughter of Jahsh, Juwayriyah daughter of al-Harith, Umm Habibah Ramlah daughter of Abu Sufyan, Safiyyah daughter of Huyayy ibn Akhtab, and Maymunah daughter of al-Harith; they are the Mothers of the Believers (may Allah be pleased with them).",
+          "reviewNote": "Long proper-name list: verify every name, inflection, printed mark, and honorific against the PDF image.",
+          "sourcePdfPage": 20,
+          "printedTextCandidate": "إنّ أَزْواج النّبيّ ﷺ خَديجَة بِنْت خُوَيلِد وسَوْدَة بنت زَمْعَة وعائِشَة بنت أبي بكر وحَفْصَة بنت عُمَر بن الخَطَّاب وزَيْنَب بنت خُزَيمة أُمّ المساكين وَأُمّ سلمة هِنْد بنت أبي أُمَيّة وزينب بنت جَحَشٍ وجُوَيرِيّة بنت الحارث وأُمّ حَبِيْبَة رَمْلة بنت أبي سفيان وصَفِيّة بنت حُيَيِّ بن أَخْطَب ومَيْمونة بنت الحارث أُمّهَات الْمؤمنين (رضي الله عنهنّ)",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "The long wives list was checked line by line against page 20. The partial printed marks, ordering, compact honorifics, parenthetical ending, and spelling are retained; the full vowelization and English list are separate candidates."
+          },
+          "fullyVowelledTextCandidate": "إِنَّ أَزْوَاجَ النَّبِيِّ ﷺ خَدِيجَةَ بِنْتَ خُوَيْلِدٍ وَسَوْدَةَ بِنْتَ زَمْعَةَ وَعَائِشَةَ بِنْتَ أَبِي بَكْرٍ وَحَفْصَةَ بِنْتَ عُمَرَ بْنِ الْخَطَّابِ وَزَيْنَبَ بِنْتَ خُزَيْمَةَ أُمَّ الْمَسَاكِينِ وَأُمَّ سَلَمَةَ هِنْدَ بِنْتَ أَبِي أُمَيَّةَ وَزَيْنَبَ بِنْتَ جَحْشٍ وَجُوَيْرِيَةَ بِنْتَ الْحَارِثِ وَأُمَّ حَبِيبَةَ رَمْلَةَ بِنْتَ أَبِي سُفْيَانَ وَصَفِيَّةَ بِنْتَ حُيَيِّ بْنِ أَخْطَبَ وَمَيْمُونَةَ بِنْتَ الْحَارِثِ أُمَّهَاتُ الْمُؤْمِنِينَ (رَضِيَ اللَّهُ عَنْهُنَّ)"
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "The believers worship Allah, the Lord of the worlds, and they prostrate to Him.",
+          "arabicAnswerCandidate": "يَعْبُدُ الْمُؤْمِنُونَ اللَّهَ رَبَّ الْعَالَمِينَ وَيَسْجُدُونَ لَهُ.",
+          "sourcePdfPage": 20,
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "The English prompt was checked against the page image; the Arabic response is a proposed translation, checked for agreement, word order, and case."
+          }
+        }
+      ]
+    },
+    {
+      "number": 63,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "﴿نَعْبُدُ اِلٰهَكَ وَاِلٰهَ اٰبَآئِكَ اِبْرٰهٖمَ وَاِسْمٰعِيْلَ وَاِسْحٰقَ اِلٰهًا وَّاحِدًا﴾",
+          "translationCandidate": "We worship your God and the God of your forefathers—Abraham, Ishmael, and Isaac—as one God.",
+          "sourcePdfPage": 20,
+          "printedTextCandidate": "﴿نَعْبُدُ اِلٰهَكَ وَاِلٰهَ اٰبَآئِكَ اِبْرٰهٖمَ وَاِسْمٰعِيْلَ وَاِسْحٰقَ اِلٰهًا وَّاحِدًا﴾",
+          "fullyVowelledTextCandidate": "نَعْبُدُ إِلَهَكَ وَإِلَهَ آبَائِكَ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ إِلَهًا وَاحِدًا",
+          "quranReferenceCandidate": {
+            "surah": 2,
+            "ayah": 133,
+            "url": "https://quran.com/2/133",
+            "note": "Comparison for verse identity and meaning; the workbook image remains authoritative for its Uthmani spelling and excerpt boundaries."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Page 20 image confirms the exact Uthmani script, verse-end markers, and excerpt boundary. Qur’an 2:133 confirms identity and meaning; the workbook’s printed script is preserved separately."
+          }
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "اغْتَنِمْ خَمْسًا قَبْلَ خَمْسٍ: شَبَابَكَ قَبْلَ هَرَمِكَ، وَصِحَّتَكَ قَبْلَ سَقَمِكَ، وَغِنَاكَ قَبْلَ فَقْرِكَ، وَفَرَاغَكَ قَبْلَ شُغْلِكَ، وَحَيَاتَكَ قَبْلَ مَوْتِكَ",
+          "translationCandidate": "Take advantage of five before five: your youth before your old age, your health before your illness, your wealth before your poverty, your free time before your busyness, and your life before your death.",
+          "sourceAttributionCandidate": "الترمذي",
+          "reviewNote": "Hadith wording and attribution require authoritative verification.",
+          "sourcePdfPage": 20,
+          "printedTextCandidate": "اغْتَنِمْ خَمْسًا قَبْلَ خَمْسٍ: شَبَابَكَ قَبْلَ هَرَمِكَ، وَصِحَّتَكَ قَبْلَ سَقَمِكَ، وَغِنَاكَ قَبْلَ فَقْرِكَ، وَفَرَاغَكَ قَبْلَ شُغْلِكَ، وَحَيَاتَكَ قَبْلَ مَوْتِكَ. [الترمذي]",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "printedAttribution": "checked",
+            "sourceAttribution": "pending-source-verification",
+            "notes": "Arabic wording, full printed harakat, punctuation, and the [الترمذي] source label were checked against the page 20 image. The printed attribution is transcribed but not authenticated; the full vowelled candidate and translation were reviewed separately. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "textualParallelReference": "https://sunnah.com/search?q=%D8%A7%D8%BA%D8%AA%D9%86%D9%85+%D8%AE%D9%85%D8%B3%D8%A7+%D9%82%D8%A8%D9%84+%D8%AE%D9%85%D8%B3",
+          "fullyVowelledTextCandidate": "اغْتَنِمْ خَمْسًا قَبْلَ خَمْسٍ: شَبَابَكَ قَبْلَ هَرَمِكَ، وَصِحَّتَكَ قَبْلَ سَقَمِكَ، وَغِنَاكَ قَبْلَ فَقْرِكَ، وَفَرَاغَكَ قَبْلَ شُغْلِكَ، وَحَيَاتَكَ قَبْلَ مَوْتِكَ"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,701 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPages": [
+      6,
+      7
+    ],
+    "status": "review-only; not imported by the website",
+    "note": "Vocabulary tables transcribed from page images. Source text keeps the printed plural abbreviation ج and the English meanings as printed. These candidates do not clear the workbook reproduction-permission gate."
+  },
+  "entries": [
+    {
+      "sourceTextCandidate": "صَغِيرٌ",
+      "fullyVowelledTextCandidate": "صَغِيرٌ",
+      "sourceMeaningCandidate": "small; young",
+      "translationCandidate": "small; young",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "left column, row 1",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "جَبَلٌ ج جِبَالٌ",
+      "fullyVowelledTextCandidate": "جَبَلٌ ج جِبَالٌ",
+      "sourceMeaningCandidate": "mountain",
+      "translationCandidate": "mountain",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "left column, row 2",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "عَظِيمٌ",
+      "fullyVowelledTextCandidate": "عَظِيمٌ",
+      "sourceMeaningCandidate": "great; magnificent",
+      "translationCandidate": "great; magnificent",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "left column, row 3",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "عَذَابٌ",
+      "fullyVowelledTextCandidate": "عَذَابٌ",
+      "sourceMeaningCandidate": "punishment",
+      "translationCandidate": "punishment",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "left column, row 4",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "شَدِيدٌ",
+      "fullyVowelledTextCandidate": "شَدِيدٌ",
+      "sourceMeaningCandidate": "severe",
+      "translationCandidate": "severe",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "left column, row 5",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "صَنَمٌ ج أَصْنَامٌ",
+      "fullyVowelledTextCandidate": "صَنَمٌ ج أَصْنَامٌ",
+      "sourceMeaningCandidate": "idol",
+      "translationCandidate": "idol",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "left column, row 6",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "ضَعِيفٌ ج ضِعَافٌ",
+      "fullyVowelledTextCandidate": "ضَعِيفٌ ج ضِعَافٌ",
+      "sourceMeaningCandidate": "weak",
+      "translationCandidate": "weak",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "left column, row 7",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "جَنَّةٌ ج جَنَّاتٌ",
+      "fullyVowelledTextCandidate": "جَنَّةٌ ج جَنَّاتٌ",
+      "sourceMeaningCandidate": "garden, heaven",
+      "translationCandidate": "garden, heaven",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "left column, row 8",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "جَمِيلٌ",
+      "fullyVowelledTextCandidate": "جَمِيلٌ",
+      "sourceMeaningCandidate": "beautiful",
+      "translationCandidate": "beautiful",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "left column, row 9",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "مَاءٌ",
+      "fullyVowelledTextCandidate": "مَاءٌ",
+      "sourceMeaningCandidate": "water",
+      "translationCandidate": "water",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "left column, row 10",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "خَالِصٌ",
+      "fullyVowelledTextCandidate": "خَالِصٌ",
+      "sourceMeaningCandidate": "pure",
+      "translationCandidate": "pure",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "left column, row 11",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "مَوْتٌ",
+      "fullyVowelledTextCandidate": "مَوْتٌ",
+      "sourceMeaningCandidate": "death",
+      "translationCandidate": "death",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "left column, row 12",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "قَرِيبٌ",
+      "fullyVowelledTextCandidate": "قَرِيبٌ",
+      "sourceMeaningCandidate": "near",
+      "translationCandidate": "near",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "left column, row 13",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "رَبٌّ ج أَرْبَابٌ",
+      "fullyVowelledTextCandidate": "رَبٌّ ج أَرْبَابٌ",
+      "sourceMeaningCandidate": "lord; master",
+      "translationCandidate": "lord; master",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "right column, row 1",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "عَلِيمٌ",
+      "fullyVowelledTextCandidate": "عَلِيمٌ",
+      "sourceMeaningCandidate": "all-knowing;",
+      "translationCandidate": "all-knowing;",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "right column, row 2",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "رَجُلٌ ج رِجَالٌ",
+      "fullyVowelledTextCandidate": "رَجُلٌ ج رِجَالٌ",
+      "sourceMeaningCandidate": "man",
+      "translationCandidate": "man",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "right column, row 3",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "صَالِحٌ",
+      "fullyVowelledTextCandidate": "صَالِحٌ",
+      "sourceMeaningCandidate": "righteous; good",
+      "translationCandidate": "righteous; good",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "right column, row 4",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "عَدُوٌّ ج أَعْدَاءٌ",
+      "fullyVowelledTextCandidate": "عَدُوٌّ ج أَعْدَاءٌ",
+      "sourceMeaningCandidate": "enemy",
+      "translationCandidate": "enemy",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "right column, row 5",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "ظَالِمٌ",
+      "fullyVowelledTextCandidate": "ظَالِمٌ",
+      "sourceMeaningCandidate": "unjust;",
+      "translationCandidate": "unjust;",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "right column, row 6",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "رَسُولٌ ج رُسُلٌ",
+      "fullyVowelledTextCandidate": "رَسُولٌ ج رُسُلٌ",
+      "sourceMeaningCandidate": "messenger",
+      "translationCandidate": "messenger",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "right column, row 7",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "صَادِقٌ",
+      "fullyVowelledTextCandidate": "صَادِقٌ",
+      "sourceMeaningCandidate": "truthful",
+      "translationCandidate": "truthful",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "right column, row 8",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "صِرَاطٌ",
+      "fullyVowelledTextCandidate": "صِرَاطٌ",
+      "sourceMeaningCandidate": "path",
+      "translationCandidate": "path",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "right column, row 9",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "مُسْتَقِيمٌ",
+      "fullyVowelledTextCandidate": "مُسْتَقِيمٌ",
+      "sourceMeaningCandidate": "straight",
+      "translationCandidate": "straight",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "right column, row 10",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "مَلَكٌ ج مَلَائِكَةٌ",
+      "fullyVowelledTextCandidate": "مَلَكٌ ج مَلَائِكَةٌ",
+      "sourceMeaningCandidate": "angel",
+      "translationCandidate": "angel",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "right column, row 11",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "أَمِينٌ",
+      "fullyVowelledTextCandidate": "أَمِينٌ",
+      "sourceMeaningCandidate": "trustworthy",
+      "translationCandidate": "trustworthy",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "right column, row 12",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "طِفْلٌ ج أَطْفَالٌ",
+      "fullyVowelledTextCandidate": "طِفْلٌ ج أَطْفَالٌ",
+      "sourceMeaningCandidate": "child",
+      "translationCandidate": "child",
+      "sectionCandidate": "Vocabulary: Nouns",
+      "tablePositionCandidate": "right column, row 13",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "نَصِيحَةٌ",
+      "fullyVowelledTextCandidate": "نَصِيحَةٌ",
+      "sourceMeaningCandidate": "sincerity",
+      "translationCandidate": "sincerity",
+      "sectionCandidate": "Vocabulary: Hadith",
+      "tablePositionCandidate": "left column, row 1",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The printed table gives sincerity; the separate learning note records counsel/advice as a contextual sense without changing the source meaning. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "دِينٌ ج أَدْيَانٌ",
+      "fullyVowelledTextCandidate": "دِينٌ ج أَدْيَانٌ",
+      "sourceMeaningCandidate": "religion",
+      "translationCandidate": "religion",
+      "sectionCandidate": "Vocabulary: Hadith",
+      "tablePositionCandidate": "right column, row 1",
+      "sourcePdfPage": 6,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "وَلَدٌ ج أَوْلَادٌ",
+      "fullyVowelledTextCandidate": "وَلَدٌ ج أَوْلَادٌ",
+      "sourceMeaningCandidate": "child; son",
+      "translationCandidate": "child; son",
+      "sectionCandidate": "Vocabulary: Hadith",
+      "tablePositionCandidate": "left column, row 1",
+      "sourcePdfPage": 7,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "مَبْخَلَةٌ",
+      "fullyVowelledTextCandidate": "مَبْخَلَةٌ",
+      "sourceMeaningCandidate": "cause of stinginess",
+      "translationCandidate": "cause of stinginess",
+      "sectionCandidate": "Vocabulary: Hadith",
+      "tablePositionCandidate": "left column, row 2",
+      "sourcePdfPage": 7,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "مَجْبَنَةٌ",
+      "fullyVowelledTextCandidate": "مَجْبَنَةٌ",
+      "sourceMeaningCandidate": "cause of cowardice",
+      "translationCandidate": "cause of cowardice",
+      "sectionCandidate": "Vocabulary: Hadith",
+      "tablePositionCandidate": "left column, row 3",
+      "sourcePdfPage": 7,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "صِدْقٌ",
+      "fullyVowelledTextCandidate": "صِدْقٌ",
+      "sourceMeaningCandidate": "truthfulness;",
+      "translationCandidate": "truthfulness;",
+      "sectionCandidate": "Vocabulary: Hadith",
+      "tablePositionCandidate": "left column, row 4",
+      "sourcePdfPage": 7,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "طُمَأْنِينَةٌ",
+      "fullyVowelledTextCandidate": "طُمَأْنِينَةٌ",
+      "sourceMeaningCandidate": "reassurance",
+      "translationCandidate": "reassurance",
+      "sectionCandidate": "Vocabulary: Hadith",
+      "tablePositionCandidate": "left column, row 5",
+      "sourcePdfPage": 7,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "كَذِبٌ",
+      "fullyVowelledTextCandidate": "كَذِبٌ",
+      "sourceMeaningCandidate": "lying",
+      "translationCandidate": "lying",
+      "sectionCandidate": "Vocabulary: Hadith",
+      "tablePositionCandidate": "left column, row 6",
+      "sourcePdfPage": 7,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "رِيبَةٌ",
+      "fullyVowelledTextCandidate": "رِيبَةٌ",
+      "sourceMeaningCandidate": "doubt; uneasiness",
+      "translationCandidate": "doubt; uneasiness",
+      "sectionCandidate": "Vocabulary: Hadith",
+      "tablePositionCandidate": "left column, row 7",
+      "sourcePdfPage": 7,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "مُؤْمِنٌ ج مُؤْمِنُونَ",
+      "fullyVowelledTextCandidate": "مُؤْمِنٌ ج مُؤْمِنُونَ",
+      "sourceMeaningCandidate": "believer",
+      "translationCandidate": "believer",
+      "sectionCandidate": "Vocabulary: Hadith",
+      "tablePositionCandidate": "right column, row 1",
+      "sourcePdfPage": 7,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation. The printed plural is مُؤْمِنُونَ with final fatha."
+      }
+    },
+    {
+      "sourceTextCandidate": "غِرٌّ",
+      "fullyVowelledTextCandidate": "غِرٌّ",
+      "sourceMeaningCandidate": "unsuspecting",
+      "translationCandidate": "unsuspecting",
+      "sectionCandidate": "Vocabulary: Hadith",
+      "tablePositionCandidate": "right column, row 2",
+      "sourcePdfPage": 7,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "كَرِيمٌ",
+      "fullyVowelledTextCandidate": "كَرِيمٌ",
+      "sourceMeaningCandidate": "noble; generous",
+      "translationCandidate": "noble; generous",
+      "sectionCandidate": "Vocabulary: Hadith",
+      "tablePositionCandidate": "right column, row 3",
+      "sourcePdfPage": 7,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "فَاجِرٌ ج فُجَّارٌ",
+      "fullyVowelledTextCandidate": "فَاجِرٌ ج فُجَّارٌ",
+      "sourceMeaningCandidate": "wicked person",
+      "translationCandidate": "wicked person",
+      "sectionCandidate": "Vocabulary: Hadith",
+      "tablePositionCandidate": "right column, row 4",
+      "sourcePdfPage": 7,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "خَبٌّ",
+      "fullyVowelledTextCandidate": "خَبٌّ",
+      "sourceMeaningCandidate": "deceitful; cunning",
+      "translationCandidate": "deceitful; cunning",
+      "sectionCandidate": "Vocabulary: Hadith",
+      "tablePositionCandidate": "right column, row 5",
+      "sourcePdfPage": 7,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "لَئِيمٌ",
+      "fullyVowelledTextCandidate": "لَئِيمٌ",
+      "sourceMeaningCandidate": "mean; ignoble",
+      "translationCandidate": "mean; ignoble",
+      "sectionCandidate": "Vocabulary: Hadith",
+      "tablePositionCandidate": "right column, row 6",
+      "sourcePdfPage": 7,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "مُسْتَشَارٌ",
+      "fullyVowelledTextCandidate": "مُسْتَشَارٌ",
+      "sourceMeaningCandidate": "one whose advice is sought;",
+      "translationCandidate": "one whose advice is sought;",
+      "sectionCandidate": "Vocabulary: Hadith",
+      "tablePositionCandidate": "right column, row 7",
+      "sourcePdfPage": 7,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    },
+    {
+      "sourceTextCandidate": "مُؤْتَمَنٌ",
+      "fullyVowelledTextCandidate": "مُؤْتَمَنٌ",
+      "sourceMeaningCandidate": "entrusted",
+      "translationCandidate": "entrusted",
+      "sectionCandidate": "Vocabulary: Hadith",
+      "tablePositionCandidate": "right column, row 8",
+      "sourcePdfPage": 7,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "The table row was compared with the high-resolution page image; English column wording, Arabic spelling, and printed harakat were retained. The final indefinite tanwin shown in print is retained; the letter ج is the printed plural abbreviation."
+      }
+    }
+  ]
+}

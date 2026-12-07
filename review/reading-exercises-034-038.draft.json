@@ -1,0 +1,285 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 12,
+    "sourceTextStatus": "page-image-and-text-layer-checked",
+    "fullyVowelledTextStatus": "learning-vowelization-reviewed",
+    "translationStatus": "English-translations-reviewed; Arabic prompt answers are reviewed proposals, not a workbook answer key",
+    "note": "Review-only. PDF page 12 was checked at high resolution against the glyph layer. For Arabic-to-English items, sourceTextCandidate retains the unmarked letter sequence, printedTextCandidate records only marks visible in print, and fullyVowelledTextCandidate is the separately reviewed learning form. English-to-Arabic responses are proposed answers, not source text. The page contains the transitions into Parts 7, 8 and 9; source numbering/order is preserved."
+  },
+  "exercises": [
+    {
+      "number": 34,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "يسجد المسلمون خشية",
+          "printedTextCandidate": "يسجد المسلمون خشية",
+          "fullyVowelledTextCandidate": "يَسْجُدُ الْمُسْلِمُونَ خَشْيَةً",
+          "translationCandidate": "The Muslims prostrate out of awe.",
+          "sourcePdfPage": 12,
+          "printedVowelizationObservation": "No harakat are printed on this line.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution image of PDF page 12 and its extracted glyph layer. printedTextCandidate retains only marks visible in the workbook; fullyVowelledTextCandidate is the separate reviewed learning form."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "يعبد المنافقون الله رياء",
+          "printedTextCandidate": "يعبُد المُنافِقون الله رِياء",
+          "fullyVowelledTextCandidate": "يَعْبُدُ الْمُنَافِقُونَ اللَّهَ رِيَاءً",
+          "translationCandidate": "The hypocrites worship Allah to be seen.",
+          "sourcePdfPage": 12,
+          "printedVowelizationObservation": "The print shows damma on ب in يعبُد, damma on م and kasra on ف in المُنافِقون, and kasra on ر in رِياء; the other words are unmarked.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution image of PDF page 12 and its extracted glyph layer. printedTextCandidate retains only marks visible in the workbook; fullyVowelledTextCandidate is the separate reviewed learning form."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "أبغض المشركون النبي ﷺ حسدا",
+          "printedTextCandidate": "أبغض المشركون النّبيّ ﷺ حَسَدا",
+          "fullyVowelledTextCandidate": "أَبْغَضَ الْمُشْرِكُونَ النَّبِيَّ ﷺ حَسَدًا",
+          "translationCandidate": "The polytheists hated the Prophet ﷺ out of envy.",
+          "sourcePdfPage": 12,
+          "printedVowelizationObservation": "The print marks shadda on ن and ي in النّبيّ and fatha on ح and س in حَسَدا; other words are unmarked.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution image of PDF page 12 and its extracted glyph layer. printedTextCandidate retains only marks visible in the workbook; fullyVowelledTextCandidate is the separate reviewed learning form."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "يصوم المؤمنون رمضان إيمانا",
+          "printedTextCandidate": "يصوم المؤمنون رمضان إيمانا",
+          "fullyVowelledTextCandidate": "يَصُومُ الْمُؤْمِنُونَ رَمَضَانَ إِيمَانًا",
+          "translationCandidate": "The believers fast during Ramadan out of faith.",
+          "sourcePdfPage": 12,
+          "printedVowelizationObservation": "No harakat are printed on this line.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution image of PDF page 12 and its extracted glyph layer. printedTextCandidate retains only marks visible in the workbook; fullyVowelledTextCandidate is the separate reviewed learning form."
+          }
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "The Hajis performed out of love.",
+          "arabicAnswerCandidate": "حَجَّ الْحُجَّاجُ حُبًّا.",
+          "promptReview": "English prompt and order checked against high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic answer; workbook supplies no answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 12 image; print cues and source wording are retained."
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "The believers worship Allah in hope.",
+          "arabicAnswerCandidate": "يَعْبُدُ الْمُؤْمِنُونَ اللَّهَ رَجَاءً.",
+          "promptReview": "English prompt and order checked against high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic answer; workbook supplies no answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 12 image; print cues and source wording are retained."
+        },
+        {
+          "number": 3,
+          "sourcePrompt": "The children obey the mother out of respect.",
+          "arabicAnswerCandidate": "يُطِيعُ الْأَوْلَادُ الْأُمَّ احْتِرَامًا.",
+          "promptReview": "English prompt and order checked against high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic answer; workbook supplies no answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 12 image; print cues and source wording are retained."
+        },
+        {
+          "number": 4,
+          "sourcePrompt": "The believers (f) stand (in) Ramadhan in hope of reward.",
+          "arabicAnswerCandidate": "تَقُومُ الْمُؤْمِنَاتُ فِي رَمَضَانَ رَجَاءَ الثَّوَابِ.",
+          "promptReview": "English prompt and order checked against high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic answer; workbook supplies no answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 12 image; print cues and source wording are retained."
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "زاد الله الرسول علما",
+          "printedTextCandidate": "زاد الله الرسول عِلْما",
+          "fullyVowelledTextCandidate": "زَادَ اللَّهُ الرَّسُولَ عِلْمًا",
+          "translationCandidate": "Allah increased the Messenger in knowledge.",
+          "sourcePdfPage": 12,
+          "printedVowelizationObservation": "Only عِلْ in عِلْما is marked (kasra on ع and sukun on ل); the rest is unmarked.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution image of PDF page 12 and its extracted glyph layer. printedTextCandidate retains only marks visible in the workbook; fullyVowelledTextCandidate is the separate reviewed learning form."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "ملأ الرسول ﷺ الدنيا إيمانا",
+          "printedTextCandidate": "ملَأ الرَّسول ﷺ الدُّنْيا إيمانا",
+          "fullyVowelledTextCandidate": "مَلَأَ الرَّسُولُ ﷺ الدُّنْيَا إِيمَانًا",
+          "translationCandidate": "The Messenger ﷺ filled the world with faith.",
+          "sourcePdfPage": 12,
+          "printedVowelizationObservation": "The print marks fatha on ل in ملَأ, fatha/shadda on ر in الرَّسول, and damma/shadda on د plus sukun on ن in الدُّنْيا. The final words remain unmarked.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution image of PDF page 12 and its extracted glyph layer. printedTextCandidate retains only marks visible in the workbook; fullyVowelledTextCandidate is the separate reviewed learning form."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "تزيد الصالحات المؤمنين نورا",
+          "printedTextCandidate": "تَزيد الصّالحات المؤمنين نورا",
+          "fullyVowelledTextCandidate": "تَزِيدُ الصَّالِحَاتُ الْمُؤْمِنِينَ نُورًا",
+          "translationCandidate": "Righteous deeds increase the believers’ light.",
+          "sourcePdfPage": 12,
+          "printedVowelizationObservation": "The print shows fatha on ت in تَزيد and shadda on ص in الصّالحات; the rest is unmarked.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution image of PDF page 12 and its extracted glyph layer. printedTextCandidate retains only marks visible in the workbook; fullyVowelledTextCandidate is the separate reviewed learning form."
+          }
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "Iman fills the heart with light and disbelief fills the heart with darkness.",
+          "arabicAnswerCandidate": "يَمْلَأُ الْإِيمَانُ الْقَلْبَ نُورًا، وَيَمْلَأُ الْكُفْرُ الْقَلْبَ ظَلَامًا.",
+          "promptReview": "English prompt and order checked against high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic answer; workbook supplies no answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 12 image; print cues and source wording are retained."
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "The believers (f) give the poor Zakat with humility in hope of reward, and the Zakat increased the believers (f) in faith.",
+          "arabicAnswerCandidate": "تُعْطِي الْمُؤْمِنَاتُ الْفُقَرَاءَ الزَّكَاةَ تَوَاضُعًا وَرَجَاءَ الثَّوَابِ، وَزَادَتِ الزَّكَاةُ الْمُؤْمِنَاتِ إِيمَانًا.",
+          "reviewNote": "Long compound translation; requires instructor review for the workbook's intended vocabulary and syntax.",
+          "promptReview": "English prompt and order checked against high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic answer; workbook supplies no answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 12 image; print cues and source wording are retained."
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "صام الأولاد صابرين",
+          "printedTextCandidate": "صام الأولاد صابرين",
+          "fullyVowelledTextCandidate": "صَامَ الْأَوْلَادُ صَابِرِينَ",
+          "translationCandidate": "The boys fasted patiently.",
+          "sourcePdfPage": 12,
+          "printedVowelizationObservation": "No harakat are printed on this line.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution image of PDF page 12 and its extracted glyph layer. printedTextCandidate retains only marks visible in the workbook; fullyVowelledTextCandidate is the separate reviewed learning form."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "يطوف الحجاج متواضعين",
+          "printedTextCandidate": "يَطوف الحُجّاج مَتَواضِعين",
+          "fullyVowelledTextCandidate": "يَطُوفُ الْحُجَّاجُ مُتَوَاضِعِينَ",
+          "translationCandidate": "The pilgrims circumambulate humbly.",
+          "sourcePdfPage": 12,
+          "printedVowelizationObservation": "The print marks fatha on ي in يَطوف, damma on ح and shadda on ج in الحُجّاج, and fatha on م plus kasra on ض in مَتَواضِعين; other vowels are absent.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution image of PDF page 12 and its extracted glyph layer. printedTextCandidate retains only marks visible in the workbook; fullyVowelledTextCandidate is the separate reviewed learning form."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "تصلي المؤمنات خاشعات",
+          "printedTextCandidate": "تُصَلِّي المُؤْمِنات خاشِعات",
+          "fullyVowelledTextCandidate": "تُصَلِّي الْمُؤْمِنَاتُ خَاشِعَاتٍ",
+          "translationCandidate": "The believing women pray devoutly.",
+          "sourcePdfPage": 12,
+          "printedVowelizationObservation": "The print marks damma on ت, fatha on ص, shadda/kasra on ل, damma on م and sukun on ء in المُؤْمِنات, and kasra on ش in خاشِعات. Remaining case endings are absent.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution image of PDF page 12 and its extracted glyph layer. printedTextCandidate retains only marks visible in the workbook; fullyVowelledTextCandidate is the separate reviewed learning form."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "يقرأ الطلاب الكتب متوضئين",
+          "printedTextCandidate": "يقرَأ الطُّلّاب الكتب مُتَوَضِّئِيْن",
+          "fullyVowelledTextCandidate": "يَقْرَأُ الطُّلَّابُ الْكُتُبَ مُتَوَضِّئِينَ",
+          "translationCandidate": "The students read books while in a state of ablution.",
+          "sourcePdfPage": 12,
+          "printedVowelizationObservation": "The print marks fatha in يقرَأ, damma on ط and shadda on ل in الطُّلّاب, and partial marks in مُتَوَضِّئِيْن (including fatha, kasra/shadda, and sukun on ي). Other words are unmarked.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution image of PDF page 12 and its extracted glyph layer. printedTextCandidate retains only marks visible in the workbook; fullyVowelledTextCandidate is the separate reviewed learning form."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 30,
+    "sourceType": "image-only Arabic content",
+    "status": "review-only; not imported by the website",
+    "note": "The enlarged page image confirms this unnumbered line appears immediately above the Part 2 heading. It is stored separately from Exercise 90; its curriculum grouping is left unassigned."
+  },
+  "unit": "Unit 4 — Indirectly Nested Sentences",
+  "entries": [
+    {
+      "visualOrder": 1,
+      "type": "unassigned-example",
+      "printedTextCandidate": "المؤمن مألف ولا خير فيمن لا يألف ولا يؤلف [رواه البيهقي]",
+      "sourceTextCandidate": "المؤمن مألف ولا خير فيمن لا يألف ولا يؤلف",
+      "fullyVowelledTextCandidate": "الْمُؤْمِنُ مَأْلَفٌ وَلَا خَيْرَ فِيمَنْ لَا يَأْلَفُ وَلَا يُؤْلَفُ",
+      "translationCandidate": "The believer is sociable; there is no good in someone who neither befriends others nor is befriended.",
+      "printedAttributionCandidate": "[رواه البيهقي]",
+      "printedVowelizationObservation": "No printed harakat are visible in the line.",
+      "sourcePdfPage": 30,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "printed label transcribed; source claim not authenticated"
+      },
+      "reviewNote": "This is the reading printed above the Part 2 heading; it is not numbered as an Exercise 90 item. Its relationship to the neighboring section is not asserted.",
+      "externalReferenceCandidate": {
+        "citation": "Musnad Ahmad commentary, lexical explanation of يألف ويؤلف",
+        "url": "https://www.islamweb.net/ar/library/content/308/9020/",
+        "comparisonNote": "Used to review meaning only; workbook wording and its printed attribution remain controlled by the page image."
+      }
+    }
+  ]
+}

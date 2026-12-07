@@ -1,0 +1,317 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPages": [
+      19,
+      20
+    ],
+    "sourceTextStatus": "pending-page-image-proofreading",
+    "fullyVowelledTextStatus": "candidate-needs-grammar-review",
+    "translationStatus": "candidate-needs-review",
+    "note": "Pages 19–20 visually checked for item boundaries. Exercise 60 continues onto page 20 with items 2–3. Exercise 57 shows an isolated item-5 marker but no associated source text; page 20 contains no continuation of Exercise 57, so preserve the marker as unresolved rather than inventing text. All source, vocalization, and translation candidates remain pending review."
+  },
+  "unit": "Unit 3 — Descriptive Phrases",
+  "exercises": [
+    {
+      "number": 56,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "الدنيا سجن المؤمن وجنة الكافر",
+          "translationCandidate": "The world is a prison for the believer and a paradise for the disbeliever.",
+          "sourceAttributionCandidate": "مسلم",
+          "printedTextCandidate": "الدُّنْيا سِجْن المؤمن وجَنّة الكافر",
+          "sourcePdfPage": 19,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "reviewNote": "Printed source label is transcribed from the scan; report identification is tracked separately.",
+          "fullyVowelledTextCandidate": "الدُّنْيَا سِجْنُ الْمُؤْمِنِ وَجَنَّةُ الْكَافِرِ"
+        }
+      ]
+    },
+    {
+      "number": 57,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "أعوذ بالله العظيم من الشيطان الرجيم",
+          "translationCandidate": "I seek refuge in Allah, the Magnificent, from Satan, the accursed.",
+          "printedTextCandidate": "أعوذ بالله العظيم من الشيطان الرجيم",
+          "sourcePdfPage": 19,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "fullyVowelledTextCandidate": "أَعُوذُ بِاللَّهِ الْعَظِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ"
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "أسأل الله علما نافعا ورزقا واسعا وعملا متقبلا",
+          "translationCandidate": "I ask Allah for beneficial knowledge, abundant provision, and accepted deeds.",
+          "printedTextCandidate": "أسأل الله عِلْما نافعا ورِزْقا واسعا وعملا مُتَقَبَّلا",
+          "sourcePdfPage": 19,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "fullyVowelledTextCandidate": "أَسْأَلُ اللَّهَ عِلْمًا نَافِعًا وَرِزْقًا وَاسِعًا وَعَمَلًا مُتَقَبَّلًا"
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "يحب المسلمون الصالحون بيت الله الكعبة ومسجد النبي ﷺ وبيت المقدس حبا كثيرا",
+          "translationCandidate": "The righteous Muslims love the House of Allah, the Ka‘bah, the Prophet’s ﷺ Mosque, and Bayt al-Maqdis very much.",
+          "printedTextCandidate": "يُحِبّ المسلمون الصالحون بيت الله الكعبة ومسجد النبيّ ﷺ وبيت المقدس حُبّا كثيرا",
+          "sourcePdfPage": 19,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "fullyVowelledTextCandidate": "يُحِبُّ الْمُسْلِمُونَ الصَّالِحُونَ بَيْتَ اللَّهِ الْكَعْبَةَ وَمَسْجِدَ النَّبِيِّ ﷺ وَبَيْتَ الْمَقْدِسِ حُبًّا كَثِيرًا"
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "خلق الله السماء وجعل فيها شمسا مضيئة وقمرا منيرا، وخلق الأرض وجعل فيها الجبال والأنهار وأنبت منها الثمرات",
+          "translationCandidate": "Allah created the sky and placed in it a shining sun and a luminous moon; He created the earth, placed mountains and rivers in it, and caused fruits to grow from it.",
+          "reviewNote": "Long line must be compared word-for-word with page image; pagination may split the sentence.",
+          "printedTextCandidate": "خلَق الله السّماء وجعل فيها شمسا مضيئة وقمرا منيرا، وخلق الأرض وجعل فيها الجبال والأنهار وأنبت منها الثمرات",
+          "sourcePdfPage": 19,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "fullyVowelledTextCandidate": "خَلَقَ اللَّهُ السَّمَاءَ وَجَعَلَ فِيهَا شَمْسًا مُضِيئَةً وَقَمَرًا مُنِيرًا، وَخَلَقَ الْأَرْضَ وَجَعَلَ فِيهَا الْجِبَالَ وَالْأَنْهَارَ وَأَنْبَتَ مِنْهَا الثَّمَرَاتِ"
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": null,
+          "translationCandidate": null,
+          "reviewNote": "A standalone fifth item marker appears without attached Arabic text. The blank is verified against the page image; do not infer missing wording.",
+          "printedTextCandidate": null,
+          "fullyVowelledTextCandidate": null,
+          "sourcePdfPage": 19,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "not-applicable",
+            "translation": "not-applicable",
+            "notes": "no Arabic source is printed at this marker"
+          }
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "They have gone astray from the straight path.",
+          "arabicAnswerCandidate": "ضَلُّوا عَنِ الصِّرَاطِ الْمُسْتَقِيمِ.",
+          "sourcePdfPage": 19,
+          "promptReview": "English prompt and numbering checked against the high-resolution page image. Arabic answer is a reviewed proposal; no answer key is printed.",
+          "answerCandidateReview": "Proposed Arabic answer only; not a transcription of printed Arabic.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 19 image; print cues and source wording are retained."
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "أوتي خيرا كثيرا",
+          "translationCandidate": "He has been given abundant good.",
+          "printedTextCandidate": "اُوْتِيَ خَيْرًا كَثِيرًا",
+          "sourcePdfPage": 19,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "presentationNote": "Printed Quranic marks, rosette/verse signs, and excerpt boundaries are transcribed separately. The fully vowelled learning form is kept in its own field.",
+          "fullyVowelledTextCandidate": "أُوتِيَ خَيْرًا كَثِيرًا"
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "أنذرناكم عذابا قريبا",
+          "translationCandidate": "We have warned you of a near punishment.",
+          "printedTextCandidate": "اَنْذَرْنٰكُمْ عَذَابًا قَرِيبًا",
+          "sourcePdfPage": 19,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "presentationNote": "Printed Quranic marks, rosette/verse signs, and excerpt boundaries are transcribed separately. The fully vowelled learning form is kept in its own field.",
+          "fullyVowelledTextCandidate": "أَنْذَرْنَاكُمْ عَذَابًا قَرِيبًا"
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "هو رب العرش العظيم",
+          "translationCandidate": "He is the Lord of the Magnificent Throne.",
+          "printedTextCandidate": "هُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+          "sourcePdfPage": 19,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "presentationNote": "Printed Quranic marks, rosette/verse signs, and excerpt boundaries are transcribed separately. The fully vowelled learning form is kept in its own field.",
+          "fullyVowelledTextCandidate": "هُوَ رَبُّ الْعَرْشِ الْعَظِيمِ"
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "اهدنا الصراط المستقيم",
+          "translationCandidate": "Guide us to the straight path.",
+          "printedTextCandidate": "اِهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
+          "sourcePdfPage": 19,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "presentationNote": "Printed Quranic marks, rosette/verse signs, and excerpt boundaries are transcribed separately. The fully vowelled learning form is kept in its own field.",
+          "fullyVowelledTextCandidate": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ"
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "أعد الله لهم مغفرة وأجرا عظيما",
+          "translationCandidate": "Allah has prepared for them forgiveness and a great reward.",
+          "printedTextCandidate": "اَعَدَّ اللّٰهُ لَهُمْ مَّغْفِرَةً وَّاَجْرًا عَظِيمًا",
+          "sourcePdfPage": 19,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "presentationNote": "Printed Quranic marks, rosette/verse signs, and excerpt boundaries are transcribed separately. The fully vowelled learning form is kept in its own field.",
+          "fullyVowelledTextCandidate": "أَعَدَّ اللَّهُ لَهُمْ مَغْفِرَةً وَأَجْرًا عَظِيمًا"
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "فأعذبهم عذابا شديدا في الدنيا والآخرة",
+          "translationCandidate": "Then I will punish them with a severe punishment in this world and the Hereafter.",
+          "printedTextCandidate": "فَاُعَذِّبُهُمْ عَذَابًا شَدِيْدًا فِي الدُّنْيَا وَالْاٰخِرَةِ",
+          "sourcePdfPage": 19,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "presentationNote": "Printed Quranic marks, rosette/verse signs, and excerpt boundaries are transcribed separately. The fully vowelled learning form is kept in its own field.",
+          "fullyVowelledTextCandidate": "فَأُعَذِّبُهُمْ عَذَابًا شَدِيدًا فِي الدُّنْيَا وَالْآخِرَةِ"
+        },
+        {
+          "number": 7,
+          "sourceTextCandidate": "اذكروا الله ذكرا كثيرا ۝ وسبحوه بكرة وأصيلا",
+          "translationCandidate": "Remember Allah often, and glorify Him morning and evening.",
+          "printedTextCandidate": "اذْكُرُوا اللّٰهَ ذِكْرًا كَثِيرًا ۝٤١ وَّسَبِّحُوهُ بُكْرَةً وَّاَصِيْلًا",
+          "sourcePdfPage": 19,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "presentationNote": "The page places the round verse marker ٤١ between the two connected Quranic excerpts and a rosette at the end; the marker position is preserved in printedTextCandidate.",
+          "fullyVowelledTextCandidate": "اذْكُرُوا اللَّهَ ذِكْرًا كَثِيرًا ۝ وَسَبِّحُوهُ بُكْرَةً وَأَصِيلًا"
+        },
+        {
+          "number": 8,
+          "sourceTextCandidate": "خلقكم من نفس واحدة وخلق منها زوجها وبث منهما رجالا كثيرا ونساء",
+          "translationCandidate": "He created you from a single soul, created from it its mate, and spread from the two of them many men and women.",
+          "printedTextCandidate": "خَلَقَكُمْ مِّنْ نَّفْسٍ وَّاحِدَةٍ وَّخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالًا كَثِيرًا وَّنِسَاءً",
+          "sourcePdfPage": 19,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "presentationNote": "The excerpt continues across two printed lines and ends with the Quranic rosette/verse marker on the page; line wrapping is not part of the Arabic wording.",
+          "fullyVowelledTextCandidate": "خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالًا كَثِيرًا وَنِسَاءً"
+        }
+      ]
+    },
+    {
+      "number": 60,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "الكلمة الطيبة صدقة",
+          "translationCandidate": "A good word is charity.",
+          "sourceAttributionCandidate": "البخاري",
+          "reviewNote": "Exercise 60 begins on PDF p. 19 and continues on p. 20; item 1 is the page-19 line. Exact source marks and attribution remain pending image review.",
+          "sourcePdfPage": 19,
+          "fullyVowelledTextCandidate": "الْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ",
+          "printedTextCandidate": "«الْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ»",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "presentationNote": "The scan prints Arabic quotation marks and the separate [البخاري] source label."
+        },
+        {
+          "number": 2,
+          "sourcePdfPage": 20,
+          "sourceTextCandidate": "وخالق الناس بخلق حسن. [الترمذي]",
+          "fullyVowelledTextCandidate": "وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ",
+          "translationCandidate": "And treat people with good character.",
+          "sourceAttributionCandidate": "الترمذي",
+          "reviewNote": "The scan appears to print kasra on the final سِ in النّاسِ, while the imperative خَالِقِ takes a direct object in the accusative. Preserve the print exactly and keep the grammatical learning form separately.",
+          "printedTextCandidate": "وَخَالِقِ النّاسِ بِخُلُقٍ حَسَنٍ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          }
+        },
+        {
+          "number": 3,
+          "sourcePdfPage": 20,
+          "sourceTextCandidate": "لا يلدغ المؤمن من جحر واحد مرتين",
+          "fullyVowelledTextCandidate": "لَا يُلْدَغُ الْمُؤْمِنُ مِنْ جُحْرٍ وَاحِدٍ مَرَّتَيْنِ",
+          "translationCandidate": "A believer is not stung twice from one hole.",
+          "sourceAttributionCandidate": "البخاري ومسلم",
+          "reviewNote": "The high-resolution page 20 scan confirms the passive damma on يُـ. The earlier active candidate يَلْدَغُ was corrected.",
+          "printedTextCandidate": "«لَا يُلْدَغُ الْمُؤْمِنُ مِنْ جُحْرٍ وَاحِدٍ مَرَّتَيْنِ»",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "presentationNote": "The scan prints Arabic quotation marks and the separate [البخاري ومسلم] label. The verb is passive يُلْدَغُ; an earlier draft incorrectly used the active form."
+        }
+      ]
+    }
+  ]
+}

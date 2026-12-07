@@ -1,0 +1,56 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPages": [
+      43
+    ],
+    "sourceTextStatus": "page-image-checked-partial-harakat-preserved",
+    "fullyVowelledTextStatus": "full-reading-candidates-grammar-reviewed",
+    "translationStatus": "translations-reviewed",
+    "note": "Two review-only Hadith candidates on PDF page 43, transcribed against the image. Printed marks and added full vowelization remain separate. Not imported by the website."
+  },
+  "unit": "Unit 7 — Miscellaneous",
+  "exercise": {
+    "number": 96,
+    "title": "Exercise 96 — Hadith",
+    "sourcePdfPage": 43,
+    "review": {
+      "visualTranscription": "checked",
+      "printedHarakat": "checked",
+      "addedVowelization": "checked",
+      "translation": "checked",
+      "printedAttribution": "checked",
+      "notes": "Both numbered lines, partial printed harakat, punctuation, and attributions were checked against PDF page 43. This draft is not loaded by the site."
+    },
+    "items": [
+      {
+        "number": 1,
+        "sourceTextCandidate": "إن الشّيطان يجري من الإنسان مجرى الدم. [البخاري ومسلم]",
+        "fullyVowelledTextCandidate": "إِنَّ الشَّيْطَانَ يَجْرِي مِنَ الْإِنْسَانِ مَجْرَى الدَّمِ.",
+        "translationCandidate": "Satan flows through a person as blood flows.",
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "PDF page 43 prints a shadda on ش in الشيطان and no other visible vowel marks in the quoted line; that shadda is preserved in the source field."
+        }
+      },
+      {
+        "number": 2,
+        "sourceTextCandidate": "اعتدلوا في السُّجود، ولا يبسط أَحَدكم ذِراعيه انبِسَاط الكَلْب. [البخاري ومسلم]",
+        "fullyVowelledTextCandidate": "اِعْتَدِلُوا فِي السُّجُودِ، وَلَا يَبْسُطْ أَحَدُكُمْ ذِرَاعَيْهِ انْبِسَاطَ الْكَلْبِ.",
+        "translationCandidate": "Keep your posture balanced in prostration, and do not spread your forearms like a dog.",
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "Partial marks were compared with the page image and preserved in sourceTextCandidate: السُّجود, أَحَدكم, ذِراعيه, انبِسَاط, and الكَلْب. Full grammatical endings are supplied only in the separate reading candidate."
+        }
+      }
+    ]
+  }
+}

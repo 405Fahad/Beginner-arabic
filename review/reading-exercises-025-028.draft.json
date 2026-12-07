@@ -1,0 +1,292 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPages": [
+      9,
+      10
+    ],
+    "sourceTextStatus": "page-image-checked for Exercises 26–28; Exercise 27 source sentence and visible marks verified",
+    "fullyVowelledTextStatus": "learning candidates reviewed; table answer key still requires instructor review",
+    "translationStatus": "Exercise 28 translations reviewed; generated answer prompts not applicable",
+    "note": "Review-only draft. Exercise 26 direction is active to passive. Exercise 27 table layout was checked and its blank cells are preserved; its answer key remains pending instructor review because the two-object verb has repeated مفعول به operations. Exercise 28 source lines and translations were compared with page 10.",
+    "pdfPage": 10
+  },
+  "exercises": [
+    {
+      "number": 25,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "The poor were given zakat.",
+          "arabicAnswerCandidate": "أُعْطِيَ الْفُقَرَاءُ زَكَاةً.",
+          "reviewNote": "Passive construction and intended recipient case require checking against the book's model.",
+          "sourcePdfPage": 9,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against PDF page 9; Arabic answer independently checked for passive voice and case."
+          }
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "The mother was given a child.",
+          "arabicAnswerCandidate": "أُعْطِيَتِ الْأُمُّ وَلَدًا.",
+          "sourcePdfPage": 9,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against PDF page 9; Arabic answer independently checked for passive voice and case."
+          }
+        },
+        {
+          "number": 3,
+          "sourcePrompt": "The children are taught the Quran.",
+          "arabicAnswerCandidate": "يُعَلَّمُ الْأَوْلَادُ الْقُرْآنَ.",
+          "sourcePdfPage": 10,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against PDF page 10; Arabic answer independently checked for passive voice and case."
+          }
+        },
+        {
+          "number": 4,
+          "sourcePrompt": "The disbelievers were warned of the fire.",
+          "arabicAnswerCandidate": "أُنْذِرَ الْكَافِرُونَ النَّارَ.",
+          "reviewNote": "Check whether workbook intends a one-object or two-object passive analysis.",
+          "sourcePdfPage": 10,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against PDF page 10; Arabic answer independently checked for passive voice and case."
+          }
+        }
+      ],
+      "sourcePdfPage": [
+        9,
+        10
+      ]
+    },
+    {
+      "number": 26,
+      "direction": "Rewrite the following by changing فِعْلٌ مَعْلُومٌ into فِعْلٌ مَجْهُولٌ",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "لا يظلم الله الناس",
+          "answerCandidate": "لَا يُظْلَمُ النَّاسُ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 10 image. Exercise 26 changes the active verb into the passive; the Arabic answer candidate was checked separately."
+          },
+          "fullyVowelledTextCandidate": "لَا يَظْلِمُ اللَّهُ النَّاسَ",
+          "translationCandidate": "Allah does not wrong the people."
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "قبِل الله العُمْرَة",
+          "answerCandidate": "قُبِلَتِ الْعُمْرَةُ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 10 image. Exercise 26 changes the active verb into the passive; the Arabic answer candidate was checked separately."
+          },
+          "fullyVowelledTextCandidate": "قَبِلَ اللَّهُ الْعُمْرَةَ",
+          "translationCandidate": "Allah accepted the ‘umrah."
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "تفهم البنات الدرس",
+          "answerCandidate": "يُفْهَمُ الدَّرْسُ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "The enlarged PDF page 10 image shows this line unmarked; source wording and absence of printed harakat were checked."
+          },
+          "printedTextCandidate": "تفهم البنات الدرس",
+          "fullyVowelledCandidate": "تَفْهَمُ الْبَنَاتُ الدَّرْسَ",
+          "fullyVowelledTextCandidate": "تَفْهَمُ الْبَنَاتُ الدَّرْسَ",
+          "translationCandidate": "The girls understand the lesson."
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "شرِبت فاطِمَة زَمزم",
+          "answerCandidate": "شُرِبَ زَمْزَمُ.",
+          "reviewNote": "Proper name Zamzam may be indeclinable/treated as a name; verify workbook's expected marking.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 10 image. Exercise 26 changes the active verb into the passive; the Arabic answer candidate was checked separately."
+          },
+          "fullyVowelledTextCandidate": "شَرِبَتْ فَاطِمَةُ زَمْزَمَ",
+          "translationCandidate": "Fatimah drank Zamzam water."
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "direction": "Complete the table below by rewriting the sentences in accordance with the information given",
+      "items": [
+        {
+          "number": 1,
+          "tableOperations": [
+            "فَاعِلٌ as Pronoun",
+            "مَفْعُولٌ بِهِ and فَاعِلٌ as Pronoun",
+            "مَفْعُولٌ بِهِ as Pronoun",
+            "فِعْلٌ مَجْهُولٌ",
+            "نَائِبُ الْفَاعِلِ as Pronoun",
+            "نَائِبُ الْفَاعِلِ and مَفْعُولٌ بِهِ as Pronoun",
+            "مَفْعُولٌ بِهِ as Pronoun"
+          ],
+          "reviewNote": "The printed table's row/column alignment and operation sequence must be checked against the page image before producing any answers.",
+          "sourcePdfPage": 10
+        }
+      ],
+      "sourceTextCandidate": "عَلَّمَتِ الْمُعَلِّمَتَانِ الْبَنِينَ السُّورَتَيْنِ",
+      "tableStructureCandidate": {
+        "columnCount": 3,
+        "rowCount": 8,
+        "rowOrder": [
+          {
+            "row": 1,
+            "operation": "فِعْلٌ مَعْلُومٌ",
+            "containsPrintedSentence": true
+          },
+          {
+            "row": 2,
+            "operation": "فَاعِلٌ as Pronoun"
+          },
+          {
+            "row": 3,
+            "operation": "مَفْعُولٌ بِهِ and فَاعِلٌ as Pronoun"
+          },
+          {
+            "row": 4,
+            "operation": "مَفْعُولٌ بِهِ as Pronoun"
+          },
+          {
+            "row": 5,
+            "operation": "فِعْلٌ مَجْهُولٌ"
+          },
+          {
+            "row": 6,
+            "operation": "نَائِبُ الْفَاعِلِ as Pronoun"
+          },
+          {
+            "row": 7,
+            "operation": "نَائِبُ الْفَاعِلِ and مَفْعُولٌ بِهِ as Pronoun"
+          },
+          {
+            "row": 8,
+            "operation": "مَفْعُولٌ بِهِ as Pronoun"
+          }
+        ]
+      },
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "tableStructure": "checked",
+        "answerKey": "pending-grammar-review",
+        "notes": "The printed sentence and every visible mark were checked against the enlarged PDF page 10 image. It is already fully vowelled in print; the exact source is recorded once at exercise level. The 3-column/8-row table and operation order were checked separately. Blank student answer cells remain blank, and the answer key remains pending instructor review. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+      },
+      "reviewNote": "The verb عَلَّمَ takes two objects in this sentence. The printed table repeats مَفْعُولٌ بِهِ as Pronoun, so the specific object targeted in each row needs teacher review before adding answers.",
+      "sourcePdfPage": 10,
+      "printedTextCandidate": "عَلَّمَتِ الْمُعَلِّمَتَانِ الْبَنِينَ السُّورَتَيْنِ",
+      "fullyVowelledTextCandidate": "عَلَّمَتِ الْمُعَلِّمَتَانِ الْبَنِينَ السُّورَتَيْنِ",
+      "translationCandidate": "The two female teachers taught the boys the two surahs."
+    },
+    {
+      "number": 28,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "ينامُ النّاس ليلا",
+          "translationCandidate": "People sleep at night.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source wording and order compared with PDF page 10; source-visible marks remain separate from the fully vowelled learning candidate."
+          },
+          "fullyVowelledTextCandidate": "يَنَامُ النَّاسُ لَيْلًا"
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "اِسْتَيْقَظَت الأمّ صَباحا",
+          "translationCandidate": "The mother woke up in the morning.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source wording and order compared with PDF page 10; source-visible marks remain separate from the fully vowelled learning candidate."
+          },
+          "fullyVowelledTextCandidate": "اِسْتَيْقَظَتِ الْأُمُّ صَبَاحًا"
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "ينامون ليلا ويعملون نهارا",
+          "translationCandidate": "They sleep at night and work during the day.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source wording and order compared with PDF page 10; source-visible marks remain separate from the fully vowelled learning candidate."
+          },
+          "fullyVowelledTextCandidate": "يَنَامُونَ لَيْلًا وَيَعْمَلُونَ نَهَارًا"
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "صام الطِّفْل يوْمًا وصامت البنت يومين",
+          "translationCandidate": "The boy fasted for one day, and the girl fasted for two days.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Visible partial marks checked against the enlarged PDF page 10 image; the complete learning vowelization is separate."
+          },
+          "printedTextCandidate": "صام الطِّفْل يوْمًا وصامت البنت يومين",
+          "fullyVowelledCandidate": "صَامَ الطِّفْلُ يَوْمًا وَصَامَتِ الْبِنْتُ يَوْمَيْنِ."
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "سافَر الأب أَمْسِ، وسافرت الجَدّة اليوم ويسافر الأولاد غَدا",
+          "translationCandidate": "The father travelled yesterday, the grandmother travelled today, and the boys will travel tomorrow.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Visible partial marks checked against the enlarged PDF page 10 image; the complete learning vowelization is separate."
+          },
+          "printedTextCandidate": "سافَر الأب أَمْسِ، وسافرت الجَدّة اليوم ويسافر الأولاد غَدا",
+          "fullyVowelledCandidate": "سَافَرَ الْأَبُ أَمْسِ، وَسَافَرَتِ الْجَدَّةُ الْيَوْمَ، وَيُسَافِرُ الْأَوْلَادُ غَدًا."
+        }
+      ]
+    }
+  ]
+}

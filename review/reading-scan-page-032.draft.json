@@ -1,0 +1,59 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 32,
+    "sourceType": "image-only Arabic content",
+    "status": "review-only; not imported by the website",
+    "note": "The enlarged PDF page image and PDF text-layer glyphs confirm the letters, punctuation, and partial printed harakat. Line 1 has the printed shadda in ربّاك and أمّ, plus ḍamma and shadda in بحُبّ; these are retained in sourceTextCandidate. Line 2 prints وآثر without a final alif and has no visible harakat; this source form is retained. The separate full-vowelization candidate keeps the printed singular, while a dual وَآثَرَا remains an unapproved correction hypothesis. Both line translations and added-vowelization candidates have been reviewed."
+  },
+  "unit": "Unit 5",
+  "entries": [
+    {
+      "visualOrder": 1,
+      "type": "reflection-question",
+      "sourceTextCandidate": "ربّاك أبوك وأمّك بحُبّ عميق ورجاء كبير، فكيف تعصيهما؟",
+      "fullyVowelledTextCandidate": "رَبَّاكَ أَبُوكَ وَأُمُّكَ بِحُبٍّ عَمِيقٍ وَرَجَاءٍ كَبِيرٍ، فَكَيْفَ تَعْصِيهِمَا؟",
+      "translationCandidate": "Your father and mother raised you with deep love and great hope, so how could you disobey them?",
+      "sourcePdfPage": 32,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "wordingReview": "checked"
+      },
+      "reviewNote": "Source wording, punctuation, and the printed partial harakat on ربّاك, أمّ, and حُبّ checked against the enlarged image and glyph text layer. The proposed full vocalization still needs grammar review.",
+      "vowelizationReviewNote": "The proposed full vocalization is grammatical and checked against the sentence context: رَبَّاكَ is a past-tense verb with أَبُوكَ وَأُمُّكَ as its subject, followed by the prepositional phrase بِحُبٍّ عَمِيقٍ وَرَجَاءٍ كَبِيرٍ."
+    },
+    {
+      "visualOrder": 2,
+      "type": "reflection-question",
+      "sourceTextCandidate": "وآثر راحتك على راحتهما وأنت صغير، فكيف تؤثر أصدقاءك عليهما وأنت كبير؟",
+      "fullyVowelledTextCandidate": "وَآثَرَ رَاحَتَكَ عَلَى رَاحَتِهِمَا وَأَنْتَ صَغِيرٌ، فَكَيْفَ تُؤْثِرُ أَصْدِقَاءَكَ عَلَيْهِمَا وَأَنْتَ كَبِيرٌ؟",
+      "translationCandidate": "He put your comfort before theirs when you were young, so how could you put your friends before them now that you are grown?",
+      "sourcePdfPage": 32,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "wordingReview": "checked"
+      },
+      "reviewNote": "Source wording and punctuation checked against the enlarged page image; the printed singular وَآثَرَ is retained. The dual وَآثَرَا remains a separate, unapproved grammar hypothesis.",
+      "vowelizationReviewNote": "The page prints وَآثَر without a final alif, so the learning vocalization keeps the singular وَآثَرَ. A dual وَآثَرَا would change the printed form and remains only an unapproved correction hypothesis; the omitted subject is not named explicitly.",
+      "translationReviewNote": "Revised to preserve the printed singular verb وَآثَرَ. “He” keeps the omitted subject singular; راحتهما and عليهما refer to the two parents in context.",
+      "sourceFormHypotheses": [
+        {
+          "candidate": "وَآثَرَ",
+          "status": "selected-literal-vocalization",
+          "note": "Matches the printed letters وآثر, which has no final alif."
+        },
+        {
+          "candidate": "وَآثَرَا",
+          "status": "unapproved-correction-hypothesis",
+          "note": "A dual reading would change the printed letter sequence and should not replace the source transcription."
+        }
+      ]
+    }
+  ]
+}

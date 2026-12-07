@@ -1,0 +1,373 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 9,
+    "sourceTextStatus": "page-image-checked; source marks and page continuation recorded",
+    "fullyVowelledTextStatus": "candidate vowelization reviewed; corrections made to Exercise 23 present-tense lines",
+    "translationStatus": "translations and Arabic answers reviewed; Exercise 23 multiple-object item retained with a note",
+    "note": "Review-only draft. Page 9 source text was compared with its image and positioned text layer. Exercise 22 items 3–6 were reordered to match print. Exercise 23 items 2 and 4 are present tense in the workbook and have been corrected. Exercise 25 continues from PDF page 9 onto page 10. Nothing is loaded into public study content."
+  },
+  "exercises": [
+    {
+      "number": 20,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "جعل الله الأنبياء أَئِمَّة",
+          "fullyVowelledCandidate": "جَعَلَ اللَّهُ الْأَنْبِيَاءَ أَئِمَّةً.",
+          "translationCandidate": "Allah made the Prophets leaders.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 9 image and positioned glyph layer. Visible shadda/fatha marks are preserved; unmarked words remain unvowelled in sourceTextCandidate."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "وعد الله المؤمنين جَنّات",
+          "fullyVowelledCandidate": "وَعَدَ اللَّهُ الْمُؤْمِنِينَ جَنَّاتٍ.",
+          "translationCandidate": "Allah promised the believers gardens.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 9 image and positioned glyph layer. Visible shadda/fatha marks are preserved; unmarked words remain unvowelled in sourceTextCandidate."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "أنذر الرّسل الكافرين النّار",
+          "fullyVowelledCandidate": "أَنْذَرَ الرُّسُلُ الْكَافِرِينَ النَّارَ.",
+          "translationCandidate": "The messengers warned the disbelievers of the Fire.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 9 image and positioned glyph layer. Visible shadda/fatha marks are preserved; unmarked words remain unvowelled in sourceTextCandidate."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "علّم محمد ﷺ النّاس القرآن",
+          "fullyVowelledCandidate": "عَلَّمَ مُحَمَّدٌ ﷺ النَّاسَ الْقُرْآنَ.",
+          "translationCandidate": "Muhammad ﷺ taught the people the Qur'an.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 9 image and positioned glyph layer. Visible shadda/fatha marks are preserved; unmarked words remain unvowelled in sourceTextCandidate."
+          }
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "The rich give the poor zakat.",
+          "arabicAnswerCandidate": "يُعْطِي الْأَغْنِيَاءُ الْفُقَرَاءَ زَكَاةً.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response candidate reviewed for grammar and meaning."
+          }
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "Allah provided the scholar knowledge.",
+          "arabicAnswerCandidate": "رَزَقَ اللَّهُ الْعَالِمَ عِلْمًا.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response candidate reviewed for grammar and meaning."
+          }
+        },
+        {
+          "number": 3,
+          "sourcePrompt": "Musa (peace be upon him) showed the nation the path.",
+          "arabicAnswerCandidate": "أَرَى مُوسَى الْقَوْمَ الطَّرِيقَ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response candidate reviewed for grammar and meaning."
+          }
+        },
+        {
+          "number": 4,
+          "sourcePrompt": "The Prophets gave the people glad tidings of Jannah.",
+          "arabicAnswerCandidate": "بَشَّرَ الْأَنْبِيَاءُ النَّاسَ بِالْجَنَّةِ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response candidate reviewed for grammar and meaning."
+          }
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "direction": "Rewrite by replacing the مَفْعُولٌ بِهِ with a pronoun",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "سمِعتُ الْبَنَات",
+          "answerCandidate": "سَمِعْتُهُنَّ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 9 image and positioned glyph layer; the pronoun answer is grammar-checked."
+          },
+          "fullyVowelledTextCandidate": "سَمِعْتُ الْبَنَاتِ",
+          "translationCandidate": "I heard the girls."
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "أسمَع الْبِنْتَيْن",
+          "answerCandidate": "أَسْمَعُهُمَا.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Printed wording and every visible mark were checked against the enlarged PDF page 9 image. This source transcription remains separate from the proposed answer."
+          },
+          "printedTextCandidate": "أسمَع الْبِنْتَيْن",
+          "fullyVowelledTextCandidate": "أَسْمَعُ الْبِنْتَيْنِ",
+          "translationCandidate": "I hear the two girls."
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "أعرِف أَحْمَد",
+          "answerCandidate": "أَعْرِفُهُ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 9 image and positioned glyph layer; the pronoun answer is grammar-checked."
+          },
+          "fullyVowelledTextCandidate": "أَعْرِفُ أَحْمَدَ",
+          "translationCandidate": "I know Ahmad."
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "أَرَى الأَوْلَاد",
+          "answerCandidate": "أَرَاهُمْ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Printed wording and every visible mark were checked against the enlarged PDF page 9 image. This source transcription remains separate from the proposed answer."
+          },
+          "printedTextCandidate": "أَرَى الأَوْلَاد",
+          "fullyVowelledTextCandidate": "أَرَى الْأَوْلَادَ",
+          "translationCandidate": "I see the boys."
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "رأيتُ الْمُسْلِمِينَ",
+          "answerCandidate": "رَأَيْتُهُمْ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 9 image and positioned glyph layer; the pronoun answer is grammar-checked."
+          },
+          "fullyVowelledTextCandidate": "رَأَيْتُ الْمُسْلِمِينَ",
+          "translationCandidate": "I saw the Muslims."
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "رأيتُ الْكَعْبَة",
+          "answerCandidate": "رَأَيْتُهَا.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Printed wording and every visible mark were checked against the enlarged PDF page 9 image. This source transcription remains separate from the proposed answer."
+          },
+          "printedTextCandidate": "رأيتُ الْكَعْبَة",
+          "fullyVowelledTextCandidate": "رَأَيْتُ الْكَعْبَةَ",
+          "translationCandidate": "I saw the Ka‘bah."
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "direction": "Rewrite by replacing the مَفْعُولُ بِهِ and فَاعِل with pronouns",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "نَصَرَ الْأَوْلَادُ الْأُمَّ",
+          "answerCandidate": "نَصَرُوهَا.",
+          "reviewNote": null,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source wording and tense checked against the image. Pronoun replacements were checked for subject/object reference and verb agreement. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "نَصَرَ الْأَوْلَادُ الْأُمَّ",
+          "translationCandidate": "The boys helped the mother."
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "تَنْصُرُ الْبِنْتَانِ الْجَدَّ",
+          "answerCandidate": "تَنْصُرَانِهِ.",
+          "reviewNote": null,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Printed wording and every visible mark were checked against the enlarged PDF page 9 image. This source transcription remains separate from the proposed answer."
+          },
+          "printedTextCandidate": "تَنْصُرُ الْبِنْتَانِ الْجَدَّ",
+          "fullyVowelledTextCandidate": "تَنْصُرُ الْبِنْتَانِ الْجَدَّ.",
+          "translationCandidate": "The two girls help the grandfather."
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "سَمِعَ الرَّجُلُ الْمُؤْمِنِينَ",
+          "answerCandidate": "سَمِعَهُمْ.",
+          "reviewNote": null,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source wording and tense checked against the image. Pronoun replacements were checked for subject/object reference and verb agreement. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "سَمِعَ الرَّجُلُ الْمُؤْمِنِينَ",
+          "translationCandidate": "The man heard the believers."
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "تَسْمَعُ الْبَنَاتُ الْمُعَلِّمَاتِ",
+          "answerCandidate": "يَسْمَعْنَهُنَّ.",
+          "reviewNote": null,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Printed wording and every visible mark were checked against the enlarged PDF page 9 image. This source transcription remains separate from the proposed answer."
+          },
+          "printedTextCandidate": "تَسْمَعُ الْبَنَاتُ الْمُعَلِّمَاتِ",
+          "fullyVowelledTextCandidate": "تَسْمَعُ الْبَنَاتُ الْمُعَلِّمَاتِ.",
+          "translationCandidate": "The girls hear the female teachers."
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "عَلَّمَ أَحْمَدُ طَلْحَةَ الْقُرْآنَ",
+          "answerCandidate": "عَلَّمَهُ الْقُرْآنَ.",
+          "reviewNote": "The sentence has two objects; this answer replaces طلحة with a pronoun and keeps القرآن. Confirm which object the workbook expects to replace.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source wording and tense checked against the image. The sentence has two objects; this answer replaces طلحة with a pronoun and keeps القرآن. Confirm which object the workbook expects to replace. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "عَلَّمَ أَحْمَدُ طَلْحَةَ الْقُرْآنَ",
+          "translationCandidate": "Ahmad taught Talhah the Qur’an."
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "يُعَلِّمُ الرَّجُلُ الْبَنَاتِ",
+          "answerCandidate": "يُعَلِّمُهُنَّ.",
+          "reviewNote": null,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source wording and tense checked against the image. Pronoun replacements were checked for subject/object reference and verb agreement. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "يُعَلِّمُ الرَّجُلُ الْبَنَاتِ",
+          "translationCandidate": "The man teaches the girls."
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "قُبِل الحجّ",
+          "fullyVowelledCandidate": "قُبِلَ الْحَجُّ.",
+          "translationCandidate": "Hajj was accepted.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 9 image and positioned glyph layer; visible partial harakat are kept separately from the fully vowelled learning form."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "مُحِقَت البركة",
+          "fullyVowelledCandidate": "مُحِقَتِ الْبَرَكَةُ.",
+          "translationCandidate": "The blessing was wiped out.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 9 image and positioned glyph layer; visible partial harakat are kept separately from the fully vowelled learning form."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "جُعِلت الكعبة قِبْلة",
+          "fullyVowelledCandidate": "جُعِلَتِ الْكَعْبَةُ قِبْلَةً.",
+          "translationCandidate": "The Ka'bah was made a direction of prayer.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 9 image and positioned glyph layer; visible partial harakat are kept separately from the fully vowelled learning form."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "سُمِّيَتِ الفاتحة الشِّفاء",
+          "fullyVowelledCandidate": "سُمِّيَتِ الْفَاتِحَةُ الشِّفَاءَ.",
+          "translationCandidate": "Al-Fatihah was named the cure.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 9 image and positioned glyph layer; visible partial harakat are kept separately from the fully vowelled learning form."
+          }
+        }
+      ]
+    }
+  ]
+}

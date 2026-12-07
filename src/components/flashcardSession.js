@@ -35,6 +35,7 @@ export function createFlashcardSession(options) {
     let arabicFront = Boolean(options.initialArabicFront);
     let touchStartX = null;
     let touchStartY = null;
+    let lastRenderedCardId = null;
 
     function getProgressSets() {
         const state = getDeckProgress ? getDeckProgress() : { masteredIds: [], reviewIds: [] };
@@ -55,6 +56,11 @@ export function createFlashcardSession(options) {
         if (reviewEl) reviewEl.textContent = String(remainingCount);
         if (progressFillEl) progressFillEl.style.width = `${percent}%`;
         if (progressLabelEl) progressLabelEl.textContent = `${percent}% mastered`;
+        const progressContainer = progressFillEl?.closest('[role="progressbar"]');
+        if (progressContainer) {
+            progressContainer.setAttribute('aria-valuenow', String(percent));
+            progressContainer.setAttribute('aria-valuetext', `${percent}% mastered`);
+        }
         if (counterEl) {
             if (!allCards.length) counterEl.textContent = '0 cards';
             else if (!activeDeck.length) counterEl.textContent = 'Complete';
@@ -80,12 +86,22 @@ export function createFlashcardSession(options) {
                 ...metrics
             });
         }
+        if (card?.id !== lastRenderedCardId) {
+            lastRenderedCardId = card?.id || null;
+            options.onCurrentCardChange?.(lastRenderedCardId);
+        }
+    }
+
+    function restoreCurrentIndex() {
+        const savedId = options.getResumeCardId?.();
+        const savedIndex = savedId ? activeDeck.findIndex(card => card.id === savedId) : -1;
+        currentIndex = savedIndex >= 0 ? savedIndex : 0;
     }
 
     function rebuildDeck() {
         const { masteredSet } = getProgressSets();
         activeDeck = allCards.filter(card => !masteredSet.has(card.id));
-        currentIndex = 0;
+        restoreCurrentIndex();
         isFlipped = false;
         render();
     }

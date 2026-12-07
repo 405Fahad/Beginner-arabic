@@ -1,0 +1,344 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 5,
+    "sourceTextStatus": "Exercises 10–12 checked against page-image text; Exercise 13 wording checked and its print-harakat inventory remains open",
+    "fullyVowelledTextStatus": "answer and learning forms reviewed for Exercises 10–13",
+    "translationStatus": "Exercise 13 English translations reviewed",
+    "note": "Review-only draft. Exercises 10–12 are fully marked in print and were checked against PDF page 5; their pronoun-substitution answer candidates are separately checked. Exercise 13 wording and translation candidates are reviewed, but the source has partial printed marks that still need a per-mark inventory. Exercises 11 and 12 are repeated in the book and remain separate."
+  },
+  "exercises": [
+    {
+      "number": 10,
+      "direction": "Rewrite by changing the مُبْتَدَأ to a pronoun",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "الْوَلَدُ صَادِقٌ",
+          "answerCandidate": "هُوَ صَادِقٌ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source phrase and all visible printed harakat compared with PDF page 5. The answerCandidate is a separately checked pronoun-substitution response. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "الْوَلَدُ صَادِقٌ",
+          "translationCandidate": "The boy is truthful."
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "الْبَنَاتُ صَادِقَاتٌ",
+          "answerCandidate": "هُنَّ صَادِقَاتٌ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source phrase and all visible printed harakat compared with PDF page 5. The answerCandidate is a separately checked pronoun-substitution response. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "الْبَنَاتُ صَادِقَاتٌ",
+          "translationCandidate": "The girls are truthful."
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "الْأَوْلَادُ صَادِقُونَ",
+          "answerCandidate": "هُمْ صَادِقُونَ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source phrase and all visible printed harakat compared with PDF page 5. The answerCandidate is a separately checked pronoun-substitution response. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "الْأَوْلَادُ صَادِقُونَ",
+          "translationCandidate": "The boys are truthful."
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "الْوَلَدَانِ صَادِقَانِ",
+          "answerCandidate": "هُمَا صَادِقَانِ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source phrase and all visible printed harakat compared with PDF page 5. The answerCandidate is a separately checked pronoun-substitution response. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "الْوَلَدَانِ صَادِقَانِ",
+          "translationCandidate": "The two boys are truthful."
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "الْبِنْتَانِ صَادِقَتَانِ",
+          "answerCandidate": "هُمَا صَادِقَتَانِ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source phrase and all visible printed harakat compared with PDF page 5. The answerCandidate is a separately checked pronoun-substitution response. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "الْبِنْتَانِ صَادِقَتَانِ",
+          "translationCandidate": "The two girls are truthful."
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "الْبِنْتُ صَادِقَةٌ",
+          "answerCandidate": "هِيَ صَادِقَةٌ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source phrase and all visible printed harakat compared with PDF page 5. The answerCandidate is a separately checked pronoun-substitution response. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "الْبِنْتُ صَادِقَةٌ",
+          "translationCandidate": "The girl is truthful."
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "direction": "Rewrite by changing the اِسْم to a pronoun",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "لَيْسَتِ الْبِنْتَانِ كَاذِبَتَيْنِ",
+          "answerCandidate": "لَيْسَتَا كَاذِبَتَيْنِ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source phrase and all visible printed harakat compared with PDF page 5. The answerCandidate is a separately checked pronoun-substitution response. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "لَيْسَتِ الْبِنْتَانِ كَاذِبَتَيْنِ",
+          "translationCandidate": "The two girls are not liars."
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "لَيْسَتِ الْبِنْتُ كَاذِبَةً",
+          "answerCandidate": "لَيْسَتْ كَاذِبَةً.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source phrase and all visible printed harakat compared with PDF page 5. The answerCandidate is a separately checked pronoun-substitution response. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "لَيْسَتِ الْبِنْتُ كَاذِبَةً",
+          "translationCandidate": "The girl is not a liar."
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "كَانَ الْوَلَدُ صَادِقًا",
+          "answerCandidate": "كَانَ صَادِقًا.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source phrase and all visible printed harakat compared with PDF page 5. The answerCandidate is a separately checked pronoun-substitution response. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "كَانَ الْوَلَدُ صَادِقًا",
+          "translationCandidate": "The boy was truthful."
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "كَانَ الْأَوْلَادُ صَادِقِينَ",
+          "answerCandidate": "كَانُوا صَادِقِينَ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source phrase and all visible printed harakat compared with PDF page 5. The answerCandidate is a separately checked pronoun-substitution response. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "كَانَ الْأَوْلَادُ صَادِقِينَ",
+          "translationCandidate": "The boys were truthful."
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "لَيْسَتِ الْبَنَاتُ كَاذِبَاتٍ",
+          "answerCandidate": "لَسْنَ كَاذِبَاتٍ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source phrase and all visible printed harakat compared with PDF page 5. The answerCandidate is a separately checked pronoun-substitution response. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "لَيْسَتِ الْبَنَاتُ كَاذِبَاتٍ",
+          "translationCandidate": "The girls are not liars."
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "كَانَ الْوَلَدَانِ صَادِقَيْنِ",
+          "answerCandidate": "كَانَا صَادِقَيْنِ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source phrase and all visible printed harakat compared with PDF page 5. The answerCandidate is a separately checked pronoun-substitution response. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "كَانَ الْوَلَدَانِ صَادِقَيْنِ",
+          "translationCandidate": "The two boys were truthful."
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "direction": "Rewrite by changing the اِسْم to a pronoun",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "لَيْسَتِ الْبِنْتَانِ كَاذِبَتَيْنِ",
+          "answerCandidate": "لَيْسَتَا كَاذِبَتَيْنِ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source phrase and all visible printed harakat compared with PDF page 5. The answerCandidate is a separately checked pronoun-substitution response. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "لَيْسَتِ الْبِنْتَانِ كَاذِبَتَيْنِ",
+          "translationCandidate": "The two girls are not liars."
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "لَيْسَتِ الْبِنْتُ كَاذِبَةً",
+          "answerCandidate": "لَيْسَتْ كَاذِبَةً.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source phrase and all visible printed harakat compared with PDF page 5. The answerCandidate is a separately checked pronoun-substitution response. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "لَيْسَتِ الْبِنْتُ كَاذِبَةً",
+          "translationCandidate": "The girl is not a liar."
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "كَانَ الْوَلَدُ صَادِقًا",
+          "answerCandidate": "كَانَ صَادِقًا.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source phrase and all visible printed harakat compared with PDF page 5. The answerCandidate is a separately checked pronoun-substitution response. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "كَانَ الْوَلَدُ صَادِقًا",
+          "translationCandidate": "The boy was truthful."
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "كَانَ الْأَوْلَادُ صَادِقِينَ",
+          "answerCandidate": "كَانُوا صَادِقِينَ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source phrase and all visible printed harakat compared with PDF page 5. The answerCandidate is a separately checked pronoun-substitution response. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "كَانَ الْأَوْلَادُ صَادِقِينَ",
+          "translationCandidate": "The boys were truthful."
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "لَيْسَتِ الْبَنَاتُ كَاذِبَاتٍ",
+          "answerCandidate": "لَسْنَ كَاذِبَاتٍ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source phrase and all visible printed harakat compared with PDF page 5. The answerCandidate is a separately checked pronoun-substitution response. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "لَيْسَتِ الْبَنَاتُ كَاذِبَاتٍ",
+          "translationCandidate": "The girls are not liars."
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "كَانَ الْوَلَدَانِ صَادِقَيْنِ",
+          "answerCandidate": "كَانَا صَادِقَيْنِ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Source phrase and all visible printed harakat compared with PDF page 5. The answerCandidate is a separately checked pronoun-substitution response. The printed source is already fully vowelled; this separate learning field intentionally matches it."
+          },
+          "fullyVowelledTextCandidate": "كَانَ الْوَلَدَانِ صَادِقَيْنِ",
+          "translationCandidate": "The two boys were truthful."
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "لَيْسَتْ فَاطِمَةُ خَائِنَةً، هِيَ صَادِقَةٌ أَمِينَةٌ",
+          "translationCandidate": "Fatima is not a traitor; she is truthful and trustworthy.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared each visible mark and its absence with the enlarged PDF page 5. Printed text and full learning vowelization are stored separately."
+          },
+          "printedTextCandidate": "ليست فاطمة خائِنَة، هي صادقة أمينة",
+          "fullyVowelledTextCandidate": "لَيْسَتْ فَاطِمَةُ خَائِنَةً، هِيَ صَادِقَةٌ أَمِينَةٌ."
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "ذَلِكَ أَحْمَدُ، هُوَ شَيْخٌ، لَيْسَ شَابًّا، وَكَانَ طِفْلًا",
+          "translationCandidate": "That is Ahmad. He is a sheikh, not a young man; he was a child.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared each visible mark and its absence with the enlarged PDF page 5. Printed text and full learning vowelization are stored separately."
+          },
+          "printedTextCandidate": "ذلك أحمد، هو شيخ، ليس شابّا، وكان طفلا",
+          "fullyVowelledTextCandidate": "ذَلِكَ أَحْمَدُ، هُوَ شَيْخٌ، لَيْسَ شَابًّا، وَكَانَ طِفْلًا."
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "الْإِسْلَامُ دِينٌ، وَهُوَ الصِّرَاطُ الْمُسْتَقِيمُ، وَإِنَّهُ الْحَقُّ، وَإِنَّ الشِّرْكَ بَاطِلٌ",
+          "translationCandidate": "Islam is a religion, and it is the straight path. It is the truth, and indeed polytheism is falsehood.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared each visible mark and its absence with the enlarged PDF page 5. Printed text and full learning vowelization are stored separately."
+          },
+          "printedTextCandidate": "الإسلام دين، وهو الصّراط المستقيم، وإنّه الحقّ، وإنّ الشّرك باطل",
+          "fullyVowelledTextCandidate": "الْإِسْلَامُ دِينٌ، وَهُوَ الصِّرَاطُ الْمُسْتَقِيمُ، وَإِنَّهُ الْحَقُّ، وَإِنَّ الشِّرْكَ بَاطِلٌ."
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "هَذَا مَسْجِدٌ، هُوَ كَبِيرٌ، لَيْسَ صَغِيرًا، وَذَلِكَ بَيْتٌ، إِنَّهُ صَغِيرٌ، لَيْسَ كَبِيرًا",
+          "translationCandidate": "This is a mosque. It is large, not small. That is a house. It is small, not large.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared each visible mark and its absence with the enlarged PDF page 5. Printed text and full learning vowelization are stored separately."
+          },
+          "printedTextCandidate": "هذا مَسْجِد، هو كبير، ليس صغيرا، وذلك بيت، إنه صغير، ليس كبيرا",
+          "fullyVowelledTextCandidate": "هَذَا مَسْجِدٌ، هُوَ كَبِيرٌ، لَيْسَ صَغِيرًا، وَذَلِكَ بَيْتٌ، إِنَّهُ صَغِيرٌ، لَيْسَ كَبِيرًا."
+        }
+      ]
+    }
+  ]
+}

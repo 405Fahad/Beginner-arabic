@@ -1,0 +1,304 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPages": [
+      23,
+      24
+    ],
+    "sourceTextStatus": "page-image-checked-with-continuation-corrections; remaining marks pending",
+    "fullyVowelledTextStatus": "candidate-needs-grammar-review",
+    "translationStatus": "candidate-needs-review",
+    "note": "Review-only. Exercise 71 item 4 continues on page 23 without a new item number. Exercise 74 item 4 continues onto page 24. Printed text, fully vowelled learning text, and translations are maintained separately where verified; unresolved print-mark details remain open."
+  },
+  "unit": "Unit 4 — Directly Nested Sentences",
+  "exercises": [
+    {
+      "number": 71,
+      "direction": "Translate the following into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "إِنَّ الْأَعْمَالَ الصَّالِحَةَ ثَوَابُهَا مَغْفِرَةٌ وَجَنَّةٌ",
+          "translationCandidate": "Indeed, the reward of righteous deeds is forgiveness and Paradise.",
+          "printedTextCandidate": "إِنَّ الْأَعْمَالَ الصَّالِحَةَ ثَوَابُهَا مَغْفِرَةٌ وَجَنَّةٌ",
+          "fullyVowelledTextCandidate": "إِنَّ الْأَعْمَالَ الصَّالِحَةَ ثَوَابُهَا مَغْفِرَةٌ وَجَنَّةٌ",
+          "sourcePdfPage": 23,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Text and visible harakat checked against high-resolution PDF page 23. The printed line is already fully vowelled; no extra teaching marks are needed."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "الْأَغْنِيَاءُ الصَّالِحُونَ يُنْفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ",
+          "translationCandidate": "The righteous wealthy spend their wealth in the way of Allah.",
+          "printedTextCandidate": "الأغنياء الصالحون ينفقون أموالهم في سبيل الله",
+          "sourcePdfPage": 23,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "The high-resolution PDF page 23 image shows this line unmarked. The completed vowelization remains separate from the exact printed wording. The printed source is unmarked; this separate, grammar-reviewed candidate supplies the full learning vowelization."
+          },
+          "fullyVowelledTextCandidate": "الْأَغْنِيَاءُ الصَّالِحُونَ يُنْفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ"
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "كَانَ نَبِيُّنَا مُحَمَّدٌ ﷺ يَصُومُ يَوْمَ عَرَفَةَ عَاشِرَ ذِي الْحِجَّةِ وَيَوْمَ عَاشُورَاءَ تَاسِعَ مُحَرَّمٍ",
+          "translationCandidate": "Our Prophet Muhammad ﷺ used to fast on the Day of Arafah, the tenth of Dhul-Hijjah, and the Day of Ashura, the ninth of Muharram.",
+          "reviewNote": "PDF page 23 confirms this exact order: يوم عرفة عاشر ذي الحجة ويوم عاشوراء تاسع محرم. The unusual associations are retained as printed rather than silently rearranged.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared word by word with the high-resolution PDF page 23 image. The printed sequence is retained exactly: the Day of Arafah is paired with the tenth of Dhul-Hijjah, and Ashura with the ninth of Muharram. the printed line is fully vowelled"
+          },
+          "printedTextCandidate": "كَانَ نَبِيُّنَا مُحَمَّدٌ ﷺ يَصُومُ يَوْمَ عَرَفَةَ عَاشِرَ ذِي الْحِجَّةِ وَيَوْمَ عَاشُورَاءَ تَاسِعَ مُحَرَّمٍ",
+          "fullyVowelledTextCandidate": "كَانَ نَبِيُّنَا مُحَمَّدٌ ﷺ يَصُومُ يَوْمَ عَرَفَةَ عَاشِرَ ذِي الْحِجَّةِ وَيَوْمَ عَاشُورَاءَ تَاسِعَ مُحَرَّمٍ"
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "إِنَّ اللَّهَ أَرْسَلَ نُوحًا إِلَى قَوْمِهِ وَصَالِحًا إِلَى ثَمُودَ وَهُودًا إِلَى عَادٍ وَشُعَيْبًا إِلَى مَدْيَنَ وَمُوسَى إِلَى بَنِي إِسْرَائِيلَ وَمُحَمَّدًا إِلَى الْعَالَمِينَ هُدًى وَرَحْمَةً",
+          "translationCandidate": "Indeed, Allah sent Nuh to his people, Salih to Thamud, Hud to ‘Ad, Shu‘ayb to Madyan, Musa to the Children of Israel, and Muhammad to all the worlds as guidance and mercy.",
+          "reviewNote": "The continuation وَمُحَمَّدًا إِلَى الْعَالَمِينَ هُدًى وَرَحْمَةً is part of item 4 and appears on the next line without a new item marker.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution PDF page 23 image. The printed line has no Arabic vowel marks; added marks remain confined to the separate learning candidate. The continuation beginning ومحمدا is part of item 4. the printed line is unmarked The printed source is unmarked; this separate, grammar-reviewed candidate supplies the full learning vowelization."
+          },
+          "printedTextCandidate": "إن الله أرسل نوحا إلى قومه وصالحا إلى ثمود وهودا إلى عاد وشعيبا إلى مدين وموسى إلى بني إسرائيل ومحمدا إلى العالمين هدى ورحمة",
+          "fullyVowelledTextCandidate": "إِنَّ اللَّهَ أَرْسَلَ نُوحًا إِلَى قَوْمِهِ وَصَالِحًا إِلَى ثَمُودَ وَهُودًا إِلَى عَادٍ وَشُعَيْبًا إِلَى مَدْيَنَ وَمُوسَى إِلَى بَنِي إِسْرَائِيلَ وَمُحَمَّدًا إِلَى الْعَالَمِينَ هُدًى وَرَحْمَةً"
+        }
+      ]
+    },
+    {
+      "number": 72,
+      "direction": "Translate the following into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "Indeed, the shaykh gives a khutbah standing.",
+          "arabicAnswerCandidate": "إِنَّ الشَّيْخَ يُلْقِي خُطْبَةً وَهُوَ وَاقِفٌ.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 23 image; print cues and source wording are retained."
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "Indeed, those two men fast on Monday and Thursday.",
+          "arabicAnswerCandidate": "إِنَّ هَذَيْنِ الرَّجُلَيْنِ يَصُومَانِ يَوْمَ الِاثْنَيْنِ وَالْخَمِيسِ.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 23 image; print cues and source wording are retained."
+        },
+        {
+          "number": 3,
+          "sourcePrompt": "We used to write our lessons in the morning after Fajr.",
+          "arabicAnswerCandidate": "كُنَّا نَكْتُبُ دُرُوسَنَا صَبَاحًا بَعْدَ الْفَجْرِ.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 23 image; print cues and source wording are retained."
+        },
+        {
+          "number": 4,
+          "sourcePrompt": "Indeed, our Master, Nooh ۏ, lived a long live in his people.",
+          "arabicAnswerCandidate": "إِنَّ سَيِّدَنَا نُوحًا عَلَيْهِ السَّلَامُ عَاشَ طَوِيلًا فِي قَوْمِهِ.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 23 image; print cues and source wording are retained."
+        }
+      ]
+    },
+    {
+      "number": 73,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "وَاللَّهُ يَعْلَمُ أَعْمَالَكُمْ",
+          "translationCandidate": "And Allah knows your deeds.",
+          "printedTextCandidate": "وَاللّٰهُ يَعْلَمُ أَعْمَالَكُمْ",
+          "fullyVowelledTextCandidate": "وَاللَّهُ يَعْلَمُ أَعْمَالَكُمْ",
+          "printedLayoutCandidate": "Printed as Quran excerpt, item 1, with floral end markers; the excerpt and item number are laid out in the workbook's two-column block.",
+          "quranReferenceCandidate": "Muhammad 47:30 — https://quran.com/47/30",
+          "sourcePdfPage": 23,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "The excerpt, printed marks, and item placement were checked against high-resolution PDF page 23. The passage was cross-referenced with Muhammad 47:30; the workbook prints an excerpt, not the full verse. Floral end markers and item numbering are recorded separately from the Arabic text."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "إِنَّ اللَّهَ يُحِبُّ الْمُحْسِنِينَ",
+          "translationCandidate": "Indeed, Allah loves those who do good.",
+          "printedTextCandidate": "إِنَّ اللّٰهَ يُحِبُّ الْمُحْسِنِينَ",
+          "fullyVowelledTextCandidate": "إِنَّ اللَّهَ يُحِبُّ الْمُحْسِنِينَ",
+          "printedLayoutCandidate": "Printed as Quran excerpt, item 2, with floral end markers; the excerpt and item number are laid out in the workbook's two-column block.",
+          "quranReferenceCandidate": "Al-Baqarah 2:195 — https://quran.com/2/195",
+          "sourcePdfPage": 23,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "The excerpt, printed marks, and item placement were checked against high-resolution PDF page 23. The passage was cross-referenced with Al-Baqarah 2:195; the workbook prints an excerpt, not the full verse. Floral end markers and item numbering are recorded separately from the Arabic text."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "هُوَ يَقْبَلُ التَّوْبَةَ عَنْ عِبَادِهِ",
+          "translationCandidate": "He accepts repentance from His servants.",
+          "printedTextCandidate": "هُوَ يَقْبَلُ التَّوْبَةَ عَنْ عِبَادِهِ",
+          "fullyVowelledTextCandidate": "هُوَ يَقْبَلُ التَّوْبَةَ عَنْ عِبَادِهِ",
+          "printedLayoutCandidate": "Printed as Quran excerpt, item 3, with floral end markers; the excerpt and item number are laid out in the workbook's two-column block.",
+          "quranReferenceCandidate": "At-Tawbah 9:104 — https://quran.com/9/104",
+          "sourcePdfPage": 23,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "The excerpt, printed marks, and item placement were checked against high-resolution PDF page 23. The passage was cross-referenced with At-Tawbah 9:104; the workbook prints an excerpt, not the full verse. Floral end markers and item numbering are recorded separately from the Arabic text."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "وَاللَّهُ يَعْلَمُ وَأَنْتُمْ لَا تَعْلَمُونَ",
+          "translationCandidate": "And Allah knows, while you do not know.",
+          "printedTextCandidate": "وَاللّٰهُ يَعْلَمُ وَأَنْتُمْ لَا تَعْلَمُونَ",
+          "fullyVowelledTextCandidate": "وَاللَّهُ يَعْلَمُ وَأَنْتُمْ لَا تَعْلَمُونَ",
+          "printedLayoutCandidate": "Printed as Quran excerpt, item 4, with floral end markers; the excerpt and item number are laid out in the workbook's two-column block.",
+          "quranReferenceCandidate": "Al-Baqarah 2:216 — https://quran.com/2/216",
+          "sourcePdfPage": 23,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "The excerpt, printed marks, and item placement were checked against high-resolution PDF page 23. The passage was cross-referenced with Al-Baqarah 2:216; the workbook prints an excerpt, not the full verse. Floral end markers and item numbering are recorded separately from the Arabic text."
+          }
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "وَاللَّهُ يَدْعُو إِلَى الْجَنَّةِ وَالْمَغْفِرَةِ",
+          "translationCandidate": "And Allah invites to Paradise and forgiveness.",
+          "printedTextCandidate": "وَاللّٰهُ يَدْعُو إِلَى الْجَنَّةِ وَالْمَغْفِرَةِ",
+          "fullyVowelledTextCandidate": "وَاللَّهُ يَدْعُو إِلَى الْجَنَّةِ وَالْمَغْفِرَةِ",
+          "printedLayoutCandidate": "Printed as Quran excerpt, item 5, with floral end markers; the excerpt and item number are laid out in the workbook's two-column block.",
+          "quranReferenceCandidate": "Al-Baqarah 2:221 — https://quran.com/2/221",
+          "sourcePdfPage": 23,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "The excerpt, printed marks, and item placement were checked against high-resolution PDF page 23. The passage was cross-referenced with Al-Baqarah 2:221; the workbook prints an excerpt, not the full verse. Floral end markers and item numbering are recorded separately from the Arabic text."
+          }
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "وَإِنَّكَ لَتَدْعُوهُمْ إِلَى صِرَاطٍ مُسْتَقِيمٍ",
+          "translationCandidate": "And indeed, you call them to a straight path.",
+          "printedTextCandidate": "وَإِنَّكَ لَتَدْعُوهُمْ إِلَى صِرَاطٍ مُسْتَقِيمٍ",
+          "fullyVowelledTextCandidate": "وَإِنَّكَ لَتَدْعُوهُمْ إِلَى صِرَاطٍ مُسْتَقِيمٍ",
+          "printedLayoutCandidate": "Printed as Quran excerpt, item 6, with floral end markers; the excerpt and item number are laid out in the workbook's two-column block.",
+          "quranReferenceCandidate": "Al-Mu’minun 23:73 — https://quran.com/23/73",
+          "sourcePdfPage": 23,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "The excerpt, printed marks, and item placement were checked against high-resolution PDF page 23. The passage was cross-referenced with Al-Mu’minun 23:73; the workbook prints an excerpt, not the full verse. Floral end markers and item numbering are recorded separately from the Arabic text."
+          }
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "إِنَّ اللَّهَ لَيُؤَيِّدُ هَذَا الدِّينَ بِالرَّجُلِ الْفَاجِرِ",
+          "translationCandidate": "Allah indeed supports this religion through a wicked man.",
+          "sourceAttributionCandidate": "البخاري",
+          "printedTextCandidate": "«إِنَّ اللَّهَ لَيُؤَيِّدُ هَذَا الدِّينَ بِالرَّجُلِ الْفَاجِرِ»",
+          "fullyVowelledTextCandidate": "إِنَّ اللَّهَ لَيُؤَيِّدُ هَذَا الدِّينَ بِالرَّجُلِ الْفَاجِرِ",
+          "printedAttributionCandidate": "[البخاري]",
+          "reviewNote": "Restored to the printed item 1 position after comparing the complete Exercise 74 block on PDF page 23.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "The full text, printed marks, quotation marks, and [البخاري] label were checked against item 1 on PDF page 23. The candidate’s apparent full vocalization matches the marks visible in the image. This does not authenticate the hadith attribution."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "ثَلَاثُ دَعَوَاتٍ لَا تُرَدُّ: دَعْوَةُ الْوَالِدِ، وَدَعْوَةُ الصَّائِمِ، وَدَعْوَةُ الْمُسَافِرِ",
+          "translationCandidate": "Three supplications are not rejected: a parent’s supplication, a fasting person’s supplication, and a traveller’s supplication.",
+          "sourceAttributionCandidate": "البيهقي",
+          "printedTextCandidate": "«ثَلَاثُ دَعَوَاتٍ لَا تُرَدُّ، دَعْوَةُ الْوَالِدِ، وَدَعْوَةُ الصَّائِمِ وَدَعْوَةُ الْمُسَافِرِ»",
+          "fullyVowelledTextCandidate": "ثَلَاثُ دَعَوَاتٍ لَا تُرَدُّ: دَعْوَةُ الْوَالِدِ، وَدَعْوَةُ الصَّائِمِ، وَدَعْوَةُ الْمُسَافِرِ",
+          "printedAttributionCandidate": "[البيهقي]",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Item 2 wording, printed harakat, quotation marks, and [البيهقي] label were checked against PDF page 23. Hadith wording/authenticity is not authenticated by visual comparison."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "إِنَّ اللَّهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ",
+          "translationCandidate": "Allah does not look at your appearances or your wealth; rather, He looks at your hearts and your deeds.",
+          "sourceAttributionCandidate": "مسلم",
+          "reviewNote": "The high-resolution PDF page 23 image confirms this is item 3. The printed wording omits a repeated إلى before أموالكم; punctuation is preserved separately in the printed-text candidate.",
+          "printedTextCandidate": "«إِنَّ اللَّهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ، وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ، وَأَعْمَالِكُمْ»",
+          "fullyVowelledTextCandidate": "إِنَّ اللَّهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "The complete item 3, quotation marks, punctuation, and [رواه مسلم] label were checked against PDF page 23. Printed marks are retained separately from the fully-vowelled candidate. Hadith wording/authenticity is not authenticated by visual comparison."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "إن الصدق بر، وإن البر يهدي إلى الجنة، وإن الكذب فجور، وإن الفجور يهدي إلى النار",
+          "printedTextCandidate": "إِنَّ الصِّدْقَ بِرٌّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ، وَإِنَّ الْكَذِبَ فُجُورٌ، وَإِنَّ الْفُجُورَ يَهْدِي إِلَى النَّارِ",
+          "fullyVowelledTextCandidate": "إِنَّ الصِّدْقَ بِرٌّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ، وَإِنَّ الْكَذِبَ فُجُورٌ، وَإِنَّ الْفُجُورَ يَهْدِي إِلَى النَّارِ",
+          "translationCandidate": "Truthfulness is righteousness, and righteousness leads to Paradise; falsehood is wickedness, and wickedness leads to the Fire.",
+          "sourceAttributionCandidate": "مسلم",
+          "sourcePdfPage": 24,
+          "reviewNote": "Exercise 74 item 4 continues at the top of PDF page 24; the printed citation is [مسلم]. The printed text and its marks were rechecked against the page image. External hadith text/source comparison must not override the workbook page.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Rechecked the complete line at the top of PDF page 24 against the high-resolution image. The Arabic print marks, punctuation, and separate Muslim attribution match the transcription. Hadith wording/authenticity is not authenticated by this visual check. the printed line is fully vowelled"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,9 +1,11 @@
 import { localDateKey } from '../utils/text.js';
 
-export const PROGRESS_STORAGE_KEY = 'arabic-study-center:progress:v2';
+export const PROGRESS_STORAGE_KEY = 'arabic-study-center:progress:v3';
+export const PREVIOUS_PROGRESS_STORAGE_KEY = 'arabic-study-center:progress:v2';
 export const LEGACY_MASTERY_KEY = 'arabic-grammar-mastered-v1';
-export const CURRENT_SCHEMA_VERSION = 2;
+export const CURRENT_SCHEMA_VERSION = 3;
 const MAX_HISTORY_ENTRIES = 50;
+const READING_STATUSES = new Set(['completed', 'needs-practice', 'difficult', 'mastered']);
 
 function isPlainObject(value) {
     return Boolean(value) && typeof value === 'object' && !Array.isArray(value);
@@ -34,8 +36,12 @@ export function createDefaultProgressState() {
             arabicFront: false,
             lastVisited: 'home',
             lastRuleId: null,
+            lastRuleTabRoute: null,
+            lastRuleTab: 'lesson',
             vocabCategories: null,
-            termCategories: null
+            termCategories: null,
+            lastVocabularyCardId: null,
+            lastTerminologyCardId: null
         },
         vocabulary: {
             masteredIds: [],
@@ -51,6 +57,12 @@ export function createDefaultProgressState() {
             flashcards: {},
             quizzes: {}
         },
+        readingPractice: {
+            lastPositionId: null,
+            items: {},
+            bookmarks: [],
+            preferences: { fontScale: 1, highlightAddedHarakat: false }
+        },
         stats: {
             studyDays: [],
             totalReviews: 0,
@@ -61,12 +73,16 @@ export function createDefaultProgressState() {
     };
 }
 
-function normalizeDeckState(deck) {
+function normalizeDeckState(deck, keepPosition = false) {
     const safe = isPlainObject(deck) ? deck : {};
     const masteredIds = uniqueStringList(safe.masteredIds);
     const masteredSet = new Set(masteredIds);
     const reviewIds = uniqueStringList(safe.reviewIds).filter(id => !masteredSet.has(id));
-    return { masteredIds, reviewIds };
+    return {
+        masteredIds,
+        reviewIds,
+        ...(keepPosition ? { currentCardId: typeof safe.currentCardId === 'string' ? safe.currentCardId : null } : {})
+    };
 }
 
 function normalizeQuizRecord(record) {
@@ -87,6 +103,7 @@ function normalizeHistoryEntry(entry) {
         targetId: typeof entry.targetId === 'string' ? entry.targetId : '',
         label: typeof entry.label === 'string' ? entry.label : '',
         detail: typeof entry.detail === 'string' ? entry.detail : '',
+        ...(typeof entry.routeId === 'string' ? { routeId: entry.routeId } : {}),
         at: entry.at
     };
 }
@@ -99,12 +116,16 @@ export function normalizeProgressState(raw) {
     base.preferences.arabicFront = Boolean(prefs.arabicFront);
     base.preferences.lastVisited = typeof prefs.lastVisited === 'string' ? prefs.lastVisited : 'home';
     base.preferences.lastRuleId = typeof prefs.lastRuleId === 'string' ? prefs.lastRuleId : null;
+    base.preferences.lastRuleTabRoute = typeof prefs.lastRuleTabRoute === 'string' ? prefs.lastRuleTabRoute : null;
+    base.preferences.lastRuleTab = ['lesson', 'flashcards', 'quiz'].includes(prefs.lastRuleTab) ? prefs.lastRuleTab : 'lesson';
     base.preferences.vocabCategories = Array.isArray(prefs.vocabCategories)
         ? uniqueStringList(prefs.vocabCategories)
         : null;
     base.preferences.termCategories = Array.isArray(prefs.termCategories)
         ? uniqueStringList(prefs.termCategories)
         : null;
+    base.preferences.lastVocabularyCardId = typeof prefs.lastVocabularyCardId === 'string' ? prefs.lastVocabularyCardId : null;
+    base.preferences.lastTerminologyCardId = typeof prefs.lastTerminologyCardId === 'string' ? prefs.lastTerminologyCardId : null;
 
     const vocabDeck = normalizeDeckState(raw.vocabulary);
     base.vocabulary.masteredIds = vocabDeck.masteredIds;
@@ -123,7 +144,7 @@ export function normalizeProgressState(raw) {
     if (isPlainObject(rules.flashcards)) {
         Object.entries(rules.flashcards).forEach(([lessonId, deck]) => {
             if (typeof lessonId === 'string' && lessonId.trim()) {
-                base.rules.flashcards[lessonId] = normalizeDeckState(deck);
+                base.rules.flashcards[lessonId] = normalizeDeckState(deck, true);
             }
         });
     }
@@ -136,6 +157,27 @@ export function normalizeProgressState(raw) {
             }
         });
     }
+
+    const reading = isPlainObject(raw.readingPractice) ? raw.readingPractice : {};
+    base.readingPractice.lastPositionId = typeof reading.lastPositionId === 'string'
+        ? reading.lastPositionId
+        : null;
+    base.readingPractice.bookmarks = uniqueStringList(reading.bookmarks);
+    if (isPlainObject(reading.items)) {
+        Object.entries(reading.items).forEach(([itemId, record]) => {
+            if (!itemId.trim() || !isPlainObject(record) || !READING_STATUSES.has(record.status)) return;
+            base.readingPractice.items[itemId] = {
+                status: record.status,
+                updatedAt: typeof record.updatedAt === 'string' ? record.updatedAt : null
+            };
+        });
+    }
+    const readingPreferences = isPlainObject(reading.preferences) ? reading.preferences : {};
+    const fontScale = Number(readingPreferences.fontScale);
+    base.readingPractice.preferences.fontScale = Number.isFinite(fontScale)
+        ? Math.max(0.85, Math.min(1.6, fontScale))
+        : 1;
+    base.readingPractice.preferences.highlightAddedHarakat = Boolean(readingPreferences.highlightAddedHarakat);
 
     const stats = isPlainObject(raw.stats) ? raw.stats : {};
     base.stats.studyDays = uniqueStringList(stats.studyDays)
@@ -158,7 +200,7 @@ export function normalizeProgressState(raw) {
 }
 
 /**
- * Migrates older stored payloads (including v1 or legacy array format) to v2.
+ * Migrates older stored payloads (including v1 or legacy array format) to v3.
  */
 export function migrateProgressPayload(parsed) {
     if (Array.isArray(parsed)) {
@@ -230,19 +272,27 @@ export function createProgressStore(customStorage) {
     function loadInitialState() {
         if (!storage) return createDefaultProgressState();
         try {
-            const rawV2 = storage.getItem(PROGRESS_STORAGE_KEY);
-            if (rawV2 !== null) {
-                const parsed = JSON.parse(rawV2);
+            const rawCurrent = storage.getItem(PROGRESS_STORAGE_KEY);
+            if (rawCurrent !== null) {
+                const parsed = JSON.parse(rawCurrent);
                 const migrated = migrateProgressPayload(parsed);
-                lastSerialized = rawV2;
+                lastSerialized = rawCurrent;
                 return migrated;
             }
+        } catch {
+            hadCorruptedRead = true;
+        }
+
+        // Upgrade the previous versioned store without deleting its saved data.
+        try {
+            const rawPrevious = storage.getItem(PREVIOUS_PROGRESS_STORAGE_KEY);
+            if (rawPrevious !== null) return migrateProgressPayload(JSON.parse(rawPrevious));
         } catch {
             hadCorruptedRead = true;
             return createDefaultProgressState();
         }
 
-        // No v2 data yet: check legacy v1 mastery key without deleting it.
+        // No v2/v3 data yet: check the legacy mastery key without deleting it.
         try {
             const rawLegacy = storage.getItem(LEGACY_MASTERY_KEY);
             if (rawLegacy !== null) {
@@ -287,7 +337,7 @@ export function createProgressStore(customStorage) {
         }
     }
 
-    function touchActivity(type, targetId, label, detail = '') {
+function touchActivity(type, targetId, label, detail = '', routeId = null) {
         const now = new Date();
         const iso = now.toISOString();
         const today = localDateKey(now);
@@ -298,7 +348,7 @@ export function createProgressStore(customStorage) {
         state.updatedAt = iso;
         if (type) {
             state.history = [
-                { type, targetId, label, detail, at: iso },
+            { type, targetId, label, detail, at: iso, ...(routeId ? { routeId } : {}) },
                 ...state.history
             ].slice(0, MAX_HISTORY_ENTRIES);
         }
@@ -328,7 +378,7 @@ export function createProgressStore(customStorage) {
         deck.reviewIds = [...review];
         if (status === 'known' || status === 'review') {
             state.stats.totalReviews += 1;
-            touchActivity(activityMeta.type, cardId, activityMeta.label, status);
+            touchActivity(activityMeta.type, cardId, activityMeta.label, status, activityMeta.routeId || null);
         } else if (!alreadySame) {
             state.updatedAt = new Date().toISOString();
         }
@@ -353,7 +403,7 @@ export function createProgressStore(customStorage) {
 
     function ensureRuleDeck(lessonId) {
         if (!state.rules.flashcards[lessonId]) {
-            state.rules.flashcards[lessonId] = { masteredIds: [], reviewIds: [] };
+            state.rules.flashcards[lessonId] = { masteredIds: [], reviewIds: [], currentCardId: null };
         }
         return state.rules.flashcards[lessonId];
     }
@@ -384,6 +434,74 @@ export function createProgressStore(customStorage) {
             state.preferences.lastRuleId = ruleId;
             state.updatedAt = new Date().toISOString();
             persist();
+        },
+        getRuleTab(routeId) {
+            return state.preferences.lastRuleTabRoute === routeId ? state.preferences.lastRuleTab : 'lesson';
+        },
+        setRuleTab(routeId, tab) {
+            if (typeof routeId !== 'string' || !routeId || !['lesson', 'flashcards', 'quiz'].includes(tab)) return;
+            if (state.preferences.lastRuleTabRoute === routeId && state.preferences.lastRuleTab === tab) return;
+            state.preferences.lastRuleTabRoute = routeId;
+            state.preferences.lastRuleTab = tab;
+            state.updatedAt = new Date().toISOString();
+            persist();
+        },
+        setVocabularyCardPosition(cardId) {
+            const next = typeof cardId === 'string' && cardId ? cardId : null;
+            if (state.preferences.lastVocabularyCardId === next) return;
+            state.preferences.lastVocabularyCardId = next;
+            state.updatedAt = new Date().toISOString();
+            persist();
+        },
+        setTerminologyCardPosition(cardId) {
+            const next = typeof cardId === 'string' && cardId ? cardId : null;
+            if (state.preferences.lastTerminologyCardId === next) return;
+            state.preferences.lastTerminologyCardId = next;
+            state.updatedAt = new Date().toISOString();
+            persist();
+        },
+
+        getReadingPractice: () => JSON.parse(JSON.stringify(state.readingPractice)),
+        setReadingPosition(itemId) {
+            if (typeof itemId !== 'string' || !itemId.trim() || state.readingPractice.lastPositionId === itemId) return;
+            state.readingPractice.lastPositionId = itemId;
+            state.updatedAt = new Date().toISOString();
+            persist();
+            notify();
+        },
+        setReadingItemStatus(itemId, status, label = '') {
+            if (typeof itemId !== 'string' || !itemId.trim()) return;
+            if (status !== null && !READING_STATUSES.has(status)) return;
+            if (status === null) delete state.readingPractice.items[itemId];
+            else state.readingPractice.items[itemId] = { status, updatedAt: new Date().toISOString() };
+            if (status) touchActivity('reading-item', itemId, label || itemId, status);
+            else state.updatedAt = new Date().toISOString();
+            persist();
+            notify();
+        },
+        toggleReadingBookmark(itemId) {
+            if (typeof itemId !== 'string' || !itemId.trim()) return false;
+            const bookmarks = new Set(state.readingPractice.bookmarks);
+            const isBookmarked = bookmarks.has(itemId);
+            if (isBookmarked) bookmarks.delete(itemId);
+            else bookmarks.add(itemId);
+            state.readingPractice.bookmarks = [...bookmarks];
+            state.updatedAt = new Date().toISOString();
+            persist();
+            notify();
+            return !isBookmarked;
+        },
+        setReadingPreference(key, value) {
+            if (key === 'fontScale') {
+                const scale = Number(value);
+                if (!Number.isFinite(scale)) return;
+                state.readingPractice.preferences.fontScale = Math.max(0.85, Math.min(1.6, scale));
+            } else if (key === 'highlightAddedHarakat') {
+                state.readingPractice.preferences.highlightAddedHarakat = Boolean(value);
+            } else return;
+            state.updatedAt = new Date().toISOString();
+            persist();
+            notify();
         },
 
         // Vocabulary
@@ -469,9 +587,21 @@ export function createProgressStore(customStorage) {
                 ? { masteredIds: [...deck.masteredIds], reviewIds: [...deck.reviewIds] }
                 : { masteredIds: [], reviewIds: [] };
         },
-        markRuleCard(lessonId, cardId, status, label = '') {
+        getRuleCardPosition(lessonId) {
+            return state.rules.flashcards[lessonId]?.currentCardId || null;
+        },
+        setRuleCardPosition(lessonId, cardId) {
+            if (!lessonId) return;
             const deck = ensureRuleDeck(lessonId);
-            updateDeckCard(deck, cardId, status, { type: 'rule-card', label });
+            const next = typeof cardId === 'string' && cardId ? cardId : null;
+            if (deck.currentCardId === next) return;
+            deck.currentCardId = next;
+            state.updatedAt = new Date().toISOString();
+            persist();
+        },
+        markRuleCard(lessonId, cardId, status, label = '', routeId = lessonId) {
+            const deck = ensureRuleDeck(lessonId);
+            updateDeckCard(deck, cardId, status, { type: 'rule-card', label, routeId });
         },
         resetRuleCards(lessonId, cardIds) {
             const deck = ensureRuleDeck(lessonId);
@@ -546,7 +676,11 @@ export function createProgressStore(customStorage) {
                 const m = mergeUnique(cur.masteredIds, inDeck.masteredIds);
                 const mSet = new Set(m);
                 const r = mergeUnique(cur.reviewIds, inDeck.reviewIds).filter(id => !mSet.has(id));
-                mergedRuleDecks[lessonId] = { masteredIds: m, reviewIds: r };
+                mergedRuleDecks[lessonId] = {
+                    masteredIds: m,
+                    reviewIds: r,
+                    currentCardId: cur.currentCardId || inDeck.currentCardId || null
+                };
             });
 
             const mergedQuizzes = { ...state.rules.quizzes };
@@ -566,6 +700,18 @@ export function createProgressStore(customStorage) {
                 }
             });
 
+            const mergedReadingItems = { ...state.readingPractice.items };
+            Object.entries(incoming.readingPractice.items).forEach(([itemId, record]) => {
+                const current = mergedReadingItems[itemId];
+                if (!current || (record.updatedAt || '') > (current.updatedAt || '')) {
+                    mergedReadingItems[itemId] = { ...record };
+                }
+            });
+            const incomingReadingIsNewer = (incoming.updatedAt || '') > (state.updatedAt || '');
+            const mergedReadingPosition = incomingReadingIsNewer && incoming.readingPractice.lastPositionId
+                ? incoming.readingPractice.lastPositionId
+                : state.readingPractice.lastPositionId || incoming.readingPractice.lastPositionId;
+
             state = normalizeProgressState({
                 ...state,
                 vocabulary: {
@@ -581,6 +727,21 @@ export function createProgressStore(customStorage) {
                     completedLessonIds: mergeUnique(state.rules.completedLessonIds, incoming.rules.completedLessonIds),
                     flashcards: mergedRuleDecks,
                     quizzes: mergedQuizzes
+                },
+                preferences: {
+                    ...state.preferences,
+                    lastRuleTabRoute: state.preferences.lastRuleTabRoute || incoming.preferences.lastRuleTabRoute,
+                    lastRuleTab: state.preferences.lastRuleTabRoute ? state.preferences.lastRuleTab : incoming.preferences.lastRuleTab,
+                    lastVocabularyCardId: state.preferences.lastVocabularyCardId || incoming.preferences.lastVocabularyCardId,
+                    lastTerminologyCardId: state.preferences.lastTerminologyCardId || incoming.preferences.lastTerminologyCardId
+                },
+                readingPractice: {
+                    lastPositionId: mergedReadingPosition,
+                    items: mergedReadingItems,
+                    bookmarks: mergeUnique(state.readingPractice.bookmarks, incoming.readingPractice.bookmarks),
+                    preferences: incomingReadingIsNewer
+                        ? { ...incoming.readingPractice.preferences }
+                        : { ...state.readingPractice.preferences }
                 },
                 stats: {
                     studyDays: mergeUnique(state.stats.studyDays, incoming.stats.studyDays).sort(),

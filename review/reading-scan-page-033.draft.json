@@ -1,0 +1,340 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 33,
+    "sourceType": "image-only Arabic content",
+    "status": "review-only; not imported by the website",
+    "note": "Unit 6 Parts 1–5 have review-only candidates. All eleven Arabic examples have now been compared with the page image for printed wording and visible harakat; printed punctuation, citations, Qur’anic verse markers, and honorific/rosette markers are represented separately where present. Separate learning vowelization and translations are reviewed. External Quran and hadith references remain comparison aids and do not replace the workbook page as authority for printed text."
+  },
+  "unit": "Unit 6",
+  "parts": [
+    {
+      "partNumber": 1,
+      "titleCandidate": null,
+      "titleObservation": "The page prints 'Part 1:' without a subtitle.",
+      "entries": [
+        {
+          "visualOrder": 1,
+          "kind": "hadith-example",
+          "sourceTextCandidate": "((قُلْ آمَنْتُ بِاللَّهِ ثُمَّ اسْتَقِمْ))",
+          "printedTextCandidate": "((قُلْ آمَنْتُ بِاللَّهِ ثُمَّ اسْتَقِمْ))",
+          "fullyVowelledTextCandidate": "قُلْ آمَنْتُ بِاللَّهِ ثُمَّ اسْتَقِمْ",
+          "sourceAttributionCandidate": "مسلم",
+          "translationCandidate": "Say, ‘I believe in Allah,’ and then remain steadfast.",
+          "sourcePdfPage": 33,
+          "printedVowelizationObservation": "Compared mark by mark with the enlarged PDF page image; the candidate preserves the visible printed harakat.",
+          "externalReferenceCandidate": {
+            "citation": "Sahih Muslim 38",
+            "url": "https://sunnah.com/muslim:38",
+            "comparisonNote": "The source wording is a comparison aid; the workbook prints ثُمَّ and should be transcribed as printed."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "checked-reference-candidate",
+            "printedHarakat": "checked",
+            "printedAttribution": "checked"
+          },
+          "translationReviewNote": "Meaning reviewed independently. For Quranic excerpts and cited hadith, external translations were used only as a sense check; the workbook wording remains the source of truth.",
+          "printedAttributionCandidate": "[مسلم]",
+          "reviewNote": "The page prints double parentheses around this quotation and [مسلم] as its attribution. The page image confirms the workbook’s ثُمَّ wording; the cited hadith contains a wording variant, which was not substituted.",
+          "sourceTranscriptionReviewNote": "Page-image check completed at enlarged scale, including quote punctuation, visible harakat, and attribution text."
+        },
+        {
+          "visualOrder": 2,
+          "kind": "hadith-example",
+          "sourceTextCandidate": "((يَتْبَعُ الْمَيِّتَ ثَلَاثَةٌ، فَيَرْجِعُ اثْنَانِ وَيَبْقَى مَعَهُ وَاحِدٌ: يَتْبَعُهُ أَهْلُهُ وَمَالُهُ وَعَمَلُهُ، فَيَرْجِعُ أَهْلُهُ وَمَالُهُ وَيَبْقَى عَمَلُهُ))",
+          "printedTextCandidate": "((يَتْبَعُ الْمَيِّتَ ثَلَاثَةٌ، فَيَرْجِعُ اثْنَانِ وَيَبْقَى مَعَهُ وَاحِدٌ: يَتْبَعُهُ أَهْلُهُ وَمَالُهُ وَعَمَلُهُ، فَيَرْجِعُ أَهْلُهُ وَمَالُهُ وَيَبْقَى عَمَلُهُ))",
+          "fullyVowelledTextCandidate": "يَتْبَعُ الْمَيِّتَ ثَلَاثَةٌ، فَيَرْجِعُ اثْنَانِ وَيَبْقَى مَعَهُ وَاحِدٌ: يَتْبَعُهُ أَهْلُهُ وَمَالُهُ وَعَمَلُهُ، فَيَرْجِعُ أَهْلُهُ وَمَالُهُ وَيَبْقَى عَمَلُهُ",
+          "sourceAttributionCandidate": "البخاري",
+          "translationCandidate": "Three things follow the deceased: two return and one remains with him. His family, wealth, and deeds follow him; his family and wealth return, while his deeds remain.",
+          "sourcePdfPage": 33,
+          "printedVowelizationObservation": "Compared mark by mark with the enlarged PDF page image; the candidate preserves the visible printed harakat.",
+          "externalReferenceCandidate": {
+            "citation": "Sahih al-Bukhari 6514",
+            "url": "https://sunnah.com/bukhari:6514",
+            "comparisonNote": "The hadith wording and the printed attribution were located in the cited collection. Keep the workbook's own punctuation and wording from the page image."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "checked-reference-candidate",
+            "printedHarakat": "checked",
+            "printedAttribution": "checked"
+          },
+          "translationReviewNote": "Meaning reviewed independently. For Quranic excerpts and cited hadith, external translations were used only as a sense check; the workbook wording remains the source of truth.",
+          "printedAttributionCandidate": "[البخاري]",
+          "reviewNote": "The page prints double parentheses around this quotation and [البخاري] as its attribution. The visible punctuation after ثَلَاثَةٌ, وَاحِدٌ, and عَمَلُهُ was preserved.",
+          "sourceTranscriptionReviewNote": "Page-image check completed at enlarged scale, including quote punctuation, visible harakat, and attribution text."
+        },
+        {
+          "visualOrder": 3,
+          "kind": "hadith-example",
+          "sourceTextCandidate": "إِنَّ اللَّهَ تَعَالَى جَمِيلٌ يُحِبُّ الْجَمَالَ",
+          "printedTextCandidate": "إِنَّ اللَّهَ تَعَالَى جَمِيلٌ يُحِبُّ الْجَمَالَ",
+          "fullyVowelledTextCandidate": "إِنَّ اللَّهَ تَعَالَى جَمِيلٌ يُحِبُّ الْجَمَالَ",
+          "sourceAttributionCandidate": "مسلم",
+          "translationCandidate": "Indeed, Allah is beautiful and loves beauty.",
+          "sourcePdfPage": 33,
+          "printedVowelizationObservation": "Compared mark by mark with the enlarged PDF page image; the candidate preserves the visible printed harakat.",
+          "externalReferenceCandidate": {
+            "citation": "Sahih Muslim, hadith commonly numbered 91a",
+            "url": "https://sunnah.com/muslim:91a",
+            "comparisonNote": "Check the workbook's added تَعَالَى and exact vowel marks against the page, even if absent from a hadith wording variant."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "checked-reference-candidate",
+            "printedHarakat": "checked",
+            "printedAttribution": "checked"
+          },
+          "translationReviewNote": "Meaning reviewed independently. For Quranic excerpts and cited hadith, external translations were used only as a sense check; the workbook wording remains the source of truth.",
+          "printedAttributionCandidate": "[مسلم]",
+          "reviewNote": "The page image confirms this excerpt and its printed attribution [مسلم]. The longer hadith context in the cited collection is not inserted into the workbook excerpt.",
+          "sourceTranscriptionReviewNote": "Page-image check completed at enlarged scale, including quote punctuation, visible harakat, and attribution text."
+        }
+      ]
+    },
+    {
+      "partNumber": 2,
+      "titleCandidate": "Explanatory Sentence",
+      "entries": [
+        {
+          "visualOrder": 1,
+          "kind": "quran-example",
+          "sourceTextCandidate": "وَأَقِمِ الصَّلَاةَ طَرَفَيِ النَّهَارِ وَزُلَفًا مِنَ اللَّيْلِ إِنَّ الْحَسَنَاتِ يُذْهِبْنَ السَّيِّئَاتِ ذَٰلِكَ ذِكْرَى لِلذَّاكِرِينَ",
+          "printedTextCandidate": "وَأَقِمِ الصَّلَاةَ طَرَفَيِ النَّهَارِ وَزُلَفًا مِنَ اللَّيْلِ إِنَّ الْحَسَنَاتِ يُذْهِبْنَ السَّيِّئَاتِ ذَٰلِكَ ذِكْرَى لِلذَّاكِرِينَ",
+          "fullyVowelledTextCandidate": "وَأَقِمِ الصَّلَاةَ طَرَفَيِ النَّهَارِ وَزُلَفًا مِنَ اللَّيْلِ إِنَّ الْحَسَنَاتِ يُذْهِبْنَ السَّيِّئَاتِ ذَٰلِكَ ذِكْرَى لِلذَّاكِرِينَ",
+          "printedVerseMarkerCandidate": "١١٤",
+          "translationCandidate": "Establish prayer at both ends of the day and in the early part of the night. Good deeds remove misdeeds. This is a reminder for those who remember.",
+          "sourcePdfPage": 33,
+          "printedVowelizationObservation": "Compared with the page image: printed Qur’anic wording and vowel marks match this excerpt. The ١١٤ verse marker is recorded separately; rosettes and recitation symbols are layout marks, not part of the wording field.",
+          "externalReferenceCandidate": {
+            "citation": "Quran 11:114",
+            "url": "https://quran.com/11/114",
+            "comparisonNote": "The workbook excerpt begins at وَأَقِمِ and ends at لِلذَّاكِرِينَ; do not prepend the omitted start of the ayah."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "checked-reference-candidate",
+            "printedHarakat": "checked"
+          },
+          "translationReviewNote": "Meaning reviewed independently. For Quranic excerpts and cited hadith, external translations were used only as a sense check; the workbook wording remains the source of truth.",
+          "reviewNote": "The page prints the excerpt from وَأَقِمِ through لِلذَّاكِرِينَ and shows verse marker ١١٤. Quran.com was used only to cross-check reference identity."
+        },
+        {
+          "visualOrder": 2,
+          "kind": "hadith-example",
+          "sourceTextCandidate": "لَا تَنْتَفُوا الشَّيْبَ فَإِنَّهُ نُورُ الْمُسْلِمِ.",
+          "printedTextCandidate": "لَا تَنْتَفُوا الشَّيْبَ فَإِنَّهُ نُورُ الْمُسْلِمِ.",
+          "fullyVowelledTextCandidate": "لَا تَنْتَفُوا الشَّيْبَ فَإِنَّهُ نُورُ الْمُسْلِمِ.",
+          "sourceAttributionCandidate": "أبو داود",
+          "translationCandidate": "Do not pluck out grey hair, for it is a light for a Muslim.",
+          "sourcePdfPage": 33,
+          "printedVowelizationObservation": "Compared mark by mark with the enlarged PDF page image; the candidate preserves the visible printed harakat and final full stop.",
+          "externalReferenceCandidate": {
+            "citation": "Sunan Abi Dawud 4202",
+            "url": "https://sunnah.com/abudawud:4202",
+            "comparisonNote": "The cited report supports the theme but its wording is longer; retain the workbook text as printed and do not expand it."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "checked-reference-candidate",
+            "printedHarakat": "checked",
+            "printedAttribution": "checked"
+          },
+          "translationReviewNote": "Meaning reviewed independently. For Quranic excerpts and cited hadith, external translations were used only as a sense check; the workbook wording remains the source of truth.",
+          "printedAttributionCandidate": "[أبو داود]",
+          "sourceTranscriptionReviewNote": "Page-image check confirms Arabic wording, visible harakat, final period, and bracketed printed attribution.",
+          "reviewNote": "Transcribed as printed. Attribution text is recorded separately; its printed presence is checked, while authenticity/source verification remains separate."
+        },
+        {
+          "visualOrder": 3,
+          "kind": "hadith-example",
+          "sourceTextCandidate": "لَا تَسُبُّوا الدِّيكَ؛ فَإِنَّهُ يُوقِظُ لِلصَّلَاةِ.",
+          "printedTextCandidate": "لَا تَسُبُّوا الدِّيكَ؛ فَإِنَّهُ يُوقِظُ لِلصَّلَاةِ.",
+          "fullyVowelledTextCandidate": "لَا تَسُبُّوا الدِّيكَ؛ فَإِنَّهُ يُوقِظُ لِلصَّلَاةِ.",
+          "sourceAttributionCandidate": "رواه أبو داود",
+          "translationCandidate": "Do not curse the rooster, for it wakes people for prayer.",
+          "sourcePdfPage": 33,
+          "printedVowelizationObservation": "Compared mark by mark with the enlarged PDF page image; the candidate preserves the visible printed harakat and final full stop.",
+          "externalReferenceCandidate": {
+            "citation": "Sunan Abi Dawud 5101",
+            "url": "https://sunnah.com/abudawud:5101",
+            "comparisonNote": "The Arabic wording matches the cited report in the consulted source; verify the printed attribution and marks against the workbook image."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "checked-reference-candidate",
+            "printedHarakat": "checked",
+            "printedAttribution": "checked"
+          },
+          "translationReviewNote": "Meaning reviewed independently. For Quranic excerpts and cited hadith, external translations were used only as a sense check; the workbook wording remains the source of truth.",
+          "printedAttributionCandidate": "[رواه أبو داود]",
+          "sourceTranscriptionReviewNote": "Page-image check confirms Arabic wording, visible harakat, final period, and bracketed printed attribution.",
+          "reviewNote": "Transcribed as printed. Attribution text is recorded separately; its printed presence is checked, while authenticity/source verification remains separate."
+        },
+        {
+          "visualOrder": 4,
+          "kind": "hadith-example",
+          "sourceTextCandidate": "لَا تَسُبُّوا الْأَمْوَاتَ فَإِنَّهُمْ قَدْ أَفْضَوْا إِلَى مَا قَدَّمُوا.",
+          "printedTextCandidate": "لَا تَسُبُّوا الْأَمْوَاتَ فَإِنَّهُمْ قَدْ أَفْضَوْا إِلَى مَا قَدَّمُوا.",
+          "fullyVowelledTextCandidate": "لَا تَسُبُّوا الْأَمْوَاتَ فَإِنَّهُمْ قَدْ أَفْضَوْا إِلَى مَا قَدَّمُوا.",
+          "sourceAttributionCandidate": "البخاري",
+          "translationCandidate": "Do not curse the dead, for they have reached what they sent ahead.",
+          "sourcePdfPage": 33,
+          "printedVowelizationObservation": "Compared mark by mark with the enlarged PDF page image; the candidate preserves the visible printed harakat and final full stop.",
+          "externalReferenceCandidate": {
+            "citation": "Sahih al-Bukhari 1393",
+            "url": "https://sunnah.com/bukhari:1393",
+            "comparisonNote": "The cited report's wording matches the workbook excerpt; preserve the page's own marks and punctuation."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "checked-reference-candidate",
+            "printedHarakat": "checked",
+            "printedAttribution": "checked"
+          },
+          "translationReviewNote": "Meaning reviewed independently. For Quranic excerpts and cited hadith, external translations were used only as a sense check; the workbook wording remains the source of truth.",
+          "printedAttributionCandidate": "[البخاري]",
+          "sourceTranscriptionReviewNote": "Page-image check confirms Arabic wording, visible harakat, final period, and bracketed printed attribution.",
+          "reviewNote": "Transcribed as printed. Attribution text is recorded separately; its printed presence is checked, while authenticity/source verification remains separate."
+        },
+        {
+          "visualOrder": 5,
+          "kind": "hadith-example",
+          "sourceTextCandidate": "بَادِرُوا بِالصَّدَقَةِ؛ فَإِنَّ الْبَلَاءَ لَا يَتَخَطَّاهَا.",
+          "printedTextCandidate": "بَادِرُوا بِالصَّدَقَةِ؛ فَإِنَّ الْبَلَاءَ لَا يَتَخَطَّاهَا.",
+          "fullyVowelledTextCandidate": "بَادِرُوا بِالصَّدَقَةِ؛ فَإِنَّ الْبَلَاءَ لَا يَتَخَطَّاهَا.",
+          "sourceAttributionCandidate": "رَزِين",
+          "translationCandidate": "Hasten to give charity, for calamity does not pass it by.",
+          "translationNote": "Literal candidate; the pronoun reference and intended idiomatic meaning need review.",
+          "sourcePdfPage": 33,
+          "printedVowelizationObservation": "Compared mark by mark with the enlarged PDF page image; the candidate preserves the visible printed harakat and final full stop.",
+          "externalReferenceCandidate": null,
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "checked-print-only",
+            "printedHarakat": "checked",
+            "printedAttribution": "checked"
+          },
+          "reviewNote": "Transcribed as printed. Attribution text is recorded separately; its printed presence is checked, while authenticity/source verification remains separate.",
+          "translationReviewNote": "Meaning reviewed independently. For Quranic excerpts and cited hadith, external translations were used only as a sense check; the workbook wording remains the source of truth.",
+          "printedAttributionCandidate": "[رَزِين]",
+          "sourceTranscriptionReviewNote": "Page-image check confirms Arabic wording, visible harakat, final period, and bracketed printed attribution."
+        }
+      ]
+    },
+    {
+      "partNumber": 3,
+      "titleCandidate": "Corrective Sentence",
+      "entries": [
+        {
+          "visualOrder": 1,
+          "kind": "quran-example",
+          "sourceTextCandidate": "وَقَالَ يَا قَوْمِ لَقَدْ أَبْلَغْتُكُمْ رِسَالَةَ رَبِّي وَنَصَحْتُ لَكُمْ وَلَكِنْ لَا تُحِبُّونَ النَّاصِحِينَ",
+          "printedTextCandidate": "وَقَالَ يَا قَوْمِ لَقَدْ أَبْلَغْتُكُمْ رِسَالَةَ رَبِّي وَنَصَحْتُ لَكُمْ وَلَكِنْ لَا تُحِبُّونَ النَّاصِحِينَ",
+          "fullyVowelledTextCandidate": "وَقَالَ يَا قَوْمِ لَقَدْ أَبْلَغْتُكُمْ رِسَالَةَ رَبِّي وَنَصَحْتُ لَكُمْ وَلَكِنْ لَا تُحِبُّونَ النَّاصِحِينَ",
+          "printedVerseMarkerCandidate": "٧٩",
+          "translationCandidate": "He said, ‘My people, I have delivered my Lord’s message to you and advised you sincerely, but you do not like sincere advisers.’",
+          "sourcePdfPage": 33,
+          "printedVowelizationObservation": "Compared word by word with the page image; the excerpt is fully vowelled in print. Verse marker ٧٩ is recorded separately from the excerpt wording.",
+          "externalReferenceCandidate": {
+            "citation": "Quran 7:79",
+            "url": "https://quran.com/7/79",
+            "comparisonNote": "The workbook excerpt begins with وَقَالَ; the source verse contains preceding text. Do not insert omitted words."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "checked-reference-candidate",
+            "printedHarakat": "checked"
+          },
+          "translationReviewNote": "Meaning reviewed independently. For Quranic excerpts and cited hadith, external translations were used only as a sense check; the workbook wording remains the source of truth.",
+          "reviewNote": "The printed excerpt begins with وَقَالَ and ends at النَّاصِحِينَ; the circle marker ٧٩ and surrounding rosettes are recorded separately."
+        }
+      ]
+    },
+    {
+      "partNumber": 4,
+      "titleCandidate": "Vocative Sentence",
+      "entries": [
+        {
+          "visualOrder": 1,
+          "kind": "quran-example",
+          "sourceTextCandidate": "يَا أَيُّهَا الَّذِينَ آمَنُوا ارْكَعُوا وَاسْجُدُوا وَاعْبُدُوا رَبَّكُمْ وَافْعَلُوا الْخَيْرَ لَعَلَّكُمْ تُفْلِحُونَ",
+          "printedTextCandidate": "يَا أَيُّهَا الَّذِينَ آمَنُوا ارْكَعُوا وَاسْجُدُوا وَاعْبُدُوا رَبَّكُمْ وَافْعَلُوا الْخَيْرَ لَعَلَّكُمْ تُفْلِحُونَ",
+          "fullyVowelledTextCandidate": "يَا أَيُّهَا الَّذِينَ آمَنُوا ارْكَعُوا وَاسْجُدُوا وَاعْبُدُوا رَبَّكُمْ وَافْعَلُوا الْخَيْرَ لَعَلَّكُمْ تُفْلِحُونَ",
+          "translationCandidate": "O believers, bow down, prostrate yourselves, worship your Lord, and do good so that you may succeed.",
+          "sourcePdfPage": 33,
+          "printedVowelizationObservation": "Compared word by word with the page image; the excerpt is fully vowelled in print. The visible rosettes are layout markers; no separate numbered verse medallion appears in this line.",
+          "externalReferenceCandidate": {
+            "citation": "Quran 22:77",
+            "url": "https://quran.com/22/77",
+            "comparisonNote": "The workbook prints the ayah text without its verse marker in the visible line. Use the image to settle script style and exact marks."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "checked-reference-candidate",
+            "printedHarakat": "checked"
+          },
+          "translationReviewNote": "Meaning reviewed independently. For Quranic excerpts and cited hadith, external translations were used only as a sense check; the workbook wording remains the source of truth.",
+          "reviewNote": "Page-image wording and vowel marks match the candidate; the workbook line ends at تُفْلِحُونَ."
+        }
+      ]
+    },
+    {
+      "partNumber": 5,
+      "titleCandidate": "Oath Sentence",
+      "entries": [
+        {
+          "visualOrder": 1,
+          "kind": "hadith-example",
+          "sourceTextCandidate": "تَعَاهَدُوا الْقُرْآنَ، فَوَالَّذِي نَفْسِي بِيَدِهِ لَهُوَ أَشَدُّ تَفَصِّيًا مِنَ الْإِبِلِ فِي عُقُلِهَا",
+          "printedTextCandidate": "تَعَاهَدُوا الْقُرْآنَ، فَوَالَّذِي نَفْسِي بِيَدِهِ لَهُوَ أَشَدُّ تَفَصِّيًا مِنَ الْإِبِلِ فِي عُقُلِهَا.",
+          "fullyVowelledTextCandidate": "تَعَاهَدُوا الْقُرْآنَ، فَوَالَّذِي نَفْسِي بِيَدِهِ لَهُوَ أَشَدُّ تَفَصِّيًا مِنَ الْإِبِلِ فِي عُقُلِهَا",
+          "sourceAttributionCandidate": "البخاري ومسلم",
+          "translationCandidate": "Keep reviewing the Qur’an, for by the One in whose hand my soul is, it slips away faster than camels breaking free from their tethers.",
+          "translationNote": "Candidate translation; compare the metaphor and the meaning of عُقُلِهَا with a trusted translation before release.",
+          "sourcePdfPage": 33,
+          "printedVowelizationObservation": "Compared with the page image; the visible harakat, punctuation, and unusual form تَفَصِّيًا are retained exactly. The printed source label is stored separately.",
+          "externalReferenceCandidate": {
+            "citation": "Sahih al-Bukhari 5033",
+            "url": "https://sunnah.com/bukhari:5033",
+            "comparisonNote": "The consulted Arabic text confirms تَفَصِّيًا مِنَ الْإِبِلِ فِي عُقُلِهَا; it corroborates this reading but does not replace visual verification of the workbook."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "pending-review",
+            "printedHarakat": "checked",
+            "printedAttribution": "checked"
+          },
+          "translationReviewNote": "Meaning reviewed independently. For Quranic excerpts and cited hadith, external translations were used only as a sense check; the workbook wording remains the source of truth.",
+          "printedAttributionCandidate": "[البخاري ومسلم]",
+          "reviewNote": "The page prints تَفَصِّيًا مِنَ الْإِبِلِ فِي عُقُلِهَا and labels it [البخاري ومسلم]; neither the wording nor the label has been silently normalized.",
+          "sourceTranscriptionReviewNote": "Page-image comparison completed for Arabic letters, marks, punctuation, and the separately recorded printed attribution."
+        }
+      ]
+    }
+  ],
+  "releaseGate": "Do not import any entry until page-image transcription, printed harakat, translation, source attribution, and part association are independently checked."
+}

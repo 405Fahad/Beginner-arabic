@@ -1,0 +1,959 @@
+{
+  "schemaVersion": 1,
+  "status": "review-only",
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "author": "Mawlana Hashim Mohamed",
+    "publisher": "Al-Qalam Institute",
+    "edition": "First Edition, 2026",
+    "filename": "FSTU Nahw Workbook.pdf",
+    "pdfPageCount": 43,
+    "rightsNotice": "All rights reserved. The PDF states that reproduction requires prior written permission.",
+    "extraction": "Page-image checked review drafts; exact printed harakat, fully vowelled learning text, and English candidates are tracked separately. Public reuse remains blocked by the workbook permission notice. Page 9 item order was checked; Exercise 25 is a verified continuation onto page 10. Exercises 29–38 (PDF pages 11–12) now have page-image-checked prompts/source lines; Arabic print marks, full learning vowelization, and English translations are separate. English-to-Arabic answers remain proposed responses because the workbook has no printed answer key. Exercises 39–44 (PDF pages 13–14) and the Vocabulary: Verbs/Adverbs tables (PDF pages 14–15) have page-image review drafts. Exact Quranic and hadith print forms are kept separate from normalized learning vowelization; some Quran verse identities and report-level hadith concordances remain unresolved. Exercise 43 spans pages 13–14. Exercises 45–60 (PDF pages 16–20) now have separate bare source, exact printed-text, complete learning-vowelization, and translation fields where Arabic source text is printed. Exercise 45 item 4 was corrected to the passive أُمِرَ; Exercise 53 item 4 now includes ليالي رمضان, which the earlier draft omitted; Exercise 60 item 3 was corrected to the passive يلدغ. Exercise 60 is stored once despite crossing pages 19–20. English-to-Arabic prompts remain proposed answers without a printed key. Exercises 65–88 (PDF pages 21–27) have now had their source wording and page continuations compared with page images and the glyph layer; corrections include the complete Exercise 70 item 2 phrase and its dammatan, the Exercise 71 date order and unnumbered continuation, the omitted Exercise 74 item 4, and corrections to Exercises 79, 81, and 84. Exact mark inventories and final learning-vowelization checks remain open; no content is loaded into the app. Exercise 89 starts on page 27 and continues on page 28. Exercise 90 (PDF pages 30–31) and Exercise 91 (page 31) now have page-image-checked printed text, separate normalized vowelization candidates, and reviewed translations. Exercise 90 item 17 preserves the plural وولديه; item 21 preserves its printed quotation marks. An unnumbered line above the Part 2 heading is stored separately in the page-30 scan draft; its section assignment remains unresolved. Quran 14:35 is cited for Exercise 91 as a verification reference, while the workbook image controls the excerpt boundary and printed Uthmani form."
+  },
+  "sequenceMap": "../data/readingWorkbook.js",
+  "items": [
+    {
+      "id": "nahw-workbook-2026-exercise-001",
+      "exerciseNumber": 1,
+      "pdfPage": 3,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "checked; source has partial printed marks",
+      "translationStatus": "checked",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-002",
+      "exerciseNumber": 2,
+      "pdfPage": 3,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "not-applicable to English prompts; Arabic responses reviewed",
+      "translationStatus": "not-applicable to source; prompts checked",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-003",
+      "exerciseNumber": 3,
+      "pdfPage": 3,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "items 1–4 pending final mark comparison; 5–6 checked",
+      "translationStatus": "checked",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-004",
+      "exerciseNumber": 4,
+      "pdfPage": 3,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "not-applicable to English prompts; Arabic responses reviewed",
+      "translationStatus": "not-applicable to source; prompts checked",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-005",
+      "exerciseNumber": 5,
+      "pdfPage": 3,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "checked; partial printed marks retained",
+      "translationStatus": "checked",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-006",
+      "exerciseNumber": 6,
+      "pdfPage": 3,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "not-applicable to English prompts; Arabic responses reviewed",
+      "translationStatus": "not-applicable to source; prompts checked",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-007",
+      "exerciseNumber": 7,
+      "pdfPage": 4,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "checked; visible partial marks transcribed",
+      "translationStatus": "checked",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-008",
+      "exerciseNumber": 8,
+      "pdfPage": 4,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "not-applicable to English prompts; Arabic responses reviewed",
+      "translationStatus": "not-applicable to source; prompts checked",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-009",
+      "exerciseNumber": 9,
+      "pdfPage": 4,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "checked; visible partial marks transcribed",
+      "translationStatus": "checked; requested transformations still missing",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-010",
+      "exerciseNumber": 10,
+      "pdfPage": 5,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "checked; fully marked in print",
+      "translationStatus": "not-applicable; response candidates checked",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-011",
+      "exerciseNumber": 11,
+      "pdfPage": 5,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "checked; fully marked in print",
+      "translationStatus": "not-applicable; response candidates checked",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-012",
+      "exerciseNumber": 12,
+      "pdfPage": 5,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "checked; fully marked in print",
+      "translationStatus": "not-applicable; response candidates checked",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-013",
+      "exerciseNumber": 13,
+      "pdfPage": 5,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "pending final mark-by-mark comparison",
+      "translationStatus": "checked",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-014",
+      "exerciseNumber": 14,
+      "pdfPage": 5,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "checked; printed marks compared with pages 5–6",
+      "translationStatus": "checked",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-015",
+      "exerciseNumber": 15,
+      "pdfPage": 8,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "checked; printed partial harakat checked",
+      "translationStatus": "checked",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-016",
+      "exerciseNumber": 16,
+      "pdfPage": 8,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "not-applicable to English prompts; responses reviewed",
+      "translationStatus": "not-applicable to source",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-017",
+      "exerciseNumber": 17,
+      "pdfPage": 8,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "checked; partial marks checked",
+      "translationStatus": "not-applicable; transformations reviewed",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-018",
+      "exerciseNumber": 18,
+      "pdfPage": 8,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "checked; source marks checked",
+      "translationStatus": "checked",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-019",
+      "exerciseNumber": 19,
+      "pdfPage": 8,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "not-applicable to English prompts; responses reviewed",
+      "translationStatus": "not-applicable to source",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-020",
+      "exerciseNumber": 20,
+      "pdfPage": 9,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "checked; partial marks checked",
+      "translationStatus": "checked",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-021",
+      "exerciseNumber": 21,
+      "pdfPage": 9,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "not-applicable to English prompts; responses reviewed",
+      "translationStatus": "not-applicable to source",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-022",
+      "exerciseNumber": 22,
+      "pdfPage": 9,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "items 2, 4, 6 pending mark comparison",
+      "translationStatus": "not-applicable; pronoun answers reviewed",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-023",
+      "exerciseNumber": 23,
+      "pdfPage": 9,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "items 2, 4 pending mark comparison",
+      "translationStatus": "not-applicable; present-tense corrections made",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-024",
+      "exerciseNumber": 24,
+      "pdfPage": 9,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "checked; source marks checked",
+      "translationStatus": "checked",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-025",
+      "exerciseNumber": 25,
+      "pdfPage": 9,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "not-applicable to English prompts; items 1–2 page 9, 3–4 page 10",
+      "translationStatus": "not-applicable to source; Arabic responses reviewed",
+      "publicationStatus": "not-approved",
+      "printedPageRange": "9–10"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-026",
+      "exerciseNumber": 26,
+      "pdfPage": 10,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "items 1, 2, 4 checked; item 3 pending final marks",
+      "translationStatus": "not-applicable; active-to-passive answers reviewed",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-027",
+      "exerciseNumber": 27,
+      "pdfPage": 10,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "checked; table has 8 rows and 3 columns",
+      "translationStatus": "not-applicable; answer key pending instructor review",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-028",
+      "exerciseNumber": 28,
+      "pdfPage": 10,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "items 1–3 checked; 4–5 pending final marks",
+      "translationStatus": "checked",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-029",
+      "exerciseNumber": 29,
+      "pdfPage": 11,
+      "transcriptionStatus": "checked; English prompt/order checked against page image",
+      "harakatStatus": "not-applicable to English prompts; proposed Arabic responses reviewed, no printed answer key",
+      "translationStatus": "not-applicable to English source prompt; proposed Arabic responses reviewed",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-030",
+      "exerciseNumber": 30,
+      "pdfPage": 11,
+      "transcriptionStatus": "checked against high-resolution page image and glyph layer",
+      "harakatStatus": "checked; exact partial marks and verified absence are recorded separately from full learning vowelization",
+      "translationStatus": "checked against Arabic source and context",
+      "publicationStatus": "not-approved",
+      "fullyVowelledStatus": "checked; separate learning text reviewed against grammar/context"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-031",
+      "exerciseNumber": 31,
+      "pdfPage": 11,
+      "transcriptionStatus": "checked; English prompt/order checked against page image",
+      "harakatStatus": "not-applicable to English prompts; proposed Arabic responses reviewed, no printed answer key",
+      "translationStatus": "not-applicable to English source prompt; proposed Arabic responses reviewed",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-032",
+      "exerciseNumber": 32,
+      "pdfPage": 11,
+      "transcriptionStatus": "checked against high-resolution page image and glyph layer",
+      "harakatStatus": "checked; exact partial marks and verified absence are recorded separately from full learning vowelization",
+      "translationStatus": "checked against Arabic source and context",
+      "publicationStatus": "not-approved",
+      "fullyVowelledStatus": "checked; separate learning text reviewed against grammar/context"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-033",
+      "exerciseNumber": 33,
+      "pdfPage": 11,
+      "transcriptionStatus": "checked; English prompt/order checked against page image",
+      "harakatStatus": "not-applicable to English prompts; proposed Arabic responses reviewed, no printed answer key",
+      "translationStatus": "not-applicable to English source prompt; proposed Arabic responses reviewed",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-034",
+      "exerciseNumber": 34,
+      "pdfPage": 12,
+      "transcriptionStatus": "checked against high-resolution page image and glyph layer",
+      "harakatStatus": "checked; exact partial marks and verified absence are recorded separately from full learning vowelization",
+      "translationStatus": "checked against Arabic source and context",
+      "publicationStatus": "not-approved",
+      "fullyVowelledStatus": "checked; separate learning text reviewed against grammar/context"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-035",
+      "exerciseNumber": 35,
+      "pdfPage": 12,
+      "transcriptionStatus": "checked; English prompt/order checked against page image",
+      "harakatStatus": "not-applicable to English prompts; proposed Arabic responses reviewed, no printed answer key",
+      "translationStatus": "not-applicable to English source prompt; proposed Arabic responses reviewed",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-036",
+      "exerciseNumber": 36,
+      "pdfPage": 12,
+      "transcriptionStatus": "checked against high-resolution page image and glyph layer",
+      "harakatStatus": "checked; exact partial marks and verified absence are recorded separately from full learning vowelization",
+      "translationStatus": "checked against Arabic source and context",
+      "publicationStatus": "not-approved",
+      "fullyVowelledStatus": "checked; separate learning text reviewed against grammar/context"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-037",
+      "exerciseNumber": 37,
+      "pdfPage": 12,
+      "transcriptionStatus": "checked; English prompt/order checked against page image",
+      "harakatStatus": "not-applicable to English prompts; proposed Arabic responses reviewed, no printed answer key",
+      "translationStatus": "not-applicable to English source prompt; proposed Arabic responses reviewed",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-038",
+      "exerciseNumber": 38,
+      "pdfPage": 12,
+      "transcriptionStatus": "checked against high-resolution page image and glyph layer",
+      "harakatStatus": "checked; exact partial marks and verified absence are recorded separately from full learning vowelization",
+      "translationStatus": "checked against Arabic source and context",
+      "publicationStatus": "not-approved",
+      "fullyVowelledStatus": "checked; separate learning text reviewed against grammar/context"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-039",
+      "exerciseNumber": 39,
+      "pdfPage": 13,
+      "transcriptionStatus": "English prompts transcribed and checked against PDF page 13; Arabic responses are proposed only",
+      "harakatStatus": "not applicable to English source prompts; proposed Arabic answers are separately grammar-reviewed",
+      "translationStatus": "English prompts checked; these are not source translations",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-040",
+      "exerciseNumber": 40,
+      "pdfPage": 13,
+      "transcriptionStatus": "checked against PDF page 13 image",
+      "harakatStatus": "exact printed marks recorded separately, including partial and absent marks",
+      "translationStatus": "reviewed",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-041",
+      "exerciseNumber": 41,
+      "pdfPage": 13,
+      "transcriptionStatus": "English prompts transcribed and checked against PDF page 13; Arabic responses are proposed only",
+      "harakatStatus": "not applicable to English source prompts; proposed Arabic answers are separately grammar-reviewed",
+      "translationStatus": "English prompts checked; these are not source translations",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-042",
+      "exerciseNumber": 42,
+      "pdfPage": 13,
+      "transcriptionStatus": "checked against PDF page 13 image",
+      "harakatStatus": "exact Quranic print forms recorded separately from normalized learning vowelization",
+      "translationStatus": "reviewed; source verse identity remains unresolved for selected short excerpts",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-043",
+      "exerciseNumber": 43,
+      "pdfPage": 13,
+      "transcriptionStatus": "checked against PDF pages 13–14 images",
+      "harakatStatus": "exact Quranic print forms and excerpt boundaries recorded separately from normalized learning vowelization",
+      "translationStatus": "reviewed; some verse identities remain unresolved",
+      "publicationStatus": "not-approved",
+      "pdfPages": [
+        13,
+        14
+      ]
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-044",
+      "exerciseNumber": 44,
+      "pdfPage": 14,
+      "transcriptionStatus": "checked against PDF page 14 image",
+      "harakatStatus": "printed marks checked against the scan; learning vocalization retained separately",
+      "translationStatus": "reviewed; printed collection labels preserved, report concordance cross-checked separately",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-045",
+      "exerciseNumber": 45,
+      "pdfPage": 16,
+      "transcriptionStatus": "checked against the high-resolution page image; printed text separated from bare source and full learning vowelization",
+      "harakatStatus": "printed marks and verified absence recorded separately from full learning vowelization",
+      "translationStatus": "reviewed against the preserved Arabic source",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-046",
+      "exerciseNumber": 46,
+      "pdfPage": 16,
+      "transcriptionStatus": "English prompt transcribed and checked; Arabic response remains a proposed answer only",
+      "harakatStatus": "not applicable to English source prompts; proposed Arabic answer grammar-reviewed",
+      "translationStatus": "English prompt checked; no source translation",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-047",
+      "exerciseNumber": 47,
+      "pdfPage": 16,
+      "transcriptionStatus": "checked against the high-resolution page image; printed text separated from bare source and full learning vowelization",
+      "harakatStatus": "printed marks and verified absence recorded separately from full learning vowelization",
+      "translationStatus": "reviewed against the preserved Arabic source",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-048",
+      "exerciseNumber": 48,
+      "pdfPage": 17,
+      "transcriptionStatus": "checked against the high-resolution page image; printed text separated from bare source and full learning vowelization",
+      "harakatStatus": "printed marks and verified absence recorded separately from full learning vowelization",
+      "translationStatus": "reviewed against the preserved Arabic source",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-049",
+      "exerciseNumber": 49,
+      "pdfPage": 17,
+      "transcriptionStatus": "checked against the high-resolution page image; printed text separated from bare source and full learning vowelization",
+      "harakatStatus": "printed marks and verified absence recorded separately from full learning vowelization",
+      "translationStatus": "reviewed against the preserved Arabic source",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-050",
+      "exerciseNumber": 50,
+      "pdfPage": 17,
+      "transcriptionStatus": "English prompt transcribed and checked; Arabic response remains a proposed answer only",
+      "harakatStatus": "not applicable to English source prompts; proposed Arabic answer grammar-reviewed",
+      "translationStatus": "English prompt checked; no source translation",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-051",
+      "exerciseNumber": 51,
+      "pdfPage": 17,
+      "transcriptionStatus": "checked against the high-resolution page image; printed text separated from bare source and full learning vowelization",
+      "harakatStatus": "printed marks and verified absence recorded separately from full learning vowelization",
+      "translationStatus": "reviewed against the preserved Arabic source",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-052",
+      "exerciseNumber": 52,
+      "pdfPage": 17,
+      "transcriptionStatus": "checked against the high-resolution page image; printed text separated from bare source and full learning vowelization",
+      "harakatStatus": "printed marks and verified absence recorded separately from full learning vowelization",
+      "translationStatus": "reviewed against the preserved Arabic source",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-053",
+      "exerciseNumber": 53,
+      "pdfPage": 18,
+      "transcriptionStatus": "checked against PDF page 18 image; Exercise 53 item 4 corrected to include ليالي رمضان",
+      "harakatStatus": "printed partial/absent marks recorded separately from learning vowelization; dense item 4 rechecked",
+      "translationStatus": "reviewed and updated to include the omitted Ramadan-nights phrase",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-054",
+      "exerciseNumber": 54,
+      "pdfPage": 18,
+      "transcriptionStatus": "English prompt transcribed and checked; Arabic response remains a proposed answer only",
+      "harakatStatus": "not applicable to English source prompts; proposed Arabic answer grammar-reviewed",
+      "translationStatus": "English prompt checked; no source translation",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-055",
+      "exerciseNumber": 55,
+      "pdfPage": 18,
+      "transcriptionStatus": "checked against the high-resolution page image; printed text separated from bare source and full learning vowelization",
+      "harakatStatus": "printed marks and verified absence recorded separately from full learning vowelization",
+      "translationStatus": "reviewed against the preserved Arabic source",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-056",
+      "exerciseNumber": 56,
+      "pdfPage": 19,
+      "transcriptionStatus": "checked against the high-resolution page image; printed text separated from bare source and full learning vowelization",
+      "harakatStatus": "printed marks and verified absence recorded separately from full learning vowelization",
+      "translationStatus": "reviewed against the preserved Arabic source",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-057",
+      "exerciseNumber": 57,
+      "pdfPage": 19,
+      "transcriptionStatus": "checked against PDF page 19; item 5 is a standalone blank marker with no Arabic text",
+      "harakatStatus": "Arabic items checked; item 5 has no printed Arabic",
+      "translationStatus": "reviewed; blank marker has no translation",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-058",
+      "exerciseNumber": 58,
+      "pdfPage": 19,
+      "transcriptionStatus": "English prompt transcribed and checked; Arabic response remains a proposed answer only",
+      "harakatStatus": "not applicable to English source prompts; proposed Arabic answer grammar-reviewed",
+      "translationStatus": "English prompt checked; no source translation",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-059",
+      "exerciseNumber": 59,
+      "pdfPage": 19,
+      "transcriptionStatus": "checked against the high-resolution page image; printed text separated from bare source and full learning vowelization",
+      "harakatStatus": "printed marks and verified absence recorded separately from full learning vowelization",
+      "translationStatus": "reviewed against the preserved Arabic source",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-060",
+      "exerciseNumber": 60,
+      "pdfPage": 19,
+      "transcriptionStatus": "checked across PDF pages 19–20; one canonical record holds all three lines",
+      "harakatStatus": "printed forms kept separate; passive يُلْدَغُ verified from page 20; a printed case-mark issue is annotated",
+      "translationStatus": "reviewed",
+      "publicationStatus": "not-approved",
+      "pdfPages": [
+        19,
+        20
+      ]
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-061",
+      "exerciseNumber": 61,
+      "pdfPage": 20,
+      "transcriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-062",
+      "exerciseNumber": 62,
+      "pdfPage": 20,
+      "transcriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-063",
+      "exerciseNumber": 63,
+      "pdfPage": 20,
+      "transcriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-064",
+      "exerciseNumber": 64,
+      "pdfPage": 20,
+      "transcriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-065",
+      "exerciseNumber": 65,
+      "pdfPage": 21,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "not applicable to English prompt; Arabic response, when present, is a proposed answer",
+      "translationStatus": "English prompt checked; Arabic response is proposed because the workbook has no answer key",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-066",
+      "exerciseNumber": 66,
+      "pdfPage": 21,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "exact printed-mark inventory pending; do not infer from the learning-vowelization candidate",
+      "translationStatus": "candidate present; final translation/instructor review pending",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-067",
+      "exerciseNumber": 67,
+      "pdfPage": 21,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "exact printed-mark inventory pending; do not infer from the learning-vowelization candidate",
+      "translationStatus": "candidate present; final translation/instructor review pending",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-068",
+      "exerciseNumber": 68,
+      "pdfPage": 21,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "exact printed-mark inventory pending; do not infer from the learning-vowelization candidate",
+      "translationStatus": "candidate present; final translation/instructor review pending",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-069",
+      "exerciseNumber": 69,
+      "pdfPage": 21,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "not applicable to English prompt; Arabic response, when present, is a proposed answer",
+      "translationStatus": "English prompt checked; Arabic response is proposed because the workbook has no answer key",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-070",
+      "exerciseNumber": 70,
+      "pdfPage": 22,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "exact printed-mark inventory pending; do not infer from the learning-vowelization candidate",
+      "translationStatus": "candidate present; final translation/instructor review pending",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-071",
+      "exerciseNumber": 71,
+      "pdfPage": 23,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "exact printed-mark inventory pending; do not infer from the learning-vowelization candidate",
+      "translationStatus": "candidate present; final translation/instructor review pending",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-072",
+      "exerciseNumber": 72,
+      "pdfPage": 23,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "not applicable to English prompt; Arabic response, when present, is a proposed answer",
+      "translationStatus": "English prompt checked; Arabic response is proposed because the workbook has no answer key",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-073",
+      "exerciseNumber": 73,
+      "pdfPage": 23,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "exact printed-mark inventory pending; do not infer from the learning-vowelization candidate",
+      "translationStatus": "candidate present; final translation/instructor review pending",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-074",
+      "exerciseNumber": 74,
+      "pdfPage": 23,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "exact printed-mark inventory pending; do not infer from the learning-vowelization candidate",
+      "translationStatus": "candidate present; final translation/instructor review pending",
+      "publicationStatus": "not-approved",
+      "pdfPages": [
+        23,
+        24
+      ],
+      "printedPageRange": "23–24"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-075",
+      "exerciseNumber": 75,
+      "pdfPage": 24,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "exact printed-mark inventory pending; do not infer from the learning-vowelization candidate",
+      "translationStatus": "candidate present; final translation/instructor review pending",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-076",
+      "exerciseNumber": 76,
+      "pdfPage": 24,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "exact printed-mark inventory pending; do not infer from the learning-vowelization candidate",
+      "translationStatus": "candidate present; final translation/instructor review pending",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-077",
+      "exerciseNumber": 77,
+      "pdfPage": 24,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "not applicable to English prompt; Arabic response, when present, is a proposed answer",
+      "translationStatus": "English prompt checked; Arabic response is proposed because the workbook has no answer key",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-078",
+      "exerciseNumber": 78,
+      "pdfPage": 24,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "exact printed-mark inventory pending; do not infer from the learning-vowelization candidate",
+      "translationStatus": "candidate present; final translation/instructor review pending",
+      "publicationStatus": "not-approved",
+      "pdfPages": [
+        24,
+        25
+      ],
+      "printedPageRange": "24–25"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-079",
+      "exerciseNumber": 79,
+      "pdfPage": 25,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "exact printed-mark inventory pending; do not infer from the learning-vowelization candidate",
+      "translationStatus": "candidate present; final translation/instructor review pending",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-080",
+      "exerciseNumber": 80,
+      "pdfPage": 25,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "exact printed-mark inventory pending; do not infer from the learning-vowelization candidate",
+      "translationStatus": "candidate present; final translation/instructor review pending",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-081",
+      "exerciseNumber": 81,
+      "pdfPage": 25,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "exact printed-mark inventory pending; do not infer from the learning-vowelization candidate",
+      "translationStatus": "candidate present; final translation/instructor review pending",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-082",
+      "exerciseNumber": 82,
+      "pdfPage": 25,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "exact printed-mark inventory pending; do not infer from the learning-vowelization candidate",
+      "translationStatus": "candidate present; final translation/instructor review pending",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-083",
+      "exerciseNumber": 83,
+      "pdfPage": 25,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "exact printed-mark inventory pending; do not infer from the learning-vowelization candidate",
+      "translationStatus": "candidate present; final translation/instructor review pending",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-084",
+      "exerciseNumber": 84,
+      "pdfPage": 26,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "exact printed-mark inventory pending; do not infer from the learning-vowelization candidate",
+      "translationStatus": "candidate present; final translation/instructor review pending",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-085",
+      "exerciseNumber": 85,
+      "pdfPage": 26,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "exact printed-mark inventory pending; do not infer from the learning-vowelization candidate",
+      "translationStatus": "candidate present; final translation/instructor review pending",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-086",
+      "exerciseNumber": 86,
+      "pdfPage": 26,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "not applicable; no Arabic source item is visible under the printed heading",
+      "translationStatus": "not applicable; no Arabic source item is visible under the printed heading",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-087",
+      "exerciseNumber": 87,
+      "pdfPage": 26,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "exact printed-mark inventory pending; do not infer from the learning-vowelization candidate",
+      "translationStatus": "candidate present; final translation/instructor review pending",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-088",
+      "exerciseNumber": 88,
+      "pdfPage": 27,
+      "transcriptionStatus": "checked against PDF page image and glyph layer; recorded corrections applied",
+      "harakatStatus": "exact printed-mark inventory pending; do not infer from the learning-vowelization candidate",
+      "translationStatus": "candidate present; final translation/instructor review pending",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-089",
+      "exerciseNumber": 89,
+      "pdfPage": 27,
+      "transcriptionStatus": "items 1–3 checked against page 27; items 4–5 link to page 28 draft, grouping pending",
+      "harakatStatus": "exact printed-mark inventory pending",
+      "translationStatus": "candidate present; final review pending",
+      "publicationStatus": "not-approved",
+      "pdfPages": [
+        27,
+        28
+      ],
+      "printedPageRange": "27–28"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-090",
+      "exerciseNumber": 90,
+      "pdfPage": 30,
+      "transcriptionStatus": "items 1–21 checked against enlarged page images; item 18 continues on page 31",
+      "harakatStatus": "exact printed forms stored separately; normalized learning candidates reviewed",
+      "translationStatus": "reviewed candidate translations",
+      "publicationStatus": "not-approved",
+      "pdfPages": [
+        30,
+        31
+      ],
+      "printedPageRange": "30–31"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-091",
+      "exerciseNumber": 91,
+      "pdfPage": 31,
+      "transcriptionStatus": "Qur’anic excerpt checked against enlarged page image",
+      "harakatStatus": "printed Uthmani form and normalized learning form stored separately",
+      "translationStatus": "reviewed against Quran 14:35",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-092",
+      "exerciseNumber": 92,
+      "pdfPage": 40,
+      "transcriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-093",
+      "exerciseNumber": 93,
+      "pdfPage": 40,
+      "transcriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-094",
+      "exerciseNumber": 94,
+      "pdfPage": 40,
+      "transcriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-095",
+      "exerciseNumber": 95,
+      "pdfPage": 41,
+      "transcriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-workbook-2026-exercise-096",
+      "exerciseNumber": 96,
+      "pdfPage": 43,
+      "transcriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "nahw-2026-u2-vocab-nouns",
+      "title": "Vocabulary: Nouns",
+      "pdfPage": 6,
+      "transcriptionStatus": "checked",
+      "harakatStatus": "checked",
+      "translationStatus": "checked",
+      "publicationStatus": "not-approved",
+      "reviewDraft": "reading-vocabulary-pages-006-007.draft.json"
+    },
+    {
+      "id": "nahw-2026-u2-vocab-verbs",
+      "title": "Vocabulary: Verbs",
+      "pdfPage": 14,
+      "transcriptionStatus": "checked against page image, including table order",
+      "harakatStatus": "checked against printed table; complete learning forms kept separately",
+      "translationStatus": "checked against printed English glosses",
+      "publicationStatus": "not-approved",
+      "reviewDraft": "reading-vocabulary-pages-014-015.draft.json"
+    },
+    {
+      "id": "nahw-2026-u2-vocab-adverbs",
+      "title": "Vocabulary: Adverbs",
+      "pdfPage": 15,
+      "transcriptionStatus": "checked against page image, including table order",
+      "harakatStatus": "checked against printed table; complete learning forms kept separately",
+      "translationStatus": "checked against printed English glosses",
+      "publicationStatus": "not-approved",
+      "reviewDraft": "reading-vocabulary-pages-014-015.draft.json"
+    },
+    {
+      "id": "nahw-2026-u2-vocab-hadith",
+      "title": "Vocabulary: Hadith",
+      "transcriptionStatus": "checked",
+      "harakatStatus": "checked",
+      "translationStatus": "checked",
+      "publicationStatus": "not-approved",
+      "reviewDraft": "reading-vocabulary-pages-006-007.draft.json",
+      "pdfPages": [
+        6,
+        7
+      ]
+    }
+  ],
+  "unnumberedContentStatus": "not-yet-transcribed"
+}

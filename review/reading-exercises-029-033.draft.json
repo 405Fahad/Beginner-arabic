@@ -1,0 +1,283 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 11,
+    "sourceTextStatus": "page-image-and-text-layer-checked",
+    "fullyVowelledTextStatus": "learning-vowelization-reviewed",
+    "translationStatus": "English-translations-reviewed; Arabic prompt answers are reviewed proposals, not a workbook answer key",
+    "note": "Review-only. PDF page 11 was checked at high resolution against the glyph layer. For Arabic-to-English items, sourceTextCandidate retains the unmarked letter sequence, printedTextCandidate records only marks visible in print, and fullyVowelledTextCandidate is the separately reviewed learning form. English-to-Arabic responses are proposed answers, not source text. The page transitions from Part 5 to Part 6; source numbering/order is preserved."
+  },
+  "exercises": [
+    {
+      "number": 29,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "The Sahabah always obeyed the Messenger.",
+          "arabicAnswerCandidate": "أَطَاعَ الصَّحَابَةُ الرَّسُولَ دَائِمًا.",
+          "promptReview": "English prompt and order checked against high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic answer; workbook supplies no answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 11 image; print cues and source wording are retained."
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "The believers (m) always remember Allah, and the Muslims never forget him.",
+          "arabicAnswerCandidate": "يَذْكُرُ الْمُؤْمِنُونَ اللَّهَ دَائِمًا، وَلَا يَنْسَاهُ الْمُسْلِمُونَ أَبَدًا.",
+          "promptReview": "English prompt and order checked against high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic answer; workbook supplies no answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 11 image; print cues and source wording are retained."
+        },
+        {
+          "number": 3,
+          "sourcePrompt": "The Muslims (f) never lie, and the believers always speak the truth.",
+          "arabicAnswerCandidate": "لَا تَكْذِبُ الْمُسْلِمَاتُ أَبَدًا، وَيَقُولُ الْمُؤْمِنُونَ الصِّدْقَ دَائِمًا.",
+          "promptReview": "English prompt and order checked against high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic answer; workbook supplies no answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 11 image; print cues and source wording are retained."
+        },
+        {
+          "number": 4,
+          "sourcePrompt": "The boys read the Quran in the morning, and the girls recite the Quran in the evening.",
+          "arabicAnswerCandidate": "يَقْرَأُ الْأَوْلَادُ الْقُرْآنَ صَبَاحًا، وَتَتْلُو الْبَنَاتُ الْقُرْآنَ مَسَاءً.",
+          "promptReview": "English prompt and order checked against high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic answer; workbook supplies no answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 11 image; print cues and source wording are retained."
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "صبر الأنبياء صبرا",
+          "printedTextCandidate": "صبَر الأنبياء صَبْرا",
+          "fullyVowelledTextCandidate": "صَبَرَ الْأَنْبِيَاءُ صَبْرًا",
+          "translationCandidate": "The prophets endured patiently.",
+          "sourcePdfPage": 11,
+          "printedVowelizationObservation": "The text layer/image show fatha on ب in صبَر and fatha on ص plus sukun on ب in صَبْرا; the remaining words are unmarked. The learning form supplies all missing vowels separately.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution image of PDF page 11 and its extracted glyph layer. printedTextCandidate retains only marks visible in the workbook; fullyVowelledTextCandidate is the separate reviewed learning form."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "شكر العباد الرب شكرا",
+          "printedTextCandidate": "شكَر العِباد الرَّبّ شُكْرا",
+          "fullyVowelledTextCandidate": "شَكَرَ الْعِبَادُ الرَّبَّ شُكْرًا",
+          "translationCandidate": "The servants thanked the Lord.",
+          "sourcePdfPage": 11,
+          "printedVowelizationObservation": "The printed partial marks are fatha in شكَر, kasra in العِباد, fatha/shadda on ر and shadda on ب in الرَّبّ, damma in شُكْرا, and sukun on ك. Other case/end vowels are not printed.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution image of PDF page 11 and its extracted glyph layer. printedTextCandidate retains only marks visible in the workbook; fullyVowelledTextCandidate is the separate reviewed learning form."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "ترحم الأمهات الأولاد رحمة",
+          "printedTextCandidate": "ترحَم الأُمَّهات الأولاد رحمة",
+          "fullyVowelledTextCandidate": "تَرْحَمُ الْأُمَّهَاتُ الْأَوْلَادَ رَحْمَةً",
+          "translationCandidate": "The mothers show mercy to the children.",
+          "sourcePdfPage": 11,
+          "printedVowelizationObservation": "The print has fatha on ح in ترحَم and damma on hamza plus fatha/shadda on م in الأُمَّهات; the other words are unmarked.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution image of PDF page 11 and its extracted glyph layer. printedTextCandidate retains only marks visible in the workbook; fullyVowelledTextCandidate is the separate reviewed learning form."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "يحب المؤمنون الرسول ﷺ حبا",
+          "printedTextCandidate": "يُحِبّ المُؤْمِنون الرَّسول ﷺ حُبًّا",
+          "fullyVowelledTextCandidate": "يُحِبُّ الْمُؤْمِنُونَ الرَّسُولَ ﷺ حُبًّا",
+          "translationCandidate": "The believers love the Messenger ﷺ deeply.",
+          "sourcePdfPage": 11,
+          "printedVowelizationObservation": "The print includes partial marks in يُحِبّ, المُؤْمِنون, الرّسول and حُبًّا. Preserve the compact ﷺ glyph as printed; unmarked endings are supplied only in the learning form.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution image of PDF page 11 and its extracted glyph layer. printedTextCandidate retains only marks visible in the workbook; fullyVowelledTextCandidate is the separate reviewed learning form."
+          }
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "Firawn acted very arrogantly.",
+          "arabicAnswerCandidate": "تَكَبَّرَ فِرْعَوْنُ كِبْرًا شَدِيدًا.",
+          "reviewNote": "The workbook's expected adverbial expression needs confirmation.",
+          "promptReview": "English prompt and order checked against high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic answer; workbook supplies no answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 11 image; print cues and source wording are retained."
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "The king oppressed the people severely.",
+          "arabicAnswerCandidate": "ظَلَمَ الْمَلِكُ النَّاسَ ظُلْمًا شَدِيدًا.",
+          "promptReview": "English prompt and order checked against high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic answer; workbook supplies no answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 11 image; print cues and source wording are retained."
+        },
+        {
+          "number": 3,
+          "sourcePrompt": "The mother taught the children the Quran well.",
+          "arabicAnswerCandidate": "عَلَّمَتِ الْأُمُّ الْأَوْلَادَ الْقُرْآنَ تَعْلِيمًا جَيِّدًا.",
+          "promptReview": "English prompt and order checked against high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic answer; workbook supplies no answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 11 image; print cues and source wording are retained."
+        },
+        {
+          "number": 4,
+          "sourcePrompt": "The teacher teaches the students Islam properly.",
+          "arabicAnswerCandidate": "يُعَلِّمُ الْمُعَلِّمُ الطُّلَّابَ الْإِسْلَامَ تَعْلِيمًا صَحِيحًا.",
+          "promptReview": "English prompt and order checked against high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic answer; workbook supplies no answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 11 image; print cues and source wording are retained."
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "ركع الإمام ركعة",
+          "printedTextCandidate": "ركَع الإمام رَكْعَةً",
+          "fullyVowelledTextCandidate": "رَكَعَ الْإِمَامُ رَكْعَةً",
+          "translationCandidate": "The imam performed one rak‘ah.",
+          "sourcePdfPage": 11,
+          "printedVowelizationObservation": "The print has a fatha in ركَع and partial fatha/sukun/tanwin marks in رَكْعَةً; the remaining words are unmarked.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution image of PDF page 11 and its extracted glyph layer. printedTextCandidate retains only marks visible in the workbook; fullyVowelledTextCandidate is the separate reviewed learning form."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "حج خالد حجتين",
+          "printedTextCandidate": "حجّ خالد حجّتين",
+          "fullyVowelledTextCandidate": "حَجَّ خَالِدٌ حَجَّتَيْنِ",
+          "translationCandidate": "Khalid performed Hajj twice.",
+          "sourcePdfPage": 11,
+          "printedVowelizationObservation": "The print marks shadda on both occurrences of حجّ; خالد is unmarked in print. Other vowels/endings are supplied only in the learning form.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution image of PDF page 11 and its extracted glyph layer. printedTextCandidate retains only marks visible in the workbook; fullyVowelledTextCandidate is the separate reviewed learning form."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "سجد الناس سجدتين",
+          "printedTextCandidate": "سجَد النّاس سجدتين",
+          "fullyVowelledTextCandidate": "سَجَدَ النَّاسُ سَجْدَتَيْنِ",
+          "translationCandidate": "The people prostrated twice.",
+          "sourcePdfPage": 11,
+          "printedVowelizationObservation": "The print marks a fatha in سجَد and shadda on ن in النّاس; the other words/endings are unmarked.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution image of PDF page 11 and its extracted glyph layer. printedTextCandidate retains only marks visible in the workbook; fullyVowelledTextCandidate is the separate reviewed learning form."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "هاجر جعفر هجرتين",
+          "printedTextCandidate": "هاجَر جَعْفَرٌ هِجْرَتين",
+          "fullyVowelledTextCandidate": "هَاجَرَ جَعْفَرٌ هِجْرَتَيْنِ",
+          "translationCandidate": "Ja‘far migrated twice.",
+          "sourcePdfPage": 11,
+          "printedVowelizationObservation": "The print shows partial marks in هاجَر, جَعْفَرٌ and هِجْرَتين as visible on PDF page 11; do not add the remaining case/ending marks to printedTextCandidate.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution image of PDF page 11 and its extracted glyph layer. printedTextCandidate retains only marks visible in the workbook; fullyVowelledTextCandidate is the separate reviewed learning form."
+          }
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "The Hujjaj performed Umrah once (مَرَّةً).",
+          "arabicAnswerCandidate": "اعْتَمَرَ الْحُجَّاجُ مَرَّةً وَاحِدَةً.",
+          "reviewNote": "English prompt and parenthetical Arabic cue checked against PDF page 11. The response is a grammatical proposed translation; no workbook answer key is printed.",
+          "promptReview": "English prompt and order checked against high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic answer; workbook supplies no answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 11 image; print cues and source wording are retained."
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "Last night, the child recited al-Fatihah twice.",
+          "arabicAnswerCandidate": "قَرَأَ الطِّفْلُ الْفَاتِحَةَ مَرَّتَيْنِ لَيْلَةَ أَمْسِ.",
+          "reviewNote": "Prompt checked against PDF page 11. Arabic is a grammatical proposed translation; no workbook answer key is printed.",
+          "promptReview": "English prompt and order checked against high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic answer; workbook supplies no answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 11 image; print cues and source wording are retained."
+        }
+      ]
+    }
+  ]
+}

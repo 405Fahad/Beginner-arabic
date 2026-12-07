@@ -1,0 +1,474 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 4,
+    "sourceTextStatus": "page-image-checked; partial printed marks separately transcribed",
+    "fullyVowelledTextStatus": "learning-vowelization-reviewed; predicate of inna in item 8 corrected to nominative",
+    "translationStatus": "translations-reviewed; Exercise 9 transformations requested by the book are still unprepared",
+    "note": "Review-only draft. Exercise 7 source lines preserve the visible partial marks; its item 8 predicate is nominative in both print and learning vowelization. Exercise 8 answer candidates were checked for grammar. Exercise 9 source lines and translations are checked, but the requested transformations with the nāsikhāt are still missing. Nothing is loaded into public study content."
+  },
+  "exercises": [
+    {
+      "number": 7,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "هو مُؤْمِن",
+          "fullyVowelledCandidate": "هُوَ مُؤْمِنٌ.",
+          "translationCandidate": "He is a believer.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 high-resolution image and positioned glyph layer; visible print marks are recorded without filling unmarked letters."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "كانا كافرَين",
+          "fullyVowelledCandidate": "كَانَا كَافِرَيْنِ.",
+          "translationCandidate": "The two of them were disbelievers.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 high-resolution image and positioned glyph layer; visible print marks are recorded without filling unmarked letters."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "ليسوا منافقين",
+          "fullyVowelledCandidate": "لَيْسُوا مُنَافِقِينَ.",
+          "translationCandidate": "They are not hypocrites.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 high-resolution image and positioned glyph layer; visible print marks are recorded without filling unmarked letters."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "إنّها مُحْسِنة",
+          "fullyVowelledCandidate": "إِنَّهَا مُحْسِنَةٌ.",
+          "translationCandidate": "Indeed, she is virtuous.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 high-resolution image and positioned glyph layer; visible print marks are recorded without filling unmarked letters."
+          }
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "هما مُسْلِمَتانِ",
+          "fullyVowelledCandidate": "هُمَا مُسْلِمَتَانِ.",
+          "translationCandidate": "The two of them are Muslim women.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 high-resolution image and positioned glyph layer; visible print marks are recorded without filling unmarked letters."
+          }
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "كنّ مُخْلِصَاتٍ",
+          "fullyVowelledCandidate": "كُنَّ مُخْلِصَاتٍ.",
+          "translationCandidate": "They (feminine plural) were sincere.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 high-resolution image and positioned glyph layer; visible print marks are recorded without filling unmarked letters."
+          }
+        },
+        {
+          "number": 7,
+          "sourceTextCandidate": "لستَ جاهِلا",
+          "fullyVowelledCandidate": "لَسْتَ جَاهِلًا.",
+          "translationCandidate": "You (masculine singular) are not ignorant.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 high-resolution image and positioned glyph layer; visible print marks are recorded without filling unmarked letters."
+          }
+        },
+        {
+          "number": 8,
+          "sourceTextCandidate": "إنّكما رَشيدان",
+          "fullyVowelledCandidate": "إِنَّكُمَا رَشِيدَانِ.",
+          "translationCandidate": "Indeed, you two are wise.",
+          "reviewNote": "The workbook prints nominative رَشِيدَانِ. The learning form preserves it: كُمَا is the اسم إنّ (in the accusative by position), while the خبر إنّ remains nominative. An earlier candidate incorrectly used the accusative dual ending.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 high-resolution image and positioned glyph layer; visible print marks are recorded without filling unmarked letters."
+          }
+        },
+        {
+          "number": 9,
+          "sourceTextCandidate": "أنتم أحياء",
+          "fullyVowelledCandidate": "أَنْتُمْ أَحْيَاءٌ.",
+          "translationCandidate": "You (masculine plural) are alive.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 high-resolution image and positioned glyph layer; visible print marks are recorded without filling unmarked letters."
+          }
+        },
+        {
+          "number": 10,
+          "sourceTextCandidate": "كنتِ صغيرة",
+          "fullyVowelledCandidate": "كُنْتِ صَغِيرَةً.",
+          "translationCandidate": "You (feminine singular) were young.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 high-resolution image and positioned glyph layer; visible print marks are recorded without filling unmarked letters."
+          }
+        },
+        {
+          "number": 11,
+          "sourceTextCandidate": "لستما سفيهتين",
+          "fullyVowelledCandidate": "لَسْتُمَا سَفِيهَتَيْنِ.",
+          "translationCandidate": "You two are not foolish.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 high-resolution image and positioned glyph layer; visible print marks are recorded without filling unmarked letters."
+          }
+        },
+        {
+          "number": 12,
+          "sourceTextCandidate": "إنّكنّ صادقات",
+          "fullyVowelledCandidate": "إِنَّكُنَّ صَادِقَاتٍ.",
+          "translationCandidate": "Indeed, you (feminine plural) are truthful.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 high-resolution image and positioned glyph layer; visible print marks are recorded without filling unmarked letters."
+          }
+        },
+        {
+          "number": 13,
+          "sourceTextCandidate": "أنا عَبْد",
+          "fullyVowelledCandidate": "أَنَا عَبْدٌ.",
+          "translationCandidate": "I am a servant.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 high-resolution image and positioned glyph layer; visible print marks are recorded without filling unmarked letters."
+          }
+        },
+        {
+          "number": 14,
+          "sourceTextCandidate": "نحن شاكرون",
+          "fullyVowelledCandidate": "نَحْنُ شَاكِرُونَ.",
+          "translationCandidate": "We are grateful.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 high-resolution image and positioned glyph layer; visible print marks are recorded without filling unmarked letters."
+          }
+        },
+        {
+          "number": 15,
+          "sourceTextCandidate": "نحن ضِعاف",
+          "fullyVowelledCandidate": "نَحْنُ ضِعَافٌ.",
+          "translationCandidate": "We are weak.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 high-resolution image and positioned glyph layer; visible print marks are recorded without filling unmarked letters."
+          }
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "He was truthful.",
+          "arabicAnswerCandidate": "كَانَ صَادِقًا.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against PDF page 4. Arabic response independently checked; after إِنَّ, its dual predicate is nominative (صَالِحَانِ)."
+          }
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "She is trustworthy.",
+          "arabicAnswerCandidate": "هِيَ أَمِينَةٌ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against PDF page 4. Arabic response independently checked; after إِنَّ, its dual predicate is nominative (صَالِحَانِ)."
+          }
+        },
+        {
+          "number": 3,
+          "sourcePrompt": "They (f/d) are unjust.",
+          "arabicAnswerCandidate": "هُمَا ظَالِمَتَانِ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against PDF page 4. Arabic response independently checked; after إِنَّ, its dual predicate is nominative (صَالِحَانِ)."
+          }
+        },
+        {
+          "number": 4,
+          "sourcePrompt": "They (f/p) are not small.",
+          "arabicAnswerCandidate": "هُنَّ لَسْنَ صَغِيرَاتٍ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against PDF page 4. Arabic response independently checked; after إِنَّ, its dual predicate is nominative (صَالِحَانِ)."
+          }
+        },
+        {
+          "number": 5,
+          "sourcePrompt": "They (m/p) are not enemies.",
+          "arabicAnswerCandidate": "هُمْ لَيْسُوا أَعْدَاءَ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against PDF page 4. Arabic response independently checked; after إِنَّ, its dual predicate is nominative (صَالِحَانِ)."
+          }
+        },
+        {
+          "number": 6,
+          "sourcePrompt": "I am a slave and you are a king.",
+          "arabicAnswerCandidate": "أَنَا عَبْدٌ وَأَنْتَ مَلِكٌ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against PDF page 4. Arabic response independently checked; after إِنَّ, its dual predicate is nominative (صَالِحَانِ)."
+          }
+        },
+        {
+          "number": 7,
+          "sourcePrompt": "Indeed, they (m/d) are righteous.",
+          "arabicAnswerCandidate": "إِنَّهُمَا صَالِحَانِ.",
+          "reviewNote": "The candidate uses the accusative dual ending after إِنَّ; verify the book's intended construction.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against PDF page 4. Arabic response independently checked; after إِنَّ, its dual predicate is nominative (صَالِحَانِ)."
+          }
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "direction": "Read and translate into English; then add the نَاسِخَةُ and read and translate",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "المَلِك ظالِم",
+          "fullyVowelledCandidate": "الْمَلِكُ ظَالِمٌ.",
+          "translationCandidate": "The king is unjust.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 image and positioned glyph layer. Printed harakat remain separate from the fully vowelled learning candidate."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "العُمْرَتان مَقْبُولَتان",
+          "fullyVowelledCandidate": "الْعُمْرَتَانِ مَقْبُولَتَانِ.",
+          "translationCandidate": "The two Umrahs are accepted.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 image and positioned glyph layer. Printed harakat remain separate from the fully vowelled learning candidate."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "المُؤْمِنون صائِمون",
+          "fullyVowelledCandidate": "الْمُؤْمِنُونَ صَائِمُونَ.",
+          "translationCandidate": "The believers are fasting.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 image and positioned glyph layer. Printed harakat remain separate from the fully vowelled learning candidate."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "المؤمنات قائِمات",
+          "fullyVowelledCandidate": "الْمُؤْمِنَاتُ قَائِمَاتٌ.",
+          "translationCandidate": "The believing women are standing.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 image and positioned glyph layer. Printed harakat remain separate from the fully vowelled learning candidate."
+          }
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "إبراهيم غضبان",
+          "fullyVowelledCandidate": "إِبْرَاهِيمُ غَضْبَانُ.",
+          "translationCandidate": "Ibrahim is angry.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 image and positioned glyph layer. Printed harakat remain separate from the fully vowelled learning candidate."
+          }
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "هم عُلَماء",
+          "fullyVowelledCandidate": "هُمْ عُلَمَاءُ.",
+          "translationCandidate": "They are scholars.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 image and positioned glyph layer. Printed harakat remain separate from the fully vowelled learning candidate."
+          }
+        },
+        {
+          "number": 7,
+          "sourceTextCandidate": "هو جَميل",
+          "fullyVowelledCandidate": "هُوَ جَمِيلٌ.",
+          "translationCandidate": "He is handsome.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 image and positioned glyph layer. Printed harakat remain separate from the fully vowelled learning candidate."
+          }
+        },
+        {
+          "number": 8,
+          "sourceTextCandidate": "أنت قَريبَة",
+          "fullyVowelledCandidate": "أَنْتِ قَرِيبَةٌ.",
+          "translationCandidate": "You (feminine singular) are near.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 image and positioned glyph layer. Printed harakat remain separate from the fully vowelled learning candidate."
+          }
+        },
+        {
+          "number": 9,
+          "sourceTextCandidate": "أنتن أَمينات",
+          "fullyVowelledCandidate": "أَنْتُنَّ أَمِينَاتٌ.",
+          "translationCandidate": "You (feminine plural) are trustworthy.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 image and positioned glyph layer. Printed harakat remain separate from the fully vowelled learning candidate."
+          }
+        },
+        {
+          "number": 10,
+          "sourceTextCandidate": "أنتما صالِحان",
+          "fullyVowelledCandidate": "أَنْتُمَا صَالِحَانِ.",
+          "translationCandidate": "You two are righteous.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 image and positioned glyph layer. Printed harakat remain separate from the fully vowelled learning candidate."
+          }
+        },
+        {
+          "number": 11,
+          "sourceTextCandidate": "هنّ صادقات",
+          "fullyVowelledCandidate": "هُنَّ صَادِقَاتٌ.",
+          "translationCandidate": "They (feminine plural) are truthful.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 image and positioned glyph layer. Printed harakat remain separate from the fully vowelled learning candidate."
+          }
+        },
+        {
+          "number": 12,
+          "sourceTextCandidate": "هم أَعْداء",
+          "fullyVowelledCandidate": "هُمْ أَعْدَاءُ.",
+          "translationCandidate": "They are enemies.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 4 image and positioned glyph layer. Printed harakat remain separate from the fully vowelled learning candidate."
+          }
+        }
+      ],
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Arabic source items and English translations were checked. The printed direction also requires applying each ناسخة; those transformations remain missing content and must be prepared before this exercise can be called complete."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1802 @@
+{
+  "schemaVersion": 1,
+  "status": "review-only",
+  "source": {
+    "title": "First Steps to Understanding: Nahw Tarkib Workbook",
+    "publisher": "Al-Qalam Institute",
+    "updated": "2026-08-08",
+    "pdfPageCount": 70,
+    "note": "Printed page numbers and question order are preserved. This file is not loaded by the website."
+  },
+  "sequence": [
+    {
+      "id": "unit-2",
+      "title": "Unit 2",
+      "printedPages": "2–8"
+    },
+    {
+      "id": "unit-2-section-1",
+      "title": "Section 1",
+      "parentId": "unit-2",
+      "printedPages": "2–3",
+      "questions": "1–8"
+    },
+    {
+      "id": "unit-2-section-1-supplement",
+      "title": "Supplement",
+      "parentId": "unit-2-section-1",
+      "printedPages": "4",
+      "questions": "9–13"
+    },
+    {
+      "id": "unit-2-section-2",
+      "title": "Section 2",
+      "parentId": "unit-2",
+      "printedPages": "5–8",
+      "questions": "14–26"
+    },
+    {
+      "id": "unit-3",
+      "title": "Unit 3",
+      "printedPages": "9–22"
+    },
+    {
+      "id": "unit-3-part-1",
+      "title": "Part 1: Descriptive Phrases",
+      "parentId": "unit-3",
+      "printedPages": "9",
+      "questions": "27–28"
+    },
+    {
+      "id": "unit-3-part-2",
+      "title": "Part 2: Demonstrative Phrases",
+      "parentId": "unit-3",
+      "printedPages": "10",
+      "questions": "29–30"
+    },
+    {
+      "id": "unit-3-part-3",
+      "title": "Part 3: Conjunction Phrases",
+      "parentId": "unit-3",
+      "printedPages": "11",
+      "questions": "31–33"
+    },
+    {
+      "id": "unit-3-part-4",
+      "title": "Part 4: Appositive Phrases",
+      "parentId": "unit-3",
+      "printedPages": "12",
+      "questions": "34–35"
+    },
+    {
+      "id": "unit-3-part-5",
+      "title": "Part 5: Possessive Phrases",
+      "parentId": "unit-3",
+      "printedPages": "13",
+      "questions": "36–37"
+    },
+    {
+      "id": "unit-3-nested",
+      "title": "Nested Phrases",
+      "parentId": "unit-3",
+      "printedPages": "14–15",
+      "questions": "38–41"
+    },
+    {
+      "id": "unit-3-part-6",
+      "title": "Part 6: Emphatic Phrases",
+      "parentId": "unit-3",
+      "printedPages": "16",
+      "questions": "42–43"
+    },
+    {
+      "id": "unit-3-part-7",
+      "title": "Part 7: Numeric Phrases",
+      "parentId": "unit-3",
+      "printedPages": "17",
+      "questions": "44–45"
+    },
+    {
+      "id": "unit-3-part-8",
+      "title": "Part 8: Prepositional Phrase",
+      "parentId": "unit-3",
+      "printedPages": "18–20",
+      "questions": "46–50"
+    },
+    {
+      "id": "unit-3-supplement",
+      "title": "Supplement",
+      "parentId": "unit-3",
+      "printedPages": "20–22",
+      "questions": "51–54"
+    },
+    {
+      "id": "unit-4",
+      "title": "Unit 4",
+      "printedPages": "22–46"
+    },
+    {
+      "id": "unit-4-section-1",
+      "title": "Section 1",
+      "parentId": "unit-4",
+      "printedPages": "22–38"
+    },
+    {
+      "id": "unit-4-section-1-part-1",
+      "title": "Part 1: خَبَرٌ",
+      "parentId": "unit-4-section-1",
+      "printedPages": "22–23",
+      "questions": "55–56"
+    },
+    {
+      "id": "unit-4-section-1-part-2",
+      "title": "Part 2: مَفْعُولٌ بِهِ",
+      "parentId": "unit-4-section-1",
+      "printedPages": "23",
+      "questions": null,
+      "reviewNote": "Heading appears after Question 56 and before Part 3; no exercise is clearly associated in the page flow."
+    },
+    {
+      "id": "unit-4-section-1-part-3",
+      "title": "Part 3: حَالٌ",
+      "parentId": "unit-4-section-1",
+      "printedPages": "24–25",
+      "questions": "57–60"
+    },
+    {
+      "id": "unit-4-section-1-part-4",
+      "title": "Part 4: نَعْتٌ",
+      "parentId": "unit-4-section-1",
+      "printedPages": "26",
+      "questions": "61"
+    },
+    {
+      "id": "unit-4-section-1-part-5",
+      "title": "Part 5: مَعْطُوفٌ",
+      "parentId": "unit-4-section-1",
+      "printedPages": "27",
+      "questions": "62"
+    },
+    {
+      "id": "unit-4-section-1-part-6",
+      "title": "Part 6: مُضَافٌ إِلَيْهِ",
+      "parentId": "unit-4-section-1",
+      "printedPages": "28–29",
+      "questions": "63–66"
+    },
+    {
+      "id": "unit-4-section-1-supplement",
+      "title": "Supplement: الظرف المستقر",
+      "parentId": "unit-4-section-1",
+      "printedPages": "30–33",
+      "questions": "67–73"
+    },
+    {
+      "id": "unit-4-section-1-verbal-phrase",
+      "title": "Verbal Phrase",
+      "parentId": "unit-4-section-1",
+      "printedPages": "34–38",
+      "questions": "74–82"
+    },
+    {
+      "id": "unit-4-section-2",
+      "title": "Section 2",
+      "parentId": "unit-4",
+      "printedPages": "39–46"
+    },
+    {
+      "id": "unit-4-section-2-part-1",
+      "title": "Part 1",
+      "parentId": "unit-4-section-2",
+      "printedPages": "39–46",
+      "questions": "83–92"
+    },
+    {
+      "id": "unit-5",
+      "title": "Unit 5: Questions",
+      "printedPages": "47–51",
+      "questions": "93–102"
+    },
+    {
+      "id": "unit-6",
+      "title": "Unit 6",
+      "printedPages": "52–64"
+    },
+    {
+      "id": "unit-6-part-1",
+      "title": "Part 1: Parenetical Sentence",
+      "parentId": "unit-6",
+      "printedPages": "52",
+      "questions": null,
+      "reviewNote": "Opening exercise has no printed question number; title spelling preserved as printed pending confirmation."
+    },
+    {
+      "id": "unit-6-part-2",
+      "title": "Part 2: Explanatory Sentence",
+      "parentId": "unit-6",
+      "printedPages": "53–54",
+      "questions": "103–105"
+    },
+    {
+      "id": "unit-6-part-3",
+      "title": "Part 3: Corrective Sentence",
+      "parentId": "unit-6",
+      "printedPages": "54–55",
+      "questions": "106–107"
+    },
+    {
+      "id": "unit-6-part-4",
+      "title": "Part 4: Oath Sentence",
+      "parentId": "unit-6",
+      "printedPages": "56",
+      "questions": "108"
+    },
+    {
+      "id": "unit-6-part-5",
+      "title": "Part 5: Vocative Sentence",
+      "parentId": "unit-6",
+      "printedPages": "57–58",
+      "questions": "109–111"
+    },
+    {
+      "id": "unit-6-part-6",
+      "title": "Part 6: Conditional Sentence",
+      "parentId": "unit-6",
+      "printedPages": "58–62",
+      "questions": "112–119"
+    },
+    {
+      "id": "unit-6-part-7",
+      "title": "Part 7: Result Sentence",
+      "parentId": "unit-6",
+      "printedPages": "63–64",
+      "questions": "120–121"
+    },
+    {
+      "id": "appendix",
+      "title": "Appendix",
+      "printedPages": "65–70"
+    },
+    {
+      "id": "appendix-opening",
+      "title": "Opening quotation group",
+      "parentId": "appendix",
+      "printedPages": "65",
+      "questions": null
+    },
+    {
+      "id": "appendix-readings",
+      "title": "Numbered readings 1–29",
+      "parentId": "appendix",
+      "printedPages": "65–70",
+      "questions": "1–29"
+    }
+  ],
+  "sampleReviewItem": {
+    "id": "unit-2-section-1-question-1",
+    "unit": "Unit 2 Section 1",
+    "questionNumber": 1,
+    "printedPage": 2,
+    "contentShape": "short nominal sentence displayed as two Arabic words in right-to-left order",
+    "originalArabicTranscription": "الرَّبُّ رَحيم",
+    "originalTextCheck": "Visually transcribed from the PDF page image; compare the second word and all marks once more before production.",
+    "fullyVowelledCandidate": "الرَّبُّ رَحِيمٌ",
+    "translationCandidate": "The Lord is merciful.",
+    "addedHarakatStatus": "draft; grammatical ending requires instructor verification",
+    "translationStatus": "draft; verify against course wording",
+    "publicationStatus": "not-approved"
+  },
+  "items": [
+    {
+      "id": "workbook-question-001",
+      "parentId": "unit-2-section-1",
+      "questionNumber": 1,
+      "printedPage": 2,
+      "sourceTranscriptionStatus": "visually-checked-draft",
+      "harakatStatus": "candidate-needs-review",
+      "translationStatus": "candidate-needs-review",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-002",
+      "parentId": "unit-2-section-1",
+      "questionNumber": 2,
+      "printedPage": 2,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-003",
+      "parentId": "unit-2-section-1",
+      "questionNumber": 3,
+      "printedPage": 2,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-004",
+      "parentId": "unit-2-section-1",
+      "questionNumber": 4,
+      "printedPage": 2,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-005",
+      "parentId": "unit-2-section-1",
+      "questionNumber": 5,
+      "printedPage": 2,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-006",
+      "parentId": "unit-2-section-1",
+      "questionNumber": 6,
+      "printedPage": 3,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-007",
+      "parentId": "unit-2-section-1",
+      "questionNumber": 7,
+      "printedPage": 3,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-008",
+      "parentId": "unit-2-section-1",
+      "questionNumber": 8,
+      "printedPage": 3,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-009",
+      "parentId": "unit-2-section-1-supplement",
+      "questionNumber": 9,
+      "printedPage": 4,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-010",
+      "parentId": "unit-2-section-1-supplement",
+      "questionNumber": 10,
+      "printedPage": 4,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-011",
+      "parentId": "unit-2-section-1-supplement",
+      "questionNumber": 11,
+      "printedPage": 4,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-012",
+      "parentId": "unit-2-section-1-supplement",
+      "questionNumber": 12,
+      "printedPage": 4,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-013",
+      "parentId": "unit-2-section-1-supplement",
+      "questionNumber": 13,
+      "printedPage": 4,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-014",
+      "parentId": "unit-2-section-2",
+      "questionNumber": 14,
+      "printedPage": 5,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-015",
+      "parentId": "unit-2-section-2",
+      "questionNumber": 15,
+      "printedPage": 5,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-016",
+      "parentId": "unit-2-section-2",
+      "questionNumber": 16,
+      "printedPage": 5,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-017",
+      "parentId": "unit-2-section-2",
+      "questionNumber": 17,
+      "printedPage": 5,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-018",
+      "parentId": "unit-2-section-2",
+      "questionNumber": 18,
+      "printedPage": 6,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-019",
+      "parentId": "unit-2-section-2",
+      "questionNumber": 19,
+      "printedPage": 6,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-020",
+      "parentId": "unit-2-section-2",
+      "questionNumber": 20,
+      "printedPage": 6,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-021",
+      "parentId": "unit-2-section-2",
+      "questionNumber": 21,
+      "printedPage": 6,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-022",
+      "parentId": "unit-2-section-2",
+      "questionNumber": 22,
+      "printedPage": 6,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-023",
+      "parentId": "unit-2-section-2",
+      "questionNumber": 23,
+      "printedPage": 7,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-024",
+      "parentId": "unit-2-section-2",
+      "questionNumber": 24,
+      "printedPage": 7,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-025",
+      "parentId": "unit-2-section-2",
+      "questionNumber": 25,
+      "printedPage": 7,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-026",
+      "parentId": "unit-2-section-2",
+      "questionNumber": 26,
+      "printedPage": 8,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-027",
+      "parentId": "unit-3-part-1",
+      "questionNumber": 27,
+      "printedPage": 9,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-028",
+      "parentId": "unit-3-part-1",
+      "questionNumber": 28,
+      "printedPage": 9,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-029",
+      "parentId": "unit-3-part-2",
+      "questionNumber": 29,
+      "printedPage": 10,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-030",
+      "parentId": "unit-3-part-2",
+      "questionNumber": 30,
+      "printedPage": 10,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-031",
+      "parentId": "unit-3-part-3",
+      "questionNumber": 31,
+      "printedPage": 11,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-032",
+      "parentId": "unit-3-part-3",
+      "questionNumber": 32,
+      "printedPage": 11,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-033",
+      "parentId": "unit-3-part-3",
+      "questionNumber": 33,
+      "printedPage": 11,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-034",
+      "parentId": "unit-3-part-4",
+      "questionNumber": 34,
+      "printedPage": 12,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-035",
+      "parentId": "unit-3-part-4",
+      "questionNumber": 35,
+      "printedPage": 12,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-036",
+      "parentId": "unit-3-part-5",
+      "questionNumber": 36,
+      "printedPage": 13,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-037",
+      "parentId": "unit-3-part-5",
+      "questionNumber": 37,
+      "printedPage": 13,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-038",
+      "parentId": "unit-3-nested",
+      "questionNumber": 38,
+      "printedPage": 14,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-039",
+      "parentId": "unit-3-nested",
+      "questionNumber": 39,
+      "printedPage": 14,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-040",
+      "parentId": "unit-3-nested",
+      "questionNumber": 40,
+      "printedPage": 15,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-041",
+      "parentId": "unit-3-nested",
+      "questionNumber": 41,
+      "printedPage": 15,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-042",
+      "parentId": "unit-3-part-6",
+      "questionNumber": 42,
+      "printedPage": 16,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-043",
+      "parentId": "unit-3-part-6",
+      "questionNumber": 43,
+      "printedPage": 16,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-044",
+      "parentId": "unit-3-part-7",
+      "questionNumber": 44,
+      "printedPage": 17,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-045",
+      "parentId": "unit-3-part-7",
+      "questionNumber": 45,
+      "printedPage": 17,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-046",
+      "parentId": "unit-3-part-8",
+      "questionNumber": 46,
+      "printedPage": 18,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-047",
+      "parentId": "unit-3-part-8",
+      "questionNumber": 47,
+      "printedPage": 18,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-048",
+      "parentId": "unit-3-part-8",
+      "questionNumber": 48,
+      "printedPage": 19,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-049",
+      "parentId": "unit-3-part-8",
+      "questionNumber": 49,
+      "printedPage": 19,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-050",
+      "parentId": "unit-3-part-8",
+      "questionNumber": 50,
+      "printedPage": 20,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-051",
+      "parentId": "unit-3-supplement",
+      "questionNumber": 51,
+      "printedPage": 20,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-052",
+      "parentId": "unit-3-supplement",
+      "questionNumber": 52,
+      "printedPage": 21,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-053",
+      "parentId": "unit-3-supplement",
+      "questionNumber": 53,
+      "printedPage": 21,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-054",
+      "parentId": "unit-3-supplement",
+      "questionNumber": 54,
+      "printedPage": 22,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-055",
+      "parentId": "unit-4-section-1-part-1",
+      "questionNumber": 55,
+      "printedPage": 22,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-056",
+      "parentId": "unit-4-section-1-part-1",
+      "questionNumber": 56,
+      "printedPage": 23,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-057",
+      "parentId": "unit-4-section-1-part-3",
+      "questionNumber": 57,
+      "printedPage": 24,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-058",
+      "parentId": "unit-4-section-1-part-3",
+      "questionNumber": 58,
+      "printedPage": 24,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-059",
+      "parentId": "unit-4-section-1-part-3",
+      "questionNumber": 59,
+      "printedPage": 25,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-060",
+      "parentId": "unit-4-section-1-part-3",
+      "questionNumber": 60,
+      "printedPage": 25,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-061",
+      "parentId": null,
+      "questionNumber": 61,
+      "printedPage": 26,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-062",
+      "parentId": null,
+      "questionNumber": 62,
+      "printedPage": 27,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-063",
+      "parentId": "unit-4-section-1-part-6",
+      "questionNumber": 63,
+      "printedPage": 28,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-064",
+      "parentId": "unit-4-section-1-part-6",
+      "questionNumber": 64,
+      "printedPage": 28,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-065",
+      "parentId": "unit-4-section-1-part-6",
+      "questionNumber": 65,
+      "printedPage": 29,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-066",
+      "parentId": "unit-4-section-1-part-6",
+      "questionNumber": 66,
+      "printedPage": 29,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-067",
+      "parentId": "unit-4-section-1-supplement",
+      "questionNumber": 67,
+      "printedPage": 30,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-068",
+      "parentId": "unit-4-section-1-supplement",
+      "questionNumber": 68,
+      "printedPage": 30,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-069",
+      "parentId": "unit-4-section-1-supplement",
+      "questionNumber": 69,
+      "printedPage": 31,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-070",
+      "parentId": "unit-4-section-1-supplement",
+      "questionNumber": 70,
+      "printedPage": 31,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-071",
+      "parentId": "unit-4-section-1-supplement",
+      "questionNumber": 71,
+      "printedPage": 32,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-072",
+      "parentId": "unit-4-section-1-supplement",
+      "questionNumber": 72,
+      "printedPage": 32,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-073",
+      "parentId": "unit-4-section-1-supplement",
+      "questionNumber": 73,
+      "printedPage": 33,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-074",
+      "parentId": "unit-4-section-1-verbal-phrase",
+      "questionNumber": 74,
+      "printedPage": 34,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-075",
+      "parentId": "unit-4-section-1-verbal-phrase",
+      "questionNumber": 75,
+      "printedPage": 35,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-076",
+      "parentId": "unit-4-section-1-verbal-phrase",
+      "questionNumber": 76,
+      "printedPage": 35,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-077",
+      "parentId": "unit-4-section-1-verbal-phrase",
+      "questionNumber": 77,
+      "printedPage": 36,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-078",
+      "parentId": "unit-4-section-1-verbal-phrase",
+      "questionNumber": 78,
+      "printedPage": 36,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-079",
+      "parentId": "unit-4-section-1-verbal-phrase",
+      "questionNumber": 79,
+      "printedPage": 37,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-080",
+      "parentId": "unit-4-section-1-verbal-phrase",
+      "questionNumber": 80,
+      "printedPage": 37,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-081",
+      "parentId": "unit-4-section-1-verbal-phrase",
+      "questionNumber": 81,
+      "printedPage": 38,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-082",
+      "parentId": "unit-4-section-1-verbal-phrase",
+      "questionNumber": 82,
+      "printedPage": 38,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-083",
+      "parentId": "unit-4-section-2-part-1",
+      "questionNumber": 83,
+      "printedPage": 39,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-084",
+      "parentId": "unit-4-section-2-part-1",
+      "questionNumber": 84,
+      "printedPage": 40,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-085",
+      "parentId": "unit-4-section-2-part-1",
+      "questionNumber": 85,
+      "printedPage": 41,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-086",
+      "parentId": "unit-4-section-2-part-1",
+      "questionNumber": 86,
+      "printedPage": 42,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-087",
+      "parentId": "unit-4-section-2-part-1",
+      "questionNumber": 87,
+      "printedPage": 43,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-088",
+      "parentId": "unit-4-section-2-part-1",
+      "questionNumber": 88,
+      "printedPage": 43,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-089",
+      "parentId": "unit-4-section-2-part-1",
+      "questionNumber": 89,
+      "printedPage": 44,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-090",
+      "parentId": "unit-4-section-2-part-1",
+      "questionNumber": 90,
+      "printedPage": 44,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-091",
+      "parentId": "unit-4-section-2-part-1",
+      "questionNumber": 91,
+      "printedPage": 45,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-092",
+      "parentId": "unit-4-section-2-part-1",
+      "questionNumber": 92,
+      "printedPage": 46,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-093",
+      "parentId": "unit-5",
+      "questionNumber": 93,
+      "printedPage": 47,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-094",
+      "parentId": "unit-5",
+      "questionNumber": 94,
+      "printedPage": 47,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-095",
+      "parentId": "unit-5",
+      "questionNumber": 95,
+      "printedPage": 47,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-096",
+      "parentId": "unit-5",
+      "questionNumber": 96,
+      "printedPage": 48,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-097",
+      "parentId": "unit-5",
+      "questionNumber": 97,
+      "printedPage": 48,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-098",
+      "parentId": "unit-5",
+      "questionNumber": 98,
+      "printedPage": 49,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-099",
+      "parentId": "unit-5",
+      "questionNumber": 99,
+      "printedPage": 49,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-100",
+      "parentId": "unit-5",
+      "questionNumber": 100,
+      "printedPage": 50,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-101",
+      "parentId": "unit-5",
+      "questionNumber": 101,
+      "printedPage": 50,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-102",
+      "parentId": "unit-5",
+      "questionNumber": 102,
+      "printedPage": 51,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "unit-6-part-1-opening",
+      "parentId": "unit-6-part-1",
+      "questionNumber": null,
+      "printedPage": 52,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved",
+      "note": "Unnumbered source item; do not assign a fabricated question number."
+    },
+    {
+      "id": "workbook-question-103",
+      "parentId": "unit-6-part-2",
+      "questionNumber": 103,
+      "printedPage": 53,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-104",
+      "parentId": "unit-6-part-2",
+      "questionNumber": 104,
+      "printedPage": 53,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-105",
+      "parentId": "unit-6-part-2",
+      "questionNumber": 105,
+      "printedPage": 54,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-106",
+      "parentId": "unit-6-part-3",
+      "questionNumber": 106,
+      "printedPage": 54,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-107",
+      "parentId": "unit-6-part-3",
+      "questionNumber": 107,
+      "printedPage": 55,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-108",
+      "parentId": null,
+      "questionNumber": 108,
+      "printedPage": 56,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-109",
+      "parentId": "unit-6-part-5",
+      "questionNumber": 109,
+      "printedPage": 57,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-110",
+      "parentId": "unit-6-part-5",
+      "questionNumber": 110,
+      "printedPage": 57,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-111",
+      "parentId": "unit-6-part-5",
+      "questionNumber": 111,
+      "printedPage": 58,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-112",
+      "parentId": "unit-6-part-6",
+      "questionNumber": 112,
+      "printedPage": 58,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-113",
+      "parentId": "unit-6-part-6",
+      "questionNumber": 113,
+      "printedPage": 59,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-114",
+      "parentId": "unit-6-part-6",
+      "questionNumber": 114,
+      "printedPage": 59,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-115",
+      "parentId": "unit-6-part-6",
+      "questionNumber": 115,
+      "printedPage": 60,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-116",
+      "parentId": "unit-6-part-6",
+      "questionNumber": 116,
+      "printedPage": 60,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-117",
+      "parentId": "unit-6-part-6",
+      "questionNumber": 117,
+      "printedPage": 61,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-118",
+      "parentId": "unit-6-part-6",
+      "questionNumber": 118,
+      "printedPage": 61,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-119",
+      "parentId": "unit-6-part-6",
+      "questionNumber": 119,
+      "printedPage": 62,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-120",
+      "parentId": "unit-6-part-7",
+      "questionNumber": 120,
+      "printedPage": 63,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "workbook-question-121",
+      "parentId": "unit-6-part-7",
+      "questionNumber": 121,
+      "printedPage": 64,
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-01",
+      "parentId": "appendix-readings",
+      "readingNumber": 1,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-02",
+      "parentId": "appendix-readings",
+      "readingNumber": 2,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-03",
+      "parentId": "appendix-readings",
+      "readingNumber": 3,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-04",
+      "parentId": "appendix-readings",
+      "readingNumber": 4,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-05",
+      "parentId": "appendix-readings",
+      "readingNumber": 5,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-06",
+      "parentId": "appendix-readings",
+      "readingNumber": 6,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-07",
+      "parentId": "appendix-readings",
+      "readingNumber": 7,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-08",
+      "parentId": "appendix-readings",
+      "readingNumber": 8,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-09",
+      "parentId": "appendix-readings",
+      "readingNumber": 9,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-10",
+      "parentId": "appendix-readings",
+      "readingNumber": 10,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-11",
+      "parentId": "appendix-readings",
+      "readingNumber": 11,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-12",
+      "parentId": "appendix-readings",
+      "readingNumber": 12,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-13",
+      "parentId": "appendix-readings",
+      "readingNumber": 13,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-14",
+      "parentId": "appendix-readings",
+      "readingNumber": 14,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-15",
+      "parentId": "appendix-readings",
+      "readingNumber": 15,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-16",
+      "parentId": "appendix-readings",
+      "readingNumber": 16,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-17",
+      "parentId": "appendix-readings",
+      "readingNumber": 17,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-18",
+      "parentId": "appendix-readings",
+      "readingNumber": 18,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-19",
+      "parentId": "appendix-readings",
+      "readingNumber": 19,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-20",
+      "parentId": "appendix-readings",
+      "readingNumber": 20,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-21",
+      "parentId": "appendix-readings",
+      "readingNumber": 21,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-22",
+      "parentId": "appendix-readings",
+      "readingNumber": 22,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-23",
+      "parentId": "appendix-readings",
+      "readingNumber": 23,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-24",
+      "parentId": "appendix-readings",
+      "readingNumber": 24,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-25",
+      "parentId": "appendix-readings",
+      "readingNumber": 25,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-26",
+      "parentId": "appendix-readings",
+      "readingNumber": 26,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-27",
+      "parentId": "appendix-readings",
+      "readingNumber": 27,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-28",
+      "parentId": "appendix-readings",
+      "readingNumber": 28,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    },
+    {
+      "id": "appendix-reading-29",
+      "parentId": "appendix-readings",
+      "readingNumber": 29,
+      "printedPageRange": "65–70",
+      "sourceTranscriptionStatus": "not-yet-transcribed",
+      "harakatStatus": "not-yet-reviewed",
+      "translationStatus": "not-yet-translated",
+      "publicationStatus": "not-approved"
+    }
+  ]
+}

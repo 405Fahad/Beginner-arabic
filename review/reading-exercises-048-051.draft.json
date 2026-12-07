@@ -1,0 +1,240 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 17,
+    "sourceTextStatus": "pending-page-image-proofreading",
+    "fullyVowelledTextStatus": "candidate-needs-grammar-review",
+    "translationStatus": "candidate-needs-review",
+    "note": "Review-only draft. Quran citations in E51 require exact-script and translation verification. Hadith source texts/attributions require verification before publication."
+  },
+  "unit": "Unit 3 — Possessive Phrases",
+  "exercises": [
+    {
+      "number": 48,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "يغفر للشهيد كل شيء إلا الدين",
+          "translationCandidate": "Everything is forgiven for the martyr except debt.",
+          "sourceAttributionCandidate": "مسلم",
+          "printedTextCandidate": "يُغْفَرُ لِلشَّهِيدِ كُلُّ شَيْءٍ إِلَّا الدَّيْنِ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared against the page 17 image. The exact printed ending is retained even where the completed learning form supplies a different case ending."
+          },
+          "sourcePdfPage": 17,
+          "reviewNote": "The printed line visibly retains the final kasra on الدَّيْنِ; the completed learning vowelization is separate and uses the grammatical case ending in the exception. Do not overwrite the printed form.",
+          "fullyVowelledTextCandidate": "يُغْفَرُ لِلشَّهِيدِ كُلُّ شَيْءٍ إِلَّا الدَّيْنَ"
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "لا تجلس بين رجلين إلا بإذنهما",
+          "translationCandidate": "Do not sit between two men without their permission.",
+          "sourceAttributionCandidate": "أبو داود",
+          "printedTextCandidate": "لَا تَجْلِسْ بَيْنَ رَجُلَيْنِ إِلَّا بِأَذْنِهِمَا",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 17,
+          "reviewNote": "Printed source label is transcribed from the scan; report identification is tracked separately.",
+          "fullyVowelledTextCandidate": "لَا تَجْلِسْ بَيْنَ رَجُلَيْنِ إِلَّا بِإِذْنِهِمَا"
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "لا تجلسوا على القبور ولا تصلوا إليها",
+          "translationCandidate": "Do not sit on graves, and do not pray toward them.",
+          "sourceAttributionCandidate": "مسلم",
+          "printedTextCandidate": "لَا تَجْلِسُوا عَلَى الْقُبُورِ وَلَا تُصَلُّوا إِلَيْهَا",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 17,
+          "reviewNote": "Printed source label is transcribed from the scan; report identification is tracked separately.",
+          "fullyVowelledTextCandidate": "لَا تَجْلِسُوا عَلَى الْقُبُورِ وَلَا تُصَلُّوا إِلَيْهَا"
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "حجبت النار بالشهوات، وحجبت الجنة بالمكاره",
+          "translationCandidate": "The Fire is veiled by desires, and Paradise is veiled by hardships.",
+          "sourceAttributionCandidate": "البخاري",
+          "printedTextCandidate": "حُجِبَتِ النَّارُ بِالشَّهَوَاتِ، وَحُجِبَتِ الْجَنَّةُ بِالْمَكَارِهِ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 17,
+          "reviewNote": "Printed source label is transcribed from the scan; report identification is tracked separately.",
+          "fullyVowelledTextCandidate": "حُجِبَتِ النَّارُ بِالشَّهَوَاتِ، وَحُجِبَتِ الْجَنَّةُ بِالْمَكَارِهِ"
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "هاجر النبي ﷺ من مكة إلى يثرب مع أبي بكر",
+          "translationCandidate": "The Prophet ﷺ migrated from Makkah to Yathrib with Abu Bakr.",
+          "printedTextCandidate": "هاجر النّبيّ ﷺ من مكّة إِلى يثرب مع أبي بكر",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 17,
+          "fullyVowelledTextCandidate": "هَاجَرَ النَّبِيُّ ﷺ مِنْ مَكَّةَ إِلَى يَثْرِبَ مَعَ أَبِي بَكْرٍ"
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "يسافر المسلمون إلى بيت الله للحج في أيام الحج بشوق",
+          "translationCandidate": "The Muslims travel eagerly to the House of Allah for Hajj during the days of Hajj.",
+          "printedTextCandidate": "يُسافِر المسلمون إِلى بيت الله للحجّ في أيّام الحجّ بِشَوق",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 17,
+          "fullyVowelledTextCandidate": "يُسَافِرُ الْمُسْلِمُونَ إِلَى بَيْتِ اللَّهِ لِلْحَجِّ فِي أَيَّامِ الْحَجِّ بِشَوْقٍ"
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "قبر النبي ﷺ في المسجد، وقبر أبي بكر عند قبر النبي ﷺ",
+          "translationCandidate": "The Prophet’s ﷺ grave is in the mosque, and Abu Bakr’s grave is beside the Prophet’s ﷺ grave.",
+          "printedTextCandidate": "قَبْر النّبيّ ﷺ في الْمَسْجِد، وقبر أَبي بكر عند قبر النبيّ ﷺ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 17,
+          "fullyVowelledTextCandidate": "قَبْرُ النَّبِيِّ ﷺ فِي الْمَسْجِدِ، وَقَبْرُ أَبِي بَكْرٍ عِنْدَ قَبْرِ النَّبِيِّ ﷺ"
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "They rely on their lord.",
+          "arabicAnswerCandidate": "يَتَوَكَّلُونَ عَلَى رَبِّهِمْ.",
+          "sourcePdfPage": 17,
+          "promptReview": "English prompt and numbering checked against the high-resolution page image. Arabic answer is a reviewed proposal; no answer key is printed.",
+          "answerCandidateReview": "Proposed Arabic answer only; not a transcription of printed Arabic.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 17 image; print cues and source wording are retained."
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "The Muslims repent from their sins, and their lord forgives them.",
+          "arabicAnswerCandidate": "يَتُوبُ الْمُسْلِمُونَ مِنْ ذُنُوبِهِمْ، وَيَغْفِرُ لَهُمْ رَبُّهُمْ.",
+          "sourcePdfPage": 17,
+          "promptReview": "English prompt and numbering checked against the high-resolution page image. Arabic answer is a reviewed proposal; no answer key is printed.",
+          "answerCandidateReview": "Proposed Arabic answer only; not a transcription of printed Arabic.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 17 image; print cues and source wording are retained."
+        },
+        {
+          "number": 3,
+          "sourcePrompt": "The Muslims of the village go to the masjid of the city on the day of Friday.",
+          "arabicAnswerCandidate": "يَذْهَبُ مُسْلِمُو الْقَرْيَةِ إِلَى مَسْجِدِ الْمَدِينَةِ يَوْمَ الْجُمُعَةِ.",
+          "sourcePdfPage": 17,
+          "promptReview": "English prompt and numbering checked against the high-resolution page image. Arabic answer is a reviewed proposal; no answer key is printed.",
+          "answerCandidateReview": "Proposed Arabic answer only; not a transcription of printed Arabic.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 17 image; print cues and source wording are retained."
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "محمد رسول الله",
+          "translationCandidate": "Muhammad is the Messenger of Allah.",
+          "printedTextCandidate": "مُحَمَّدٌ رَّسُوْلُ اللّٰهِ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 17,
+          "presentationNote": "Printed Quranic marks, rosette/verse signs, and excerpt boundaries are transcribed separately. Canonical fully vowelled learning text is kept in its own field.",
+          "fullyVowelledTextCandidate": "مُحَمَّدٌ رَسُولُ اللَّهِ"
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "أسلمت لرب العالمين",
+          "translationCandidate": "I submit to the Lord of the worlds.",
+          "printedTextCandidate": "اَسْلَمْتُ لِرَبِّ الْعٰلَمِيْنَ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 17,
+          "presentationNote": "Printed Quranic marks, rosette/verse signs, and excerpt boundaries are transcribed separately. Canonical fully vowelled learning text is kept in its own field.",
+          "fullyVowelledTextCandidate": "أَسْلَمْتُ لِرَبِّ الْعَالَمِينَ"
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "يتلون آيات الله آناء الليل",
+          "translationCandidate": "They recite the signs/verses of Allah during the hours of the night.",
+          "printedTextCandidate": "يَتْلُوْنَ اٰيٰتِ اللّٰهِ اٰنَآءَ اللَّيْلِ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 17,
+          "presentationNote": "Printed Quranic marks, rosette/verse signs, and excerpt boundaries are transcribed separately. Canonical fully vowelled learning text is kept in its own field.",
+          "fullyVowelledTextCandidate": "يَتْلُونَ آيَاتِ اللَّهِ آنَاءَ اللَّيْلِ"
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "فاغفر لنا ذنوبنا وكفر عنا سيئاتنا وتوفنا مع الأبرار",
+          "translationCandidate": "So forgive us our sins, erase our misdeeds, and cause us to die with the righteous.",
+          "printedTextCandidate": "فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّاٰتِنَا وَتَوَفَّنَا مَعَ الْاَبْرَارِ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 17,
+          "presentationNote": "Printed Quranic marks, rosette/verse signs, and excerpt boundaries are transcribed separately. Canonical fully vowelled learning text is kept in its own field.",
+          "fullyVowelledTextCandidate": "فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الْأَبْرَارِ"
+        }
+      ]
+    }
+  ]
+}

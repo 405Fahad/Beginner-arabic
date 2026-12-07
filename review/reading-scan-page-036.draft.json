@@ -1,0 +1,471 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 36,
+    "sourceType": "image-only Arabic content",
+    "status": "review-only; not imported by the website",
+    "note": "Continuation of Unit 6, Part 6: Conditional Sentence. The visible letter sequence, punctuation, and each printed mark were compared against the page image and glyph text. Partial marks appear in items 1, 2, 3, 5, 7, 10, 13, 14, 15, 16, 18, and 19; the other lines are unmarked. Item 1 prints رأى ... رأى and صوري, while common hadith parallels include رآني ... رآني and صورتي; item 15 prints أوسد / فانظر rather than the common Bukhari wording وُسِّدَ / فانتظر. These printed variants are retained and separately flagged. Items 16 and 18 preserve singular forms before plural forms. Review-only; no text is imported into the website."
+  },
+  "unit": "Unit 6",
+  "part": {
+    "number": 6,
+    "titleCandidate": "Conditional Sentence",
+    "continuation": true
+  },
+  "entries": [
+    {
+      "visualOrder": 1,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من رأى في المنام، فقد رأى؛ فإن الشيطان لا يتمثل في صوري.",
+      "printedTextCandidate": "مَن رأى في المنام، فقد رأى؛ فإن الشيطان لا يتمثل في صوري.",
+      "fullyVowelledTextCandidate": "مَنْ رَأَى فِي الْمَنَامِ فَقَدْ رَأَى؛ فَإِنَّ الشَّيْطَانَ لَا يَتَمَثَّلُ فِي صُوَرِي",
+      "sourceAttributionCandidate": "رواه البخاري ومسلم",
+      "translationCandidate": "Whoever sees [me] in a dream has truly seen [me], for Satan does not appear in my forms.",
+      "sourcePdfPage": 36,
+      "printedVowelizationObservation": "The image and glyph text show a fatha on the opening مَن; other words are unmarked. The verbs print as رأى ... رأى, without the object pronoun ي, and the last word is صوري without ت. Common hadith parallels include رآني ... رآني and صورتي. The page spelling is preserved; intended wording and meaning remain unresolved.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked",
+        "notes": "The source image marks only the initial مَن; the learning candidate supplies the remaining vowels without changing the printed plural صوري. It is read as صُوَرِي (my forms/images). English supplies [me] as an inferred object; no object pronoun is added to the Arabic source. The printed attribution remains unverified as a historical source claim."
+      },
+      "translationReviewNote": "Literal translation follows the printed plural صوري (“my forms/images”). Square-bracketed [me] marks the omitted object inferred in English, not Arabic text.",
+      "sourceTextReviewNote": "Compared against the page image at readable zoom. The source prints رأى ... رأى and صوري, without the object pronoun ي or the final ت found in common parallels. The source field preserves these printed letters and does not restore them.",
+      "addedVowelizationReviewNote": "The printed word صوري is a plural noun صُوَر with the first-person possessive suffix ي; it is vocalized as صُوَرِي. Common parallel hadith wording differs, but that does not justify changing the workbook text.",
+      "printedHarakatReviewNote": "The source page image and PDF glyph text were compared at readable zoom; the printed marks described above are kept in printedTextCandidate, separate from added vowelization.",
+      "sourceVerificationEvidence": {
+        "references": [
+          "https://sunnah.com/bukhari:6197",
+          "https://sunnah.com/muslim:2266a",
+          "https://sunnah.com/ibnmajah:3902"
+        ],
+        "note": "These reports support the general dream narration but show variant wording, including رآني and صورتي or لا يتمثل بي. They do not license changing the workbook’s visible رأى ... رأى ... صوري."
+      }
+    },
+    {
+      "visualOrder": 2,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من ادعى ما ليس له، فليس منا، وليتبوأ مقعده من النار.",
+      "printedTextCandidate": "مَن ادعى ما ليس له، فليس منا، وليتبوأ مقعده من النار.",
+      "fullyVowelledTextCandidate": "مَنِ ادَّعَى مَا لَيْسَ لَهُ فَلَيْسَ مِنَّا وَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ",
+      "sourceAttributionCandidate": "رواه مسلم",
+      "translationCandidate": "Whoever claims what is not his is not of us; let him take his seat in the Fire.",
+      "sourcePdfPage": 36,
+      "printedVowelizationObservation": "The image and glyph text show a fatha on the opening مَن; all remaining words are unmarked.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared the Arabic letters, order, visible punctuation, and sentence ending with the canonical page 36 image at readable zoom. Exact printed harakat are tracked separately.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against the Arabic syntax and remains separate from the unvowelled printed source.",
+      "printedHarakatReviewNote": "The source page image and PDF glyph text were compared at readable zoom; the printed marks described above are kept in printedTextCandidate, separate from added vowelization."
+    },
+    {
+      "visualOrder": 3,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من صام رمضان إيمانا واحتسابا؛ غفر له ما تقدم من ذنبه، ومن قام رمضان إيمانا واحتسابا؛ غفر له ما تقدم من ذنبه، ومن قام ليلة القدر إيمانا واحتسابا؛ غفر له ما تقدم من ذنبه.",
+      "printedTextCandidate": "مَن صام رمضان إيمانًا واحتسابًا؛ غفر له ما تقدم من ذنبه، ومن قام رمضان إيمانًا واحتسابًا؛ غفر له ما تقدم من ذنبه، ومن قام ليلة القدر إيمانًا واحتسابًا؛ غفر له ما تقدم من ذنبه.",
+      "fullyVowelledTextCandidate": "مَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ، وَمَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ، وَمَنْ قَامَ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+      "sourceAttributionCandidate": "رواه البخاري ومسلم",
+      "translationCandidate": "Whoever fasts Ramadan with faith and seeking reward will have his past sins forgiven; whoever stands in prayer during Ramadan with faith and seeking reward will have his past sins forgiven; and whoever stands in prayer on the Night of Decree with faith and seeking reward will have his past sins forgiven.",
+      "sourcePdfPage": 36,
+      "printedVowelizationObservation": "The opening مَن has a printed fatha without sukun. Each of the three occurrences of إيمانًا and احتسابًا has tanwin-fatha; the other words are unmarked. The source punctuation and source marks are preserved separately from the complete learning form.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "checked",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared the Arabic letters, order, visible punctuation, and sentence ending with the canonical page 36 image at readable zoom. Exact printed harakat are tracked separately.",
+      "sourceAttributionReviewNote": "The printed collection label names al-Bukhari and Muslim. The three clauses are attested across reports in both collections; the workbook’s ordering is retained as printed.",
+      "sourceVerificationEvidence": {
+        "references": [
+          "https://sunnah.com/bukhari:1901",
+          "https://sunnah.com/bukhari:2009",
+          "https://sunnah.com/muslim:759",
+          "https://sunnah.com/muslim:760"
+        ],
+        "note": "These reports corroborate the fasting, Ramadan night-prayer, and Night of Decree clauses and the collection attribution. The workbook’s combined order and its printed marks were checked separately against PDF page 36."
+      },
+      "addedVowelizationReviewNote": "The separate fully vowelled form was checked for all three clauses against their hadith wording and syntax. Its added marks are not represented as marks printed in the workbook.",
+      "printedHarakatReviewNote": "The source page image and PDF glyph text were compared at readable zoom; the printed marks described above are kept in printedTextCandidate, separate from added vowelization."
+    },
+    {
+      "visualOrder": 4,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من أكل من هذه الشجرة المنتنة، فلا يقربن مسجدنا؛ فإن الملائكة تتأذى مما يتأذى منه الإنسان.",
+      "printedTextCandidate": "من أكل من هذه الشجرة المنتنة، فلا يقربن مسجدنا؛ فإن الملائكة تتأذى مما يتأذى منه الإنسان.",
+      "fullyVowelledTextCandidate": "مَنْ أَكَلَ مِنْ هَذِهِ الشَّجَرَةِ الْمُنْتِنَةِ فَلَا يَقْرَبَنَّ مَسْجِدَنَا فَإِنَّ الْمَلَائِكَةَ تَتَأَذَّى مِمَّا يَتَأَذَّى مِنْهُ الْإِنْسَانُ",
+      "sourceAttributionCandidate": "رواه البخاري ومسلم",
+      "translationCandidate": "Whoever eats from this foul-smelling plant should not come near our mosque, for the angels are harmed by what harms people.",
+      "sourcePdfPage": 36,
+      "printedVowelizationObservation": "Compared with the canonical page 36 image at readable zoom. No ordinary harakat are printed on this line; the absence is recorded separately from the fully vowelled learning text.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared the Arabic letters, order, visible punctuation, and sentence ending with the canonical page 36 image at readable zoom. Exact printed harakat are tracked separately.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against the Arabic sentence syntax and remains separate from the unvowelled printed source."
+    },
+    {
+      "visualOrder": 5,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من جعل قاضيا بين الناس، فقد ذبح بغير سكين.",
+      "printedTextCandidate": "مَن جعل قاضيًا بين الناس، فقد ذبح بغير سكين.",
+      "fullyVowelledTextCandidate": "مَنْ جُعِلَ قَاضِيًا بَيْنَ النَّاسِ فَقَدْ ذُبِحَ بِغَيْرِ سِكِّينٍ",
+      "sourceAttributionCandidate": "رواه أحمد والترمذي",
+      "translationCandidate": "Whoever is made a judge among people has been slaughtered without a knife.",
+      "sourcePdfPage": 36,
+      "printedVowelizationObservation": "The opening مَن has a printed fatha, and قاضيًا has tanwin-fatha. All remaining words are unmarked.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared the Arabic letters, order, visible punctuation, and sentence ending with the canonical page 36 image at readable zoom. Exact printed harakat are tracked separately.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against the Arabic sentence syntax and remains separate from the unvowelled printed source.",
+      "printedHarakatReviewNote": "The source page image and PDF glyph text were compared at readable zoom; the printed marks described above are kept in printedTextCandidate, separate from added vowelization."
+    },
+    {
+      "visualOrder": 6,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من حلف بغير الله، فقد أشرك.",
+      "printedTextCandidate": "من حلف بغير الله، فقد أشرك.",
+      "fullyVowelledTextCandidate": "مَنْ حَلَفَ بِغَيْرِ اللَّهِ فَقَدْ أَشْرَكَ",
+      "sourceAttributionCandidate": "الترمذي",
+      "translationCandidate": "Whoever swears by something other than Allah has committed an act of association.",
+      "sourcePdfPage": 36,
+      "printedVowelizationObservation": "Compared with the canonical page 36 image at readable zoom. No ordinary harakat are printed on this line; the absence is recorded separately from the fully vowelled learning text.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared the Arabic letters, order, visible punctuation, and sentence ending with the canonical page 36 image at readable zoom. Exact printed harakat are tracked separately.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against the Arabic sentence syntax and remains separate from the unvowelled printed source."
+    },
+    {
+      "visualOrder": 7,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من كان يؤمن بالله واليوم الآخر؛ فليكرم ضيفه، ومن كان يؤمن بالله واليوم الآخر؛ فلا يؤذ جاره، ومن كان يؤمن بالله واليوم الآخر؛ فليقل خيرا، أو ليصمت.",
+      "printedTextCandidate": "من كان يؤمن بالله واليوم الآخر؛ فليكرم ضيفه، ومن كان يؤمن بالله واليوم الآخر؛ فلا يؤذِ جاره، ومن كان يؤمن بالله واليوم الآخر؛ فليقل خيرًا، أو ليصمت.",
+      "fullyVowelledTextCandidate": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلَا يُؤْذِ جَارَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+      "sourceAttributionCandidate": "رواه البخاري ومسلم",
+      "translationCandidate": "Whoever believes in Allah and the Last Day should honor his guest; whoever believes in Allah and the Last Day should not harm his neighbor; and whoever believes in Allah and the Last Day should speak good or remain silent.",
+      "sourcePdfPage": 36,
+      "printedVowelizationObservation": "The image and glyph text show kasra on the final ذ in يؤذِ and tanwin-fatha on خيرًا. The semicolons after each واليوم الآخر and the comma before أو are retained; other words are unmarked.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared the Arabic letters, order, visible punctuation, and sentence ending with the canonical page 36 image at readable zoom. Exact printed harakat are tracked separately.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against the Arabic syntax and remains separate from the unvowelled printed source.",
+      "printedHarakatReviewNote": "The source page image and PDF glyph text were compared at readable zoom; the printed marks described above are kept in printedTextCandidate, separate from added vowelization."
+    },
+    {
+      "visualOrder": 8,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من صلى العشاء في جماعة؛ فكأنما قام نصف الليل، ومن صلى الصبح في جماعة؛ فكأنما صلى الليل كله.",
+      "printedTextCandidate": "من صلى العشاء في جماعة؛ فكأنما قام نصف الليل، ومن صلى الصبح في جماعة؛ فكأنما صلى الليل كله.",
+      "fullyVowelledTextCandidate": "مَنْ صَلَّى الْعِشَاءَ فِي جَمَاعَةٍ فَكَأَنَّمَا قَامَ نِصْفَ اللَّيْلِ، وَمَنْ صَلَّى الصُّبْحَ فِي جَمَاعَةٍ فَكَأَنَّمَا صَلَّى اللَّيْلَ كُلَّهُ",
+      "sourceAttributionCandidate": "رواه مسلم",
+      "translationCandidate": "Whoever prays the night prayer in congregation is as though he stood in prayer for half the night; whoever prays the dawn prayer in congregation is as though he prayed the whole night.",
+      "sourcePdfPage": 36,
+      "printedVowelizationObservation": "No ordinary vowel marks are printed on this line. The two semicolons after في جماعة and intervening comma are present in the image and preserved.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared the Arabic letters, order, visible punctuation, and sentence ending with the canonical page 36 image at readable zoom. Exact printed harakat are tracked separately.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against the Arabic syntax and remains separate from the unvowelled printed source.",
+      "printedHarakatReviewNote": "The source page image and PDF glyph text were compared at readable zoom; the printed marks described above are kept in printedTextCandidate, separate from added vowelization."
+    },
+    {
+      "visualOrder": 9,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من بطأ به عمله، لم يسرع به نسبه.",
+      "printedTextCandidate": "من بطأ به عمله، لم يسرع به نسبه.",
+      "fullyVowelledTextCandidate": "مَنْ بَطَّأَ بِهِ عَمَلُهُ لَمْ يُسْرِعْ بِهِ نَسَبُهُ",
+      "sourceAttributionCandidate": "رواه مسلم",
+      "translationCandidate": "Whoever is held back by his deeds will not be advanced by his lineage.",
+      "sourcePdfPage": 36,
+      "printedVowelizationObservation": "Compared with the canonical page 36 image at readable zoom. No ordinary harakat are printed on this line; the absence is recorded separately from the fully vowelled learning text.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared the Arabic letters, order, visible punctuation, and sentence ending with the canonical page 36 image at readable zoom. Exact printed harakat are tracked separately.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against the Arabic syntax and remains separate from the unvowelled printed source."
+    },
+    {
+      "visualOrder": 10,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من حج لله فلم يرفث ولم يفسق، رجع كيوم ولدته أمه.",
+      "printedTextCandidate": "من حجّ لله لم يرفث ولم يفسق، رجع كيوم ولدته أمه.",
+      "fullyVowelledTextCandidate": "مَنْ حَجَّ لِلَّهِ فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ رَجَعَ كَيَوْمِ وَلَدَتْهُ أُمُّهُ",
+      "sourceAttributionCandidate": "رواه البخاري ومسلم",
+      "translationCandidate": "Whoever performs Hajj for Allah without obscenity or wrongdoing returns as on the day his mother gave birth to him.",
+      "sourcePdfPage": 36,
+      "printedVowelizationObservation": "A shadda is printed on ج in حجّ. The rest of the line is unmarked.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared the Arabic letters, order, visible punctuation, and sentence ending with the canonical page 36 image at readable zoom. Exact printed harakat are tracked separately.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against the Arabic syntax and remains separate from the unvowelled printed source.",
+      "printedHarakatReviewNote": "The source page image and PDF glyph text were compared at readable zoom; the printed marks described above are kept in printedTextCandidate, separate from added vowelization."
+    },
+    {
+      "visualOrder": 11,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من سأل الله الشهادة بصدق، بلغه الله منازل الشهداء وإن مات على فراشه.",
+      "printedTextCandidate": "من سأل الله الشهادة بصدق، بلغه الله منازل الشهداء وإن مات على فراشه.",
+      "fullyVowelledTextCandidate": "مَنْ سَأَلَ اللَّهَ الشَّهَادَةَ بِصِدْقٍ بَلَّغَهُ اللَّهُ مَنَازِلَ الشُّهَدَاءِ وَإِنْ مَاتَ عَلَى فِرَاشِهِ",
+      "sourceAttributionCandidate": "رواه مسلم",
+      "translationCandidate": "Whoever sincerely asks Allah for martyrdom, Allah brings him to the ranks of the martyrs even if he dies in his bed.",
+      "sourcePdfPage": 36,
+      "printedVowelizationObservation": "Compared with the canonical page 36 image at readable zoom. No ordinary harakat are printed on this line; the absence is recorded separately from the fully vowelled learning text.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared the Arabic letters, order, visible punctuation, and sentence ending with the canonical page 36 image at readable zoom. Exact printed harakat are tracked separately.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against the Arabic syntax and remains separate from the unvowelled printed source."
+    },
+    {
+      "visualOrder": 12,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من كان له شعر فليكرمه.",
+      "printedTextCandidate": "من كان له شعر فليكرمه.",
+      "fullyVowelledTextCandidate": "مَنْ كَانَ لَهُ شَعْرٌ فَلْيُكْرِمْهُ",
+      "sourceAttributionCandidate": "رواه أبو داود",
+      "translationCandidate": "Whoever has hair should take care of it.",
+      "sourcePdfPage": 36,
+      "printedVowelizationObservation": "Compared with the canonical page 36 image at readable zoom. No ordinary harakat are printed on this line; the absence is recorded separately from the fully vowelled learning text.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared the Arabic letters, order, visible punctuation, and sentence ending with the canonical page 36 image at readable zoom. Exact printed harakat are tracked separately.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against the Arabic syntax and remains separate from the unvowelled printed source."
+    },
+    {
+      "visualOrder": 13,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "من احتبس فرسا في سبيل الله إيمانا بالله، وتصديقا بوعده، فإن شبعه، وريه، وروثه، وبوله في ميزانه يوم القيامة.",
+      "printedTextCandidate": "من احتبس فرسًا في سبيل الله إيمانا بالله، وتصديقًا بوعده، فإن شبعه، وريه، وروثه، وبوله في ميزانه يوم القيامة.",
+      "fullyVowelledTextCandidate": "مَنِ احْتَبَسَ فَرَسًا فِي سَبِيلِ اللَّهِ إِيمَانًا بِاللَّهِ وَتَصْدِيقًا بِوَعْدِهِ فَإِنَّ شِبَعَهُ وَرِيَّهُ وَرَوْثَهُ وَبَوْلَهُ فِي مِيزَانِهِ يَوْمَ الْقِيَامَةِ",
+      "sourceAttributionCandidate": "رواه البخاري",
+      "translationCandidate": "Whoever keeps a horse ready in Allah’s path out of faith in Allah and belief in His promise will have its feeding, drinking, dung, and urine placed in his scale on the Day of Resurrection.",
+      "sourcePdfPage": 36,
+      "printedVowelizationObservation": "The explicit printed tanwin-fatha marks are on فرسًا and تصديقًا. The Allah ligature has the same shadda-like rendered appearance in otherwise unvowelled examples on this page, so it is recorded as the font ligature rather than a separately expanded mark. Source punctuation is preserved.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "checked",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared the Arabic letters, order, visible punctuation, and sentence ending with the canonical page 36 image at readable zoom. Exact printed harakat are tracked separately.",
+      "sourceAttributionReviewNote": "The displayed label رواه البخاري matches the report in Sahih al-Bukhari 2853. The printed label and wording remain recorded as seen in the workbook.",
+      "sourceVerificationEvidence": {
+        "references": [
+          "https://sunnah.com/bukhari:2853",
+          "https://hadeethenc.com/ar/browse/hadith/4181"
+        ],
+        "note": "Sahih al-Bukhari 2853 contains this report; the linked fully vowelled hadith text corroborates the separate learning form. It does not resolve the scan’s exact mark inventory around the Allah ligatures."
+      },
+      "addedVowelizationReviewNote": "The full learning form was checked against the fully vowelled parallel, including the case forms in فِي سَبِيلِ اللَّهِ, فَإِنَّ شِبَعَهُ, and the coordinated nouns. This does not fill unresolved marks in the source-print field.",
+      "printedHarakatReviewNote": "The source-page spelling and the two explicit tanwin marks match the image. The visibly marked Allah ligature is consistent with the same glyph in unvowelled examples elsewhere on PDF page 36 and is not separately expanded in the source transcription."
+    },
+    {
+      "visualOrder": 14,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "إذا سرتك حسنتك وساءتك سيئتك، فأنت مؤمن.",
+      "printedTextCandidate": "إذا سَرَّتك حسنتك وساءتك سيئتك، فأنت مؤمن.",
+      "fullyVowelledTextCandidate": "إِذَا سَرَّتْكَ حَسَنَتُكَ وَسَاءَتْكَ سَيِّئَتُكَ فَأَنْتَ مُؤْمِنٌ",
+      "sourceAttributionCandidate": "رواه أحمد",
+      "translationCandidate": "If your good deed pleases you and your bad deed troubles you, you are a believer.",
+      "sourcePdfPage": 36,
+      "printedVowelizationObservation": "The printed marks are fatha on س and shadda-plus-fatha on ر in سَرَّتك; no mark is printed on ت. The line reads حسنتك (singular), not حسناتك. Remaining words are unmarked.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Page-image review confirms the singular source word حسنتك and the marks on سَرَّتك. This replaces an earlier pluralized transcription candidate.",
+      "addedVowelizationReviewNote": "The learning form preserves the singular حسنتك and supplies the remaining case and verb marks separately from the source marks.",
+      "printedHarakatReviewNote": "The source page image and PDF glyph text were compared at readable zoom; the printed marks described above are kept in printedTextCandidate, separate from added vowelization."
+    },
+    {
+      "visualOrder": 15,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "إذا أوسد الأمر إلى غير أهله، فانظر الساعة.",
+      "printedTextCandidate": "إذا أوْسد الأمر إلى غير أهله، فانظر الساعة.",
+      "fullyVowelledTextCandidate": "إِذَا أُوْسِدَ الْأَمْرُ إِلَى غَيْرِ أَهْلِهِ، فَانْظُرِ السَّاعَةَ",
+      "sourceAttributionCandidate": "البخاري",
+      "translationCandidate": "When the affair is entrusted to those unfit for it, look out for the Hour.",
+      "sourcePdfPage": 36,
+      "printedVowelizationObservation": "The page prints أوسد with an explicit sukun on و; the remaining words have no ordinary harakat. The page reads فانظر, without a ت after ن. Both source readings are retained as printed.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "checked",
+        "printedHarakat": "checked"
+      },
+      "notes": [
+        "The page prints أوسد with sukun on و and فانظر without ت. A commentary on Bukhari 59 records أوسد with hamza ḍamma as an alternate reading and explains the sense as assigning the affair. The workbook text is retained; no ت is inserted into فانظر."
+      ],
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Full-resolution image and PDF glyph text agree on أوسد (with a separate source mark on و) and فانظر. Both are preserved; the canonical hadith wording is recorded only as a comparison.",
+      "addedVowelizationReviewNote": "The page prints sukun on و in أوسد. A commentary on Bukhari 59 records the alternate reading أُوسِدَ, with hamza ḍamma, and explains it as assigning the affair. The learning form vocalizes that attested reading while preserving the workbook letters and sukun; it does not substitute the common وَسِّد or فانتظر wording.",
+      "sourceAttributionReviewNote": "The printed collection label is البخاري and matches Sahih al-Bukhari 59. That report’s standard wording has وُسِّدَ and فانتظر; the workbook’s أوسد and فانظر are retained verbatim rather than silently normalized.",
+      "sourceVerificationEvidence": {
+        "references": [
+          "https://sunnah.com/bukhari:59",
+          "https://www.islamweb.net/ar/library/content/304/1805/-%D8%AD%D8%B1%D9%81-%D8%A7%D9%84%D9%87%D9%85%D8%B2%D8%A9-"
+        ],
+        "note": "The commentary corroborates the alternate vocalization; Sahih al-Bukhari 59 supplies the report context. Neither reference replaces the workbook image for printed text."
+      },
+      "printedHarakatReviewNote": "The source page image and PDF glyph text were compared at readable zoom; the printed marks described above are kept in printedTextCandidate, separate from added vowelization."
+    },
+    {
+      "visualOrder": 16,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "إذا لبست وإذا توضأت، فابدؤوا بميامنكم.",
+      "printedTextCandidate": "إذا لَبستَ وإذا توضأت، فابدؤوا بميامنكم.",
+      "fullyVowelledTextCandidate": "إِذَا لَبِسْتَ وَإِذَا تَوَضَّأْتَ فَابْدَؤُوا بِمَيَامِنِكُمْ",
+      "sourceAttributionCandidate": "رواه أحمد",
+      "translationCandidate": "When you dress and perform ablution, begin with your right side.",
+      "sourcePdfPage": 36,
+      "printedVowelizationObservation": "The page prints fatha on ل and on the final ت of لَبستَ; no other ordinary harakat appear in this line. The comma after توضأت is preserved.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "notes": [
+        "The image prints singular لبست and توضأت followed by plural فابدؤوا. The singular/plural mismatch is retained instead of silently regularized; added vocalization awaits review."
+      ],
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution. The English uses “you” naturally while preserving the source’s singular verbs followed by its plural imperative.",
+      "sourceTextReviewNote": "Compared the Arabic letters, order, visible punctuation, and sentence ending with the canonical page 36 image at readable zoom. Exact printed harakat are tracked separately.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against the Arabic syntax. Page 36 item 16 intentionally preserves the source’s singular لبست/توضأت alongside its plural imperative.",
+      "printedHarakatReviewNote": "The source page image and PDF glyph text were compared at readable zoom; the printed marks described above are kept in printedTextCandidate, separate from added vowelization."
+    },
+    {
+      "visualOrder": 17,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "إذا وضع الطعام، فاخلعوا نعالكم؛ فإنه أروح لأقدامكم.",
+      "printedTextCandidate": "إذا وضع الطعام، فاخلعوا نعالكم؛ فإنه أروح لأقدامكم.",
+      "fullyVowelledTextCandidate": "إِذَا وُضِعَ الطَّعَامُ فَاخْلَعُوا نِعَالَكُمْ فَإِنَّهُ أَرْوَحُ لِأَقْدَامِكُمْ",
+      "sourceAttributionCandidate": "رواه الدارمي",
+      "translationCandidate": "When the food is served, take off your sandals, for that is more comfortable for your feet.",
+      "sourcePdfPage": 36,
+      "printedVowelizationObservation": "No ordinary vowel marks are printed on this line. The semicolon after نعالكم is present in the image and preserved.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared the Arabic letters, order, visible punctuation, and sentence ending with the canonical page 36 image at readable zoom. Exact printed harakat are tracked separately.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against the Arabic syntax. Page 36 item 16 intentionally preserves the source’s singular لبست/توضأت alongside its plural imperative."
+    },
+    {
+      "visualOrder": 18,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "إذا كنت ثلاثة، فلا يتناجى اثنان دون الآخر حتى تختلطوا بالناس؛ من أجل أن يحزنه.",
+      "printedTextCandidate": "إذا كنتَ ثلاثة، فلا يتناجى اثنان دون الآخر حتى تختلطوا بالناس؛ من أجل أن يحزنه.",
+      "fullyVowelledTextCandidate": "إِذَا كُنْتَ ثَلَاثَةً فَلَا يَتَنَاجَى اثْنَانِ دُونَ الْآخَرِ حَتَّى تَخْتَلِطُوا بِالنَّاسِ مِنْ أَجْلِ أَنْ يَحْزَنَهُ",
+      "sourceAttributionCandidate": "رواه البخاري ومسلم",
+      "translationCandidate": "When you are three, two should not converse privately apart from the third until you are among other people, so as not to sadden him.",
+      "sourcePdfPage": 36,
+      "printedVowelizationObservation": "The page prints a fatha on the final ت in كنتَ; remaining words are unmarked.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Page image prints singular كنتَ before the later plural verb تختلطوا. The source and learning text preserve this number mismatch rather than adding م or otherwise regularizing it.",
+      "addedVowelizationReviewNote": "The separate learning form vocalizes the printed singular كنتَ and preserves the later plural تختلطوا, following the workbook’s letters.",
+      "printedHarakatReviewNote": "The source page image and PDF glyph text were compared at readable zoom; the printed marks described above are kept in printedTextCandidate, separate from added vowelization."
+    },
+    {
+      "visualOrder": 19,
+      "kind": "conditional-sentence-example",
+      "sourceTextCandidate": "إذا طبخت مرقة فأكثر ماءها وتعهد جيرانك.",
+      "printedTextCandidate": "إذا طبخت مرقَة فأكثر ماءها وتعهّد جِيرانك.",
+      "fullyVowelledTextCandidate": "إِذَا طَبَخْتَ مَرَقَةً فَأَكْثِرْ مَاءَهَا وَتَعَهَّدْ جِيرَانَكَ",
+      "sourceAttributionCandidate": "رواه مسلم",
+      "translationCandidate": "When you cook broth, add plenty of water and look after your neighbors.",
+      "sourcePdfPage": 36,
+      "printedVowelizationObservation": "The page prints a fatha on ق in مرقَة, a shadda on ه in تعهّد, and a kasra under ج in جِيرانك. Remaining words are unmarked.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "pending-source-verification",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic example and context. This translation check does not verify exact printed harakat or the attribution.",
+      "sourceTextReviewNote": "Compared the Arabic letters, order, visible punctuation, and sentence ending with the canonical page 36 image at readable zoom. Exact printed harakat are tracked separately.",
+      "addedVowelizationReviewNote": "The complete learning form was checked against the Arabic syntax. Page 36 item 16 intentionally preserves the source’s singular لبست/توضأت alongside its plural imperative.",
+      "printedHarakatReviewNote": "The page image and glyph text agree on fatha on ق in مرقَة, shadda on ه in تعهّد, and kasra under ج in جِيرانك; remaining words are unmarked."
+    }
+  ],
+  "releaseGate": "Keep this draft out of public study content until the source/context mismatch in item 16 and the workbook-wide release gates are reviewed. Item 1 and item 15 have checked learning vowelization with notes; printed source attributions remain separate claims and are not all authenticated."
+}

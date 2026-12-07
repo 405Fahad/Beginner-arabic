@@ -1,0 +1,140 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPages": [
+      5,
+      6
+    ],
+    "sourceTextStatus": "checked-against-pages-5-and-6-images",
+    "fullyVowelledTextStatus": "printed-and-learning-vowelization-checked-against-the-source-lines",
+    "translationStatus": "translation-candidates-reviewed; hadith source grading and attribution authentication remain separate",
+    "note": "Review-only draft. The eight Arabic lines and visible harakat were checked against PDF pages 5–6. English translations were reviewed for meaning. Printed collection labels are transcribed from the workbook; this review does not assert hadith authenticity or resolve all external source variants."
+  },
+  "exercise": {
+    "number": 14,
+    "title": "Hadith",
+    "direction": "Translate the following into English",
+    "items": [
+      {
+        "number": 1,
+        "sourceTextCandidate": "«الدِّينُ يُسْرٌ»",
+        "attributionCandidate": "Muslim",
+        "fullyVowelledCandidate": "«الدِّينُ يُسْرٌ»",
+        "translationCandidate": "The religion is ease. (Islam is easy.)",
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "Compared with the relevant PDF page image; printed Arabic, added vowelization, and English meaning reviewed separately. Collection label is checked as printed only, not as an authentication claim."
+        }
+      },
+      {
+        "number": 2,
+        "sourceTextCandidate": "«الدِّينُ النَّصِيحَةُ»",
+        "attributionCandidate": "Al-Tirmidhi",
+        "fullyVowelledCandidate": "«الدِّينُ النَّصِيحَةُ»",
+        "translationCandidate": "Religion is sincere counsel.",
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "Compared with the relevant PDF page image; printed Arabic, added vowelization, and English meaning reviewed separately. Collection label is checked as printed only, not as an authentication claim."
+        }
+      },
+      {
+        "number": 3,
+        "sourceTextCandidate": "«إِنَّ الْمُسْتَشَارَ مُؤْتَمَنٌ»",
+        "attributionCandidate": "Ahmad",
+        "fullyVowelledCandidate": "«إِنَّ الْمُسْتَشَارَ مُؤْتَمَنٌ»",
+        "translationCandidate": "The person who is consulted is entrusted.",
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "Compared with the relevant PDF page image; printed Arabic, added vowelization, and English meaning reviewed separately. Collection label is checked as printed only, not as an authentication claim."
+        }
+      },
+      {
+        "number": 4,
+        "sourceTextCandidate": "«إِنَّ الْوَلَدَ مَبْخَلَةٌ مَجْبَنَةٌ»",
+        "attributionCandidate": "Ahmad",
+        "fullyVowelledCandidate": "«إِنَّ الْوَلَدَ مَبْخَلَةٌ مَجْبَنَةٌ»",
+        "translationCandidate": "Indeed, a child can be a cause of miserliness and cowardice.",
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "Compared with the relevant PDF page image; printed Arabic, added vowelization, and English meaning reviewed separately. Collection label is checked as printed only, not as an authentication claim."
+        }
+      },
+      {
+        "number": 5,
+        "sourceTextCandidate": "«الْحَلَالُ بَيِّنٌ وَالْحَرَامُ بَيِّنٌ»",
+        "attributionCandidate": null,
+        "fullyVowelledCandidate": "«الْحَلَالُ بَيِّنٌ وَالْحَرَامُ بَيِّنٌ»",
+        "translationCandidate": "The lawful is clear, and the unlawful is clear.",
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "not-present-in-print",
+          "notes": "Compared with the relevant PDF page image; printed Arabic, added vowelization, and English meaning reviewed separately. Collection label is checked as printed only, not as an authentication claim."
+        }
+      },
+      {
+        "number": 6,
+        "sourceTextCandidate": "«الْمُؤْمِنُ غِرٌّ كَرِيمٌ، وَالْفَاجِرُ خَبٌّ لَئِيمٌ»",
+        "attributionCandidate": "Ahmad and Al-Tirmidhi",
+        "fullyVowelledCandidate": "«الْمُؤْمِنُ غِرٌّ كَرِيمٌ، وَالْفَاجِرُ خَبٌّ لَئِيمٌ»",
+        "translationCandidate": "The believer is guileless and generous, while the wicked person is deceitful and mean.",
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "Compared with the relevant PDF page image; printed Arabic, added vowelization, and English meaning reviewed separately. Collection label is checked as printed only, not as an authentication claim."
+        }
+      },
+      {
+        "number": 7,
+        "sourceTextCandidate": "«إِنَّ الصِّدْقَ طُمَأْنِينَةٌ، وَإِنَّ الْكَذِبَ رِيبَةٌ»",
+        "attributionCandidate": "Muslim",
+        "fullyVowelledCandidate": "«إِنَّ الصِّدْقَ طُمَأْنِينَةٌ، وَإِنَّ الْكَذِبَ رِيبَةٌ»",
+        "translationCandidate": "Truthfulness brings reassurance, and lying brings doubt.",
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "Compared with the relevant PDF page image; printed Arabic, added vowelization, and English meaning reviewed separately. Collection label is checked as printed only, not as an authentication claim."
+        }
+      },
+      {
+        "number": 8,
+        "sourceTextCandidate": "«الصَّلَاةُ نُورٌ، وَالصَّدَقَةُ بُرْهَانٌ، وَالصَّبْرُ ضِيَاءٌ»",
+        "attributionCandidate": "Muslim",
+        "fullyVowelledCandidate": "«الصَّلَاةُ نُورٌ، وَالصَّدَقَةُ بُرْهَانٌ، وَالصَّبْرُ ضِيَاءٌ»",
+        "translationCandidate": "Prayer is light, charity is proof, and patience is illumination.",
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "Compared with the relevant PDF page image; printed Arabic, added vowelization, and English meaning reviewed separately. Collection label is checked as printed only, not as an authentication claim."
+        }
+      }
+    ]
+  }
+}

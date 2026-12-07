@@ -3,17 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arabic Study Center</title>
-    <link rel="icon" type="image/x-icon" href="favicon.ico?v=1">
+    <script>
+        (() => {
+            let theme = 'light';
+            try {
+                const saved = localStorage.getItem('arabic-study-center:theme:v1');
+                theme = saved === 'dark' || saved === 'light'
+                    ? saved
+                    : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+            } catch { /* Keep the page usable when storage is unavailable. */ }
+            document.documentElement.dataset.theme = theme;
+            document.documentElement.style.colorScheme = theme;
+        })();
+    </script>
+    <title>Arabic Study Center · Learn Arabic with structure</title>
+    <meta name="description" content="Study Arabic grammar, vocabulary, reading, and morphology with structured lessons, flashcards, and Sarf tables.">
+    <meta name="theme-color" content="#faf9f6">
+    <link rel="icon" type="image/svg+xml" href="logo.svg?v=2">
     <link rel="icon" type="image/png" sizes="48x48" href="favicon.png?v=1">
-    <link rel="icon" type="image/svg+xml" href="logo.svg?v=1">
+    <link rel="icon" type="image/x-icon" href="favicon.ico?v=1">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lateef:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="luxury.css">
 </head>
 <body class="text-slate-800 antialiased min-h-screen flex flex-col justify-between">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <header class="site-header bg-white border-b border-slate-200 sticky top-0 z-50">
         <div class="max-w-6xl mx-auto px-4 py-3 flex flex-col sm:flex-row items-center justify-between gap-3">
@@ -24,126 +41,187 @@
                     <small>Arabic grammar, vocabulary &amp; morphology</small>
                 </span>
             </a>
-            <nav class="primary-nav" aria-label="Primary navigation">
-                <button type="button" id="nav-home" class="is-active" aria-current="page">
+            <div class="site-header-actions">
+              <button type="button" id="command-open" class="command-open" aria-label="Search lessons and tools" title="Search · ⌘K">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                <span>Search</span><kbd>⌘K</kbd>
+              </button>
+              <nav class="primary-nav" aria-label="Primary navigation">
+                <button type="button" id="nav-home" class="is-active" aria-current="page" aria-controls="mode-home">
                     <i class="fa-solid fa-house" aria-hidden="true"></i>
                     <span>Home</span>
                 </button>
-                <button type="button" id="nav-vocabulary">
-                    <i class="fa-solid fa-clone" aria-hidden="true"></i>
-                    <span>Vocabulary</span>
-                    <span class="nav-arabic font-arabic" lang="ar" dir="rtl">المفردات</span>
-                </button>
-                <button type="button" id="nav-terminology">
-                    <i class="fa-solid fa-book-open" aria-hidden="true"></i>
-                    <span>Terminology</span>
-                    <span class="nav-arabic font-arabic" lang="ar" dir="rtl">المُصْطَلَحَات</span>
-                </button>
-                <button type="button" id="nav-rules">
+                <button type="button" id="nav-rules" aria-controls="mode-rules">
                     <i class="fa-solid fa-scroll" aria-hidden="true"></i>
                     <span>Rules</span>
                     <span class="nav-arabic font-arabic" lang="ar" dir="rtl">القواعد</span>
                 </button>
-                <button type="button" id="nav-sarf">
-                    <i class="fa-solid fa-table-cells-large" aria-hidden="true"></i>
-                    <span>Sarf Tables</span>
-                    <span class="nav-arabic font-arabic" lang="ar" dir="rtl">الصرف</span>
+                <button type="button" id="nav-vocabulary" aria-controls="mode-vocabulary">
+                    <i class="fa-solid fa-clone" aria-hidden="true"></i>
+                    <span>Vocabulary</span>
+                    <span class="nav-arabic font-arabic" lang="ar" dir="rtl">المفردات</span>
                 </button>
-                <button type="button" id="nav-resources">
-                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                    <span>Resources</span>
+                <button type="button" id="nav-reading" aria-controls="mode-reading">
+                    <i class="fa-solid fa-book-open-reader" aria-hidden="true"></i>
+                    <span>Reading Practice</span>
                 </button>
-                <button type="button" id="nav-feedback">
-                    <i class="fa-regular fa-comment-dots" aria-hidden="true"></i>
-                    <span>Feedback</span>
+                <div id="nav-more-panel" class="nav-more-panel" role="group" aria-label="More study tools, resources, and support">
+                    <div class="nav-more-heading">
+                        <span><strong>Explore the study center</strong><small>Reference, practice, resources, and support</small></span>
+                        <i class="fa-solid fa-compass" aria-hidden="true"></i>
+                    </div>
+                    <button type="button" class="nav-more-item" data-open-view="home" aria-controls="mode-home">
+                        <span class="nav-more-icon"><i class="fa-solid fa-house" aria-hidden="true"></i></span>
+                        <span class="nav-more-copy"><span class="nav-more-group">Start</span><strong>Home</strong><small>Resume study and see your progress.</small></span>
+                        <i class="nav-more-arrow fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="nav-more-item" data-open-view="rules" aria-controls="mode-rules">
+                        <span class="nav-more-icon"><i class="fa-solid fa-scroll" aria-hidden="true"></i></span>
+                        <span class="nav-more-copy"><span class="nav-more-group">Grammar</span><strong>Rules <span class="nav-more-arabic font-arabic" lang="ar" dir="rtl">القواعد</span></strong><small>Lessons, examples, flashcards, and quizzes.</small></span>
+                        <i class="nav-more-arrow fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="nav-more-item" data-open-view="vocabulary" aria-controls="mode-vocabulary">
+                        <span class="nav-more-icon"><i class="fa-solid fa-clone" aria-hidden="true"></i></span>
+                        <span class="nav-more-copy"><span class="nav-more-group">Words</span><strong>Vocabulary <span class="nav-more-arabic font-arabic" lang="ar" dir="rtl">المفردات</span></strong><small>Review word categories or look up a word.</small></span>
+                        <i class="nav-more-arrow fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="nav-more-item" data-open-view="terminology" aria-controls="mode-terminology">
+                        <span class="nav-more-icon"><i class="fa-solid fa-book-open" aria-hidden="true"></i></span>
+                        <span class="nav-more-copy"><span class="nav-more-group">Reference</span><strong>Terminology <span class="nav-more-arabic font-arabic" lang="ar" dir="rtl">المُصْطَلَحَات</span></strong><small>Look up Nahw and Sarf terms.</small></span>
+                        <i class="nav-more-arrow fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="nav-more-item" data-open-view="reading" aria-controls="mode-reading">
+                        <span class="nav-more-icon"><i class="fa-solid fa-book-open-reader" aria-hidden="true"></i></span>
+                        <span class="nav-more-copy"><span class="nav-more-group">Read</span><strong>Reading Practice <span class="nav-more-arabic font-arabic" lang="ar" dir="rtl">تَدْرِيبُ الْقِرَاءَةِ</span></strong><small>Work through the workbook in order.</small></span>
+                        <i class="nav-more-arrow fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="nav-more-item" data-open-view="sarf" aria-controls="mode-sarf">
+                        <span class="nav-more-icon"><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i></span>
+                        <span class="nav-more-copy"><span class="nav-more-group">Morphology</span><strong>Sarf Tables <span class="nav-more-arabic font-arabic" lang="ar" dir="rtl">الصرف</span></strong><small>Build conjugations by root and pattern.</small></span>
+                        <i class="nav-more-arrow fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="nav-more-item" data-open-view="resources" aria-controls="mode-resources">
+                        <span class="nav-more-icon"><i class="fa-solid fa-headphones" aria-hidden="true"></i></span>
+                        <span class="nav-more-copy"><span class="nav-more-group">Study library</span><strong>Resources</strong><small>Audio, drills, books, and practice links.</small></span>
+                        <i class="nav-more-arrow fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="nav-more-item" data-open-view="feedback" aria-controls="mode-feedback">
+                        <span class="nav-more-icon"><i class="fa-regular fa-comment-dots" aria-hidden="true"></i></span>
+                        <span class="nav-more-copy"><span class="nav-more-group">Support</span><strong>Feedback &amp; Requests</strong><small>Report an issue or suggest what to add.</small></span>
+                        <i class="nav-more-arrow fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </button>
+                </div>
+                <button type="button" id="mobile-more-toggle" class="mobile-more-toggle" aria-label="Explore more study tools, resources, and support" aria-expanded="false" aria-controls="nav-more-panel">
+                    <i class="fa-regular fa-compass" aria-hidden="true"></i><span>Explore</span>
                 </button>
-            </nav>
+              </nav>
+              <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme">
+                <i class="fa-regular fa-moon" aria-hidden="true"></i>
+                <span id="theme-toggle-label">Dark</span>
+              </button>
+            </div>
         </div>
     </header>
 
-    <main class="site-main max-w-4xl mx-auto px-4 py-6 w-full flex-grow">
+    <main id="main-content" class="site-main max-w-4xl mx-auto px-4 py-6 w-full flex-grow" tabindex="-1">
         <p id="app-error-banner" class="app-error-banner" role="alert" hidden></p>
+        <nav id="contextual-breadcrumb" class="contextual-breadcrumb" aria-label="Breadcrumb" hidden></nav>
 
         <!-- HOME -->
         <section id="mode-home" class="mode-panel">
             <div class="home-hero">
-                <p class="eyebrow">Arabic Study Center</p>
-                <h1>Study Arabic grammar, vocabulary &amp; morphology</h1>
-                <p>Practice vocabulary flashcards, review Arabic grammar terminology, study structured rule lessons with quizzes, or generate verb conjugation tables.</p>
-            </div>
-
-            <div class="study-center-grid">
-                <button type="button" class="study-center-card" data-open-view="vocabulary">
-                    <span class="study-center-icon"><i class="fa-solid fa-clone" aria-hidden="true"></i></span>
-                    <span class="study-center-title">
-                        <span>Vocabulary</span>
-                        <span class="font-arabic" lang="ar" dir="rtl">المفردات</span>
-                    </span>
-                    <span class="study-center-description">Study categorized Arabic words and Sarf verbs with flashcards and a searchable master list.</span>
-                    <span class="study-center-count" id="home-vocabulary-count">Loading vocabulary summary…</span>
-                </button>
-
-                <button type="button" class="study-center-card" data-open-view="terminology">
-                    <span class="study-center-icon"><i class="fa-solid fa-book-open" aria-hidden="true"></i></span>
-                    <span class="study-center-title">
-                        <span>Terminology</span>
-                        <span class="font-arabic" lang="ar" dir="rtl">المُصْطَلَحَات</span>
-                    </span>
-                    <span class="study-center-description">Review essential Nahw and Sarf terms with Arabic definitions, transliteration, and examples.</span>
-                    <span class="study-center-count" id="home-terminology-count">Loading terminology summary…</span>
-                </button>
-
-                <button type="button" class="study-center-card" data-open-view="rules">
-                    <span class="study-center-icon"><i class="fa-solid fa-scroll" aria-hidden="true"></i></span>
-                    <span class="study-center-title">
-                        <span>Rules</span>
-                        <span class="font-arabic" lang="ar" dir="rtl">القواعد</span>
-                    </span>
-                    <span class="study-center-description">Learn Arabic grammar lessons with reference tables, word breakdowns, flashcards, and quizzes.</span>
-                    <span class="study-center-count" id="home-rules-count">Loading lessons summary…</span>
-                </button>
-            </div>
-
-            <div class="home-tool-link">
-                <div>
-                    <strong>Sarf Table Generator <span class="font-arabic" lang="ar" dir="rtl">جَدْوَلُ التَّصْرِيفِ</span></strong>
-                    <span>Generate complete Arabic verb conjugation tables from any three root letters.</span>
-                </div>
-                <button type="button" class="primary-button" data-open-view="sarf">
-                    <i class="fa-solid fa-table-cells-large" aria-hidden="true"></i>
-                    <span>Open Sarf Generator</span>
-                </button>
-            </div>
-
-            <section class="home-progress-card" aria-label="Local progress and backup">
-                <div class="home-progress-header">
-                    <div>
-                        <strong>Study Progress &amp; Backup</strong>
-                        <p id="home-progress-stats" class="home-progress-stats">0 vocab mastered · 0 terms mastered · 0 lessons completed</p>
-                        <p class="home-progress-note">Saved locally in this browser only. Progress does not sync automatically between browsers or devices.</p>
-                        <p id="home-storage-notice" class="storage-notice" role="status" hidden>Browser storage is currently unavailable; progress will stay active only for this tab session.</p>
+                <div class="home-hero-copy">
+                    <p class="eyebrow"><span class="eyebrow-rule"></span>Arabic Study Center</p>
+                    <p class="home-hero-arabic font-arabic" lang="ar" dir="rtl">مَرْكَزُ دِرَاسَةِ اللُّغَةِ الْعَرَبِيَّةِ</p>
+                    <h1>A thoughtful place to study Arabic.</h1>
+                    <p>Build your understanding through structured grammar lessons, vocabulary review, reading practice, and Sarf tables—all in one quiet workspace.</p>
+                    <div class="home-hero-actions">
+                        <button type="button" id="home-resume-btn" class="primary-button" hidden>Continue studying</button>
+                        <button type="button" class="primary-button home-start-button" data-open-view="rules">
+                            <span>Explore grammar lessons</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </button>
+                        <button type="button" id="home-tour-open" class="text-button">How this study center works</button>
                     </div>
+                    <p class="home-local-note"><i class="fa-solid fa-lock" aria-hidden="true"></i> Your study progress stays in this browser.</p>
+                </div>
+                <aside class="home-hero-aside" aria-label="Study center at a glance">
+                    <span class="home-hero-index">A guided study space</span>
+                    <span class="home-hero-seal font-arabic" lang="ar" dir="rtl" aria-hidden="true">ع</span>
+                    <div class="home-hero-aside-copy">
+                        <strong>Learn with structure.</strong>
+                        <p>Read a lesson, practice its examples, then review what you know.</p>
+                    </div>
+                    <span class="home-hero-aside-foot">LESSONS <i></i> PRACTICE <i></i> PROGRESS</span>
+                </aside>
+            </div>
+
+            <section class="home-start-section" aria-labelledby="home-path-heading">
+                <div class="home-section-heading">
+                    <div><p class="eyebrow">Choose a direction</p><h2 id="home-path-heading">What would you like to study?</h2></div>
+                    <button type="button" class="home-search-link" data-command-open><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> Find a word or lesson <kbd>/</kbd></button>
+                </div>
+                <div class="home-path-list">
+                    <button type="button" class="home-path-row" data-open-view="rules">
+                        <span class="home-path-number">01</span><span class="home-path-icon"><i class="fa-solid fa-scroll" aria-hidden="true"></i></span>
+                        <span class="home-path-copy"><strong>Grammar &amp; Nahw</strong><small>Follow a lesson with explanations, examples, flashcards, and quizzes.</small></span>
+                        <span class="font-arabic home-path-arabic" lang="ar" dir="rtl">النَّحْوُ</span><i class="fa-solid fa-arrow-right home-path-arrow" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="home-path-row" data-open-view="vocabulary">
+                        <span class="home-path-number">02</span><span class="home-path-icon"><i class="fa-solid fa-clone" aria-hidden="true"></i></span>
+                        <span class="home-path-copy"><strong>Vocabulary</strong><small>Review words by category or look up a word in the master list.</small></span>
+                        <span class="font-arabic home-path-arabic" lang="ar" dir="rtl">الْمُفْرَدَاتُ</span><i class="fa-solid fa-arrow-right home-path-arrow" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="home-path-row" data-open-view="reading">
+                        <span class="home-path-number">03</span><span class="home-path-icon"><i class="fa-solid fa-book-open-reader" aria-hidden="true"></i></span>
+                        <span class="home-path-copy"><strong>Reading practice</strong><small>Continue through the FSTU Nahw Workbook in its original sequence.</small></span>
+                        <span class="font-arabic home-path-arabic" lang="ar" dir="rtl">تَدْرِيبُ الْقِرَاءَةِ</span><i class="fa-solid fa-arrow-right home-path-arrow" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="home-path-row" data-open-view="sarf">
+                        <span class="home-path-number">04</span><span class="home-path-icon"><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i></span>
+                        <span class="home-path-copy"><strong>Sarf &amp; morphology</strong><small>Generate verb tables and compare patterns.</small></span>
+                        <span class="font-arabic home-path-arabic" lang="ar" dir="rtl">الصَّرْفُ</span><i class="fa-solid fa-arrow-right home-path-arrow" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </section>
+
+            <section class="home-study-overview" aria-label="Your local study activity">
+                <div class="home-recent-panel">
+                    <div class="home-panel-heading"><div><p class="eyebrow">Pick up the thread</p><h2>Recently studied</h2></div><span class="home-panel-mark" aria-hidden="true"><i class="fa-solid fa-clock-rotate-left"></i></span></div>
+                    <div id="home-recent-list" class="home-recent-list"></div>
+                    <p id="home-recent-empty" class="home-recent-empty">Your recent study will appear here after you review a card, finish a lesson, or mark a reading exercise.</p>
+                </div>
+                <section class="home-progress-card" aria-label="Local study progress and backup">
+                    <div class="home-panel-heading"><div><p class="eyebrow">Your progress</p><h2>Study, at your pace.</h2></div><span class="home-panel-mark" aria-hidden="true"><i class="fa-solid fa-chart-simple"></i></span></div>
+                    <p id="home-progress-stats" class="home-progress-stats">0 vocabulary cards · 0 terms · 0 lessons</p>
+                    <p class="home-progress-note">Saved only in this browser. Export a backup to move progress to another device.</p>
+                    <p id="home-storage-notice" class="storage-notice" role="status" hidden>Browser storage is unavailable. Progress will remain for this tab only.</p>
                     <div class="home-progress-actions">
-                        <button type="button" id="home-resume-btn" class="primary-button" hidden>Resume</button>
-                        <button type="button" id="backup-export-btn" class="secondary-button">
-                            <i class="fa-solid fa-download" aria-hidden="true"></i>
-                            <span>Export JSON</span>
-                        </button>
-                        <button type="button" id="backup-import-btn" class="secondary-button">
-                            <i class="fa-solid fa-upload" aria-hidden="true"></i>
-                            <span>Import JSON</span>
-                        </button>
+                        <button type="button" id="backup-export-btn" class="secondary-button"><i class="fa-solid fa-download" aria-hidden="true"></i><span>Export progress</span></button>
+                        <button type="button" id="backup-import-btn" class="secondary-button"><i class="fa-solid fa-upload" aria-hidden="true"></i><span>Import backup</span></button>
                         <input id="backup-import-input" type="file" accept="application/json,.json" hidden>
                     </div>
-                </div>
-                <p id="backup-status" class="backup-status" role="status" hidden></p>
-                <div id="backup-confirm-panel" class="backup-confirm-panel" hidden>
-                    <p id="backup-confirm-summary"></p>
-                    <div class="backup-confirm-actions">
-                        <button type="button" id="backup-merge-btn" class="primary-button">Merge with existing</button>
-                        <button type="button" id="backup-replace-btn" class="secondary-button">Replace existing</button>
-                        <button type="button" id="backup-cancel-btn" class="secondary-button">Cancel</button>
+                    <p id="backup-status" class="backup-status" role="status" hidden></p>
+                    <div id="backup-confirm-panel" class="backup-confirm-panel" hidden>
+                        <p id="backup-confirm-summary"></p>
+                        <div class="backup-confirm-actions">
+                            <button type="button" id="backup-merge-btn" class="primary-button">Merge with existing</button>
+                            <button type="button" id="backup-replace-btn" class="secondary-button">Replace existing</button>
+                            <button type="button" id="backup-cancel-btn" class="secondary-button">Cancel</button>
+                        </div>
                     </div>
+                </section>
+            </section>
+
+            <section class="home-more-tools" aria-label="Explore more study tools, resources, and support">
+                <div class="home-more-tools-heading">
+                    <div><p class="eyebrow">Explore more</p><h2>Reference, practice &amp; support</h2></div>
+                    <p>Find a term, build a Sarf table, browse study materials, or help improve the site.</p>
+                </div>
+                <div class="home-more-tools-list">
+                    <button type="button" data-open-view="terminology"><span class="home-more-tool-icon"><i class="fa-solid fa-book-open" aria-hidden="true"></i></span><span class="home-more-tool-copy"><strong>Terminology <span class="font-arabic" lang="ar" dir="rtl">الْمُصْطَلَحَات</span></strong><small>Definitions for grammar and morphology.</small></span><i class="home-more-tool-arrow fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                    <button type="button" data-open-view="sarf"><span class="home-more-tool-icon"><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i></span><span class="home-more-tool-copy"><strong>Sarf Tables <span class="font-arabic" lang="ar" dir="rtl">الصرف</span></strong><small>Generate conjugations from a root.</small></span><i class="home-more-tool-arrow fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                    <button type="button" data-open-view="resources"><span class="home-more-tool-icon"><i class="fa-solid fa-headphones" aria-hidden="true"></i></span><span class="home-more-tool-copy"><strong>Resources</strong><small>Audio, drills, books, and practice links.</small></span><i class="home-more-tool-arrow fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                    <button type="button" data-open-view="feedback"><span class="home-more-tool-icon"><i class="fa-regular fa-comment-dots" aria-hidden="true"></i></span><span class="home-more-tool-copy"><strong>Feedback &amp; Requests</strong><small>Report an issue or suggest what to add.</small></span><i class="home-more-tool-arrow fa-solid fa-arrow-right" aria-hidden="true"></i></button>
                 </div>
             </section>
         </section>
@@ -203,7 +281,7 @@
             <div id="vocabulary-card-view" class="vocabulary-card-stage w-full mx-auto flex flex-col items-center">
                 <div class="flashcard-meta w-full">
                     <div class="flex items-center space-x-3">
-                        <span id="card-counter" class="card-counter">Card 1 of 0</span>
+                        <span id="card-counter" class="card-counter" aria-live="polite" aria-atomic="true">Card 1 of 0</span>
                         <span class="text-xs text-slate-500">Mastered: <strong id="mastered-count" class="text-emerald-600">0</strong> | Review: <strong id="learning-count" class="text-amber-600">0</strong></span>
                     </div>
                     <button type="button" id="speaker-btn" class="icon-button" title="Listen Audio" aria-label="Listen to Arabic pronunciation">
@@ -211,7 +289,7 @@
                     </button>
                 </div>
 
-                <div class="study-progress" aria-label="Study progress">
+                <div class="study-progress" role="progressbar" aria-label="Study progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="0% mastered">
                     <div class="study-progress-track"><span id="study-progress-fill"></span></div>
                     <span id="study-progress-label">0% mastered</span>
                 </div>
@@ -351,7 +429,7 @@
             <div id="term-card-view">
                 <div class="flashcard-meta study-card-width">
                     <div class="flex items-center space-x-3">
-                        <span id="term-card-counter" class="card-counter">Card 1 of 0</span>
+                        <span id="term-card-counter" class="card-counter" aria-live="polite" aria-atomic="true">Card 1 of 0</span>
                         <span class="text-xs text-slate-500">Mastered: <strong id="term-mastered-count" class="text-emerald-600">0</strong> | Review: <strong id="term-learning-count" class="text-amber-600">0</strong></span>
                     </div>
                     <button type="button" id="term-speaker-btn" class="icon-button" title="Listen Audio" aria-label="Listen to Arabic term">
@@ -359,7 +437,7 @@
                     </button>
                 </div>
 
-                <div class="study-progress study-card-width" aria-label="Terminology progress">
+                <div class="study-progress study-card-width" role="progressbar" aria-label="Terminology progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="0% mastered">
                     <div class="study-progress-track"><span id="term-progress-fill"></span></div>
                     <span id="term-progress-label">0% mastered</span>
                 </div>
@@ -503,12 +581,12 @@
                     </label>
                     <div class="flashcard-meta study-card-width">
                         <div class="flex items-center space-x-3">
-                            <span id="rule-card-counter" class="card-counter">Card 1 of 0</span>
+                            <span id="rule-card-counter" class="card-counter" aria-live="polite" aria-atomic="true">Card 1 of 0</span>
                             <span class="text-xs text-slate-500">Mastered: <strong id="rule-card-mastered" class="text-emerald-600">0</strong> | Review: <strong id="rule-card-learning" class="text-amber-600">0</strong></span>
                         </div>
                     </div>
 
-                    <div class="study-progress study-card-width" aria-label="Lesson flashcard progress">
+                    <div class="study-progress study-card-width" role="progressbar" aria-label="Lesson flashcard progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="0% mastered">
                         <div class="study-progress-track"><span id="rule-card-progress-fill"></span></div>
                         <span id="rule-card-progress-label">0% mastered</span>
                     </div>
@@ -574,7 +652,7 @@
         <section id="mode-sarf" class="mode-panel w-full space-y-5" hidden>
             <div class="sarf-intro">
                 <div>
-                    <h2>Sarf table generator <span class="font-arabic" lang="ar" dir="rtl">جَدْوَلُ التَّصْرِيفِ</span></h2>
+                    <h1>Sarf table generator <span class="font-arabic" lang="ar" dir="rtl">جَدْوَلُ التَّصْرِيفِ</span></h1>
                     <p>Choose a verb pattern and enter its three root letters to generate the conjugation tables.</p>
                 </div>
             </div>
@@ -606,6 +684,83 @@
 
             <div id="sarf-output" class="sarf-output" aria-live="polite"></div>
             <p class="sarf-source">Patterns and conjugation data: <code>@arabiyya/sarf 6.1.0</code></p>
+        </section>
+
+        <!-- READING PRACTICE -->
+        <section id="mode-reading" class="mode-panel w-full" hidden>
+            <div class="reading-page">
+                <div id="reading-overview" class="reading-overview">
+                    <div class="reading-hero">
+                        <p class="eyebrow">Read in the book's order</p>
+                        <h1>Reading Practice</h1>
+                        <p>Study the workbook in its printed order with page-checked Arabic, separate fully vowelled learning text, and English translations. The original PDF remains available beside every passage.</p>
+                        <div class="reading-overview-progress">
+                            <div class="reading-progress-copy">
+                                <strong id="reading-progress-label">0 of 96 exercises studied</strong>
+                                <span id="reading-progress-percent">0%</span>
+                            </div>
+                            <div class="reading-progress-track"><span id="reading-progress-fill"></span></div>
+                            <p id="reading-resume-label">Your reading position is saved in this browser.</p>
+                        </div>
+                        <div class="reading-overview-actions">
+                            <button id="reading-continue" class="primary-button" type="button"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Continue Reading</button>
+                            <button id="reading-review-toggle" class="secondary-button" type="button" aria-pressed="false"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Review marked exercises</button>
+                        </div>
+                    </div>
+                    <div class="reading-toc-header">
+                        <div><p class="eyebrow">Printed curriculum</p><h2>Table of Contents</h2><p>Open a section to see its content. Items follow the workbook's order; pages without a verified lesson placement are grouped separately.</p></div>
+                        <span class="reading-source-count">43 PDF pages</span>
+                    </div>
+                    <div id="reading-overview-toc" class="reading-toc-tree" aria-label="Workbook table of contents"></div>
+                    <p class="reading-source-credit">Source: <em>First Steps to Understanding: Nahw Workbook</em>, first edition, Al-Qalam Institute, 2026. PDF page references are shown with each exercise.</p>
+                </div>
+
+                <div id="reading-workspace" class="reading-workspace" hidden>
+                    <div class="reading-workspace-topbar">
+                        <button id="reading-back-to-contents" class="secondary-button" type="button"><i class="fa-solid fa-list" aria-hidden="true"></i> Table of Contents</button>
+                        <span id="reading-workspace-position" class="reading-workspace-position"></span>
+                    </div>
+                    <div class="reading-workspace-grid">
+                        <aside class="reading-sidebar" aria-label="Reading navigation">
+                            <div class="reading-sidebar-heading"><strong>Contents</strong><button id="reading-review-sidebar" class="reading-small-button" type="button">Review</button></div>
+                            <div id="reading-sidebar-toc" class="reading-toc-tree reading-sidebar-tree"></div>
+                        </aside>
+                        <article class="reading-reader" aria-labelledby="reading-current-title">
+                            <div class="reading-item-heading">
+                                <div><p id="reading-breadcrumb" class="reading-breadcrumb"></p><h1 id="reading-current-title"></h1></div>
+                                <span id="reading-page-ref" class="reading-page-ref"></span>
+                            </div>
+                            <div class="reading-tools" aria-label="Reading controls">
+                                <button id="reading-bookmark" class="reading-icon-button" type="button" aria-pressed="false"><i class="fa-regular fa-bookmark" aria-hidden="true"></i><span>Bookmark</span></button>
+                                <button id="reading-fullscreen" class="reading-icon-button" type="button"><i class="fa-solid fa-expand" aria-hidden="true"></i><span>Focus</span></button>
+                                <a id="reading-open-pdf" class="reading-icon-button" href="./assets/FSTU-Nahw-Workbook-2026.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Open full book</span></a>
+                            </div>
+                            <div id="reading-content-stage" class="reading-content-stage">
+                                <div id="reading-reconstructed-content" class="reading-reconstructed-content" aria-live="polite"></div>
+                                <details id="reading-original-source" class="reading-original-source" hidden>
+                                    <summary id="reading-original-summary">Compare with the original workbook page</summary>
+                                    <iframe id="reading-pdf-viewer" class="reading-pdf-viewer" title="FSTU Nahw Workbook original page" loading="lazy"></iframe>
+                                </details>
+                            </div>
+                            <section class="reading-status-section" aria-labelledby="reading-status-title">
+                                <div><h3 id="reading-status-title">How did this passage feel?</h3><p>Opening or revealing help never changes your progress status.</p></div>
+                                <div id="reading-status-controls" class="reading-status-controls">
+                                    <button type="button" data-reading-status="completed">Completed</button>
+                                    <button type="button" data-reading-status="needs-practice">Needs more practice</button>
+                                    <button type="button" data-reading-status="difficult">Difficult</button>
+                                    <button type="button" data-reading-status="mastered">Mastered</button>
+                                </div>
+                                <button id="reading-clear-status" class="reading-clear-status" type="button" hidden>Clear status</button>
+                            </section>
+                            <nav class="reading-navigation" aria-label="Reading sequence">
+                                <button id="reading-previous" class="secondary-button" type="button"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Previous</button>
+                                <span id="reading-sequence-count" class="reading-sequence-count"></span>
+                                <button id="reading-next" class="primary-button" type="button">Next <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                            </nav>
+                        </article>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <!-- EXTERNAL RESOURCES -->
@@ -648,7 +803,7 @@
                     </div>
                     <label class="resource-search-field" for="resource-search">
                         <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-                        <input id="resource-search" type="search" autocomplete="off" placeholder="Search resources or topics…">
+                        <input id="resource-search" type="search" autocomplete="off" placeholder="Search resources or topics…" aria-label="Search resources or topics">
                     </label>
                 </div>
 
@@ -698,7 +853,7 @@
                 <div class="section-heading feedback-heading">
                     <p class="eyebrow">Help us improve</p>
                     <h1>Feedback &amp; Requests</h1>
-                    <p>Report an issue, request new learning material, or share a suggestion. You can submit anonymously; no account is needed.</p>
+                    <p>Report an issue, request new learning material, or share a suggestion. No Google account is needed to open the form.</p>
                 </div>
 
                 <div class="feedback-layout">
@@ -708,14 +863,14 @@
                         <p>Use this form for grammar, vocabulary, translation, flashcard, Sarf, or website issues, as well as ideas for new features and content.</p>
                         <div class="feedback-privacy-note">
                             <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
-                            <p><strong>Privacy</strong><br>Submissions are handled by Google Forms and delivered to the form owner. Name and email are optional. An email address lets the administrator reply directly.</p>
+                            <p><strong>Privacy</strong><br>Submissions are delivered to the form owner through Google Forms. The current form requires a name and email, so it does not accept anonymous responses. The email lets the administrator reply directly.</p>
                         </div>
                     </aside>
 
                     <div class="feedback-google-card">
                         <div class="feedback-google-heading">
                             <strong>Share your feedback</strong>
-                            <span>Leave your name and email blank to respond anonymously.</span>
+                            <span>The current Google Form requires a name and email. Make those fields optional in Google Forms to accept anonymous responses.</span>
                         </div>
                         <iframe
                             id="feedback-google-form"
@@ -736,6 +891,38 @@
 
     </main>
 
+    <dialog id="command-dialog" class="command-dialog" aria-labelledby="command-title">
+        <div class="command-dialog-shell">
+            <div class="command-dialog-heading">
+                <div><p class="eyebrow">Search the study center</p><h2 id="command-title">Where would you like to go?</h2></div>
+                <button type="button" class="dialog-close" data-command-close aria-label="Close search"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+            </div>
+            <label class="command-search-field">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                <span class="sr-only">Search lessons, terms, or vocabulary</span>
+                <input id="command-search-input" type="search" placeholder="Search English, Arabic, or topic…" autocomplete="off" spellcheck="false">
+                <kbd>ESC</kbd>
+            </label>
+            <p id="command-search-status" class="command-search-status" role="status" aria-live="polite">Search lessons, terminology, and the vocabulary list.</p>
+            <div id="command-search-results" class="command-search-results" role="listbox" aria-label="Search results"></div>
+            <div class="command-dialog-foot"><span><kbd>↑</kbd><kbd>↓</kbd> Move <kbd>↵</kbd> Open</span><span>Search stays on this device</span></div>
+        </div>
+    </dialog>
+
+    <dialog id="home-tour-dialog" class="home-tour-dialog" aria-labelledby="home-tour-title">
+        <div class="home-tour-shell">
+            <div class="home-tour-topline"><p class="eyebrow">A short orientation</p><button type="button" class="dialog-close" data-tour-close aria-label="Close orientation"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div>
+            <h2 id="home-tour-title">A simple rhythm for study.</h2>
+            <p class="home-tour-intro">Choose a focus, work through the material, then return whenever you are ready.</p>
+            <ol class="home-tour-steps">
+                <li><span>01</span><div><strong>Choose your subject</strong><p>Open a grammar lesson, vocabulary deck, reading exercise, or Sarf table.</p></div></li>
+                <li><span>02</span><div><strong>Study and practice</strong><p>Use explanations, examples, flashcards, and quizzes within each learning area.</p></div></li>
+                <li><span>03</span><div><strong>Continue later</strong><p>Your review progress and reading position are saved locally in this browser.</p></div></li>
+            </ol>
+            <div class="home-tour-actions"><button type="button" class="primary-button" data-tour-start>Start with grammar</button><button type="button" class="text-button" data-tour-close>Maybe later</button></div>
+        </div>
+    </dialog>
+
     <aside id="analytics-consent" class="analytics-consent" aria-labelledby="analytics-consent-title" hidden>
         <div class="analytics-consent-copy">
             <strong id="analytics-consent-title">Optional analytics</strong>
@@ -754,6 +941,7 @@
         <a href="#vocabulary" data-view-link="vocabulary">Vocabulary</a>
         <a href="#terminology" data-view-link="terminology">Terminology</a>
         <a href="#rules" data-view-link="rules">Rules</a>
+        <a href="#reading" data-view-link="reading">Reading Practice</a>
         <a href="#sarf" data-view-link="sarf">Sarf Tables</a>
         <a href="#resources" data-view-link="resources">External Resources</a>
         <a href="#feedback" data-view-link="feedback">Feedback &amp; Requests</a>

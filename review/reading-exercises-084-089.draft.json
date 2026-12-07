@@ -1,0 +1,610 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPages": [
+      26,
+      27,
+      28
+    ],
+    "sourceTextStatus": "page-image-checked for Exercises 84–89 visible on PDF pages 26–27; printed marks recorded per line",
+    "fullyVowelledTextStatus": "fully vowelled source forms retained; separate normalized learning forms reviewed",
+    "translationStatus": "reviewed against the image-checked wording; source labels are not authentication",
+    "note": "Review-only. Exercises 84–85 and 88–89 are fully vowelled in print; Exercise 87 has a mixed mark inventory recorded per line. Exercise 85 item 3 preserves the printed ellipsis. Exercise 88 item 3 preserves the final ۝٣٤ verse marker after الْكَافِرِينَ. Printed hadith attributions remain unverified. Exercise 89 items 4–5 continue in the page 28 scan-only draft and their grouping/associations remain unresolved."
+  },
+  "unit": "Unit 4 — Directly Nested Sentences and Supplement",
+  "exercises": [
+    {
+      "number": 84,
+      "direction": "Translate the following into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "أَدْعُو لِوَالِدَيَّ كُلَّمَا دَعَوْتُ لِنَفْسِي",
+          "translationCandidate": "I pray for my parents whenever I pray for myself.",
+          "printedTextCandidate": "أَدْعُو لِوَالِدَيَّ كُلَّمَا دَعَوْتُ لِنَفْسِي",
+          "fullyVowelledTextCandidate": "أَدْعُو لِوَالِدَيَّ كُلَّمَا دَعَوْتُ لِنَفْسِي",
+          "sourcePdfPage": 26,
+          "reviewNote": "Compared word by word with the high-resolution PDF page 26 image. The Arabic source line is fully vowelled in print; the learning form needs no additional vowel marks.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared word by word with the high-resolution PDF page 26 image. The Arabic source line is fully vowelled in print; the learning form needs no additional vowel marks."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "لَنْ أَنْسَى حِينَ رَأَيْتُ الْكَعْبَةَ لِأَوَّلِ مَرَّةٍ",
+          "translationCandidate": "I will never forget when I saw the Ka‘bah for the first time.",
+          "printedTextCandidate": "لَنْ أَنْسَى حِينَ رَأَيْتُ الْكَعْبَةَ لِأَوَّلِ مَرَّةٍ",
+          "fullyVowelledTextCandidate": "لَنْ أَنْسَى حِينَ رَأَيْتُ الْكَعْبَةَ لِأَوَّلِ مَرَّةٍ",
+          "sourcePdfPage": 26,
+          "reviewNote": "Compared word by word with the high-resolution PDF page 26 image. The Arabic source line is fully vowelled in print; the learning form needs no additional vowel marks.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared word by word with the high-resolution PDF page 26 image. The Arabic source line is fully vowelled in print; the learning form needs no additional vowel marks."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "يَوْمَئِذٍ يَدْخُلُ أَصْحَابُ الْجَنَّةِ الْجَنَّةَ وَأَصْحَابُ النَّارِ النَّارَ",
+          "translationCandidate": "The people of Paradise enter Paradise, and the people of the Fire enter the Fire.",
+          "printedTextCandidate": "يَوْمَئِذٍ يَدْخُلُ أَصْحَابُ الْجَنَّةِ الْجَنَّةَ وَأَصْحَابُ النَّارِ النَّارَ",
+          "fullyVowelledTextCandidate": "يَوْمَئِذٍ يَدْخُلُ أَصْحَابُ الْجَنَّةِ الْجَنَّةَ وَأَصْحَابُ النَّارِ النَّارَ",
+          "sourcePdfPage": 26,
+          "reviewNote": "Compared word by word with the high-resolution PDF page 26 image. The Arabic source line is fully vowelled in print; the learning form needs no additional vowel marks.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared word by word with the high-resolution PDF page 26 image. The Arabic source line is fully vowelled in print; the learning form needs no additional vowel marks."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "تَزَلْزَلُ الْأَرْضُ يَوْمَ الْقِيَامَةِ وَيَوْمَئِذٍ تُحَدِّثُ الْأَرْضُ أَخْبَارَهَا",
+          "translationCandidate": "The earth will quake on the Day of Resurrection, and on that day the earth will recount its news.",
+          "printedTextCandidate": "تَزَلْزَلُ الْأَرْضُ يَوْمَ الْقِيَامَةِ وَيَوْمَئِذٍ تُحَدِّثُ الْأَرْضُ أَخْبَارَهَا",
+          "fullyVowelledTextCandidate": "تَزَلْزَلُ الْأَرْضُ يَوْمَ الْقِيَامَةِ وَيَوْمَئِذٍ تُحَدِّثُ الْأَرْضُ أَخْبَارَهَا",
+          "sourcePdfPage": 26,
+          "reviewNote": "Compared word by word with the high-resolution PDF page 26 image. The Arabic source line is fully vowelled in print; the learning form needs no additional vowel marks.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared word by word with the high-resolution PDF page 26 image. The Arabic source line is fully vowelled in print; the learning form needs no additional vowel marks."
+          }
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "دَعَا سَيِّدُنَا إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ: وَلَا تُخْزِنِي يَوْمَ يُبْعَثُونَ يَوْمَ لَا يَنْفَعُ مَالٌ وَلَا بَنُونَ",
+          "translationCandidate": "Our master Ibrahim (peace be upon him) prayed, ‘Do not disgrace me on the Day they are resurrected, the Day when neither wealth nor children will benefit.’",
+          "printedTextCandidate": "دَعَا سَيِّدُنَا إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ: وَلَا تُخْزِنِي يَوْمَ يُبْعَثُونَ يَوْمَ لَا يَنْفَعُ مَالٌ وَلَا بَنُونَ",
+          "fullyVowelledTextCandidate": "دَعَا سَيِّدُنَا إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ: وَلَا تُخْزِنِي يَوْمَ يُبْعَثُونَ يَوْمَ لَا يَنْفَعُ مَالٌ وَلَا بَنُونَ",
+          "sourcePdfPage": 26,
+          "reviewNote": "Compared word by word with the high-resolution PDF page 26 image. The Arabic source line is fully vowelled in print; the learning form needs no additional vowel marks.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared word by word with the high-resolution PDF page 26 image. The Arabic source line is fully vowelled in print; the learning form needs no additional vowel marks."
+          },
+          "presentationNote": "The printed line includes ornamental Quran quotation/verse markers around the excerpt and a compact عليه السلام honorific after Ibrahim; the text transcription expands the honorific as words and stores decorative markers separately.",
+          "quranReferenceCandidate": "26:87-88",
+          "quranReferenceUrlCandidate": "https://quran.com/26/87-88"
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "قَالَ نَبِيُّ اللَّهِ إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ: اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ",
+          "translationCandidate": "The Prophet of Allah, Ibrahim, peace be upon him, said, “Forgive me and my parents and the believers on the Day the account is established.”",
+          "printedTextCandidate": "قَالَ نَبِيُّ اللَّهِ إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ: اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ",
+          "fullyVowelledTextCandidate": "قَالَ نَبِيُّ اللَّهِ إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ: اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ",
+          "sourcePdfPage": 26,
+          "reviewNote": "The page image shows a fully vowelled source line and ornamental Quran quotation/verse markers. Translation was corrected to include the conjunction in وَلِوَالِدَيَّ (“and my parents”).",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "The page image shows a fully vowelled source line and ornamental Quran quotation/verse markers. Translation was corrected to include the conjunction in وَلِوَالِدَيَّ (“and my parents”)."
+          },
+          "presentationNote": "The printed line includes ornamental Quran quotation/verse markers and a compact عليه السلام honorific after Ibrahim; markers are kept outside the source-text field.",
+          "quranReferenceCandidate": "14:41",
+          "quranReferenceUrlCandidate": "https://quran.com/14/41"
+        },
+        {
+          "number": 7,
+          "sourceTextCandidate": "إِذَا رَأَى الْكَافِرُ الْعَذَابَ يَوْمَ الْقِيَامَةِ يَنْدَمُ نَدَامَةً لَمْ يَنْدَمْ مِثْلَهَا قَطُّ، وَحِينَئِذٍ لَا تَنْفَعُ النَّدَامَةُ",
+          "translationCandidate": "When the disbeliever sees the punishment on the Day of Resurrection, he will regret as he has never regretted before; at that point, regret will not benefit him.",
+          "printedTextCandidate": "إِذَا رَأَى الْكَافِرُ الْعَذَابَ يَوْمَ الْقِيَامَةِ يَنْدَمُ نَدَامَةً لَمْ يَنْدَمْ مِثْلَهَا قَطُّ، وَحِينَئِذٍ لَا تَنْفَعُ النَّدَامَةُ",
+          "fullyVowelledTextCandidate": "إِذَا رَأَى الْكَافِرُ الْعَذَابَ يَوْمَ الْقِيَامَةِ يَنْدَمُ نَدَامَةً لَمْ يَنْدَمْ مِثْلَهَا قَطُّ، وَحِينَئِذٍ لَا تَنْفَعُ النَّدَامَةُ",
+          "sourcePdfPage": 26,
+          "reviewNote": "Compared word by word with the high-resolution PDF page 26 image. The Arabic source line is fully vowelled in print; the learning form needs no additional vowel marks.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared word by word with the high-resolution PDF page 26 image. The Arabic source line is fully vowelled in print; the learning form needs no additional vowel marks."
+          }
+        },
+        {
+          "number": 8,
+          "sourceTextCandidate": "يَجْتَمِعُ الْمُسْلِمُونَ فِي الْمَسَاجِدِ لَيْلَةَ يَخْتِمُ الْأَئِمَّةُ الْقُرْآنَ رَجَاءَ الْمَغْفِرَةِ وَالرَّحْمَةِ وَالْبَرَكَةِ",
+          "translationCandidate": "The Muslims gather in the mosques on the night the imams complete the Qur’an, hoping for forgiveness, mercy, and blessing.",
+          "printedTextCandidate": "يَجْتَمِعُ الْمُسْلِمُونَ فِي الْمَسَاجِدِ لَيْلَةَ يَخْتِمُ الْأَئِمَّةُ الْقُرْآنَ رَجَاءَ الْمَغْفِرَةِ وَالرَّحْمَةِ وَالْبَرَكَةِ",
+          "fullyVowelledTextCandidate": "يَجْتَمِعُ الْمُسْلِمُونَ فِي الْمَسَاجِدِ لَيْلَةَ يَخْتِمُ الْأَئِمَّةُ الْقُرْآنَ رَجَاءَ الْمَغْفِرَةِ وَالرَّحْمَةِ وَالْبَرَكَةِ",
+          "sourcePdfPage": 26,
+          "reviewNote": "Compared word by word with the high-resolution PDF page 26 image. The Arabic source line is fully vowelled in print; the learning form needs no additional vowel marks.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared word by word with the high-resolution PDF page 26 image. The Arabic source line is fully vowelled in print; the learning form needs no additional vowel marks."
+          }
+        },
+        {
+          "number": 9,
+          "sourceTextCandidate": "لَمَّا دَعَا رَسُولُ اللَّهِ ﷺ مُشْرِكِي مَكَّةَ إِلَى اللَّهِ وَإِلَى دِينِهِ الْإِسْلَامِ وَقَالَ ﷺ لَهُمْ: اعْبُدُوا اللَّهَ وَلَا تُشْرِكُوا بِهِ شَيْئًا، كَذَّبُوهُ وَقَالُوا: إِنَّهُ كَاذِبٌ، وَكَانُوا يُسَمُّونَهُ قَبْلَ ذَلِكَ الصَّادِقَ الْأَمِينَ",
+          "translationCandidate": "When the Messenger of Allah ﷺ called the polytheists of Makkah to Allah and to His religion, Islam, and said to them, “Worship Allah and associate nothing with Him,” they rejected him and said, “He is a liar,” although before that they used to call him the truthful, trustworthy one.",
+          "printedTextCandidate": "لَمَّا دَعَا رَسُولُ اللَّهِ ﷺ مُشْرِكِي مَكَّةَ إِلَى اللَّهِ وَإِلَى دِينِهِ الْإِسْلَامِ وَقَالَ ﷺ لَهُمْ: اعْبُدُوا اللَّهَ وَلَا تُشْرِكُوا بِهِ شَيْئًا، كَذَّبُوهُ وَقَالُوا: إِنَّهُ كَاذِبٌ، وَكَانُوا يُسَمُّونَهُ قَبْلَ ذَلِكَ الصَّادِقَ الْأَمِينَ",
+          "fullyVowelledTextCandidate": "لَمَّا دَعَا رَسُولُ اللَّهِ ﷺ مُشْرِكِي مَكَّةَ إِلَى اللَّهِ وَإِلَى دِينِهِ الْإِسْلَامِ وَقَالَ ﷺ لَهُمْ: اعْبُدُوا اللَّهَ وَلَا تُشْرِكُوا بِهِ شَيْئًا، كَذَّبُوهُ وَقَالُوا: إِنَّهُ كَاذِبٌ، وَكَانُوا يُسَمُّونَهُ قَبْلَ ذَلِكَ الصَّادِقَ الْأَمِينَ",
+          "sourcePdfPage": 26,
+          "reviewNote": "Compared word by word with the high-resolution PDF page 26 image. The Arabic source line is fully vowelled in print; the learning form needs no additional vowel marks.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared word by word with the high-resolution PDF page 26 image. The Arabic source line is fully vowelled in print; the learning form needs no additional vowel marks."
+          }
+        }
+      ]
+    },
+    {
+      "number": 85,
+      "direction": "Translate the following into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ",
+          "translationCandidate": "Be mindful of Allah wherever you are.",
+          "sourceAttributionCandidate": "أحمد",
+          "printedTextCandidate": "اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ",
+          "fullyVowelledTextCandidate": "اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ",
+          "sourcePdfPage": 26,
+          "reviewNote": "The line is fully vowelled in print; the surrounding double quotation marks and printed [أحمد] attribution are recorded separately.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "The line is fully vowelled in print; the surrounding double quotation marks and printed [أحمد] attribution are recorded separately."
+          },
+          "printedPunctuationCandidate": "(( ... ))",
+          "presentationNote": "The image uses paired curved quotation glyphs around the phrase and a separate [أحمد] label."
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "فَيَوْمَئِذٍ لَّا يُسْـَٔلُ عَنْ ذَنۢبِهِۦٓ إِنْسٌ وَلَا جَآنٌّ",
+          "translationCandidate": "On that Day, no human or jinn will be asked about their sin.",
+          "printedTextCandidate": "فَيَوْمَئِذٍ لَّا يُسْـَٔلُ عَنْ ذَنۢبِهِۦٓ إِنْسٌ وَلَا جَآنٌّ",
+          "fullyVowelledTextCandidate": "فَيَوْمَئِذٍ لَا يُسْأَلُ عَنْ ذَنْبِهِ إِنْسٌ وَلَا جَانٌّ",
+          "sourcePdfPage": 26,
+          "reviewNote": "The Quranic print marks and floral verse delimiters were checked against page 26. Quran 55:39 corroborates the verse identity; source orthography and the page image remain authoritative.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "The Quranic print marks and floral verse delimiters were checked against page 26. Quran 55:39 corroborates the verse identity; source orthography and the page image remain authoritative."
+          },
+          "quranReferenceCandidate": "55:39",
+          "quranReferenceUrlCandidate": "https://quran.com/55/39",
+          "presentationNote": "The workbook prints Quranic orthography/marks and floral verse delimiters; the standard learning spelling is kept separately."
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "قَالَ سَيِّدُنَا نُوحٌ: كُلَّمَا دَعَوْتُهُمْ … جَعَلُوا أَصَابِعَهُمْ فِي آذَانِهِمْ وَاسْتَغْشَوْا ثِيَابَهُمْ وَأَصَرُّوا وَاسْتَكْبَرُوا اسْتِكْبَارًا",
+          "translationCandidate": "Our master Noah said, “Whenever I called them … they put their fingers in their ears, covered themselves with their garments, persisted, and acted arrogantly.”",
+          "printedTextCandidate": "قَالَ سَيِّدُنَا نُوحٌ: كُلَّمَا دَعَوْتُهُمْ … جَعَلُوا أَصَابِعَهُمْ فِي آذَانِهِمْ وَاسْتَغْشَوْا ثِيَابَهُمْ وَأَصَرُّوا وَاسْتَكْبَرُوا اسْتِكْبَارًا",
+          "fullyVowelledTextCandidate": "قَالَ سَيِّدُنَا نُوحٌ: كُلَّمَا دَعَوْتُهُمْ … جَعَلُوا أَصَابِعَهُمْ فِي آذَانِهِمْ وَاسْتَغْشَوْا ثِيَابَهُمْ وَأَصَرُّوا وَاسْتَكْبَرُوا اسْتِكْبَارًا",
+          "sourcePdfPage": 26,
+          "reviewNote": "The fully vowelled Quran excerpt and printed ellipsis were checked against page 26. The ellipsis indicates omitted words and is preserved; Quran 71:7 corroborates the quoted continuation, not the workbook’s excerpt boundary.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "The fully vowelled Quran excerpt and printed ellipsis were checked against page 26. The ellipsis indicates omitted words and is preserved; Quran 71:7 corroborates the quoted continuation, not the workbook’s excerpt boundary."
+          },
+          "quranReferenceCandidate": "71:7",
+          "quranReferenceUrlCandidate": "https://quran.com/71/7",
+          "presentationNote": "The scan prints ornamental verse delimiters around the Quran quotation and a literal ellipsis after كُلَّمَا دَعَوْتُهُمْ; both are kept separate from the grammatical text where appropriate."
+        }
+      ]
+    },
+    {
+      "number": 86,
+      "direction": "Translate the following into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": null,
+          "translationCandidate": null,
+          "reviewNote": "Verified against the full page 26 image: Exercise 86 has only its English direction and no Arabic item. No source text or answer is invented.",
+          "sourcePdfPage": 26
+        }
+      ]
+    },
+    {
+      "number": 87,
+      "direction": "Translate the following into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "يد الله على الجماعة",
+          "translationCandidate": "Allah’s hand is over the community.",
+          "sourceAttributionCandidate": "الترمذي",
+          "printedTextCandidate": "يد الله على الجماعة.",
+          "fullyVowelledTextCandidate": "يَدُ اللَّهِ عَلَى الْجَمَاعَةِ",
+          "sourcePdfPage": 26,
+          "reviewNote": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated."
+          },
+          "printedPunctuationCandidate": "."
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "ليس الخبر كالمعاينة",
+          "translationCandidate": "Hearing a report is not the same as witnessing it firsthand.",
+          "sourceAttributionCandidate": "أحمد",
+          "printedTextCandidate": "ليس الخبر كالمعاينة.",
+          "fullyVowelledTextCandidate": "لَيْسَ الْخَبَرُ كَالْمُعَايَنَةِ",
+          "sourcePdfPage": 26,
+          "reviewNote": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated."
+          },
+          "printedPunctuationCandidate": "."
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "القرآن حجة لك أو عليك",
+          "translationCandidate": "The Qur’an is proof for you or against you.",
+          "sourceAttributionCandidate": "مسلم",
+          "printedTextCandidate": "القرآن حجة لك أو عليك.",
+          "fullyVowelledTextCandidate": "الْقُرْآنُ حُجَّةٌ لَكَ أَوْ عَلَيْكَ",
+          "sourcePdfPage": 26,
+          "reviewNote": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated."
+          },
+          "printedPunctuationCandidate": "."
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "الْحَيَاءُ شُعْبَةٌ مِنَ الْإِيمَانِ",
+          "translationCandidate": "Modesty is a branch of faith.",
+          "sourceAttributionCandidate": "البخاري ومسلم",
+          "printedTextCandidate": "الْحَيَاءُ شُعْبَةٌ مِنَ الْإِيمَانِ.",
+          "fullyVowelledTextCandidate": "الْحَيَاءُ شُعْبَةٌ مِنَ الْإِيمَانِ",
+          "sourcePdfPage": 26,
+          "reviewNote": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated."
+          },
+          "printedPunctuationCandidate": "."
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "الطاعم الشاكر كالصائم الصابر",
+          "translationCandidate": "The grateful eater is like the patient fasting person.",
+          "sourceAttributionCandidate": "الترمذي",
+          "printedTextCandidate": "الطاعم الشاكر كالصائم الصابر.",
+          "fullyVowelledTextCandidate": "الطَّاعِمُ الشَّاكِرُ كَالصَّائِمِ الصَّابِرِ",
+          "sourcePdfPage": 27,
+          "reviewNote": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated."
+          },
+          "printedPunctuationCandidate": "."
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "الأناة من الله والعجَلة من الشيطان",
+          "translationCandidate": "Deliberation is from Allah, and haste is from Satan.",
+          "sourceAttributionCandidate": "الترمذي",
+          "printedTextCandidate": "الأناة من الله والعجَلة من الشيطان.",
+          "fullyVowelledTextCandidate": "الْأَنَاةُ مِنَ اللَّهِ وَالْعَجَلَةُ مِنَ الشَّيْطَانِ",
+          "sourcePdfPage": 27,
+          "reviewNote": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated."
+          },
+          "printedPunctuationCandidate": "."
+        },
+        {
+          "number": 7,
+          "sourceTextCandidate": "إن لكل شيء شرّة، ولكل شرة فترة",
+          "translationCandidate": "Everything has an energetic beginning, and every such beginning is followed by a lull.",
+          "sourceAttributionCandidate": "الترمذي",
+          "printedTextCandidate": "إن لكل شيء شرّة، ولكل شرة فترة.",
+          "fullyVowelledTextCandidate": "إِنَّ لِكُلِّ شَيْءٍ شِرَّةً، وَلِكُلِّ شِرَّةٍ فَتْرَةً",
+          "sourcePdfPage": 27,
+          "reviewNote": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated."
+          },
+          "printedPunctuationCandidate": "."
+        },
+        {
+          "number": 8,
+          "sourceTextCandidate": "إن لكلّ أمة فتنة، وفتنة أمتي المال",
+          "translationCandidate": "Every community has a trial, and the trial of my community is wealth.",
+          "sourceAttributionCandidate": "الترمذي",
+          "printedTextCandidate": "إن لكلّ أمة فتنة، وفتنة أمتي المال.",
+          "fullyVowelledTextCandidate": "إِنَّ لِكُلِّ أُمَّةٍ فِتْنَةً، وَفِتْنَةُ أُمَّتِي الْمَالُ",
+          "sourcePdfPage": 27,
+          "reviewNote": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated."
+          },
+          "printedPunctuationCandidate": "."
+        },
+        {
+          "number": 9,
+          "sourceTextCandidate": "كن في الدنيا كأنك غريب، أو عابر سبيل",
+          "translationCandidate": "Be in this world as though you were a stranger or a traveller passing through.",
+          "sourceAttributionCandidate": "البخاري",
+          "printedTextCandidate": "كن في الدنيا كأنك غريب، أو عابر سبيل.",
+          "fullyVowelledTextCandidate": "كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ أَوْ عَابِرُ سَبِيلٍ",
+          "sourcePdfPage": 27,
+          "reviewNote": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated."
+          },
+          "printedPunctuationCandidate": "."
+        },
+        {
+          "number": 10,
+          "sourceTextCandidate": "مثل العلم لا ينتفع به كمثل كنز لا ينفق منه في سبيل الله",
+          "translationCandidate": "Knowledge that is not put to use is like a treasure from which nothing is spent in the way of Allah.",
+          "printedTextCandidate": "مثل العلم لا ينتفع به كمثل كنز لا ينفق منه في سبيل الله",
+          "fullyVowelledTextCandidate": "مَثَلُ الْعِلْمِ لَا يُنْتَفَعُ بِهِ كَمَثَلِ كَنْزٍ لَا يُنْفَقُ مِنْهُ فِي سَبِيلِ اللَّهِ",
+          "sourcePdfPage": 27,
+          "reviewNote": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated."
+          }
+        },
+        {
+          "number": 11,
+          "sourceTextCandidate": "التّاجر الصدوق الأمين مع النبيين والصديقين والشهداء",
+          "translationCandidate": "The honest, trustworthy merchant will be with the Prophets, the truthful, and the martyrs.",
+          "sourceAttributionCandidate": "أحمد والدارمي",
+          "printedTextCandidate": "التّاجر الصدوق الأمين مع النبيين والصديقين والشهداء.",
+          "fullyVowelledTextCandidate": "التَّاجِرُ الصَّدُوقُ الْأَمِينُ مَعَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ",
+          "sourcePdfPage": 27,
+          "reviewNote": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated."
+          },
+          "printedPunctuationCandidate": "."
+        },
+        {
+          "number": 12,
+          "sourceTextCandidate": "رِضَى الرَّبِّ في رِضَى الوالد، وسخط الرَّبِّ في سخط الوالد",
+          "translationCandidate": "The Lord’s pleasure lies in the parent’s pleasure, and the Lord’s displeasure lies in the parent’s displeasure.",
+          "sourceAttributionCandidate": "الترمذي",
+          "printedTextCandidate": "رِضَى الرَّبِّ في رِضَى الوالد، وسخط الرَّبِّ في سخط الوالد.",
+          "fullyVowelledTextCandidate": "رِضَى الرَّبِّ فِي رِضَى الْوَالِدِ، وَسَخَطُ الرَّبِّ فِي سَخَطِ الْوَالِدِ",
+          "sourcePdfPage": 27,
+          "reviewNote": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution workbook image and glyph-layer text. The printed field retains only visible marks; the fully vowelled learning form is separate. The printed attribution, when present, is transcribed but not authenticated."
+          },
+          "printedPunctuationCandidate": "."
+        }
+      ]
+    },
+    {
+      "number": 88,
+      "direction": "Translate the following into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "اُولٰٓئِكَ جَزَآؤُهُمْ أَنَّ عَلَيْهِمْ لَعْنَةَ اللّٰهِ وَالْمَلٰٓئِكَةِ وَالنَّاسِ أَجْمَعِيْنَ",
+          "translationCandidate": "Those are the ones upon whom is Allah’s curse, and the curse of the angels and all people.",
+          "printedTextCandidate": "اُولٰٓئِكَ جَزَآؤُهُمْ أَنَّ عَلَيْهِمْ لَعْنَةَ اللّٰهِ وَالْمَلٰٓئِكَةِ وَالنَّاسِ أَجْمَعِيْنَ",
+          "fullyVowelledTextCandidate": "أُولَٰئِكَ جَزَاؤُهُمْ أَنَّ عَلَيْهِمْ لَعْنَةَ اللَّهِ وَالْمَلَائِكَةِ وَالنَّاسِ أَجْمَعِينَ",
+          "sourcePdfPage": 27,
+          "reviewNote": "The exact fully marked wording and excerpt boundaries were compared with the high-resolution page 27 scan; the Quran.com verse is a comparison source, not a replacement for workbook print.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "The exact fully marked wording and excerpt boundaries were compared with the high-resolution page 27 scan; the Quran.com verse is a comparison source, not a replacement for workbook print."
+          },
+          "quranReferenceCandidate": "2:161",
+          "quranReferenceUrlCandidate": "https://quran.com/2/161",
+          "presentationNote": "The printed floral Quran delimiters are recorded as layout metadata. Likely verse identity 2:161 was cross-checked; the workbook begins at أُولَٰئِكَ and omits the verse opening."
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "وَسَارِعُوْا اِلٰى مَغْفِرَةٍ مِّنْ رَّبِّكُمْ وَجَنَّةٍ عَرْضُهَا السَّمٰوٰتُ وَالْأَرْضُ اُعِدَّتْ لِلْمُتَّقِيْنَ",
+          "translationCandidate": "Hasten toward forgiveness from your Lord and a Garden as vast as the heavens and the earth, prepared for the mindful.",
+          "printedTextCandidate": "وَسَارِعُوْا اِلٰى مَغْفِرَةٍ مِّنْ رَّبِّكُمْ وَجَنَّةٍ عَرْضُهَا السَّمٰوٰتُ وَالْأَرْضُ اُعِدَّتْ لِلْمُتَّقِيْنَ",
+          "fullyVowelledTextCandidate": "وَسَارِعُوا إِلَى مَغْفِرَةٍ مِنْ رَبِّكُمْ وَجَنَّةٍ عَرْضُهَا السَّمَاوَاتُ وَالْأَرْضُ أُعِدَّتْ لِلْمُتَّقِينَ",
+          "sourcePdfPage": 27,
+          "reviewNote": "The exact fully marked wording and excerpt boundaries were compared with the high-resolution page 27 scan; the Quran.com verse is a comparison source, not a replacement for workbook print.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "The exact fully marked wording and excerpt boundaries were compared with the high-resolution page 27 scan; the Quran.com verse is a comparison source, not a replacement for workbook print."
+          },
+          "quranReferenceCandidate": "3:133",
+          "quranReferenceUrlCandidate": "https://quran.com/3/133",
+          "presentationNote": "The printed floral Quran delimiters are recorded as layout metadata. The source preserves the workbook’s dagger-alif spelling in السَّمٰوٰت; the learning form uses normalized spelling."
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "قُلْنَا لِلْمَلٰٓئِكَةِ اسْجُدُوْا لِاٰدَمَ فَسَجَدُوْا اِلَّا اِبْلِيْسَ اَبٰى وَاسْتَكْبَرَ وَكَانَ مِنَ الْكَافِرِيْنَ ۝٣٤",
+          "translationCandidate": "We said to the angels, “Prostrate to Adam,” so they prostrated, except Iblis. He refused, acted arrogantly, and became one of the disbelievers.",
+          "printedTextCandidate": "قُلْنَا لِلْمَلٰٓئِكَةِ اسْجُدُوْا لِاٰدَمَ فَسَجَدُوْا اِلَّا اِبْلِيْسَ اَبٰى وَاسْتَكْبَرَ وَكَانَ مِنَ الْكَافِرِيْنَ ۝٣٤",
+          "fullyVowelledTextCandidate": "قُلْنَا لِلْمَلَائِكَةِ اسْجُدُوا لِآدَمَ فَسَجَدُوا إِلَّا إِبْلِيسَ أَبَى وَاسْتَكْبَرَ وَكَانَ مِنَ الْكَافِرِينَ",
+          "sourcePdfPage": 27,
+          "reviewNote": "The exact fully marked text, excerpt order, floral delimiter, and final verse marker were compared with the high-resolution page 27 scan. Quran 2:34 confirms that the marker belongs at the verse end; no source/layout discrepancy remains.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "The exact fully marked text, excerpt order, floral delimiter, and final verse marker were compared with the high-resolution page 27 scan. Quran 2:34 confirms that the marker belongs at the verse end; no source/layout discrepancy remains."
+          },
+          "quranReferenceCandidate": "2:34",
+          "quranReferenceUrlCandidate": "https://quran.com/2/34",
+          "presentationNote": "The printed floral Quran delimiter and verse marker ۝٣٤ follow the complete excerpt, after الْكَافِرِينَ, as shown in the page image.",
+          "layoutMarkerCandidate": "۝٣٤ appears after الْكَافِرِينَ at the end of the excerpt."
+        }
+      ]
+    },
+    {
+      "number": 89,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourcePdfPage": 27,
+          "sourceTextCandidate": "((حُبُّكَ الشَّيْءَ يُعْمِي وَيُصِمُّ))",
+          "translationCandidate": "Your love of something blinds and deafens you.",
+          "sourceAttributionCandidate": "أبو داود",
+          "printedPunctuationCandidate": "(( ... ))",
+          "presentationNote": "Paired curved quote glyphs are printed around item 1; attribution [أبو داود] appears separately.",
+          "printedTextCandidate": "((حُبُّكَ الشَّيْءَ يُعْمِي وَيُصِمُّ))",
+          "fullyVowelledTextCandidate": "حُبُّكَ الشَّيْءَ يُعْمِي وَيُصِمُّ",
+          "reviewNote": "Compared with the high-resolution PDF page 27 image. The line is fully vowelled in print; the printed attribution, when present, is transcribed but not authenticated.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution PDF page 27 image. The line is fully vowelled in print; the printed attribution, when present, is transcribed but not authenticated."
+          }
+        },
+        {
+          "number": 2,
+          "sourcePdfPage": 27,
+          "sourceTextCandidate": "حُبُّ الدُّنْيَا رَأْسُ كُلِّ خَطِيئَةٍ",
+          "translationCandidate": "Love of this world is the root of every sin.",
+          "sourceAttributionCandidate": "رَزِين",
+          "printedTextCandidate": "حُبُّ الدُّنْيَا رَأْسُ كُلِّ خَطِيئَةٍ.",
+          "fullyVowelledTextCandidate": "حُبُّ الدُّنْيَا رَأْسُ كُلِّ خَطِيئَةٍ",
+          "reviewNote": "Compared with the high-resolution PDF page 27 image. The line is fully vowelled in print; the printed attribution, when present, is transcribed but not authenticated.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution PDF page 27 image. The line is fully vowelled in print; the printed attribution, when present, is transcribed but not authenticated."
+          },
+          "printedPunctuationCandidate": "."
+        },
+        {
+          "number": 3,
+          "sourcePdfPage": 27,
+          "sourceTextCandidate": "الْبَادِئُ بِالسَّلَامِ بَرِيءٌ مِنَ الْكِبْرِ",
+          "translationCandidate": "The one who initiates the greeting of peace is free of arrogance.",
+          "sourceAttributionCandidate": "البيهقي",
+          "printedTextCandidate": "الْبَادِئُ بِالسَّلَامِ بَرِيءٌ مِنَ الْكِبْرِ.",
+          "fullyVowelledTextCandidate": "الْبَادِئُ بِالسَّلَامِ بَرِيءٌ مِنَ الْكِبْرِ",
+          "reviewNote": "Compared with the high-resolution PDF page 27 image. The line is fully vowelled in print; the printed attribution, when present, is transcribed but not authenticated.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared with the high-resolution PDF page 27 image. The line is fully vowelled in print; the printed attribution, when present, is transcribed but not authenticated."
+          },
+          "printedPunctuationCandidate": "."
+        },
+        {
+          "number": 4,
+          "sourcePdfPage": 28,
+          "sourceEntryRef": "reading-scan-page-028.draft.json#visualOrder-1",
+          "sourceTextCandidate": null,
+          "translationCandidate": null,
+          "reviewNote": "Page 27 shows Exercise 89 items 1–3; page 28 begins with the printed item 4. Candidate source and translation are held once in the page-image draft, pending link/line verification."
+        },
+        {
+          "number": 5,
+          "sourcePdfPage": 28,
+          "sourceEntryRef": "reading-scan-page-028.draft.json#visualOrder-2",
+          "sourceTextCandidate": null,
+          "translationCandidate": null,
+          "reviewNote": "The ٥ marker is tentatively associated with the following line by right-margin alignment. Candidate source and translation are held once in the page-image draft; verify layout before accepting this association."
+        }
+      ]
+    }
+  ]
+}

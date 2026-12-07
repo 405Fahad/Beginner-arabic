@@ -253,7 +253,7 @@ export default {
       "u3-q6": "part-2", "u3-q7": "part-2", "u3-q8": "part-2",
       "u3-q9": "part-3", "u3-q10": "part-3",
       "u3-q11": "part-4", "u3-q12": "part-4",
-      "u3-q13": "part-5", "u3-q14": "part-5"
+      "u3-q13": "part-5", "u3-q14": "part-5", "u3-q18": "introduction"
     })[question.id]
   }))
 };

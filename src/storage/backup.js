@@ -85,7 +85,7 @@ export function validateBackupText(rawText) {
     }
 
     // Validate critical sections so arbitrary JSON objects are rejected.
-    const hasKnownSection = ['vocabulary', 'terminology', 'rules', 'preferences', 'stats']
+    const hasKnownSection = ['vocabulary', 'terminology', 'rules', 'readingPractice', 'preferences', 'stats']
         .some(key => isPlainObject(candidateProgress[key]));
     if (!hasKnownSection) {
         return { ok: false, error: 'Backup does not contain recognized study progress sections.' };
@@ -137,6 +137,10 @@ export function validateBackupText(rawText) {
         }
     }
 
+    if (candidateProgress.readingPractice !== undefined && !isPlainObject(candidateProgress.readingPractice)) {
+        return { ok: false, error: 'Invalid reading practice progress section.' };
+    }
+
     const migrated = normalizeProgressState(migrateProgressPayload(candidateProgress));
     const summary = {
         exportedAt,
@@ -144,6 +148,8 @@ export function validateBackupText(rawText) {
         termMastered: migrated.terminology.masteredIds.length,
         completedLessons: migrated.rules.completedLessonIds.length,
         quizRecords: Object.keys(migrated.rules.quizzes).length,
+        readingItems: Object.keys(migrated.readingPractice.items).length,
+        readingBookmarks: migrated.readingPractice.bookmarks.length,
         studyDays: migrated.stats.studyDays.length
     };
 

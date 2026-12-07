@@ -1,0 +1,754 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 13,
+    "sourceTextStatus": "page-image-reviewed; Quran Uthmani strings and hadith printed text retained in separate printedTextCandidate fields",
+    "fullyVowelledTextStatus": "learning forms reviewed; Exercise 42 item 3 corrected to feminine كِ",
+    "translationStatus": "English translations reviewed; Arabic-to-English answers checked; Arabic composition items are proposed answers without a printed key",
+    "note": "Review-only. PDF pages 13–14 were compared at high resolution with the PDF glyph layer. Quranic text keeps the workbook’s Uthmani small alif, long-vowel marks, diacritics, phrase boundaries and rosette presentation in the separate printedTextCandidate field. Quran verse references support identification but never replace the printed wording. Exercise 42 item 3 was corrected to يُبَشِّرُكِ (the feminine addressee in Quran 3:45). Hadith source labels and English translations were checked against primary collection text. The vocabulary tables on pages 14–15 are recorded separately in reading-vocabulary-pages-014-015.draft.json."
+  },
+  "exercises": [
+    {
+      "number": 39,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "The believers (f) drink sitting.",
+          "arabicAnswerCandidate": "تَشْرَبُ الْمُؤْمِنَاتُ جَالِسَاتٍ.",
+          "promptReview": "English prompt and order checked against the high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic response; the workbook does not print an answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 13 image; print cues and source wording are retained."
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "The man saw the Imam prostrating.",
+          "arabicAnswerCandidate": "رَأَى الرَّجُلُ الْإِمَامَ سَاجِدًا.",
+          "promptReview": "English prompt and order checked against the high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic response; the workbook does not print an answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 13 image; print cues and source wording are retained."
+        },
+        {
+          "number": 3,
+          "sourcePrompt": "The mother recites the Quran crying.",
+          "arabicAnswerCandidate": "تَقْرَأُ الْأُمُّ الْقُرْآنَ بَاكِيَةً.",
+          "promptReview": "English prompt and order checked against the high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic response; the workbook does not print an answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 13 image; print cues and source wording are retained."
+        },
+        {
+          "number": 4,
+          "sourcePrompt": "The child saw the Hajis performing tawaf.",
+          "arabicAnswerCandidate": "رَأَى الطِّفْلُ الْحُجَّاجَ طَائِفِينَ.",
+          "promptReview": "English prompt and order checked against the high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic response; the workbook does not print an answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 13 image; print cues and source wording are retained."
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "سجد الملائكة إلا إبليس",
+          "translationCandidate": "The angels prostrated, except Iblis.",
+          "printedTextCandidate": "سجَد المَلائِكَة إلّا إِبْليس",
+          "fullyVowelledTextCandidate": "سَجَدَ الْمَلَائِكَةُ إِلَّا إِبْلِيسَ",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The print carries partial marks only: fatha in سجَد, fatha in المَلائِكَة, shadda on ل in إلّا, and the marked form إِبْليس. Other endings in the learning form are supplied separately.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "حفظت البنات السورة صباحا إلا آية",
+          "translationCandidate": "The girls memorized the surah in the morning, except for one verse.",
+          "printedTextCandidate": "حَفِظَتِ الْبَنَاتُ السُّورَةَ صَبَاحًا إِلَّا آيَةً",
+          "fullyVowelledTextCandidate": "حَفِظَتِ الْبَنَاتُ السُّورَةَ صَبَاحًا إِلَّا آيَةً",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The printed line is substantially vowelled. The high-resolution page image and text layer were compared; preserve its marks as printed.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "يصلي الناس خاشعين إيمانا إلا المنافقين",
+          "translationCandidate": "The people pray humbly, out of faith, except the hypocrites.",
+          "printedTextCandidate": "يُصَلِّي النّاس خاشعين إيمانا إلّا المُنافِقين",
+          "fullyVowelledTextCandidate": "يُصَلِّي النَّاسُ خَاشِعِينَ إِيمَانًا إِلَّا الْمُنَافِقِينَ",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The print marks يُصَلِّي, shadda in النّاس, and partial marks in إلّا and المُنافِقين. Other case endings are not printed.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "صام الولدان رمضان صابرين إلا يومين",
+          "translationCandidate": "The two boys fasted during Ramadan patiently, except for two days.",
+          "reviewNote": "Check intended case and whether the exception is connected or disconnected according to the lesson.",
+          "printedTextCandidate": "صام الولدان رمضان صابرين إلا يومين",
+          "fullyVowelledTextCandidate": "صَامَ الْوَلَدَانِ رَمَضَانَ صَابِرَيْنِ إِلَّا يَوْمَيْنِ",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "No harakat are visible on the Arabic words in this line; the separate learning form supplies them.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        }
+      ]
+    },
+    {
+      "number": 41,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "Allah forgives sins except polytheism (shirk).",
+          "arabicAnswerCandidate": "يَغْفِرُ اللَّهُ الذُّنُوبَ إِلَّا الشِّرْكَ.",
+          "promptReview": "English prompt and order checked against the high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic response; the workbook does not print an answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 13 image; print cues and source wording are retained."
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "The girls attended the two lessons except Fatima.",
+          "arabicAnswerCandidate": "حَضَرَتِ الْبَنَاتُ الدَّرْسَيْنِ إِلَّا فَاطِمَةَ.",
+          "promptReview": "English prompt and order checked against the high-resolution page image.",
+          "answerCandidateReview": "Grammar-reviewed proposed Arabic response; the workbook does not print an answer key.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 13 image; print cues and source wording are retained."
+        }
+      ]
+    },
+    {
+      "number": 42,
+      "direction": "Translate the following into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "اهلكناهم",
+          "translationCandidate": "We destroyed them.",
+          "printedTextCandidate": "أَهْلَكْنٰهُمْ",
+          "fullyVowelledTextCandidate": "أَهْلَكْنَاهُمْ",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The printed Quranic form uses the small dagger alif (ٰ); the completed learning form is kept separately.",
+          "quranReferenceStatus": "unresolved; exact phrase retained from the workbook",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "وعدتنا",
+          "translationCandidate": "You promised us.",
+          "printedTextCandidate": "وَعَدْتَنَا",
+          "fullyVowelledTextCandidate": "وَعَدْتَنَا",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The excerpt is fully marked in print; no silent normalization has been made.",
+          "quranReferenceStatus": "unresolved; exact phrase retained from the workbook",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "يبشرك",
+          "translationCandidate": "He gives you (feminine singular) good news.",
+          "printedTextCandidate": "يُبَشِّرُكِ",
+          "fullyVowelledTextCandidate": "يُبَشِّرُكِ",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The image prints kasra on the final كِ. This agrees with the address to Mary in Quran 3:45; the draft’s former fatha was incorrect.",
+          "quranReferenceCandidate": "Quran 3:45",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://quran.com/3/45"
+            ],
+            "note": "The verse addresses Mary and uses يُبَشِّرُكِ. The workbook’s excerpt spelling/marks remain transcribed from the page image."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "كذبوه",
+          "translationCandidate": "They denied him / called him a liar.",
+          "printedTextCandidate": "كَذَّبُوْهُ",
+          "fullyVowelledTextCandidate": "كَذَّبُوهُ",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The printed excerpt includes a sukun on و; retain this separately from the normalized learning form.",
+          "quranReferenceStatus": "textual match found; verse identification not yet confirmed",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "يسألونك",
+          "translationCandidate": "They ask you.",
+          "printedTextCandidate": "يَسْـَٔلُوْنَكَ",
+          "fullyVowelledTextCandidate": "يَسْأَلُونَكَ",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The workbook uses the Quranic hamza presentation in the printed excerpt and marks sukun on و. Quran 2:189 contains the phrase; source spelling/marks are retained from the workbook.",
+          "quranReferenceCandidate": "Quran 2:189",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://quran.com/al-baqarah/189"
+            ],
+            "note": "Phrase identity matched to the verse. Preserve the workbook’s excerpt typography and harakat independently."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "رزقناكم",
+          "translationCandidate": "We provided for you.",
+          "printedTextCandidate": "رَزَقْنٰكُمْ",
+          "fullyVowelledTextCandidate": "رَزَقْنَاكُمْ",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The printed Quranic form uses a small dagger alif (ٰ) after ن; the fully vocalized learning form is separate.",
+          "quranReferenceCandidate": "Quran 2:57",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://quran.com/al-baqarah/57"
+            ],
+            "note": "The phrase is a Quranic form of the instruction to eat from the good things with which they were provided."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 7,
+          "sourceTextCandidate": "قتلتموهم",
+          "translationCandidate": "You killed them.",
+          "printedTextCandidate": "قَتَلْتُمُوْهُمْ",
+          "fullyVowelledTextCandidate": "قَتَلْتُمُوهُمْ",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The printed excerpt marks sukun on و; preserve the exact Uthmani-style form separately from the learning form.",
+          "quranReferenceCandidate": "Quran 3:183",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://quran.com/ali-imran/183"
+            ],
+            "note": "The excerpt occurs in the verse’s challenge; the workbook’s printed form remains the transcription source."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 8,
+          "sourceTextCandidate": "ما قتلوه وما صلبوه",
+          "translationCandidate": "They did not kill him, nor did they crucify him.",
+          "printedTextCandidate": "مَا قَتَلُوهُ وَمَا صَلَبُوهُ",
+          "fullyVowelledTextCandidate": "مَا قَتَلُوهُ وَمَا صَلَبُوهُ",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The phrase is printed with full Quranic vowel marks and is kept exactly as the page excerpt.",
+          "quranReferenceCandidate": "Quran 4:157",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://quran.com/an-nisa/157"
+            ],
+            "note": "The excerpt matches the verse wording; preserve the page’s excerpt boundary and punctuation."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "direction": "Translate the following into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "علمه الله",
+          "translationCandidate": "Allah taught him.",
+          "printedTextCandidate": "عَلَّمَهُ اللّٰهُ",
+          "fullyVowelledTextCandidate": "عَلَّمَهُ اللَّهُ",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The printed form includes the divine-name ligature and full marks; source glyph and learning spelling remain distinct.",
+          "quranReferenceStatus": "verse identity not yet confirmed",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "أنذرتكم نارا",
+          "translationCandidate": "I warned you of a Fire.",
+          "printedTextCandidate": "أَنْذَرْتُكُمْ نَارًا",
+          "fullyVowelledTextCandidate": "أَنْذَرْتُكُمْ نَارًا",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "Printed with full marks. The excerpt is retained as printed; no omitted preceding particle is supplied.",
+          "quranReferenceCandidate": "Quran 92:14 (excerpt without preceding fa)",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://quran.com/al-layl/14"
+            ],
+            "note": "The workbook excerpt omits the initial فَ in فَأَنذَرْتُكُمْ; preserve the workbook boundary."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "آتيناهم الكتاب",
+          "translationCandidate": "We gave them the Book.",
+          "printedTextCandidate": "اٰتَيْنٰهُمُ الْكِتٰبَ",
+          "fullyVowelledTextCandidate": "آتَيْنَاهُمُ الْكِتَابَ",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The print uses Quranic dagger-alif marks in the verb and noun; preserve those in printedTextCandidate.",
+          "quranReferenceStatus": "verse identity not yet confirmed",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "أورثنا الأرض",
+          "translationCandidate": "He made us inherit the earth.",
+          "printedTextCandidate": "أَوْرَثَنَا الْأَرْضَ",
+          "fullyVowelledTextCandidate": "أَوْرَثَنَا الْأَرْضَ",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The excerpt is fully vowelled in print and carries no initial conjunction in the workbook.",
+          "quranReferenceCandidate": "Quran 39:74",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://quran.com/az-zumar/74"
+            ],
+            "note": "The phrase appears after the believers enter Paradise; preserve the workbook’s excerpt boundary."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "وجعلناهم أئمة",
+          "translationCandidate": "And We made them leaders.",
+          "printedTextCandidate": "وَجَعَلْنٰهُمْ أَئِمَّةً",
+          "fullyVowelledTextCandidate": "وَجَعَلْنَاهُمْ أَئِمَّةً",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The printed form uses dagger alif in the verb. The Quran citation/page excerpt remains separate from added learning vowelization.",
+          "quranReferenceCandidate": "Quran 28:5",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://quran.com/al-qasas/5"
+            ],
+            "note": "Phrase matches the verse’s promise to make the oppressed leaders."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "وادعوه مخلصين",
+          "translationCandidate": "And call upon Him sincerely.",
+          "printedTextCandidate": "وَادْعُوْهُ مُخْلِصِيْنَ",
+          "fullyVowelledTextCandidate": "وَادْعُوهُ مُخْلِصِينَ",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The printed Quranic form has sukun marks on long-vowel carriers; preserve them in the source field.",
+          "quranReferenceCandidate": "Quran 7:29",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://quran.com/al-araf/29"
+            ],
+            "note": "Phrase occurs in the verse. Workbook excerpt boundary retained."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 7,
+          "sourceTextCandidate": "أعطيناك الكوثر",
+          "translationCandidate": "Indeed, We have granted you al-Kawthar.",
+          "printedTextCandidate": "أَعْطَيْنٰكَ الْكَوْثَرَ",
+          "fullyVowelledTextCandidate": "أَعْطَيْنَاكَ الْكَوْثَرَ",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The print uses a small dagger alif (ٰ) in the verb; retain it exactly.",
+          "quranReferenceCandidate": "Quran 108:1",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://quran.com/al-kawthar/1"
+            ],
+            "note": "The workbook adds the divine plural subject We as printed."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 8,
+          "sourceTextCandidate": "جعلكم خلفاء",
+          "translationCandidate": "He made you successors.",
+          "printedTextCandidate": "جَعَلَكُمْ خُلَفَآءَ",
+          "fullyVowelledTextCandidate": "جَعَلَكُمْ خُلَفَاءَ",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The printed form includes the madda mark over ا in خُلَفَآءَ.",
+          "quranReferenceCandidate": "Quran 7:69",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://quran.com/al-araf/69"
+            ],
+            "note": "The phrase is excerpted from the address to the people of ʿĀd."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 9,
+          "sourceTextCandidate": "يعلمكم الكتاب",
+          "translationCandidate": "He teaches you the Book.",
+          "printedTextCandidate": "يُعَلِّمُكُمُ الْكِتٰبَ",
+          "fullyVowelledTextCandidate": "يُعَلِّمُكُمُ الْكِتَابَ",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The printed form uses dagger alif in الْكِتٰبَ.",
+          "quranReferenceCandidate": "Quran 2:151",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://quran.com/al-baqarah/151"
+            ],
+            "note": "The phrase appears in a list of blessings; source excerpt retained."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 10,
+          "sourceTextCandidate": "ما خلقت هذا باطلا",
+          "translationCandidate": "You did not create this in vain.",
+          "printedTextCandidate": "مَا خَلَقْتَ هَٰذَا بَاطِلًا",
+          "fullyVowelledTextCandidate": "مَا خَلَقْتَ هَذَا بَاطِلًا",
+          "sourcePdfPage": 13,
+          "printedVowelizationObservation": "The printed form uses dagger alif in هَٰذَا.",
+          "quranReferenceCandidate": "Quran 3:191",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://quran.com/ali-imran/191"
+            ],
+            "note": "The phrase is spoken in the verse’s supplication; the workbook’s excerpt boundary is retained."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 13 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 11,
+          "sourceTextCandidate": "إياك نعبد وإياك نستعين",
+          "translationCandidate": "You alone we worship, and You alone we ask for help.",
+          "printedTextCandidate": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+          "fullyVowelledTextCandidate": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+          "sourcePdfPage": 14,
+          "printedVowelizationObservation": "Fully marked in print; item 11 appears at the top of PDF page 14. Quranic rosette boundaries are recorded in the presentation note.",
+          "quranReferenceCandidate": "Quran 1:5",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://quran.com/al-fatihah/5"
+            ],
+            "note": "Verse wording and excerpt identity matched."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 14 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        },
+        {
+          "number": 12,
+          "sourceTextCandidate": "آتينا موسى الكتاب وجعلناه هدى",
+          "translationCandidate": "We gave Moses the Book and made it guidance.",
+          "printedTextCandidate": "اٰتَيْنَا مُوْسَى الْكِتٰبَ وَجَعَلْنٰهُ هُدًى",
+          "fullyVowelledTextCandidate": "آتَيْنَا مُوسَى الْكِتَابَ وَجَعَلْنَاهُ هُدًى",
+          "sourcePdfPage": 14,
+          "printedVowelizationObservation": "Fully marked in print on PDF page 14; Quranic small alif and long-vowel sukun marks are retained in printedTextCandidate.",
+          "quranReferenceCandidate": "Quran 17:2",
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://quran.com/al-isra/2"
+            ],
+            "note": "The excerpt starts at آتينا and omits the verse-initial وَ; preserve the workbook excerpt boundary."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "not-applicable",
+            "notes": "Compared with the high-resolution image of PDF page 14 and the extracted glyph layer. The printed form, completed learning vowelization, and translation are recorded separately."
+          }
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "direction": "Translate the following into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "لا يدخل الجنة قتات",
+          "translationCandidate": "A tale-bearer will not enter Paradise.",
+          "sourceAttributionCandidate": "[البخاري ومسلم]",
+          "reviewNote": "Hadith wording and attribution need source verification.",
+          "printedTextCandidate": "لَا يَدْخُلُ الْجَنَّةَ قَتَّاتٌ",
+          "fullyVowelledTextCandidate": "لَا يَدْخُلُ الْجَنَّةَ قَتَّاتٌ",
+          "sourcePdfPage": 14,
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://sunnah.com/bukhari:6056"
+            ],
+            "note": "Direct report page used only to cross-check wording/collection context. The page image remains authoritative for the workbook transcription and its printed attribution label."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "printed label checked against page image; source cross-check recorded",
+            "notes": "Printed wording, punctuation, marks, and collection label checked against PDF page 14. The label is transcribed as printed; canonical report wording/source is tracked separately."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "لا يدخل الجنة قاطع",
+          "translationCandidate": "One who severs kinship ties will not enter Paradise.",
+          "sourceAttributionCandidate": "[البخاري ومسلم]",
+          "reviewNote": "The printed label names both collections; direct Bukhari and Muslim reports use the short قاطع wording. Preserve the workbook label and wording exactly.",
+          "printedTextCandidate": "لَا يَدْخُلُ الْجَنَّةَ قَاطِعٌ",
+          "fullyVowelledTextCandidate": "لَا يَدْخُلُ الْجَنَّةَ قَاطِعٌ",
+          "sourcePdfPage": 14,
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://sunnah.com/bukhari:5984",
+              "https://sunnah.com/muslim:2556a"
+            ],
+            "note": "Direct report page used only to cross-check wording/collection context. The page image remains authoritative for the workbook transcription and its printed attribution label."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "printed label checked against page image; source cross-check recorded",
+            "notes": "Printed wording, punctuation, marks, and collection label checked against PDF page 14. The label is transcribed as printed; canonical report wording/source is tracked separately."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "الظلم ظلمات يوم القيامة",
+          "translationCandidate": "Injustice will be darkness on the Day of Resurrection.",
+          "sourceAttributionCandidate": "[متفق عليه]",
+          "reviewNote": "Exact hadith wording/attribution needs verification.",
+          "printedTextCandidate": "الظُّلْمُ ظُلُمَاتٌ يَوْمَ الْقِيَامَةِ",
+          "fullyVowelledTextCandidate": "الظُّلْمُ ظُلُمَاتٌ يَوْمَ الْقِيَامَةِ",
+          "sourcePdfPage": 14,
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://sunnah.com/bukhari:2447"
+            ],
+            "note": "Direct report page used only to cross-check wording/collection context. The page image remains authoritative for the workbook transcription and its printed attribution label."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "printed label checked against page image; source cross-check recorded",
+            "notes": "Printed wording, punctuation, marks, and collection label checked against PDF page 14. The label is transcribed as printed; canonical report wording/source is tracked separately."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "يسروا ولا تعسروا وبشروا ولا تنفروا",
+          "translationCandidate": "Make things easy and do not make them difficult; give glad tidings and do not drive people away.",
+          "sourceAttributionCandidate": "[البخاري]",
+          "reviewNote": "Hadith wording and attribution need source verification.",
+          "printedTextCandidate": "«يَسِّرُوا، وَلَا تُعَسِّرُوا، وَبَشِّرُوا وَلَا تُنَفِّرُوا»",
+          "fullyVowelledTextCandidate": "«يَسِّرُوا، وَلَا تُعَسِّرُوا، وَبَشِّرُوا وَلَا تُنَفِّرُوا»",
+          "sourcePdfPage": 14,
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://sunnah.com/bukhari:69"
+            ],
+            "note": "Direct report page used only to cross-check wording/collection context. The page image remains authoritative for the workbook transcription and its printed attribution label."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "printed label checked against page image; source cross-check recorded",
+            "notes": "Printed wording, punctuation, marks, and collection label checked against PDF page 14. The label is transcribed as printed; canonical report wording/source is tracked separately."
+          }
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "أطعموا الجائع وعودوا المريض وفكوا العاني",
+          "translationCandidate": "Feed the hungry, visit the sick, and free the captive.",
+          "sourceAttributionCandidate": "[البخاري]",
+          "reviewNote": "Hadith wording and attribution need source verification.",
+          "printedTextCandidate": "أَطْعِمُوا الْجَائِعَ وَعُودُوا الْمَرِيضَ وَفُكُّوا الْعَانِيَ.",
+          "fullyVowelledTextCandidate": "أَطْعِمُوا الْجَائِعَ وَعُودُوا الْمَرِيضَ وَفُكُّوا الْعَانِيَ",
+          "sourcePdfPage": 14,
+          "sourceVerificationEvidence": {
+            "references": [
+              "https://sunnah.com/bukhari:5373"
+            ],
+            "note": "Direct report page used only to cross-check wording/collection context. The page image remains authoritative for the workbook transcription and its printed attribution label."
+          },
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "sourceAttribution": "printed label checked against page image; source cross-check recorded",
+            "notes": "Printed wording, punctuation, marks, and collection label checked against PDF page 14. The label is transcribed as printed; canonical report wording/source is tracked separately."
+          }
+        }
+      ]
+    }
+  ]
+}

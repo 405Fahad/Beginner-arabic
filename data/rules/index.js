@@ -77,7 +77,7 @@ export default {
               "cardCategory": "Introduction and phrase classification",
               "summary": "Phrase definition, types, and sentence slots.",
               "cardCount": 8,
-              "quizCount": 2
+              "quizCount": 3
             },
             {
               "id": "part-1",

@@ -36,6 +36,10 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
         getDeckProgress: () => activeRule
             ? progressStore.getRuleDeckState(activeRule.id)
             : { masteredIds: [], reviewIds: [] },
+        getResumeCardId: () => activeRule ? progressStore.getRuleCardPosition(activeRule.id) : null,
+        onCurrentCardChange: cardId => {
+            if (activeRule) progressStore.setRuleCardPosition(activeRule.id, cardId);
+        },
         onMarkCard: (card, known) => {
             if (!activeRule) return;
             const eventParams = {
@@ -48,7 +52,8 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
             };
             analytics?.track('flashcard_reviewed', eventParams);
             analytics?.track('grammar_rule_reviewed', eventParams);
-            progressStore.markRuleCard(activeRule.id, card.id, known ? 'known' : 'review', card.question);
+            const routeId = `${activeRule.id}${activeRule.curriculumPartId ? `~${activeRule.curriculumPartId}` : ''}`;
+            progressStore.markRuleCard(activeRule.id, card.id, known ? 'known' : 'review', card.question, routeId);
         },
         onDeckCompleted: ({ cardCount }) => {
             if (!activeRule) return;
@@ -396,11 +401,13 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
     }
 
     function switchLessonTab(tab) {
+        const availableTabs = ['lesson', 'flashcards', 'quiz'].filter(name => name === 'lesson'
+            || (name === 'flashcards' && Boolean(activeRule?.flashcards?.length))
+            || (name === 'quiz' && Boolean(activeRule?.quiz?.length)));
+        const selectedTab = availableTabs.includes(tab) ? tab : 'lesson';
         ['lesson', 'flashcards', 'quiz'].forEach(name => {
-            const hasContent = name === 'lesson'
-                || (name === 'flashcards' && Boolean(activeRule?.flashcards?.length))
-                || (name === 'quiz' && Boolean(activeRule?.quiz?.length));
-            const selected = name === tab && hasContent;
+            const hasContent = availableTabs.includes(name);
+            const selected = name === selectedTab && hasContent;
             byId(`lesson-panel-${name}`).hidden = !hasContent || !selected;
             const button = document.querySelector(`[data-lesson-tab="${name}"]`);
             if (button) {
@@ -409,6 +416,10 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
                 button.setAttribute('aria-selected', String(selected));
             }
         });
+        if (activeRule) {
+            const routeId = `${activeRule.id}${activeRule.curriculumPartId ? `~${activeRule.curriculumPartId}` : ''}`;
+            progressStore.setRuleTab(routeId, selectedTab);
+        }
     }
 
     function renderAgreementTable(tableData, additionalTables = []) {
@@ -563,10 +574,10 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
         byId('rule-detail').hidden = false;
 
         const subject = subjectFor(lesson.subject);
-        byId('rule-title').textContent = lesson.title;
+        byId('rule-title').textContent = activeRule.title;
         byId('rule-subject-label').textContent = `${subject.english} · ${subject.arabic}`;
-        byId('rule-summary').textContent = lesson.summary;
-        byId('rule-explanation').textContent = lesson.explanation;
+        byId('rule-summary').textContent = activeRule.summary;
+        byId('rule-explanation').textContent = activeRule.explanation;
         const tables = [activeRule.agreementTable, ...(activeRule.referenceTables || [])].filter(Boolean);
         renderAgreementTable(tables[0], tables.slice(1));
         renderRuleExamples(activeRule.examples);
@@ -574,8 +585,9 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
         updateCompletionButton();
         loadRuleFlashcards(activeRule);
         quizEngine.render(activeRule.quiz || [], activeRule.title);
-        switchLessonTab('lesson');
-        progressStore.setLastVisited('rules', id);
+        const routeId = `${id}${curriculumPartId ? `~${curriculumPartId}` : ''}`;
+        progressStore.setLastVisited('rules', routeId);
+        switchLessonTab(progressStore.getRuleTab(routeId));
 
         if (updateUrl && onRouteChange) {
             const routeId = curriculumPartId ? `${id}~${curriculumPartId}` : id;

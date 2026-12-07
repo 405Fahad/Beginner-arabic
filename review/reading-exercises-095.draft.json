@@ -1,0 +1,512 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPages": [
+      41,
+      42
+    ],
+    "sourceTextStatus": "page-image-transcribed-with-editorial-and-vowelization-questions-open",
+    "fullyVowelledTextStatus": "candidate-checked-with-literal-note-on-item-17-and-source-omission-note-on-item-22",
+    "translationStatus": "all-item-translations-reviewed-with-explicit-notes-on-items-17-and-22",
+    "note": "The 22 unnumbered lines under Exercise 95 are transcribed from PDF pages 41–42 and checked against the images. The separate numbered block 13–20 on page 42 is preserved unassigned. Item 17 retains the workbook’s printed يؤمن wording and is translated literally with an anomaly note; item 22 retains the printed فَكَلِمَةٍ, without supplying the ب found in a parallel. Item 17 translation is therefore a literal gloss, and item 22’s English supplies context in brackets. All candidate text remains review-only and is not loaded by the website."
+  },
+  "unit": "Unit 7 — Miscellaneous",
+  "exercise": {
+    "number": 95,
+    "title": "Exercise 95 — Hadith",
+    "sourcePdfPage": [
+      41,
+      42
+    ],
+    "review": {
+      "visualTranscription": "checked",
+      "addedVowelization": "checked",
+      "translation": "checked",
+      "notes": "All 22 unnumbered Arabic lines were reviewed for added vowelization and translation. Items 17 and 22 carry explicit literal/context notes: item 17 preserves the workbook’s يؤمن verbs, while item 22 preserves فَكَلِمَةٍ without inserting ب. The separately numbered 13–20 block remains unassigned pending layout review.",
+      "printedHarakat": "checked",
+      "printedAttribution": "checked"
+    },
+    "items": [
+      {
+        "sourceTextCandidate": "آية المنافق ثلاث: إذا حدث كذب، وإذا وعد أخلف، وإذا اؤتمن خان. [رواه البخاري]",
+        "fullyVowelledTextCandidate": "آيَةُ الْمُنَافِقِ ثَلَاثٌ: إِذَا حَدَّثَ كَذَبَ، وَإِذَا وَعَدَ أَخْلَفَ، وَإِذَا اؤْتُمِنَ خَانَ.",
+        "translationCandidate": "The signs of a hypocrite are three: when he speaks, he lies; when he promises, he breaks his promise; and when he is entrusted, he betrays the trust.",
+        "sequenceInUnnumberedBlockCandidate": 1,
+        "sourcePdfPage": 41,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "No uncertainty noted."
+        }
+      },
+      {
+        "sourceTextCandidate": "طوبى لمن وجد في صحيفته استغفاراً كثيراً. [ابن ماجة]",
+        "fullyVowelledTextCandidate": "طُوبَى لِمَنْ وَجَدَ فِي صَحِيفَتِهِ اسْتِغْفَارًا كَثِيرًا.",
+        "translationCandidate": "Glad tidings to the one who finds abundant seeking of forgiveness in his record.",
+        "sequenceInUnnumberedBlockCandidate": 2,
+        "sourcePdfPage": 41,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "The printed attribution spells the family name ابن ماجة."
+        }
+      },
+      {
+        "sourceTextCandidate": "كَمْ مِنْ صَائِمٍ لَيْسَ لَهُ مِنْ صِيَامِهِ إِلَّا الظَّمَأُ، وَكَمْ مِنْ قَائِمٍ لَيْسَ لَهُ مِنْ قِيَامِهِ إِلَّا السَّهَرُ. [الدارمي]",
+        "fullyVowelledTextCandidate": "كَمْ مِنْ صَائِمٍ لَيْسَ لَهُ مِنْ صِيَامِهِ إِلَّا الظَّمَأُ، وَكَمْ مِنْ قَائِمٍ لَيْسَ لَهُ مِنْ قِيَامِهِ إِلَّا السَّهَرُ.",
+        "translationCandidate": "How many people fast and gain nothing from their fasting but thirst, and how many stand in prayer and gain nothing from their prayer but wakefulness.",
+        "sequenceInUnnumberedBlockCandidate": 3,
+        "sourcePdfPage": 41,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "Printed harakat are present through the line and retained."
+        }
+      },
+      {
+        "sourceTextCandidate": "إنك لست بخير من أحمر ولا أسود إلا أن تفضله بتقوى. [رواه أحمد]",
+        "fullyVowelledTextCandidate": "إِنَّكَ لَسْتَ بِخَيْرٍ مِنْ أَحْمَرَ وَلَا أَسْوَدَ إِلَّا أَنْ تُفَضِّلَهُ بِتَقْوَى.",
+        "translationCandidate": "You are no better than a red or a black person unless you surpass him through God-consciousness.",
+        "sequenceInUnnumberedBlockCandidate": 4,
+        "sourcePdfPage": 41,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "The source uses a singular object pronoun in تفضله; translation preserves the singular reference."
+        }
+      },
+      {
+        "sourceTextCandidate": "إن الربا وإن كثر فإن عاقبته تصير إلى قل. [رواه ابن ماجة]",
+        "fullyVowelledTextCandidate": "إِنَّ الرِّبَا وَإِنْ كَثُرَ فَإِنَّ عَاقِبَتَهُ تَصِيرُ إِلَى قِلٍّ.",
+        "translationCandidate": "However much usury may increase, its ultimate outcome is decline.",
+        "sequenceInUnnumberedBlockCandidate": 5,
+        "sourcePdfPage": 41,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "No uncertainty noted."
+        }
+      },
+      {
+        "sourceTextCandidate": "إن الله حرم عليكم عقوق الأمهات، وأد البنات، ومنع وهات. وكره لكم قيل وقال، وكثرة السؤال، وإضاعة المال. [البخاري ومسلم]",
+        "fullyVowelledTextCandidate": "إِنَّ اللَّهَ حَرَّمَ عَلَيْكُمْ عُقُوقَ الْأُمَّهَاتِ، وَأْدَ الْبَنَاتِ، وَمَنْعَ وَهَاتِ. وَكَرِهَ لَكُمْ قِيلَ وَقَالَ، وَكَثْرَةَ السُّؤَالِ، وَإِضَاعَةَ الْمَالِ.",
+        "translationCandidate": "Allah has forbidden you to disobey your mothers, bury your daughters alive, and withhold what is due while demanding what is not due. He dislikes idle talk, excessive questioning, and wasting wealth.",
+        "sequenceInUnnumberedBlockCandidate": 6,
+        "sourcePdfPage": 41,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "Preserved the printed full stop after وهات; the paired phrase منع وهات is translated by meaning."
+        }
+      },
+      {
+        "sourceTextCandidate": "إن مما يلحق المؤمن من عمله وحسناته بعد موته علما علمه ونشره، وولدا صالحا تركه، أو مصحفا ورثه، أو مسجدا بناه، أو بيتا لابن السبيل بناه، أو نهرا أجراه، أو صدقة أخرجها من ماله في صحته وحياته، تلحقه من بعد موته. [ابن ماجة]",
+        "fullyVowelledTextCandidate": "إِنَّ مِمَّا يَلْحَقُ الْمُؤْمِنَ مِنْ عَمَلِهِ وَحَسَنَاتِهِ بَعْدَ مَوْتِهِ عِلْمًا عَلَّمَهُ وَنَشَرَهُ، وَوَلَدًا صَالِحًا تَرَكَهُ، أَوْ مُصْحَفًا وَرَّثَهُ، أَوْ مَسْجِدًا بَنَاهُ، أَوْ بَيْتًا لِابْنِ السَّبِيلِ بَنَاهُ، أَوْ نَهْرًا أَجْرَاهُ، أَوْ صَدَقَةً أَخْرَجَهَا مِنْ مَالِهِ فِي صِحَّتِهِ وَحَيَاتِهِ، تَلْحَقُهُ مِنْ بَعْدِ مَوْتِهِ.",
+        "translationCandidate": "Among the deeds and good works whose reward continues to reach a believer after death are knowledge he taught and spread; a righteous child he leaves behind; a copy of the Qur’an he leaves behind; a mosque or a home for a traveler that he builds; a canal he causes to flow; or charity he gives from his wealth during his health and lifetime. Its reward reaches him after his death.",
+        "sequenceInUnnumberedBlockCandidate": 7,
+        "sourcePdfPage": 41,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "The added shadda in وَرَّثَهُ is supported by the full vocalized wording of Sunan Ibn Majah 242 and its commentary; the page image remains authoritative for the workbook’s unvowelled printing and punctuation."
+        }
+      },
+      {
+        "sourceTextCandidate": "إِنَّمَا شِفَاءُ الْعِيِّ السُّؤَالُ. [رواه أبو داود]",
+        "fullyVowelledTextCandidate": "إِنَّمَا شِفَاءُ الْعِيِّ السُّؤَالُ.",
+        "translationCandidate": "The cure for not knowing is to ask.",
+        "sequenceInUnnumberedBlockCandidate": 8,
+        "sourcePdfPage": 41,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "Printed harakat preserved."
+        }
+      },
+      {
+        "sourceTextCandidate": "إِنَّمَا الْأَعْمَالُ بِالْخَوَاتِيمِ. [البخاري ومسلم]",
+        "fullyVowelledTextCandidate": "إِنَّمَا الْأَعْمَالُ بِالْخَوَاتِيمِ.",
+        "translationCandidate": "Deeds are judged by their endings.",
+        "sequenceInUnnumberedBlockCandidate": 9,
+        "sourcePdfPage": 41,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "Printed harakat preserved."
+        }
+      },
+      {
+        "sourceTextCandidate": "إِنَّمَا الْقَبْرُ رَوْضَةٌ مِنْ رِيَاضِ الْجَنَّةِ أَوْ حُفْرَةٌ مِنْ حُفَرِ النَّارِ. [الترمذي]",
+        "fullyVowelledTextCandidate": "إِنَّمَا الْقَبْرُ رَوْضَةٌ مِنْ رِيَاضِ الْجَنَّةِ أَوْ حُفْرَةٌ مِنْ حُفَرِ النَّارِ.",
+        "translationCandidate": "The grave is either a garden among the gardens of Paradise or a pit among the pits of the Fire.",
+        "sequenceInUnnumberedBlockCandidate": 10,
+        "sourcePdfPage": 41,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "Printed harakat preserved."
+        }
+      },
+      {
+        "sourceTextCandidate": "كَادَ الْفَقْرُ أَنْ يَكُونَ كُفْرًا. [البيهقي]",
+        "fullyVowelledTextCandidate": "كَادَ الْفَقْرُ أَنْ يَكُونَ كُفْرًا.",
+        "translationCandidate": "Poverty nearly leads to disbelief.",
+        "sequenceInUnnumberedBlockCandidate": 11,
+        "sourcePdfPage": 42,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "Printed harakat preserved."
+        }
+      },
+      {
+        "sourceTextCandidate": "كَفَى بِالْمَرْءِ كَذِبًا أَنْ يُحَدِّثَ بِكُلِّ مَا سَمِعَ. [مسلم]",
+        "fullyVowelledTextCandidate": "كَفَى بِالْمَرْءِ كَذِبًا أَنْ يُحَدِّثَ بِكُلِّ مَا سَمِعَ.",
+        "translationCandidate": "It is enough of a lie for a person to repeat everything he hears.",
+        "sequenceInUnnumberedBlockCandidate": 12,
+        "sourcePdfPage": 42,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "Printed harakat preserved."
+        }
+      },
+      {
+        "sourceTextCandidate": "بِئْسَ الْعَبْدُ الْمُحْتَكِرُ، إِنْ أَرْخَصَ اللَّهُ الْأَسْعَارَ، حَزِنَ؛ وَإِنْ أَغْلَاهَا، فَرِحَ. [البيهقي]",
+        "fullyVowelledTextCandidate": "بِئْسَ الْعَبْدُ الْمُحْتَكِرُ، إِنْ أَرْخَصَ اللَّهُ الْأَسْعَارَ، حَزِنَ؛ وَإِنْ أَغْلَاهَا، فَرِحَ.",
+        "translationCandidate": "What a bad servant the hoarder is: if Allah lowers prices, he is saddened; and if He raises them, he rejoices.",
+        "sequenceInUnnumberedBlockCandidate": 13,
+        "sourcePdfPage": 42,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "The semicolon after حزن is visible in the print."
+        }
+      },
+      {
+        "sourceTextCandidate": "لا تنزع الرحمة إلا من شقي. [رواه أحمد والترمذي]",
+        "fullyVowelledTextCandidate": "لَا تُنْزَعُ الرَّحْمَةُ إِلَّا مِنْ شَقِيٍّ.",
+        "translationCandidate": "Mercy is not taken away except from someone wretched.",
+        "sequenceInUnnumberedBlockCandidate": 14,
+        "sourcePdfPage": 42,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "The added passive vocalization agrees with the meaning and the quoted wording; the printed line itself has no visible harakat."
+        }
+      },
+      {
+        "sourceTextCandidate": "ألا لا يحل مال امرئ إلا بطيب نفس منه. [البيهقي]",
+        "fullyVowelledTextCandidate": "أَلَا لَا يَحِلُّ مَالُ امْرِئٍ إِلَّا بِطِيبِ نَفْسٍ مِنْهُ.",
+        "translationCandidate": "Indeed, a person’s wealth is not lawful except with that person’s willing consent.",
+        "sequenceInUnnumberedBlockCandidate": 15,
+        "sourcePdfPage": 42,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "The printed line has no visible harakat; vocalization added separately."
+        }
+      },
+      {
+        "sourceTextCandidate": "لَا تُصَاحِبْ إِلَّا مُؤْمِنًا، وَلَا يَأْكُلْ طَعَامَكَ إِلَّا تَقِيٌّ. [الترمذي وغيره]",
+        "fullyVowelledTextCandidate": "لَا تُصَاحِبْ إِلَّا مُؤْمِنًا، وَلَا يَأْكُلْ طَعَامَكَ إِلَّا تَقِيٌّ.",
+        "translationCandidate": "Keep company only with a believer, and let none but a God-conscious person eat your food.",
+        "sequenceInUnnumberedBlockCandidate": 16,
+        "sourcePdfPage": 42,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "Compared against a hadith wording in Sahih Ibn Hibban 554; the workbook’s citation and text are preserved."
+        }
+      },
+      {
+        "sourceTextCandidate": "لِيُؤْمِنْ لَكُمْ خِيَارُكُمْ. وَلْيُؤْمِنْ قُرَّاؤُكُمْ. [أبوداود]",
+        "fullyVowelledTextCandidate": "لِيُؤْمِنْ لَكُمْ خِيَارُكُمْ. وَلْيُؤْمِنْ قُرَّاؤُكُمْ.",
+        "translationCandidate": "Let the best among you believe you, and let your Qur’an reciters believe.",
+        "sequenceInUnnumberedBlockCandidate": 17,
+        "sourcePdfPage": 42,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "The page image prints fully marked يؤمن in both clauses; the learning candidate preserves those exact verbs and adds no comparison wording. The translation is a literal gloss of the printed verbs. The line appears anomalous beside the familiar prayer wording, so it is not silently corrected; ask the instructor about intended meaning before presenting it as a polished translation."
+        },
+        "comparisonVariantCandidate": "لِيُؤَذِّنْ لَكُمْ خِيَارُكُمْ، وَلْيَؤُمَّكُمْ قُرَّاؤُكُمْ",
+        "textualParallelReference": "https://sunnah.com/abudawud:590",
+        "translationReviewNote": "Literal gloss of the workbook’s printed يؤمن wording. The parallel at Sunan Abi Dawud 590 has different verbs meaning “call the adhān” and “lead you in prayer”; it is comparison evidence only and does not replace the workbook text.",
+        "addedVowelizationReviewNote": "The print is already fully marked. Its marks are retained exactly, including the workbook’s verb forms; no lexical correction is introduced."
+      },
+      {
+        "sourceTextCandidate": "خَالِفُوا الْمُشْرِكِينَ، أَوْفُوا اللِّحَى وَاحْفُوا الشَّوَارِبَ. [البخاري ومسلم]",
+        "fullyVowelledTextCandidate": "خَالِفُوا الْمُشْرِكِينَ، أَوْفُوا اللِّحَى وَاحْفُوا الشَّوَارِبَ.",
+        "translationCandidate": "Differ from the polytheists: grow your beards and trim your moustaches.",
+        "sequenceInUnnumberedBlockCandidate": 18,
+        "sourcePdfPage": 42,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "Printed harakat preserved."
+        }
+      },
+      {
+        "sourcePdfPage": 42,
+        "sourceTextCandidate": "[إِيَّاكَ وَالتَّنَعُّمُ؛ فَإِنَّ عِبَادَ اللَّهِ لَيْسُوا بِالْمُتَنَعِّمِينَ. [رواه أحمد]",
+        "fullyVowelledTextCandidate": "إِيَّاكَ وَالتَّنَعُّمَ؛ فَإِنَّ عِبَادَ اللَّهِ لَيْسُوا بِالْمُتَنَعِّمِينَ.",
+        "translationCandidate": "Beware of a life of luxury, for the servants of Allah do not live in luxury.",
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "The page prints التنعُّمُ with a final ḍamma; the separate teaching vocalization uses the accusative التنعُّمَ after إياك. The printed mark is preserved rather than silently corrected. The page image shows an opening square bracket at the right edge before إِيَّاكَ; it is retained at the start of the logical-order source transcription."
+        },
+        "note": "Visible on page 42 after the line beginning خَالِفُوا الْمُشْرِكِينَ and before اتَّقِ دَعْوَةَ الْمَظْلُومِ. Added as an unassigned source line because the exercise boundary and printed numbering remain unresolved.",
+        "sequenceInUnnumberedBlockCandidate": 19
+      },
+      {
+        "sourceTextCandidate": "اتَّقِ دَعْوَةَ الْمَظْلُومِ؛ فَإِنَّهُ لَيْسَ بَيْنَهَا وَبَيْنَ اللَّهِ حِجَابٌ. [البخاري ومسلم]",
+        "fullyVowelledTextCandidate": "اتَّقِ دَعْوَةَ الْمَظْلُومِ؛ فَإِنَّهُ لَيْسَ بَيْنَهَا وَبَيْنَ اللَّهِ حِجَابٌ.",
+        "translationCandidate": "Beware the supplication of the wronged person, for there is no barrier between it and Allah.",
+        "sequenceInUnnumberedBlockCandidate": 20,
+        "sourcePdfPage": 42,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "The page prints a semicolon after المظلوم."
+        }
+      },
+      {
+        "sourceTextCandidate": "لَا يَخْلُوَنَّ رَجُلٌ بِامْرَأَةٍ، وَلَا تُسَافِرَنَّ امْرَأَةٌ إِلَّا وَمَعَهَا مَحْرَمٌ [البخاري ومسلم]",
+        "fullyVowelledTextCandidate": "لَا يَخْلُوَنَّ رَجُلٌ بِامْرَأَةٍ، وَلَا تُسَافِرَنَّ امْرَأَةٌ إِلَّا وَمَعَهَا مَحْرَمٌ",
+        "translationCandidate": "A man must not be alone with a woman, and a woman must not travel unless a mahram accompanies her.",
+        "sequenceInUnnumberedBlockCandidate": 21,
+        "sourcePdfPage": 42,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "The page has no terminal punctuation before the printed attribution."
+        }
+      },
+      {
+        "sourceTextCandidate": "اتَّقُوا النَّارَ وَلَوْ بِشَقِّ تَمْرَةٍ، فَمَنْ لَمْ يَجِدْ فَكَلِمَةٍ طَيِّبَةٍ. [البخاري]",
+        "fullyVowelledTextCandidate": "اتَّقُوا النَّارَ وَلَوْ بِشَقِّ تَمْرَةٍ، فَمَنْ لَمْ يَجِدْ فَكَلِمَةٍ طَيِّبَةٍ.",
+        "translationCandidate": "Protect yourselves from the Fire, even by giving half a date; if someone cannot find [anything to give], then [offer] a kind word.",
+        "sequenceInUnnumberedBlockCandidate": 22,
+        "sourcePdfPage": 42,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "printedAttribution": "checked",
+          "notes": "The source and fully vowelled candidate match the image, including فَكَلِمَةٍ طَيِّبَةٍ without a ب after ف. Preserve that printed omission. Sahih al-Bukhari 6023 has فَبِكَلِمَةٍ طَيِّبَةٍ; it is comparison evidence only. Bracketed words in English supply the contextual connection and do not alter the source."
+        },
+        "textualParallelReference": "https://sunnah.com/bukhari/78/54",
+        "translationReviewNote": "The contextual English meaning is supported by the familiar parallel, while the Arabic source transcription remains unchanged. Brackets mark words supplied for readable English.",
+        "addedVowelizationReviewNote": "The printed source is already fully marked. Its marks are retained exactly; the apparent missing preposition is not supplied in Arabic."
+      }
+    ],
+    "unassignedSourceLines": [],
+    "unassignedSourceBlocks": [
+      {
+        "sourcePdfPage": 42,
+        "printedNumbersVisible": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "titleCandidate": null,
+        "review": {
+          "visualTranscription": "checked",
+          "printedHarakat": "checked",
+          "addedVowelization": "checked",
+          "translation": "checked",
+          "grouping": "pending",
+          "notes": "Each of the eight source lines, visible printed numbers, punctuation, and marks/absence of marks were compared against PDF page 42. Added vocalization and translations were reviewed. The parent and identity of the larger exercise remain unresolved because the page shows no title or numbers 1–12 for this numbered sequence."
+        },
+        "note": "Eight numbered lines (13–20) appear after a large blank area below the unnumbered Exercise 95 Hadith passage. No heading or numbers 1–12 for this numbered sequence are visible on PDF page 42. Kept separate until surrounding source pages identify its parent and boundary.",
+        "items": [
+          {
+            "sourceTextCandidate": "إِنَّ مِنَ الْعِلْمِ جَهْلًا. [أبوداود]",
+            "fullyVowelledTextCandidate": "إِنَّ مِنَ الْعِلْمِ جَهْلًا.",
+            "translationCandidate": "Some knowledge is ignorance.",
+            "printedNumberCandidate": 13,
+            "sourcePdfPage": 42,
+            "review": {
+              "visualTranscription": "checked",
+              "printedHarakat": "checked",
+              "addedVowelization": "checked",
+              "translation": "checked",
+              "printedAttribution": "checked"
+            }
+          },
+          {
+            "sourceTextCandidate": "إِنَّ مِنَ الشِّعْرِ حِكْمَةً. [البخاري]",
+            "fullyVowelledTextCandidate": "إِنَّ مِنَ الشِّعْرِ حِكْمَةً.",
+            "translationCandidate": "Some poetry contains wisdom.",
+            "printedNumberCandidate": 14,
+            "sourcePdfPage": 42,
+            "review": {
+              "visualTranscription": "checked",
+              "printedHarakat": "checked",
+              "addedVowelization": "checked",
+              "translation": "checked",
+              "printedAttribution": "checked"
+            }
+          },
+          {
+            "sourceTextCandidate": "وَإِنَّ مِنَ الْقَوْلِ عِيَالًا [أبوداود]",
+            "fullyVowelledTextCandidate": "وَإِنَّ مِنَ الْقَوْلِ عِيَالًا",
+            "translationCandidate": "Some speech is indeed a burden.",
+            "printedNumberCandidate": 15,
+            "sourcePdfPage": 42,
+            "review": {
+              "visualTranscription": "checked",
+              "printedHarakat": "checked",
+              "addedVowelization": "checked",
+              "translation": "checked",
+              "printedAttribution": "checked"
+            }
+          },
+          {
+            "sourceTextCandidate": "إِنَّ مِنَ الْبَيَانِ لَسِحْرًا. [البخاري]",
+            "fullyVowelledTextCandidate": "إِنَّ مِنَ الْبَيَانِ لَسِحْرًا.",
+            "translationCandidate": "Indeed, some eloquent speech is like magic.",
+            "printedNumberCandidate": 16,
+            "sourcePdfPage": 42,
+            "review": {
+              "visualTranscription": "checked",
+              "printedHarakat": "checked",
+              "addedVowelization": "checked",
+              "translation": "checked",
+              "printedAttribution": "checked"
+            }
+          },
+          {
+            "sourceTextCandidate": "لا صرورة في الإسلام [أبوداود]",
+            "fullyVowelledTextCandidate": "لَا صَرُورَةَ فِي الْإِسْلَامِ",
+            "translationCandidate": "Islam does not allow for failure to perform the Hajj.",
+            "printedNumberCandidate": 17,
+            "sourcePdfPage": 42,
+            "review": {
+              "visualTranscription": "checked",
+              "printedHarakat": "checked",
+              "addedVowelization": "checked",
+              "translation": "checked",
+              "printedAttribution": "checked",
+              "notes": "Translation cross-checked against the English rendering of Sunan Abi Dawud 1729, which interprets صَرُورَة in the Hajj context as failure to perform Hajj. Preserve the workbook wording and attribution exactly; the external report is graded da‘if (Al-Albani) on the cited page, so this source check does not assert authenticity."
+            },
+            "translationReference": "https://sunnah.com/abudawud:1729"
+          },
+          {
+            "sourceTextCandidate": "لا حليم إلا ذو عثرة [أحمد والترمذي]",
+            "fullyVowelledTextCandidate": "لَا حَلِيمَ إِلَّا ذُو عَثْرَةٍ",
+            "translationCandidate": "No one is truly forbearing except one who has stumbled.",
+            "printedNumberCandidate": 18,
+            "sourcePdfPage": 42,
+            "review": {
+              "visualTranscription": "checked",
+              "printedHarakat": "checked",
+              "addedVowelization": "checked",
+              "translation": "checked",
+              "printedAttribution": "checked"
+            }
+          },
+          {
+            "sourceTextCandidate": "لا حكيم إلا ذو تجربة [أحمد والترمذي]",
+            "fullyVowelledTextCandidate": "لَا حَكِيمَ إِلَّا ذُو تَجْرِبَةٍ",
+            "translationCandidate": "No one is truly wise except one with experience.",
+            "printedNumberCandidate": 19,
+            "sourcePdfPage": 42,
+            "review": {
+              "visualTranscription": "checked",
+              "printedHarakat": "checked",
+              "addedVowelization": "checked",
+              "translation": "checked",
+              "printedAttribution": "checked"
+            }
+          },
+          {
+            "sourceTextCandidate": "لا عقل كالتدبير [البيهقي]",
+            "fullyVowelledTextCandidate": "لَا عَقْلَ كَالتَّدْبِيرِ",
+            "translationCandidate": "There is no intellect like sound planning.",
+            "printedNumberCandidate": 20,
+            "sourcePdfPage": 42,
+            "review": {
+              "visualTranscription": "checked",
+              "printedHarakat": "checked",
+              "addedVowelization": "checked",
+              "translation": "checked",
+              "printedAttribution": "checked"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

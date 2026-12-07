@@ -1,0 +1,412 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 28,
+    "sourceType": "image-only Arabic content",
+    "status": "review-only; not imported by the website",
+    "note": "All 23 Arabic lines and attributions were compared with enlarged PDF page images. Printed punctuation and the final line’s harakat are retained in sourceTextCandidate; the first 22 lines are unvowelled in print. Separate fully vowelled forms and English meanings were reviewed as learning aids. The page prints markers 4 and 5; assignment of the unnumbered later statements remains unresolved."
+  },
+  "section": "Continuation, heading not visible on this page",
+  "entries": [
+    {
+      "visualOrder": 1,
+      "printedNumber": 4,
+      "sourceTextCandidate": "طلب العلم فريضة على كل مسلم",
+      "sourceAttributionCandidate": "البيهقي وابن ماجة",
+      "fullyVowelledTextCandidate": "طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ.",
+      "translationCandidate": "Seeking knowledge is an obligation for every Muslim.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      },
+      "exerciseNumberCandidate": 89,
+      "reviewNote": "Attribution spelling checked against the page image: the printed form ends in ة."
+    },
+    {
+      "visualOrder": 2,
+      "printedNumber": 5,
+      "sourceTextCandidate": "مطل الغني ظلم",
+      "sourceAttributionCandidate": "رواه الشيخان",
+      "fullyVowelledTextCandidate": "مَطْلُ الْغَنِيِّ ظُلْمٌ.",
+      "translationCandidate": "A solvent debtor’s delay in paying what is due is wrongdoing.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      },
+      "printedNumberReviewNote": "Tentatively read as printed item 5: the ٥ marker is spatially above this line and aligned with its right margin. Verify layout association against the PDF page.",
+      "exerciseNumberCandidate": 89
+    },
+    {
+      "visualOrder": 3,
+      "printedNumber": null,
+      "sourceTextCandidate": "الغيبة أشد من الزنا.",
+      "sourceAttributionCandidate": "رواه البيهقي",
+      "fullyVowelledTextCandidate": "الْغِيبَةُ أَشَدُّ مِنَ الزِّنَا.",
+      "translationCandidate": "Backbiting is more grievous than adultery.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      }
+    },
+    {
+      "visualOrder": 4,
+      "printedNumber": null,
+      "sourceTextCandidate": "أصدق الرؤيا بالأسحار.",
+      "sourceAttributionCandidate": "رواه الترمذي",
+      "fullyVowelledTextCandidate": "أَصْدَقُ الرُّؤْيَا بِالْأَسْحَارِ.",
+      "translationCandidate": "The truest dreams are those seen in the final part of the night.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      }
+    },
+    {
+      "visualOrder": 5,
+      "printedNumber": null,
+      "sourceTextCandidate": "التودد إلى الناس نصف العقل.",
+      "sourceAttributionCandidate": "رواه البيهقي",
+      "fullyVowelledTextCandidate": "التَّوَدُّدُ إِلَى النَّاسِ نِصْفُ الْعَقْلِ.",
+      "translationCandidate": "Cultivating affection with people is half of good sense.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      }
+    },
+    {
+      "visualOrder": 6,
+      "printedNumber": null,
+      "sourceTextCandidate": "اليد العليا خير من اليد السفلى.",
+      "sourceAttributionCandidate": "البخاري ومسلم",
+      "fullyVowelledTextCandidate": "الْيَدُ الْعُلْيَا خَيْرٌ مِنَ الْيَدِ السُّفْلَى.",
+      "translationCandidate": "The giving hand is better than the receiving hand.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      }
+    },
+    {
+      "visualOrder": 7,
+      "printedNumber": null,
+      "sourceTextCandidate": "التائب من الذنب كمن لا ذنب له.",
+      "sourceAttributionCandidate": "رواه ابن ماجة",
+      "fullyVowelledTextCandidate": "التَّائِبُ مِنَ الذَّنْبِ كَمَنْ لَا ذَنْبَ لَهُ.",
+      "translationCandidate": "One who repents of a sin is like one who has no sin.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      },
+      "reviewNote": "Attribution spelling checked against the page image: the printed form ends in ة."
+    },
+    {
+      "visualOrder": 8,
+      "printedNumber": null,
+      "sourceTextCandidate": "السواك مطهرة للفم ومرضاة للرب.",
+      "sourceAttributionCandidate": "رواه البيهقي",
+      "fullyVowelledTextCandidate": "السِّوَاكُ مَطْهَرَةٌ لِلْفَمِ وَمَرْضَاةٌ لِلرَّبِّ.",
+      "translationCandidate": "The siwak cleanses the mouth and pleases the Lord.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      }
+    },
+    {
+      "visualOrder": 9,
+      "printedNumber": null,
+      "sourceTextCandidate": "الاقتصاد في النفقة نصف المعيشة.",
+      "sourceAttributionCandidate": "رواه البيهقي",
+      "fullyVowelledTextCandidate": "الِاقْتِصَادُ فِي النَّفَقَةِ نِصْفُ الْمَعِيشَةِ.",
+      "translationCandidate": "Moderation in spending is half of one’s livelihood.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      }
+    },
+    {
+      "visualOrder": 10,
+      "printedNumber": null,
+      "sourceTextCandidate": "إن أولى الناس بالله من بدأ بالسلام.",
+      "sourceAttributionCandidate": "الترمذي",
+      "fullyVowelledTextCandidate": "إِنَّ أَوْلَى النَّاسِ بِاللَّهِ مَنْ بَدَأَ بِالسَّلَامِ.",
+      "translationCandidate": "The people closest to Allah are those who begin with the greeting of peace.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      }
+    },
+    {
+      "visualOrder": 11,
+      "printedNumber": null,
+      "sourceTextCandidate": "لا طاعة لمخلوق في معصية الخالق",
+      "sourceAttributionCandidate": "رواه في شرح السنة",
+      "fullyVowelledTextCandidate": "لَا طَاعَةَ لِمَخْلُوقٍ فِي مَعْصِيَةِ الْخَالِقِ.",
+      "translationCandidate": "There is no obedience to a created being in disobedience to the Creator.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      }
+    },
+    {
+      "visualOrder": 12,
+      "printedNumber": null,
+      "sourceTextCandidate": "ليس شيء أكرم على الله من الدعاء.",
+      "sourceAttributionCandidate": "رواه الترمذي",
+      "fullyVowelledTextCandidate": "لَيْسَ شَيْءٌ أَكْرَمَ عَلَى اللَّهِ مِنَ الدُّعَاءِ.",
+      "translationCandidate": "Nothing is more honored in Allah’s sight than supplication.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      }
+    },
+    {
+      "visualOrder": 13,
+      "printedNumber": null,
+      "sourceTextCandidate": "طلب كسب الحلال فريضة بعد الفريضة.",
+      "sourceAttributionCandidate": "البيهقي",
+      "fullyVowelledTextCandidate": "طَلَبُ كَسْبِ الْحَلَالِ فَرِيضَةٌ بَعْدَ الْفَرِيضَةِ.",
+      "translationCandidate": "Seeking lawful earnings is an obligation after the [prayer] obligation.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Bracketed [prayer] is an explanatory addition; the printed Arabic literally says “after the obligation.”"
+    },
+    {
+      "visualOrder": 14,
+      "printedNumber": null,
+      "sourceTextCandidate": "ولا ورع كالكف",
+      "sourceAttributionCandidate": "البيهقي",
+      "fullyVowelledTextCandidate": "وَلَا وَرَعَ كَالْكَفِّ.",
+      "translationCandidate": "There is no piety like refraining [from what is forbidden].",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      }
+    },
+    {
+      "visualOrder": 15,
+      "printedNumber": null,
+      "sourceTextCandidate": "ولا حسب كحسن الخلق",
+      "sourceAttributionCandidate": "البيهقي",
+      "fullyVowelledTextCandidate": "وَلَا حَسَبَ كَحُسْنِ الْخُلُقِ.",
+      "translationCandidate": "There is no nobility like good character.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      }
+    },
+    {
+      "visualOrder": 16,
+      "printedNumber": null,
+      "sourceTextCandidate": "إن أسرع الدعاء إجابة دعوة غائب لغائب.",
+      "sourceAttributionCandidate": "الترمذي",
+      "fullyVowelledTextCandidate": "إِنَّ أَسْرَعَ الدُّعَاءِ إِجَابَةً دَعْوَةُ غَائِبٍ لِغَائِبٍ.",
+      "translationCandidate": "The supplication most quickly answered is that of one absent person for another.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      }
+    },
+    {
+      "visualOrder": 17,
+      "printedNumber": null,
+      "sourceTextCandidate": "فقيه واحد أشد على الشيطان من ألف عابد.",
+      "sourceAttributionCandidate": "الترمذي",
+      "fullyVowelledTextCandidate": "فَقِيهٌ وَاحِدٌ أَشَدُّ عَلَى الشَّيْطَانِ مِنْ أَلْفِ عَابِدٍ.",
+      "translationCandidate": "One scholar of Islamic law is more formidable to Satan than a thousand worshippers.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      }
+    },
+    {
+      "visualOrder": 18,
+      "printedNumber": null,
+      "sourceTextCandidate": "كل بني آدم خطاء، وخير الخطائين التوابون.",
+      "sourceAttributionCandidate": "الترمذي",
+      "fullyVowelledTextCandidate": "كُلُّ بَنِي آدَمَ خَطَّاءٌ، وَخَيْرُ الْخَطَّائِينَ التَّوَّابُونَ.",
+      "translationCandidate": "Every child of Adam is prone to err, and the best of those who err are those who repent.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      }
+    },
+    {
+      "visualOrder": 19,
+      "printedNumber": null,
+      "sourceTextCandidate": "البينة على المدعي واليمين على المدعى عليه.",
+      "sourceAttributionCandidate": "الترمذي",
+      "fullyVowelledTextCandidate": "الْبَيِّنَةُ عَلَى الْمُدَّعِي، وَالْيَمِينُ عَلَى الْمُدَّعَى عَلَيْهِ.",
+      "translationCandidate": "Proof is the claimant’s responsibility, and the oath is upon the defendant.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      }
+    },
+    {
+      "visualOrder": 20,
+      "printedNumber": null,
+      "sourceTextCandidate": "ليس الغنى عن كثرة العرض ولكن الغنى غنى النفس",
+      "sourceAttributionCandidate": null,
+      "fullyVowelledTextCandidate": "لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ، وَلَكِنَّ الْغِنَى غِنَى النَّفْسِ.",
+      "translationCandidate": "Wealth is not having abundant possessions; true wealth is richness of the soul.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      }
+    },
+    {
+      "visualOrder": 21,
+      "printedNumber": null,
+      "sourceTextCandidate": "حق كبير الإخوة على صغيرهم، حق الوالد على ولده.",
+      "sourceAttributionCandidate": "البيهقي",
+      "fullyVowelledTextCandidate": "حَقُّ كَبِيرِ الْإِخْوَةِ عَلَى صَغِيرِهِمْ، حَقُّ الْوَالِدِ عَلَى وَلَدِهِ.",
+      "translationCandidate": "The older sibling’s right over younger siblings is the right of a parent over their child.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      },
+      "reviewNote": "Corrected against the page image: the printed phrase is حق الوالد, without an initial كاف.",
+      "translationReviewNote": "The source has two juxtaposed rights and no printed كاف; the translation preserves that phrasing."
+    },
+    {
+      "visualOrder": 22,
+      "printedNumber": null,
+      "sourceTextCandidate": "أفضل الذكر لا إله إلا الله وأفضل الدعاء الحمد لله",
+      "sourceAttributionCandidate": "الترمذي",
+      "fullyVowelledTextCandidate": "أَفْضَلُ الذِّكْرِ لَا إِلَهَ إِلَّا اللَّهُ، وَأَفْضَلُ الدُّعَاءِ الْحَمْدُ لِلَّهِ.",
+      "translationCandidate": "The best remembrance is “There is no god but Allah,” and the best supplication is “Praise belongs to Allah.”",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      }
+    },
+    {
+      "visualOrder": 23,
+      "printedNumber": null,
+      "sourceTextCandidate": "أَلَا كُلُّكُمْ رَاعٍ، وَكُلُّكُمْ مَسْئُولٌ عَنْ رَعِيَّتِهِ.",
+      "sourceAttributionCandidate": "رواه الشيخان والحديث طويل",
+      "fullyVowelledTextCandidate": "أَلَا كُلُّكُمْ رَاعٍ، وَكُلُّكُمْ مَسْئُولٌ عَنْ رَعِيَّتِهِ.",
+      "translationCandidate": "Each of you is a caretaker, and each of you is responsible for those in your care.",
+      "sourcePdfPage": 28,
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "exerciseAssignment": "pending-layout-review",
+        "wordingAndAttribution": "checked",
+        "printedHarakat": "checked"
+      },
+      "reviewNote": "Printed vowel marks and the final period were transcribed from the enlarged page image."
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 3,
+    "sourceTextStatus": "page-image-checked; exact printed marks checked where listed and explicitly pending on four Exercise 3 lines",
+    "fullyVowelledTextStatus": "candidate-vowelization-checked-against-the-page-3-sentence-and-prefix-lessons",
+    "translationStatus": "English-candidate-translations-reviewed; generated Arabic-answer prompts marked separately",
+    "note": "Review-only draft. Exercise 1 and Exercises 3 and 5 preserve observed printed harakat in sourceTextCandidate; Exercise 3 items 1–4 still need a final mark-by-mark source pass. Exercises 2, 4, and 6 are English prompts with separately reviewed Arabic response candidates. Nothing is loaded into public study content."
+  },
+  "exercises": [
+    {
+      "number": 1,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "الرّبّ عَليم",
+          "fullyVowelledCandidate": "الرَّبُّ عَلِيمٌ",
+          "translationCandidate": "The Lord is All-Knowing.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 3 at high resolution and the positioned PDF glyph layer. The source retains only the printed marks; added learning vowels remain in fullyVowelledCandidate."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "الرّجُل صالِح",
+          "fullyVowelledCandidate": "الرَّجُلُ صَالِحٌ",
+          "translationCandidate": "The man is righteous.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 3 at high resolution and the positioned PDF glyph layer. The source retains only the printed marks; added learning vowels remain in fullyVowelledCandidate."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "العَدُوّ ظالم",
+          "fullyVowelledCandidate": "الْعَدُوُّ ظَالِمٌ",
+          "translationCandidate": "The enemy is unjust.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 3 at high resolution and the positioned PDF glyph layer. The source retains only the printed marks; added learning vowels remain in fullyVowelledCandidate."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "الرّسول صادق",
+          "fullyVowelledCandidate": "الرَّسُولُ صَادِقٌ",
+          "translationCandidate": "The Messenger is truthful.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 3 at high resolution and the positioned PDF glyph layer. The source retains only the printed marks; added learning vowels remain in fullyVowelledCandidate."
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "The path is straight.",
+          "arabicAnswerCandidate": "الطَّرِيقُ مُسْتَقِيمٌ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response is a newly prepared answer, not text printed in the workbook."
+          }
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "The angel is trustworthy.",
+          "arabicAnswerCandidate": "الْمَلَكُ أَمِينٌ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response is a newly prepared answer, not text printed in the workbook."
+          }
+        },
+        {
+          "number": 3,
+          "sourcePrompt": "Halal is clear.",
+          "arabicAnswerCandidate": "الْحَلَالُ بَيِّنٌ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response is a newly prepared answer, not text printed in the workbook."
+          }
+        },
+        {
+          "number": 4,
+          "sourcePrompt": "The throne is great.",
+          "arabicAnswerCandidate": "الْعَرْشُ عَظِيمٌ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response is a newly prepared answer, not text printed in the workbook."
+          }
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "كَانَ الْمَطَرُ كَثِيرًا",
+          "fullyVowelledCandidate": "كَانَ الْمَطَرُ كَثِيرًا",
+          "translationCandidate": "The rain was heavy.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared mark by mark with enlarged PDF page 3. The printed line is fully vowelled; the printed transcription and learning form match."
+          },
+          "printedTextCandidate": "كَانَ الْمَطَرُ كَثِيرًا"
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "كَانَ الشَّيْخُ شَابًّا",
+          "fullyVowelledCandidate": "كَانَ الشَّيْخُ شَابًّا",
+          "translationCandidate": "The sheikh was young.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared mark by mark with enlarged PDF page 3. The printed line is fully vowelled; the printed transcription and learning form match."
+          },
+          "printedTextCandidate": "كَانَ الشَّيْخُ شَابًّا"
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "كَانَتِ الْقَرْيَةُ صَغِيرَةٌ",
+          "fullyVowelledCandidate": "كَانَتِ الْقَرْيَةُ صَغِيرَةٌ",
+          "translationCandidate": "The village was small.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared mark by mark with enlarged PDF page 3. The printed line is fully vowelled; the printed transcription and learning form match."
+          },
+          "printedTextCandidate": "كَانَتِ الْقَرْيَةُ صَغِيرَةٌ"
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "لَيْسَ الصَّنَمُ إِلَهًا",
+          "fullyVowelledCandidate": "لَيْسَ الصَّنَمُ إِلَهًا",
+          "translationCandidate": "The idol is not a god.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared mark by mark with enlarged PDF page 3. The printed line is fully vowelled; the printed transcription and learning form match."
+          },
+          "printedTextCandidate": "لَيْسَ الصَّنَمُ إِلَهًا"
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "ليس الموت بعيدا",
+          "fullyVowelledCandidate": "لَيْسَ الْمَوْتُ بَعِيدًا.",
+          "translationCandidate": "Death is not far away.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 3 image and extracted glyph layer. Item 5 is unmarked in print; item 6 preserves the printed partial marks in الْمُؤْمِن and كاذِبًا."
+          }
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "ما الْمُؤْمِن كاذِبًا",
+          "fullyVowelledCandidate": "مَا الْمُؤْمِنُ كَاذِبًا.",
+          "translationCandidate": "The believer is not a liar.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 3 image and extracted glyph layer. Item 5 is unmarked in print; item 6 preserves the printed partial marks in الْمُؤْمِن and كاذِبًا."
+          }
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "The promise was true.",
+          "arabicAnswerCandidate": "كَانَ الْوَعْدُ صَادِقًا.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response is a newly prepared answer, not text printed in the workbook."
+          }
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "The sustenance was pure.",
+          "arabicAnswerCandidate": "كَانَ الرِّزْقُ خَالِصًا.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response is a newly prepared answer, not text printed in the workbook."
+          }
+        },
+        {
+          "number": 3,
+          "sourcePrompt": "Nooh (AS) was a prophet.",
+          "arabicAnswerCandidate": "كَانَ نُوحٌ نَبِيًّا.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response is a newly prepared answer, not text printed in the workbook."
+          }
+        },
+        {
+          "number": 4,
+          "sourcePrompt": "The day is not long.",
+          "arabicAnswerCandidate": "لَيْسَ الْيَوْمُ طَوِيلًا.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response is a newly prepared answer, not text printed in the workbook."
+          }
+        },
+        {
+          "number": 5,
+          "sourcePrompt": "The house is not big.",
+          "arabicAnswerCandidate": "لَيْسَ الْبَيْتُ كَبِيرًا.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response is a newly prepared answer, not text printed in the workbook."
+          }
+        },
+        {
+          "number": 6,
+          "sourcePrompt": "The water is not pure.",
+          "arabicAnswerCandidate": "لَيْسَ الْمَاءُ خَالِصًا.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response is a newly prepared answer, not text printed in the workbook."
+          }
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "إنّ العذاب شديد",
+          "fullyVowelledCandidate": "إِنَّ الْعَذَابَ شَدِيدٌ.",
+          "translationCandidate": "Indeed, the punishment is severe.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 3 image and the positioned text layer. Only the shadda, sukun, kasra, and fatha marks visible in print are included here; the separate learning form supplies full case endings."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "إنّ الصّنم ضَعيف",
+          "fullyVowelledCandidate": "إِنَّ الصَّنَمَ ضَعِيفٌ.",
+          "translationCandidate": "Indeed, the idol is weak.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 3 image and the positioned text layer. Only the shadda, sukun, kasra, and fatha marks visible in print are included here; the separate learning form supplies full case endings."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "إنّ الْجنّة جَميلة",
+          "fullyVowelledCandidate": "إِنَّ الْجَنَّةَ جَمِيلَةٌ.",
+          "translationCandidate": "Indeed, Paradise is beautiful.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 3 image and the positioned text layer. Only the shadda, sukun, kasra, and fatha marks visible in print are included here; the separate learning form supplies full case endings."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "إنّ الطّعام طَيّب",
+          "fullyVowelledCandidate": "إِنَّ الطَّعَامَ طَيِّبٌ.",
+          "translationCandidate": "Indeed, the food is good.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 3 image and the positioned text layer. Only the shadda, sukun, kasra, and fatha marks visible in print are included here; the separate learning form supplies full case endings."
+          }
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "Indeed, death is close.",
+          "arabicAnswerCandidate": "إِنَّ الْمَوْتَ قَرِيبٌ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response is a newly prepared answer, not text printed in the workbook."
+          }
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "Indeed, life is a blessing.",
+          "arabicAnswerCandidate": "إِنَّ الْحَيَاةَ نِعْمَةٌ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response is a newly prepared answer, not text printed in the workbook."
+          }
+        },
+        {
+          "number": 3,
+          "sourcePrompt": "Indeed, knowledge is beneficial.",
+          "arabicAnswerCandidate": "إِنَّ الْعِلْمَ نَافِعٌ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response is a newly prepared answer, not text printed in the workbook."
+          }
+        },
+        {
+          "number": 4,
+          "sourcePrompt": "Indeed, Allah is forgiving and merciful.",
+          "arabicAnswerCandidate": "إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response is a newly prepared answer, not text printed in the workbook."
+          }
+        }
+      ]
+    }
+  ]
+}

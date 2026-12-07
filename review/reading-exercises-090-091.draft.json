@@ -1,0 +1,378 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPages": [
+      30,
+      31
+    ],
+    "sourceTextStatus": "page-image-checked for Exercises 90–91",
+    "fullyVowelledTextStatus": "normalized candidates reviewed; one teacher proofreading pass still recommended",
+    "translationStatus": "reviewed candidates",
+    "note": "Review-only transcription candidates. Exercises 90–91 were compared directly with enlarged PDF page images on 2026-12-07. Exact printed forms, fully vowelled learning forms, and translations are separate fields. The Quran citation on Exercise 91 is research metadata, not printed attribution. Printed hadith labels have not been independently authenticated. These drafts are not imported by the website."
+  },
+  "unit": "Unit 4 — Indirectly Nested Sentences",
+  "exercises": [
+    {
+      "number": 90,
+      "title": "Exercise 90",
+      "direction": "Translate the following into English.",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "إذا قضى الله لعبد أن يموت بأرض جعل له إليها حاجة. [رواه الترمذي]",
+          "translationCandidate": "When Allah decrees that a servant is to die in a land, He creates a need for him there.",
+          "fullyVowelledTextCandidate": "إِذَا قَضَى اللَّهُ لِعَبْدٍ أَنْ يَمُوتَ بِأَرْضٍ جَعَلَ لَهُ إِلَيْهَا حَاجَةً.",
+          "printedTextCandidate": "إذا قضى الله لعبدٍ أن يموت بأرضٍ جعل له إليها حاجة. [رواه الترمذي]",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "reviewNote": "Source wording and visible marks checked against the page image. Printed text is kept separate from the fully vowelled learning form."
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ [البخاري]",
+          "translationCandidate": "The best of you are those who learn the Qur’an and teach it.",
+          "fullyVowelledTextCandidate": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ.",
+          "printedTextCandidate": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ [البخاري]",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "reviewNote": "Source wording and visible marks checked against the page image. Printed text is kept separate from the fully vowelled learning form."
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "لَا تَأْذَنُوا لِمَنْ لَمْ يَبْدَأْ بِالسَّلَامِ. [البيهقي]",
+          "translationCandidate": "Do not admit anyone who has not begun with the greeting of peace.",
+          "fullyVowelledTextCandidate": "لَا تَأْذَنُوا لِمَنْ لَمْ يَبْدَأْ بِالسَّلَامِ.",
+          "printedTextCandidate": "لَا تَأْذَنُوا لِمَنْ لَمْ يَبْدَأْ بِالسَّلَامِ. [البيهقي]",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "reviewNote": "Source wording and visible marks checked against the page image. Printed text is kept separate from the fully vowelled learning form."
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "لا يحلُّ لِمُسْلِم أن يروّع مُسلماً. [أبو داود]",
+          "translationCandidate": "It is not permissible for a Muslim to frighten another Muslim.",
+          "fullyVowelledTextCandidate": "لَا يَحِلُّ لِمُسْلِمٍ أَنْ يُرَوِّعَ مُسْلِمًا.",
+          "printedTextCandidate": "لا يحلُّ لِمُسْلِم أن يروّع مُسلماً. [أبو داود]",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "reviewNote": "Source wording and visible marks checked against the page image. Printed text is kept separate from the fully vowelled learning form."
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "أفضل الصدقة أن تشبع كبداً جائعاً. [البيهقي]",
+          "translationCandidate": "The best charity is to satisfy the hunger of a hungry person.",
+          "fullyVowelledTextCandidate": "أَفْضَلُ الصَّدَقَةِ أَنْ تُشْبِعَ كَبِدًا جَائِعًا.",
+          "printedTextCandidate": "أفضل الصدقة أن تشبع كبداً جائعاً. [البيهقي]",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "reviewNote": "Source wording and visible marks checked against the page image. Printed text is kept separate from the fully vowelled learning form."
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "أعطوا الأجير أجره قبل أن يجف عرقه. [ابن ماجه]",
+          "translationCandidate": "Give the worker his wages before his sweat dries.",
+          "fullyVowelledTextCandidate": "أَعْطُوا الْأَجِيرَ أَجْرَهُ قَبْلَ أَنْ يَجِفَّ عَرَقُهُ.",
+          "printedTextCandidate": "أعطوا الأجير أجره قبل أن يجف عرقه. [ابن ماجه]",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          }
+        },
+        {
+          "number": 7,
+          "sourceTextCandidate": "إن النفس لن تموت حتى تستكمل رزقها. [رواه في شرح السنة]",
+          "translationCandidate": "A soul will not die until it has received its full provision.",
+          "fullyVowelledTextCandidate": "إِنَّ نَفْسًا لَنْ تَمُوتَ حَتَّى تَسْتَكْمِلَ رِزْقَهَا.",
+          "printedTextCandidate": "إن نفسا لن تموت حتى تستكمل رزقها. [رواه في شرح السنة]",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          }
+        },
+        {
+          "number": 8,
+          "sourceTextCandidate": "إن الرزق ليطلب العبد كما يطلبه أجله. [أبو نعيم]",
+          "translationCandidate": "Provision seeks a person just as that person’s appointed time seeks him.",
+          "fullyVowelledTextCandidate": "إِنَّ الرِّزْقَ لَيَطْلُبُ الْعَبْدَ كَمَا يَطْلُبُهُ أَجَلُهُ.",
+          "printedTextCandidate": "إن الرزق ليطلب العبد كما يطلبه أجله. [أبو نعيم]",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          }
+        },
+        {
+          "number": 9,
+          "sourceTextCandidate": "مِنْ حُسْنِ إِسْلَامِ الْمَرْءِ تَرْكُهُ مَا لَا يَعْنِيهِ [مالك]",
+          "translationCandidate": "Part of a person’s excellence in Islam is leaving what does not concern them.",
+          "fullyVowelledTextCandidate": "مِنْ حُسْنِ إِسْلَامِ الْمَرْءِ تَرْكُهُ مَا لَا يَعْنِيهِ.",
+          "printedTextCandidate": "مِنْ حُسْنِ إِسْلَامِ الْمَرْءِ تَرْكُهُ مَا لَا يَعْنِيهِ [مالك]",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "reviewNote": "Source wording and visible marks checked against the page image. Printed text is kept separate from the fully vowelled learning form."
+        },
+        {
+          "number": 10,
+          "sourceTextCandidate": "إن من المعروف أن تلقى أخاك بوجه طلق. [رواه أحمد والترمذي]",
+          "translationCandidate": "It is an act of kindness to meet your brother with a cheerful face.",
+          "fullyVowelledTextCandidate": "إِنَّ مِنَ الْمَعْرُوفِ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ.",
+          "printedTextCandidate": "إن من المعروف أن تلقى أخاك بوجه طلق. [رواه أحمد والترمذي]",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          }
+        },
+        {
+          "number": 11,
+          "sourceTextCandidate": "الغناء ينبت النفاق في القلب كما ينبت الماء الزرع. [رواه البيهقي]",
+          "translationCandidate": "Singing causes hypocrisy to grow in the heart just as water makes crops grow.",
+          "fullyVowelledTextCandidate": "الْغِنَاءُ يُنْبِتُ النِّفَاقَ فِي الْقَلْبِ كَمَا يُنْبِتُ الْمَاءُ الزَّرْعَ.",
+          "printedTextCandidate": "الغناء ينبت النفاق في القلب كما ينبت الماء الزرع [رواه البيهقي]",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          }
+        },
+        {
+          "number": 12,
+          "sourceTextCandidate": "لا يؤمن أحدكم حتى يكون هواه تبعاً لما جئت به. [رواه البخاري]",
+          "translationCandidate": "None of you truly believes until his inclination follows what I have brought.",
+          "fullyVowelledTextCandidate": "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يَكُونَ هَوَاهُ تَبَعًا لِمَا جِئْتُ بِهِ.",
+          "printedTextCandidate": "لا يؤمن أحدكم حتى يكون هواه تبعاً لما جئت به. [رواه البخاري]",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          }
+        },
+        {
+          "number": 13,
+          "sourceTextCandidate": "إن الغضب ليفسد الإيمان كما يفسد الصبر العسل. [البيهقي]",
+          "translationCandidate": "Anger spoils faith just as aloe spoils honey.",
+          "fullyVowelledTextCandidate": "إِنَّ الْغَضَبَ لَيُفْسِدُ الْإِيمَانَ كَمَا يُفْسِدُ الصَّبْرُ الْعَسَلَ.",
+          "printedTextCandidate": "إن الغضب ليفسد الإيمان كما يفسد الصبر العسل [البيهقي]",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          }
+        },
+        {
+          "number": 14,
+          "sourceTextCandidate": "إن من أشراط الساعة أن يتباهى الناس في المساجد. [أبو داود]",
+          "translationCandidate": "Among the signs of the Hour is that people boast to one another in mosques.",
+          "fullyVowelledTextCandidate": "إِنَّ مِنْ أَشْرَاطِ السَّاعَةِ أَنْ يَتَبَاهَى النَّاسُ فِي الْمَسَاجِدِ.",
+          "printedTextCandidate": "إن من أشراط الساعة أن يتباهى الناس في المساجد. [أبو داود]",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          }
+        },
+        {
+          "number": 15,
+          "sourceTextCandidate": "الخلق عيال الله، فأحب الخلق إلى الله من أحسن إلى عياله. [رواه البيهقي]",
+          "translationCandidate": "All people are dependents of Allah; the most beloved of people to Allah are those who are best to His dependents.",
+          "fullyVowelledTextCandidate": "الْخَلْقُ عِيَالُ اللَّهِ، فَأَحَبُّ الْخَلْقِ إِلَى اللَّهِ مَنْ أَحْسَنَ إِلَى عِيَالِهِ.",
+          "printedTextCandidate": "الخلق عيال الله، فأحب الخلق إلى الله من أحسن إلى عياله. [رواه البيهقي]",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          }
+        },
+        {
+          "number": 16,
+          "sourceTextCandidate": "البر حسن الخلق، والإثم ما حاك في صدرك، وكرهت أن يطلع عليه الناس. [رواه مسلم]",
+          "translationCandidate": "Righteousness is good character, and sin is what troubles your heart and what you would dislike people seeing.",
+          "fullyVowelledTextCandidate": "الْبِرُّ حُسْنُ الْخُلُقِ، وَالْإِثْمُ مَا حَاكَ فِي صَدْرِكَ، وَكَرِهْتَ أَنْ يَطَّلِعَ عَلَيْهِ النَّاسُ.",
+          "printedTextCandidate": "البر حسن الخلق، والإثم ما حاك في صدرك، وكرهت أن يطلع عليه الناس. [رواه مسلم]",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          }
+        },
+        {
+          "number": 17,
+          "sourceTextCandidate": "لا يؤمن أحدكم حتى أكون أحبَّ إليه من والديه، وولديه، والناس أجمعين. [البخاري ومسلم]",
+          "translationCandidate": "None of you truly believes until I am dearer to him than his parents, his children, and all people.",
+          "fullyVowelledTextCandidate": "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدَيْهِ، وَوَلَدَيْهِ، وَالنَّاسِ أَجْمَعِينَ.",
+          "printedTextCandidate": "لا يؤمن أحدكم حتى أكون أحبَّ إليه من والديه، وولديه، والناس أجمعين. [البخاري ومسلم]",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "reviewNote": "Source wording and visible marks checked against the page image. Printed text is kept separate from the fully vowelled learning form."
+        },
+        {
+          "number": 18,
+          "sourceTextCandidate": "لا يحلُّ لمسلم أن يهجر أخاه فوق ثلاث، فمن هجر فوق ثلاث فمات، دخل النار. [رواه أحمد وأبو داود]",
+          "translationCandidate": "It is not permissible for a Muslim to shun his brother for more than three days. Whoever shuns him for more than three days and then dies enters the Fire.",
+          "fullyVowelledTextCandidate": "لَا يَحِلُّ لِمُسْلِمٍ أَنْ يَهْجُرَ أَخَاهُ فَوْقَ ثَلَاثٍ، فَمَنْ هَجَرَ فَوْقَ ثَلَاثٍ فَمَاتَ، دَخَلَ النَّارَ.",
+          "printedTextCandidate": "لا يحلُّ لمسلم أن يهجر أخاه فوق ثلاث، فمن هجر فوق ثلاث فمات، دخل النار. [رواه أحمد وأبو داود]",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "reviewNote": "Source wording and visible marks checked against the page image. Printed text is kept separate from the fully vowelled learning form."
+        },
+        {
+          "number": 19,
+          "sourceTextCandidate": "المسلم من سلم المسلمون من لسانه ويده، والمؤمن من أمنه الناس على دمائهم وأموالهم، والمجاهد من جاهد نفسه في طاعة الله، والمهاجر من هجر الخطايا والذنوب.",
+          "translationCandidate": "A Muslim is one from whose tongue and hand Muslims are safe; a believer is one whom people trust regarding their blood and property; a struggler is one who strives against himself in obedience to Allah; and an emigrant is one who abandons sins and wrongdoing.",
+          "fullyVowelledTextCandidate": "الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ، وَالْمُؤْمِنُ مَنْ أَمِنَهُ النَّاسُ عَلَى دِمَائِهِمْ وَأَمْوَالِهِمْ، وَالْمُجَاهِدُ مَنْ جَاهَدَ نَفْسَهُ فِي طَاعَةِ اللَّهِ، وَالْمُهَاجِرُ مَنْ هَجَرَ الْخَطَايَا وَالذُّنُوبَ.",
+          "printedTextCandidate": "المسلم من سلم المسلمون من لسانه ويده، والمؤمن من أمنه الناس على دمائهم وأموالهم، والمجاهد من جاهد نفسه في طاعة الله، والمهاجر من هجر الخطايا والذنوب.",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          }
+        },
+        {
+          "number": 20,
+          "sourceTextCandidate": "«إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ، وَإِنَّ الرَّجُلَ لَيَصْدُقُ حَتَّى يَكُونَ صِدِّيقًا، وَإِنَّ الْكَذِبَ يَهْدِي إِلَى الْفُجُورِ، وَإِنَّ الْفُجُورَ يَهْدِي إِلَى النَّارِ، وَإِنَّ الرَّجُلَ لَيَكْذِبُ حَتَّى يُكْتَبَ عِنْدَ اللَّهِ كَذَّابًا» [البخاري]",
+          "translationCandidate": "Truthfulness leads to righteousness, and righteousness leads to Paradise. A person continues to tell the truth until he is recorded as truthful. Lying leads to wickedness, and wickedness leads to the Fire. A person continues to lie until he is recorded with Allah as a liar.",
+          "fullyVowelledTextCandidate": "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ، وَإِنَّ الرَّجُلَ لَيَصْدُقُ حَتَّى يَكُونَ صِدِّيقًا، وَإِنَّ الْكَذِبَ يَهْدِي إِلَى الْفُجُورِ، وَإِنَّ الْفُجُورَ يَهْدِي إِلَى النَّارِ، وَإِنَّ الرَّجُلَ لَيَكْذِبُ حَتَّى يُكْتَبَ عِنْدَ اللَّهِ كَذَّابًا.",
+          "printedTextCandidate": "«إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ، وَإِنَّ الرَّجُلَ لَيَصْدُقُ حَتَّى يَكُونَ صِدِّيقًا، وَإِنَّ الْكَذِبَ يَهْدِي إِلَى الْفُجُورِ، وَإِنَّ الْفُجُورَ يَهْدِي إِلَى النَّارِ، وَإِنَّ الرَّجُلَ لَيَكْذِبُ حَتَّى يُكْتَبَ عِنْدَ اللَّهِ كَذَّابًا» [البخاري]",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "reviewNote": "Source wording and visible marks checked against the page image. Printed text is kept separate from the fully vowelled learning form."
+        },
+        {
+          "number": 21,
+          "sourceTextCandidate": "«الْمَرْءُ مَعَ مَنْ أَحَبَّ»",
+          "translationCandidate": "A person is with the one he loves.",
+          "fullyVowelledTextCandidate": "الْمَرْءُ مَعَ مَنْ أَحَبَّ.",
+          "printedTextCandidate": "«الْمَرْءُ مَعَ مَنْ أَحَبَّ»",
+          "printedVowelizationObservation": "Checked against enlarged page image; see printedTextCandidate for the marks actually present.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "reviewNote": "Source wording and visible marks checked against the page image. Printed text is kept separate from the fully vowelled learning form."
+        }
+      ],
+      "sourcePdfPage": [
+        30,
+        31
+      ],
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Exercise 90 spans PDF pages 30–31. Items 18–21 are on page 31. Printed source labels are transcribed from the workbook; hadith attribution/authenticity has not been independently verified."
+      }
+    },
+    {
+      "number": 91,
+      "title": "Exercise 91",
+      "direction": "Translate the following into English.",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "قال إبراهيم رب اجعل هذا البلد آمنا واجنبني وبني أن نعبد الأصنام",
+          "translationCandidate": "Ibrahim said, “My Lord, make this city secure, and keep me and my children away from worshipping idols.”",
+          "sourceNote": "Qur’anic excerpt from Ibrahim 14:35. The workbook begins at قَالَ and omits the verse opening وَإِذْ; retain this excerpt boundary. Quran.com and the Quranic Arabic Corpus were used only to verify verse identity and translation sense.",
+          "fullyVowelledTextCandidate": "قَالَ إِبْرَاهِيمُ رَبِّ اجْعَلْ هَٰذَا الْبَلَدَ آمِنًا وَاجْنُبْنِي وَبَنِيَّ أَنْ نَعْبُدَ الْأَصْنَامَ",
+          "printedTextCandidate": "قَالَ إِبْرَٰهِيمُ رَبِّ اجْعَلْ هَٰذَا الْبَلَدَ آمِنًا وَاجْنُبْنِي وَبَنِيَّ أَنْ نَعْبُدَ الْأَصْنَامَ",
+          "sourceReferenceCandidate": {
+            "citation": "Qur’an 14:35",
+            "url": "https://quran.com/ibrahim/35"
+          },
+          "printedVowelizationObservation": "The fully marked Qur’anic line was checked against the enlarged PDF page image. Uthmani spelling is retained; ornate markers and the item number are recorded separately.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "printedLayoutCandidate": {
+            "openingMarker": "ornate floral marker",
+            "closingMarker": "ornate floral marker",
+            "printedItemNumber": "(1)",
+            "note": "Layout marks are recorded here rather than represented as uncertain Unicode approximations in the Arabic text."
+          }
+        }
+      ],
+      "sourcePdfPage": 31,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Verse identity was cross-checked with Quran.com/Quranic Arabic Corpus. The page image remains the authority for the excerpt boundary, printed marks, rosettes, and item number."
+      }
+    }
+  ]
+}

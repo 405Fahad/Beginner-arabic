@@ -1,0 +1,357 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPages": [
+      17,
+      18
+    ],
+    "sourceTextStatus": "pending-page-image-proofreading",
+    "fullyVowelledTextStatus": "candidate-needs-grammar-review",
+    "translationStatus": "candidate-needs-review",
+    "note": "Review-only. Exercise 52 contains hadith quotations and attributions requiring authoritative verification. Exercise 55 contains Quran quotations requiring exact orthographic verification."
+  },
+  "unit": "Unit 3 — Conjunction Phrases",
+  "exercises": [
+    {
+      "number": 52,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "الدعاء مخ العبادة",
+          "translationCandidate": "Supplication is the essence of worship.",
+          "sourceAttributionCandidate": "الترمذي",
+          "printedTextCandidate": "الدُّعاء مُخّ الْعِبادة",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 18,
+          "reviewNote": "Printed source label is transcribed from the scan; report identification is tracked separately.",
+          "fullyVowelledTextCandidate": "الدُّعَاءُ مُخُّ الْعِبَادَةِ"
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "إن يسير الرياء شرك",
+          "translationCandidate": "Even a small amount of showing off is shirk.",
+          "sourceAttributionCandidate": "ابن ماجة",
+          "printedTextCandidate": "إِنَّ يَسِيرَ الرِّيَاءِ شِرْكٌ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 18,
+          "reviewNote": "Printed source label is transcribed from the scan; report identification is tracked separately.",
+          "fullyVowelledTextCandidate": "إِنَّ يَسِيرَ الرِّيَاءِ شِرْكٌ"
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "الطهور شطر الإيمان",
+          "translationCandidate": "Purification is half of faith.",
+          "sourceAttributionCandidate": "مسلم",
+          "printedTextCandidate": "الطَّهُورُ شَطْرُ الإيمان",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 18,
+          "reviewNote": "Printed source label is transcribed from the scan; report identification is tracked separately.",
+          "fullyVowelledTextCandidate": "الطُّهُورُ شَطْرُ الْإِيمَانِ"
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "أنزلوا الناس منازلهم",
+          "translationCandidate": "Treat people according to their respective status.",
+          "sourceAttributionCandidate": "أبو داود",
+          "printedTextCandidate": "أَنْزِلُوا النّاسَ مَنازِلَهُمْ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 18,
+          "reviewNote": "Printed source label is transcribed from the scan; report identification is tracked separately.",
+          "fullyVowelledTextCandidate": "أَنْزِلُوا النَّاسَ مَنَازِلَهُمْ"
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "تحفة المؤمن الموت",
+          "translationCandidate": "Death is the believer’s gift.",
+          "sourceAttributionCandidate": "البيهقي",
+          "printedTextCandidate": "تُحْفَةُ الْمُؤْمِنِ الْمَوْتُ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 18,
+          "reviewNote": "Printed source label is transcribed from the scan; report identification is tracked separately.",
+          "fullyVowelledTextCandidate": "تُحْفَةُ الْمُؤْمِنِ الْمَوْتُ"
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "الجرس مزامير الشيطان",
+          "translationCandidate": "The bell is one of Satan’s musical instruments.",
+          "sourceAttributionCandidate": "مسلم",
+          "printedTextCandidate": "الجرس مزامير الشيطان",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 18,
+          "reviewNote": "Printed source label is transcribed from the scan; report identification is tracked separately.",
+          "fullyVowelledTextCandidate": "الْجَرَسُ مَزَامِيرُ الشَّيْطَانِ"
+        },
+        {
+          "number": 7,
+          "sourceTextCandidate": "لا تتخذوا ظهور دوابكم منابر",
+          "translationCandidate": "Do not use the backs of your riding animals as pulpits.",
+          "sourceAttributionCandidate": "أبو داود",
+          "printedTextCandidate": "لَا تَتَّخِذُوا ظُهُورَ دَوَابِّكُمْ مَنَابِرَ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 18,
+          "reviewNote": "Printed source label is transcribed from the scan; report identification is tracked separately.",
+          "fullyVowelledTextCandidate": "لَا تَتَّخِذُوا ظُهُورَ دَوَابِّكُمْ مَنَابِرَ"
+        },
+        {
+          "number": 8,
+          "sourceTextCandidate": "لعن عبد الدينار، ولعن عبد الدرهم",
+          "translationCandidate": "Cursed is the servant of the dinar, and cursed is the servant of the dirham.",
+          "sourceAttributionCandidate": "الترمذي",
+          "printedTextCandidate": "لُعِنَ عبد الدّينار، ولُعِنَ عبد الدّرهم",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 18,
+          "reviewNote": "Printed source label is transcribed from the scan; report identification is tracked separately.",
+          "fullyVowelledTextCandidate": "لُعِنَ عَبْدُ الدِّينَارِ، وَلُعِنَ عَبْدُ الدِّرْهَمِ"
+        },
+        {
+          "number": 9,
+          "sourceTextCandidate": "الخمر جماع الإثم، والنساء حبائل الشيطان",
+          "translationCandidate": "Wine is the source of sin, and women are Satan’s snares.",
+          "sourceAttributionCandidate": "رَزِين",
+          "printedTextCandidate": "الخمر جماع الإثم، والنساء حبائل الشيطان",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 18,
+          "reviewNote": "Printed source label is transcribed from the scan; report identification is tracked separately.",
+          "fullyVowelledTextCandidate": "الْخَمْرُ جِمَاعُ الْإِثْمِ، وَالنِّسَاءُ حَبَائِلُ الشَّيْطَانِ"
+        },
+        {
+          "number": 10,
+          "sourceTextCandidate": "المؤمن مرآة المؤمن، والمؤمن أخو المؤمن، يكف عنه ضيعته، ويحوطه من ورائه",
+          "translationCandidate": "A believer is a mirror to another believer, and a believer is a brother to a believer: he protects his property from loss and safeguards him from behind.",
+          "sourceAttributionCandidate": "الترمذي وأبو داود",
+          "printedTextCandidate": "المؤمن مرآة المؤمن، والمؤمن أخو المؤمن، يكفّ عنه ضيعته، ويحوطه من ورائه",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 18,
+          "reviewNote": "Printed source label is transcribed from the scan; report identification is tracked separately.",
+          "fullyVowelledTextCandidate": "الْمُؤْمِنُ مِرْآةُ الْمُؤْمِنِ، وَالْمُؤْمِنُ أَخُو الْمُؤْمِنِ، يَكُفُّ عَنْهُ ضَيْعَتَهُ، وَيَحُوطُهُ مِنْ وَرَائِهِ"
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "خلق الله السماء والأرض والجبال والأنهار",
+          "translationCandidate": "Allah created the sky, the earth, the mountains, and the rivers.",
+          "printedTextCandidate": "خلَق الله السّماء والأرض والجبال والأنهار",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 18,
+          "fullyVowelledTextCandidate": "خَلَقَ اللَّهُ السَّمَاءَ وَالْأَرْضَ وَالْجِبَالَ وَالْأَنْهَارَ"
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "يعلم معلمو المدرسة ومعلماتها أولاد المسلمين كتاب الله وسنة رسوله ﷺ",
+          "translationCandidate": "The male and female teachers of the school teach the Muslim children the Book of Allah and the Sunnah of His Messenger ﷺ.",
+          "printedTextCandidate": "يُعَلِّم مُعَلِّمو المَدْرَسة ومعلّماتها أولاد المسلمين كتاب الله وسُنّة رسوله ﷺ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 18,
+          "fullyVowelledTextCandidate": "يُعَلِّمُ مُعَلِّمُو الْمَدْرَسَةِ وَمُعَلِّمَاتُهَا أَوْلَادَ الْمُسْلِمِينَ كِتَابَ اللَّهِ وَسُنَّةَ رَسُولِهِ ﷺ"
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "سميت سورة الفاتحة سورة الشفاء وأم القرآن وسورة الملك الواقية والمنجية",
+          "translationCandidate": "Surah al-Fatihah was named the Surah of Healing and the Mother of the Qur’an, and Surah al-Mulk the Protector and the Savior.",
+          "reviewNote": "Check whether this is one continuous sentence or multiple coordinated examples; page layout and punctuation need careful review.",
+          "printedTextCandidate": "سُمِّيت سورة الفاتحة سورة الشّفاء وأمّ القرآن وسورة الملك الواقية والمنجية",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 18,
+          "fullyVowelledTextCandidate": "سُمِّيَتْ سُورَةُ الْفَاتِحَةِ سُورَةَ الشِّفَاءِ وَأُمَّ الْقُرْآنِ وَسُورَةَ الْمُلْكِ الْوَاقِيَةَ وَالْمُنْجِيَةَ"
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "صلى المسلمون الصالحون صلاة العشاء والتراويح ليالي رمضان خاشعين ابتغاء مرضاة الله والمنافقون كسالى رياء وسمعة",
+          "translationCandidate": "The righteous Muslims prayed the ‘Isha and Tarawih prayers on the nights of Ramadan, humbly seeking Allah’s pleasure, while the hypocrites were lazy, acting for show and reputation.",
+          "fullyVowelledTextCandidate": "صَلَّى الْمُسْلِمُونَ الصَّالِحُونَ صَلَاةَ الْعِشَاءِ وَالتَّرَاوِيحِ لَيَالِيَ رَمَضَانَ خَاشِعِينَ ابْتِغَاءَ مَرْضَاةِ اللَّهِ وَالْمُنَافِقُونَ كُسَالَى رِيَاءً وَسُمْعَةً",
+          "reviewNote": "The scan includes ليالي رمضان after والتراويح; that phrase was absent from the previous transcription. Print and learning forms now retain it.",
+          "printedTextCandidate": "صلّى المسلمون الصالحون صلاة العشاء والتراويح ليالي رمضان خاشعين ابتغاء مرضاة الله والمنافقون كسالى رياء وسمعة",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 18
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "They believe in the book of Allah and his messengers.",
+          "arabicAnswerCandidate": "يُؤْمِنُونَ بِكِتَابِ اللَّهِ وَرُسُلِهِ.",
+          "sourcePdfPage": 18,
+          "promptReview": "English prompt and numbering checked against the high-resolution page image. Arabic answer is a reviewed proposal; no answer key is printed.",
+          "answerCandidateReview": "Proposed Arabic answer only; not a transcription of printed Arabic.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 18 image; print cues and source wording are retained."
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "The Muslim men and women go to Makkah for Hajj and Umrah and they circumambulate (ب) the House of Allah and do sa‘i between Safa and Marwa.",
+          "arabicAnswerCandidate": "يَذْهَبُ الْمُسْلِمُونَ وَالْمُسْلِمَاتُ إِلَى مَكَّةَ لِلْحَجِّ وَالْعُمْرَةِ، وَيَطُوفُونَ بِبَيْتِ اللَّهِ وَيَسْعَوْنَ بَيْنَ الصَّفَا وَالْمَرْوَةِ.",
+          "sourcePdfPage": 18,
+          "promptReview": "English prompt and numbering checked against the high-resolution page image. Arabic answer is a reviewed proposal; no answer key is printed.",
+          "answerCandidateReview": "Proposed Arabic answer only; not a transcription of printed Arabic.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 18 image; print cues and source wording are retained."
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "لا يستوي الخبيث والطيب",
+          "translationCandidate": "The impure and the good are not equal.",
+          "printedTextCandidate": "لَا يَسْتَوِي الْخَبِيثُ وَالطَّيِّبُ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 18,
+          "presentationNote": "Printed Quranic marks, rosette/verse signs, and excerpt boundaries are transcribed separately. Canonical fully vowelled learning text is kept in its own field.",
+          "fullyVowelledTextCandidate": "لَا يَسْتَوِي الْخَبِيثُ وَالطَّيِّبُ"
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "ختم الله على قلوبهم وعلى سمعهم",
+          "translationCandidate": "Allah has set a seal upon their hearts and their hearing.",
+          "printedTextCandidate": "خَتَمَ اللّٰهُ عَلٰى قُلُوبِهِمْ وَعَلٰى سَمْعِهِمْ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 18,
+          "presentationNote": "Printed Quranic marks, rosette/verse signs, and excerpt boundaries are transcribed separately. Canonical fully vowelled learning text is kept in its own field.",
+          "fullyVowelledTextCandidate": "خَتَمَ اللَّهُ عَلَى قُلُوبِهِمْ وَعَلَى سَمْعِهِمْ"
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "حرم عليكم الميتة والدم ولحم الخنزير",
+          "translationCandidate": "He has forbidden you carrion, blood, and the flesh of swine.",
+          "printedTextCandidate": "حَرَّمَ عَلَيْكُمُ الْمَيْتَةَ وَالدَّمَ وَلَحْمَ الْخِنْزِيرِ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 18,
+          "presentationNote": "Printed Quranic marks, rosette/verse signs, and excerpt boundaries are transcribed separately. Canonical fully vowelled learning text is kept in its own field.",
+          "fullyVowelledTextCandidate": "حَرَّمَ عَلَيْكُمُ الْمَيْتَةَ وَالدَّمَ وَلَحْمَ الْخِنْزِيرِ"
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "وعد الله المنافقين والمنافقات والكفار نار جهنم",
+          "translationCandidate": "Allah has promised the hypocrite men and women and the disbelievers the Fire of Hell.",
+          "printedTextCandidate": "وَعَدَ اللّٰهُ الْمُنٰفِقِينَ وَالْمُنٰفِقٰتِ وَالْكُفَّارَ نَارَ جَهَنَّمَ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 18,
+          "presentationNote": "Printed Quranic marks, rosette/verse signs, and excerpt boundaries are transcribed separately. Canonical fully vowelled learning text is kept in its own field.",
+          "fullyVowelledTextCandidate": "وَعَدَ اللَّهُ الْمُنَافِقِينَ وَالْمُنَافِقَاتِ وَالْكُفَّارَ نَارَ جَهَنَّمَ"
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "يتلو عليهم آياته ويزكيهم ويعلمهم الكتاب والحكمة",
+          "translationCandidate": "He recites His verses to them, purifies them, and teaches them the Book and wisdom.",
+          "printedTextCandidate": "يَتْلُو عَلَيْهِمْ اٰيٰتِهِ وَيُزَكِّيْهِمْ وَيُعَلِّمُهُمُ الْكِتٰبَ وَالْحِكْمَةَ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 18,
+          "presentationNote": "Printed Quranic marks, rosette/verse signs, and excerpt boundaries are transcribed separately. Canonical fully vowelled learning text is kept in its own field.",
+          "fullyVowelledTextCandidate": "يَتْلُو عَلَيْهِمْ آيَاتِهِ وَيُزَكِّيهِمْ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ"
+        }
+      ]
+    }
+  ]
+}

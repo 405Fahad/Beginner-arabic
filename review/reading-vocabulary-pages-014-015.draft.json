@@ -1,0 +1,557 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPages": [
+      14,
+      15
+    ],
+    "status": "review-only; not imported by the website",
+    "note": "Review-only transcription of the Vocabulary: Verbs and Vocabulary: Adverbs tables. The Arabic retains the printed vocalization, form sequence, plural abbreviation ج, and page/column/row positions. Public reuse remains blocked by the workbook permission notice."
+  },
+  "entries": [
+    {
+      "sourceTextCandidate": "أَحَبَّ، يُحِبُّ، مَحَبَّةً",
+      "printedTextCandidate": "أَحَبَّ، يُحِبُّ، مَحَبَّةً",
+      "fullyVowelledTextCandidate": "أَحَبَّ، يُحِبُّ، مَحَبَّةً",
+      "sourceMeaningCandidate": "to love",
+      "translationCandidate": "to love",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "left column, row 1",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "كَذَّبَ، يُكَذِّبُ، تَكْذِيبًا",
+      "printedTextCandidate": "كَذَّبَ، يُكَذِّبُ، تَكْذِيبًا",
+      "fullyVowelledTextCandidate": "كَذَّبَ، يُكَذِّبُ، تَكْذِيبًا",
+      "sourceMeaningCandidate": "To reject",
+      "translationCandidate": "To reject",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "left column, row 2",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "جَعَلَ، يَجْعَلُ، جَعْلًا",
+      "printedTextCandidate": "جَعَلَ، يَجْعَلُ، جَعْلًا",
+      "fullyVowelledTextCandidate": "جَعَلَ، يَجْعَلُ، جَعْلًا",
+      "sourceMeaningCandidate": "to make; appoint",
+      "translationCandidate": "to make; appoint",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "left column, row 3",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "وَعَدَ، يَعِدُ، وَعْدًا",
+      "printedTextCandidate": "وَعَدَ، يَعِدُ، وَعْدًا",
+      "fullyVowelledTextCandidate": "وَعَدَ، يَعِدُ، وَعْدًا",
+      "sourceMeaningCandidate": "to promise",
+      "translationCandidate": "to promise",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "left column, row 4",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "أَنْذَرَ، يُنْذِرُ، إِنْذَارًا",
+      "printedTextCandidate": "أَنْذَرَ، يُنْذِرُ، إِنْذَارًا",
+      "fullyVowelledTextCandidate": "أَنْذَرَ، يُنْذِرُ، إِنْذَارًا",
+      "sourceMeaningCandidate": "to warn",
+      "translationCandidate": "to warn",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "left column, row 5",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "عَلَّمَ، يُعَلِّمُ، تَعْلِيمًا",
+      "printedTextCandidate": "عَلَّمَ، يُعَلِّمُ، تَعْلِيمًا",
+      "fullyVowelledTextCandidate": "عَلَّمَ، يُعَلِّمُ، تَعْلِيمًا",
+      "sourceMeaningCandidate": "to teach",
+      "translationCandidate": "to teach",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "left column, row 6",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "أَعْطَى، يُعْطِي، إِعْطَاءً",
+      "printedTextCandidate": "أَعْطَى، يُعْطِي، إِعْطَاءً",
+      "fullyVowelledTextCandidate": "أَعْطَى، يُعْطِي، إِعْطَاءً",
+      "sourceMeaningCandidate": "to give",
+      "translationCandidate": "to give",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "left column, row 7",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "بَشَّرَ، يُبَشِّرُ، تَبْشِيرًا",
+      "printedTextCandidate": "بَشَّرَ، يُبَشِّرُ، تَبْشِيرًا",
+      "fullyVowelledTextCandidate": "بَشَّرَ، يُبَشِّرُ، تَبْشِيرًا",
+      "sourceMeaningCandidate": "to give glad tidings",
+      "translationCandidate": "to give glad tidings",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "left column, row 8",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "قَبِلَ، يَقْبَلُ، قَبُولًا",
+      "printedTextCandidate": "قَبِلَ، يَقْبَلُ، قَبُولًا",
+      "fullyVowelledTextCandidate": "قَبِلَ، يَقْبَلُ، قَبُولًا",
+      "sourceMeaningCandidate": "to accept",
+      "translationCandidate": "to accept",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "left column, row 9",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "فَهِمَ، يَفْهَمُ، فَهْمًا",
+      "printedTextCandidate": "فَهِمَ، يَفْهَمُ، فَهْمًا",
+      "fullyVowelledTextCandidate": "فَهِمَ، يَفْهَمُ، فَهْمًا",
+      "sourceMeaningCandidate": "to understand",
+      "translationCandidate": "to understand",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "left column, row 10",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "مَحَقَ، يَمْحَقُ، مَحْقًا",
+      "printedTextCandidate": "مَحَقَ، يَمْحَقُ، مَحْقًا",
+      "fullyVowelledTextCandidate": "مَحَقَ، يَمْحَقُ، مَحْقًا",
+      "sourceMeaningCandidate": "to wipe out",
+      "translationCandidate": "to wipe out",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "left column, row 11",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "صَدَقَ، يَصْدُقُ، صِدْقًا",
+      "printedTextCandidate": "صَدَقَ، يَصْدُقُ، صِدْقًا",
+      "fullyVowelledTextCandidate": "صَدَقَ، يَصْدُقُ، صِدْقًا",
+      "sourceMeaningCandidate": "To speak the truth",
+      "translationCandidate": "To speak the truth",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "right column, row 1",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "آمَنَ، يُؤْمِنُ، إِيمَانًا",
+      "printedTextCandidate": "آمَنَ، يُؤْمِنُ، إِيمَانًا",
+      "fullyVowelledTextCandidate": "آمَنَ، يُؤْمِنُ، إِيمَانًا",
+      "sourceMeaningCandidate": "to believe",
+      "translationCandidate": "to believe",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "right column, row 2",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "تَوَضَّأَ، يَتَوَضَّأُ، وُضُوءًا",
+      "printedTextCandidate": "تَوَضَّأَ، يَتَوَضَّأُ، وُضُوءًا",
+      "fullyVowelledTextCandidate": "تَوَضَّأَ، يَتَوَضَّأُ، وُضُوءًا",
+      "sourceMeaningCandidate": "to perform ablution",
+      "translationCandidate": "to perform ablution",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "right column, row 3",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "ظَلَمَ، يَظْلِمُ، ظُلْمًا",
+      "printedTextCandidate": "ظَلَمَ، يَظْلِمُ، ظُلْمًا",
+      "fullyVowelledTextCandidate": "ظَلَمَ، يَظْلِمُ، ظُلْمًا",
+      "sourceMeaningCandidate": "to wrong, oppress",
+      "translationCandidate": "to wrong, oppress",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "right column, row 4",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "صَامَ، يَصُومُ، صَوْمًا",
+      "printedTextCandidate": "صَامَ، يَصُومُ، صَوْمًا",
+      "fullyVowelledTextCandidate": "صَامَ، يَصُومُ، صَوْمًا",
+      "sourceMeaningCandidate": "to fast",
+      "translationCandidate": "to fast",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "right column, row 5",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "حَجَّ، يَحُجُّ، حَجًّا",
+      "printedTextCandidate": "حَجَّ، يَحُجُّ، حَجًّا",
+      "fullyVowelledTextCandidate": "حَجَّ، يَحُجُّ، حَجًّا",
+      "sourceMeaningCandidate": "to perform Hajj",
+      "translationCandidate": "to perform Hajj",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "right column, row 6",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "نَجَا، يَنْجُو، نَجَاةً",
+      "printedTextCandidate": "نَجَا، يَنْجُو، نَجَاةً",
+      "fullyVowelledTextCandidate": "نَجَا، يَنْجُو، نَجَاةً",
+      "sourceMeaningCandidate": "to be saved",
+      "translationCandidate": "to be saved",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "right column, row 7",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "اسْتَكْبَرَ، يَسْتَكْبِرُ، اسْتِكْبَارًا",
+      "printedTextCandidate": "اسْتَكْبَرَ، يَسْتَكْبِرُ، اسْتِكْبَارًا",
+      "fullyVowelledTextCandidate": "اسْتَكْبَرَ، يَسْتَكْبِرُ، اسْتِكْبَارًا",
+      "sourceMeaningCandidate": "to act arrogantly",
+      "translationCandidate": "to act arrogantly",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "right column, row 8",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "أَطَاعَ، يُطِيعُ، إِطَاعَةً",
+      "printedTextCandidate": "أَطَاعَ، يُطِيعُ، إِطَاعَةً",
+      "fullyVowelledTextCandidate": "أَطَاعَ، يُطِيعُ، إِطَاعَةً",
+      "sourceMeaningCandidate": "to obey",
+      "translationCandidate": "to obey",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "right column, row 9",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "تَلَا، يَتْلُو، تِلَاوَةً",
+      "printedTextCandidate": "تَلَا، يَتْلُو، تِلَاوَةً",
+      "fullyVowelledTextCandidate": "تَلَا، يَتْلُو، تِلَاوَةً",
+      "sourceMeaningCandidate": "to recite",
+      "translationCandidate": "to recite",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "right column, row 10",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "نَسِيَ، يَنْسَى، نِسْيَانًا",
+      "printedTextCandidate": "نَسِيَ، يَنْسَى، نِسْيَانًا",
+      "fullyVowelledTextCandidate": "نَسِيَ، يَنْسَى، نِسْيَانًا",
+      "sourceMeaningCandidate": "to forget",
+      "translationCandidate": "to forget",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "right column, row 11",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "خَلَقَ، يَخْلُقُ، خَلْقًا",
+      "printedTextCandidate": "خَلَقَ، يَخْلُقُ، خَلْقًا",
+      "fullyVowelledTextCandidate": "خَلَقَ، يَخْلُقُ، خَلْقًا",
+      "sourceMeaningCandidate": "to create",
+      "translationCandidate": "to create",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "right column, row 12",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "هَدَى، يَهْدِي، هِدَايَةً",
+      "printedTextCandidate": "هَدَى، يَهْدِي، هِدَايَةً",
+      "fullyVowelledTextCandidate": "هَدَى، يَهْدِي، هِدَايَةً",
+      "sourceMeaningCandidate": "to guide",
+      "translationCandidate": "to guide",
+      "sectionCandidate": "Vocabulary: Verbs",
+      "tablePositionCandidate": "right column, row 13",
+      "sourcePdfPage": 14,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 14 table image. The three Arabic verb forms and English gloss are retained as printed."
+      }
+    },
+    {
+      "sourceTextCandidate": "غَدًا",
+      "printedTextCandidate": "غَدًا",
+      "fullyVowelledTextCandidate": "غَدًا",
+      "sourceMeaningCandidate": "tomorrow",
+      "translationCandidate": "tomorrow",
+      "sectionCandidate": "Vocabulary: Adverbs",
+      "tablePositionCandidate": "left column, row 1",
+      "sourcePdfPage": 15,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 15 table image. The printed plural abbreviation ج and plural form are retained where present."
+      }
+    },
+    {
+      "sourceTextCandidate": "لَيْلٌ ج لَيَالٍ",
+      "printedTextCandidate": "لَيْلٌ ج لَيَالٍ",
+      "fullyVowelledTextCandidate": "لَيْلٌ ج لَيَالٍ",
+      "sourceMeaningCandidate": "at night",
+      "translationCandidate": "at night",
+      "sectionCandidate": "Vocabulary: Adverbs",
+      "tablePositionCandidate": "right column, row 1",
+      "sourcePdfPage": 15,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 15 table image. The printed plural abbreviation ج and plural form are retained where present."
+      }
+    },
+    {
+      "sourceTextCandidate": "الآنَ",
+      "printedTextCandidate": "الآنَ",
+      "fullyVowelledTextCandidate": "الآنَ",
+      "sourceMeaningCandidate": "now",
+      "translationCandidate": "now",
+      "sectionCandidate": "Vocabulary: Adverbs",
+      "tablePositionCandidate": "left column, row 2",
+      "sourcePdfPage": 15,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 15 table image. The printed plural abbreviation ج and plural form are retained where present."
+      }
+    },
+    {
+      "sourceTextCandidate": "صَبَاحٌ",
+      "printedTextCandidate": "صَبَاحٌ",
+      "fullyVowelledTextCandidate": "صَبَاحٌ",
+      "sourceMeaningCandidate": "in the morning",
+      "translationCandidate": "in the morning",
+      "sectionCandidate": "Vocabulary: Adverbs",
+      "tablePositionCandidate": "right column, row 2",
+      "sourcePdfPage": 15,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 15 table image. The printed plural abbreviation ج and plural form are retained where present."
+      }
+    },
+    {
+      "sourceTextCandidate": "دَائِمًا",
+      "printedTextCandidate": "دَائِمًا",
+      "fullyVowelledTextCandidate": "دَائِمًا",
+      "sourceMeaningCandidate": "always",
+      "translationCandidate": "always",
+      "sectionCandidate": "Vocabulary: Adverbs",
+      "tablePositionCandidate": "left column, row 3",
+      "sourcePdfPage": 15,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 15 table image. The printed plural abbreviation ج and plural form are retained where present."
+      }
+    },
+    {
+      "sourceTextCandidate": "يَوْمٌ ج أَيَّامٌ",
+      "printedTextCandidate": "يَوْمٌ ج أَيَّامٌ",
+      "fullyVowelledTextCandidate": "يَوْمٌ ج أَيَّامٌ",
+      "sourceMeaningCandidate": "one day",
+      "translationCandidate": "one day",
+      "sectionCandidate": "Vocabulary: Adverbs",
+      "tablePositionCandidate": "right column, row 3",
+      "sourcePdfPage": 15,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 15 table image. The printed plural abbreviation ج and plural form are retained where present."
+      }
+    },
+    {
+      "sourceTextCandidate": "أَبَدًا",
+      "printedTextCandidate": "أَبَدًا",
+      "fullyVowelledTextCandidate": "أَبَدًا",
+      "sourceMeaningCandidate": "ever / never",
+      "translationCandidate": "ever / never",
+      "sectionCandidate": "Vocabulary: Adverbs",
+      "tablePositionCandidate": "left column, row 4",
+      "sourcePdfPage": 15,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 15 table image. The printed plural abbreviation ج and plural form are retained where present."
+      }
+    },
+    {
+      "sourceTextCandidate": "أَمْسِ",
+      "printedTextCandidate": "أَمْسِ",
+      "fullyVowelledTextCandidate": "أَمْسِ",
+      "sourceMeaningCandidate": "yesterday",
+      "translationCandidate": "yesterday",
+      "sectionCandidate": "Vocabulary: Adverbs",
+      "tablePositionCandidate": "right column, row 4",
+      "sourcePdfPage": 15,
+      "review": {
+        "visualTranscription": "checked",
+        "printedHarakat": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "notes": "Checked against the high-resolution page 15 table image. The printed plural abbreviation ج and plural form are retained where present."
+      }
+    }
+  ]
+}

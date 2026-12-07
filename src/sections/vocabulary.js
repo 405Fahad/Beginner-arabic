@@ -39,6 +39,8 @@ export function initVocabularySection({ contentRegistry, progressStore, analytic
         progressLabelEl: byId('study-progress-label'),
         initialArabicFront: progressStore.getPreferences().arabicFront,
         getDeckProgress: () => progressStore.getVocabularyDeckState(),
+        getResumeCardId: () => progressStore.getPreferences().lastVocabularyCardId,
+        onCurrentCardChange: cardId => progressStore.setVocabularyCardPosition(cardId),
         onMarkCard: (card, known) => {
             const eventParams = {
                 module: 'vocabulary',
@@ -344,8 +346,26 @@ export function initVocabularySection({ contentRegistry, progressStore, analytic
     });
 
     return {
-        async onEnter() {
+        async onEnter(subRoute) {
             await ensureLoaded();
+            if (typeof subRoute === 'string' && subRoute.startsWith('search:')) {
+                activeCategories = new Set(data.categories);
+                draftCategories = new Set(activeCategories);
+                updateCategoryPickerLabel();
+                listSearchInput.value = subRoute.slice(7);
+                setVocabularySubview('list');
+                renderMasterList();
+            } else if (!subRoute) {
+                const saved = progressStore.getPreferences().vocabCategories;
+                const validSaved = Array.isArray(saved) ? saved.filter(category => data.categories.includes(category)) : [];
+                activeCategories = new Set(validSaved.length ? validSaved : data.categories);
+                draftCategories = new Set(activeCategories);
+                renderCategoryPicker();
+                updateCategoryPickerLabel();
+                session.setCards(getActiveCards());
+                listSearchInput.value = '';
+                setVocabularySubview('cards');
+            }
         }
     };
 }

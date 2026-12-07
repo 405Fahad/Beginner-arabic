@@ -1,0 +1,225 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 25,
+    "sourceTextStatus": "page-image-checked; Exercises 79–83 preserve print and learning forms separately",
+    "fullyVowelledTextStatus": "candidate-checked; Exercise 81 item 1 retains its printed singular suffix",
+    "translationStatus": "candidate-checked; Exercise 81 item 1 has a literal singular-object gloss",
+    "note": "Review-only. Exercise 79 items 1–2 were corrected from the page image; source transcription, print marks, learning vowelization, and translations must remain distinct. Quran/Hadith comparison does not override the workbook page."
+  },
+  "unit": "Unit 4 — Directly Nested Sentences",
+  "exercises": [
+    {
+      "number": 79,
+      "direction": "Translate the following into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "أسأل الله عملا يرضى به عني ويدخلني به الجنة وأستحق به شفاعة حبيبي محمد ﷺ",
+          "fullyVowelledTextCandidate": "أَسْأَلُ اللَّهَ عَمَلًا يَرْضَى بِهِ عَنِّي وَيُدْخِلُنِي بِهِ الْجَنَّةَ وَأَسْتَحِقُّ بِهِ شَفَاعَةَ حَبِيبِي مُحَمَّدٍ ﷺ",
+          "translationCandidate": "I ask Allah for a deed that earns His pleasure, admits me into Paradise, and makes me worthy of the intercession of my beloved Muhammad ﷺ.",
+          "reviewNote": "Checked against the high-resolution PDF page 25 image. The source asks for a deed that earns Allah’s pleasure, admits the speaker to Paradise, and makes the speaker worthy of the Prophet’s intercession.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "The printed line, including its existing vowel marks and the Prophet honorific, was rechecked against the high-resolution PDF page 25 image. The full-vowelled candidate matches the marks visible in print; no additional vowelization is needed."
+          },
+          "printedTextCandidate": "أَسْأَلُ اللَّهَ عَمَلًا يَرْضَى بِهِ عَنِّي وَيُدْخِلُنِي بِهِ الْجَنَّةَ وَأَسْتَحِقُّ بِهِ شَفَاعَةَ حَبِيبِي مُحَمَّدٍ ﷺ",
+          "sourcePdfPage": 25
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "أسأل الله زوجا صالحة تعينني في ديني ودنياي وذرية طيبة تقر بها عيني ومالا يكفيني ودارا تسعني",
+          "fullyVowelledTextCandidate": "أَسْأَلُ اللَّهَ زَوْجًا صَالِحَةً تُعِينُنِي فِي دِينِي وَدُنْيَايَ وَذُرِّيَّةً طَيِّبَةً تَقَرُّ بِهَا عَيْنِي وَمَالًا يَكْفِينِي وَدَارًا تَسَعُنِي",
+          "translationCandidate": "I ask Allah for a righteous wife who helps me in my religion and worldly life, good offspring that bring joy to my eyes, sufficient wealth, and a home spacious enough for me.",
+          "reviewNote": "Corrected from the high-resolution PDF page 25 image: the printed word is صالحة (tāʾ marbūṭah), not صالحا. The following feminine verb تعينني supports the translation “wife.” Printed wording is retained even where its form may merit instructor review.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "The high-resolution PDF page 25 image clearly prints صالحة (with tāʾ marbūṭah), followed by تعينني. The earlier صالحا candidate was wrong and is corrected. The printed wording and marks are preserved, including the apparent feminine adjective after زوجا; it is not silently regularized. the printed line is fully vowelled"
+          },
+          "printedTextCandidate": "أَسْأَلُ اللَّهَ زَوْجًا صَالِحَةً تُعِينُنِي فِي دِينِي وَدُنْيَايَ وَذُرِّيَّةً طَيِّبَةً تَقَرُّ بِهَا عَيْنِي وَمَالًا يَكْفِينِي وَدَارًا تَسَعُنِي"
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "إِنِّي أَعُوذُ بِكَ مِنْ كُلِّ عَمَلٍ يُخْزِينِي وَمِنْ كُلِّ صَاحِبٍ يُرْدِينِي وَمِنْ كُلِّ أَمَلٍ يُلْهِينِي وَمِنْ كُلِّ فَقْرٍ يُنْسِينِي وَمِنْ كُلِّ غِنًى يُطْغِينِي",
+          "translationCandidate": "I seek refuge in You from every deed that disgraces me, every companion who ruins me, every hope that distracts me, every poverty that makes me forget, and every wealth that makes me transgress.",
+          "printedTextCandidate": "إِنِّي أَعُوذُ بِكَ مِنْ كُلِّ عَمَلٍ يُخْزِينِي وَمِنْ كُلِّ صَاحِبٍ يُرْدِينِي وَمِنْ كُلِّ أَمَلٍ يُلْهِينِي وَمِنْ كُلِّ فَقْرٍ يُنْسِينِي وَمِنْ كُلِّ غِنًى يُطْغِينِي",
+          "fullyVowelledTextCandidate": "إِنِّي أَعُوذُ بِكَ مِنْ كُلِّ عَمَلٍ يُخْزِينِي وَمِنْ كُلِّ صَاحِبٍ يُرْدِينِي وَمِنْ كُلِّ أَمَلٍ يُلْهِينِي وَمِنْ كُلِّ فَقْرٍ يُنْسِينِي وَمِنْ كُلِّ غِنًى يُطْغِينِي",
+          "sourcePdfPage": 25,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "The complete line and its printed marks were checked against the high-resolution PDF page 25 image. The printed form is already fully vowelled."
+          }
+        }
+      ]
+    },
+    {
+      "number": 80,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "لَا يَدْخُلُ الْجَنَّةَ جَسَدٌ غُذِّيَ بِالْحَرَامِ",
+          "translationCandidate": "A body nourished with what is unlawful will not enter Paradise.",
+          "sourceAttributionCandidate": "البيهقي",
+          "printedTextCandidate": "لَا يَدْخُلُ الْجَنَّةَ جَسَدٌ غُذِّيَ بِالْحَرَامِ",
+          "fullyVowelledTextCandidate": "لَا يَدْخُلُ الْجَنَّةَ جَسَدٌ غُذِّيَ بِالْحَرَامِ",
+          "printedAttributionCandidate": "[البيهقي]",
+          "sourcePdfPage": 25,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Text, visible marks, and printed [البيهقي] label checked against the page 25 image. This does not authenticate the hadith attribution."
+          }
+        }
+      ]
+    },
+    {
+      "number": 81,
+      "direction": "Translate the following into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "كان والد إبراهيم آزر يعبد الأصنام ويبيعه للناس",
+          "printedTextCandidate": "كان والد إبراهيم آزر يعبد الأصنام ويبيعه للناس",
+          "fullyVowelledTextCandidate": "كَانَ وَالِدُ إِبْرَاهِيمَ آزَرُ يَعْبُدُ الْأَصْنَامَ وَيَبِيعُهُ لِلنَّاسِ",
+          "translationCandidate": "Ibrahim’s father, Azar, worshipped idols and sold [the idol] to people.",
+          "reviewNote": "The PDF image and glyph layer read ويبيعه, ending with a singular pronoun, not ويبيعها. The printed form is preserved; the mismatch with the plural referent is flagged rather than silently regularized.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "The unmarked wording and singular printed suffix ويبيعه were compared with the page 25 image. The learning form vocalizes the printed letters without changing the suffix. The bracketed singular referent makes explicit what English needs to say; the source is not changed to ويبيعها."
+          },
+          "sourcePdfPage": 25,
+          "addedVowelizationReviewNote": "The case and verb forms were reviewed in context while retaining the printed singular object suffix ه.",
+          "translationReviewNote": "The English keeps the source’s singular object with a bracketed referent rather than silently changing the Arabic suffix to a feminine plural."
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "إِنَّ أَهْلَ مَكَّةَ كَانُوا لَا يَعْرِفُونَ اللَّهَ وَلَا يَعْبُدُونَهُ، بَلْ كَانُوا يَعْبُدُونَ أَصْنَامًا وَأَحْجَارًا وَيَسْجُدُونَ لَهَا إِلَّا قَلِيلًا",
+          "translationCandidate": "The people of Makkah did not know Allah or worship Him; rather, they worshipped idols and stones and prostrated to them, except a few.",
+          "printedTextCandidate": "إن أهل مكة كانوا لا يعرفون الله ولا يعبدونه بل كانوا يعبدون أصناما وأحجارا ويسجدون لها إلا قليلا",
+          "sourcePdfPage": 25,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "The complete line is unmarked in the high-resolution PDF page 25 image. The full learning vowelization remains separate. The printed source is unmarked; this separate, grammar-reviewed candidate supplies the full learning vowelization."
+          },
+          "fullyVowelledTextCandidate": "إِنَّ أَهْلَ مَكَّةَ كَانُوا لَا يَعْرِفُونَ اللَّهَ وَلَا يَعْبُدُونَهُ، بَلْ كَانُوا يَعْبُدُونَ أَصْنَامًا وَأَحْجَارًا وَيَسْجُدُونَ لَهَا إِلَّا قَلِيلًا"
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "قُلْ آمَنْتُ بِاللَّهِ ثُمَّ اسْتَقِمْ",
+          "translationCandidate": "Say, ‘I believe in Allah,’ then remain steadfast.",
+          "sourceAttributionCandidate": "مسلم",
+          "printedTextCandidate": "قُلْ آمَنْتُ بِاللَّهِ ثُمَّ اسْتَقِمْ.",
+          "fullyVowelledTextCandidate": "قُلْ آمَنْتُ بِاللَّهِ ثُمَّ اسْتَقِمْ",
+          "printedAttributionCandidate": "[مسلم]",
+          "sourcePdfPage": 25,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Printed marks, terminal punctuation, and [مسلم] label checked against PDF page 25. This visual transcription does not authenticate the hadith attribution."
+          }
+        }
+      ]
+    },
+    {
+      "number": 82,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ",
+          "translationCandidate": "Indeed, Allah loves those who repent and those who purify themselves.",
+          "printedTextCandidate": "إِنَّ اللّٰهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ",
+          "fullyVowelledTextCandidate": "إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ",
+          "printedLayoutCandidate": "Quran excerpt item 1 with floral end markers; page 25 two-column verse layout.",
+          "quranReferenceCandidate": "Al-Baqarah 2:222 — https://quran.com/2/222",
+          "sourcePdfPage": 25,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Excerpt text, marks, layout position, and translation checked against PDF page 25. Cross-reference: Al-Baqarah 2:222; the workbook prints only the excerpt. Floral verse-end marks are separate from the Arabic text."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "إِنَّهُمْ كَفَرُوا بِاللَّهِ وَرَسُولِهِ وَمَاتُوا وَهُمْ فَاسِقُونَ",
+          "translationCandidate": "They disbelieved in Allah and His Messenger and died while defiantly disobedient.",
+          "printedTextCandidate": "إِنَّهُمْ كَفَرُوا بِاللّٰهِ وَرَسُولِهِ وَمَاتُوا وَهُمْ فَاسِقُونَ",
+          "fullyVowelledTextCandidate": "إِنَّهُمْ كَفَرُوا بِاللَّهِ وَرَسُولِهِ وَمَاتُوا وَهُمْ فَاسِقُونَ",
+          "printedLayoutCandidate": "Quran excerpt item 2 with floral end markers; page 25 two-column verse layout.",
+          "quranReferenceCandidate": "At-Tawbah 9:84 — https://quran.com/9/84",
+          "sourcePdfPage": 25,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Excerpt text, marks, layout position, and translation checked against PDF page 25. Cross-reference: At-Tawbah 9:84; the workbook prints only the excerpt. Floral verse-end marks are separate from the Arabic text."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "كَانُوا يَكْفُرُونَ بِآيَاتِ اللَّهِ وَيَقْتُلُونَ النَّبِيِّينَ بِغَيْرِ الْحَقِّ",
+          "translationCandidate": "They used to disbelieve in Allah’s signs and kill the Prophets unjustly.",
+          "printedTextCandidate": "كَانُوا يَكْفُرُونَ بِآيَاتِ اللّٰهِ وَيَقْتُلُونَ النَّبِيِّينَ بِغَيْرِ الْحَقِّ",
+          "fullyVowelledTextCandidate": "كَانُوا يَكْفُرُونَ بِآيَاتِ اللَّهِ وَيَقْتُلُونَ النَّبِيِّينَ بِغَيْرِ الْحَقِّ",
+          "printedLayoutCandidate": "Quran excerpt item 3 with floral end markers; page 25 two-column verse layout.",
+          "quranReferenceCandidate": "Al-Baqarah 2:61 — https://quran.com/2/61",
+          "sourcePdfPage": 25,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Excerpt text, marks, layout position, and translation checked against PDF page 25. Cross-reference: Al-Baqarah 2:61; the workbook prints only the excerpt. Floral verse-end marks are separate from the Arabic text."
+          }
+        }
+      ]
+    },
+    {
+      "number": 83,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "إِنَّ الصَّدَقَةَ لَتُطْفِئُ غَضَبَ الرَّبِّ وَتَدْفَعُ مِيتَةَ السُّوءِ",
+          "translationCandidate": "Charity indeed extinguishes the Lord’s anger and averts an evil death.",
+          "sourceAttributionCandidate": "الترمذي",
+          "reviewNote": "Verify hadith wording and attribution.",
+          "printedTextCandidate": "إِنَّ الصَّدَقَةَ لَتُطْفِئُ غَضَبَ الرَّبِّ وَتَدْفَعُ مِيتَةَ السُّوءِ",
+          "fullyVowelledTextCandidate": "إِنَّ الصَّدَقَةَ لَتُطْفِئُ غَضَبَ الرَّبِّ وَتَدْفَعُ مِيتَةَ السُّوءِ",
+          "printedAttributionCandidate": "[الترمذي]",
+          "sourcePdfPage": 25,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Text, printed marks, and [الترمذي] label checked against the high-resolution PDF page 25 image. Hadith wording and attribution are not authenticated by this visual check."
+          }
+        }
+      ]
+    }
+  ]
+}

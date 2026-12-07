@@ -1,0 +1,405 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 29,
+    "sourceType": "image-only Arabic content",
+    "status": "review-only; not imported by the website",
+    "note": "All 18 excerpt candidates were compared with enlarged PDF page images. Printed punctuation and visible partial harakat are retained in the hadith source candidates; printed fully vowelled Qur’anic excerpts are preserved separately from their translations. Qur’anic reference candidates are cross-checked, but those references do not replace the page image as the transcription source. Hadith source authenticity and the attributions as historical claims have not been independently researched. Added full vowelization for hadith entries 3, 6, and 8 has now been reviewed; entry 6 follows the accusative reading shown in the cited Tirmidhi edition; alternate reports show nominative endings."
+  },
+  "sections": [
+    {
+      "title": "Continuation of hadith and wisdom statements",
+      "entries": [
+        {
+          "visualOrder": 1,
+          "kind": "hadith-or-wisdom",
+          "sourceTextCandidate": "إن أحب الأعمال إلى الله تعالى الحب في الله والبغض في الله.",
+          "sourceAttributionCandidate": "رواه أحمد وأبو داود",
+          "fullyVowelledTextCandidate": "إِنَّ أَحَبَّ الْأَعْمَالِ إِلَى اللَّهِ تَعَالَى الْحُبُّ فِي اللَّهِ وَالْبُغْضُ فِي اللَّهِ",
+          "translationCandidate": "Among the deeds most beloved to Allah are loving for Allah’s sake and hating for Allah’s sake.",
+          "sourcePdfPage": 29,
+          "printedVowelizationObservation": "partial-or-none",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "printedHarakat": "checked",
+            "vowelizationReviewNote": "Fully vowelled proposal reviewed for syntax and compared with the printed form where the workbook includes harakat."
+          },
+          "reviewNote": "Printed wording, punctuation, and visible vowel marks checked against the enlarged PDF page image. The source field preserves partial marks exactly; the separate fully vowelled candidate remains a learning proposal."
+        },
+        {
+          "visualOrder": 2,
+          "kind": "hadith-or-wisdom",
+          "sourceTextCandidate": "الكبائر: الإشراك بالله، وعقوق الوالدين، وقتل النفس، واليمين الغموس",
+          "sourceAttributionCandidate": "رواه البخاري",
+          "fullyVowelledTextCandidate": "الْكَبَائِرُ: الْإِشْرَاكُ بِاللَّهِ، وَعُقُوقُ الْوَالِدَيْنِ، وَقَتْلُ النَّفْسِ، وَالْيَمِينُ الْغَمُوسُ",
+          "translationCandidate": "The major sins are associating partners with Allah, disobeying one’s parents, taking a life, and swearing a perjurious oath.",
+          "sourcePdfPage": 29,
+          "printedVowelizationObservation": "partial-or-none",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "printedHarakat": "checked",
+            "vowelizationReviewNote": "Fully vowelled proposal reviewed for syntax and compared with the printed form where the workbook includes harakat."
+          },
+          "reviewNote": "Printed wording, punctuation, and visible vowel marks checked against the enlarged PDF page image. The source field preserves partial marks exactly; the separate fully vowelled candidate remains a learning proposal."
+        },
+        {
+          "visualOrder": 3,
+          "kind": "hadith-or-wisdom",
+          "sourceTextCandidate": "كل كلام ابن آدم عليه لا له إلا أمر بمعروف أو نهي عن منكر أو ذكر الله",
+          "sourceAttributionCandidate": "الترمذي",
+          "fullyVowelledTextCandidate": "كُلُّ كَلَامِ ابْنِ آدَمَ عَلَيْهِ لَا لَهُ إِلَّا أَمْرٌ بِمَعْرُوفٍ أَوْ نَهْيٌ عَنْ مُنْكَرٍ أَوْ ذِكْرُ اللَّهِ",
+          "translationCandidate": "All of a person’s speech is against them, not for them, except enjoining what is right, forbidding what is wrong, or remembering Allah.",
+          "sourcePdfPage": 29,
+          "printedVowelizationObservation": "partial-or-none",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "printedHarakat": "checked",
+            "vowelizationReviewNote": "Reviewed as a proposed learning form. The alternatives after إِلَّا are nominative in this construction; the source remains unmarked and unchanged. A Tirmidhi parallel supports these nominative forms but is comparison evidence only."
+          },
+          "reviewNote": "Printed Arabic, punctuation, and the unmarked source were checked against the enlarged page image. Added case endings were reviewed; the proposed form preserves the printed wording and uses nominative أَمْرٌ، نَهْيٌ، ذِكْرُ اللَّهِ.",
+          "hadithComparisonCandidate": {
+            "collection": "Jamiʿ al-Tirmidhi",
+            "number": "2412",
+            "url": "https://sunnah.com/tirmidhi/36/110",
+            "note": "Comparison for case endings only; the workbook image remains authoritative for wording and marks."
+          }
+        },
+        {
+          "visualOrder": 4,
+          "kind": "hadith-or-wisdom",
+          "sourceTextCandidate": "أَحَبُّ الْبِلَادِ إِلَى اللَّهِ مَسَاجِدُهَا، وَأَبْغَضُ الْبِلَادِ إِلَى اللَّهِ أَسْوَاقُهَا.",
+          "sourceAttributionCandidate": "مسلم",
+          "fullyVowelledTextCandidate": "أَحَبُّ الْبِلَادِ إِلَى اللَّهِ مَسَاجِدُهَا، وَأَبْغَضُ الْبِلَادِ إِلَى اللَّهِ أَسْوَاقُهَا",
+          "translationCandidate": "The places most beloved to Allah are their mosques, and the places most disliked by Allah are their markets.",
+          "sourcePdfPage": 29,
+          "printedVowelizationObservation": "partial",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "printedHarakat": "checked",
+            "vowelizationReviewNote": "Fully vowelled proposal reviewed for syntax and compared with the printed form where the workbook includes harakat."
+          },
+          "reviewNote": "Printed wording, punctuation, and visible vowel marks checked against the enlarged PDF page image. The source field preserves partial marks exactly; the separate fully vowelled candidate remains a learning proposal."
+        },
+        {
+          "visualOrder": 5,
+          "kind": "hadith-or-wisdom",
+          "sourceTextCandidate": "منهومان لا يشبعان: منهوم في العلم لا يشبع منه، ومنهوم في الدنيا لا يشبع منها.",
+          "sourceAttributionCandidate": "البيهقي",
+          "fullyVowelledTextCandidate": "مَنْهُومَانِ لَا يَشْبَعَانِ: مَنْهُومٌ فِي الْعِلْمِ لَا يَشْبَعُ مِنْهُ، وَمَنْهُومٌ فِي الدُّنْيَا لَا يَشْبَعُ مِنْهَا",
+          "translationCandidate": "Two people are insatiable: one who craves knowledge and never has enough of it, and one who craves worldly life and never has enough of it.",
+          "sourcePdfPage": 29,
+          "printedVowelizationObservation": "partial-or-none",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "printedHarakat": "checked",
+            "vowelizationReviewNote": "Fully vowelled proposal reviewed for syntax and compared with the printed form where the workbook includes harakat."
+          },
+          "reviewNote": "Printed wording, punctuation, and visible vowel marks checked against the enlarged PDF page image. The source field preserves partial marks exactly; the separate fully vowelled candidate remains a learning proposal."
+        },
+        {
+          "visualOrder": 6,
+          "kind": "hadith-or-wisdom",
+          "sourceTextCandidate": "ألا إن الدنيا ملعونة وملعون ما فيها، إلا ذكر الله، وما والاه وعالما، أو متعلما.",
+          "sourceAttributionCandidate": "الترمذي",
+          "fullyVowelledTextCandidate": "أَلَا إِنَّ الدُّنْيَا مَلْعُونَةٌ، وَمَلْعُونٌ مَا فِيهَا، إِلَّا ذِكْرَ اللَّهِ وَمَا وَالَاهُ، وَعَالِمًا أَوْ مُتَعَلِّمًا",
+          "translationCandidate": "Indeed, this world is cursed, and what is in it is cursed, except the remembrance of Allah, what is connected to it, a scholar, or a student.",
+          "sourcePdfPage": 29,
+          "printedVowelizationObservation": "partial-or-none",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "printedHarakat": "checked",
+            "vowelizationReviewNote": "Reviewed as a proposed learning form. Sunnah.com’s Jamiʿ al-Tirmidhi 2322 transcription uses the accusative ذِكْرَ اللَّهِ ... وَعَالِمًا أَوْ مُتَعَلِّمًا; other presentations report a nominative variant. The workbook’s unmarked wording and printed al-Tirmidhi label remain authoritative."
+          },
+          "reviewNote": "Printed Arabic and marks were checked against the enlarged page image. The source remains unmarked; added case endings follow the cited Tirmidhi wording while preserving the workbook text.",
+          "hadithComparisonCandidate": {
+            "collection": "Jamiʿ al-Tirmidhi",
+            "number": "2322",
+            "url": "https://sunnah.com/tirmidhi:2322",
+            "note": "Comparison for case endings only. Published variants differ between accusative and nominative; the workbook source is unmarked."
+          }
+        },
+        {
+          "visualOrder": 7,
+          "kind": "hadith-or-wisdom",
+          "sourceTextCandidate": "الْوَحْدَةُ خَيْرٌ مِنْ جَلِيسِ السُّوءِ، والجليس الصالح خير من الوحدة وإملاء الخير خير من السكوت والسكوت خير من إملاء الشر",
+          "sourceAttributionCandidate": "البيهقي",
+          "fullyVowelledTextCandidate": "الْوَحْدَةُ خَيْرٌ مِنْ جَلِيسِ السُّوءِ، وَالْجَلِيسُ الصَّالِحُ خَيْرٌ مِنَ الْوَحْدَةِ، وَإِمْلَاءُ الْخَيْرِ خَيْرٌ مِنَ السُّكُوتِ، وَالسُّكُوتُ خَيْرٌ مِنْ إِمْلَاءِ الشَّرِّ",
+          "translationCandidate": "Solitude is better than a bad companion; a good companion is better than solitude. Speaking good is better than silence, and silence is better than speaking evil.",
+          "sourcePdfPage": 29,
+          "printedVowelizationObservation": "partial-or-none",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "printedHarakat": "checked",
+            "vowelizationReviewNote": "Fully vowelled proposal reviewed for syntax and compared with the printed form where the workbook includes harakat."
+          },
+          "reviewNote": "Printed wording, punctuation, and visible vowel marks checked against the enlarged PDF page image. The source field preserves partial marks exactly; the separate fully vowelled candidate remains a learning proposal."
+        },
+        {
+          "visualOrder": 8,
+          "kind": "hadith-or-wisdom",
+          "sourceTextCandidate": "لا تدخل الملائكة بيتاً فيه كلب، ولا تصاوير.",
+          "sourceAttributionCandidate": "البخاري ومسلم",
+          "fullyVowelledTextCandidate": "لَا تَدْخُلُ الْمَلَائِكَةُ بَيْتًا فِيهِ كَلْبٌ، وَلَا تَصَاوِيرُ",
+          "translationCandidate": "The angels do not enter a house containing a dog or images.",
+          "sourcePdfPage": 29,
+          "printedVowelizationObservation": "partial-or-none",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "printedHarakat": "checked",
+            "vowelizationReviewNote": "Reviewed as a proposed learning form. In the relative clause, كَلْبٌ is the nominative subject of فِيهِ and تَصَاوِيرُ is coordinated with it; the exact unmarked source plural is preserved."
+          },
+          "reviewNote": "The printed wording and marks were checked against the enlarged page image. The unmarked source remains unchanged; added nominative endings are reviewed and the plural تَصَاوِير is kept as printed."
+        },
+        {
+          "visualOrder": 9,
+          "kind": "hadith-or-wisdom",
+          "sourceTextCandidate": "لا تصحب الملائكة رفقة فيها كلب ولا جرس.",
+          "sourceAttributionCandidate": "مسلم",
+          "fullyVowelledTextCandidate": "لَا تَصْحَبُ الْمَلَائِكَةُ رِفْقَةً فِيهَا كَلْبٌ وَلَا جَرَسٌ",
+          "translationCandidate": "Angels do not accompany a traveling party that has a dog or a bell.",
+          "sourcePdfPage": 29,
+          "printedVowelizationObservation": "partial-or-none",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "printedHarakat": "checked",
+            "vowelizationReviewNote": "Fully vowelled proposal reviewed for syntax and compared with the printed form where the workbook includes harakat."
+          },
+          "reviewNote": "Printed wording, punctuation, and visible vowel marks checked against the enlarged PDF page image. The source field preserves partial marks exactly; the separate fully vowelled candidate remains a learning proposal."
+        },
+        {
+          "visualOrder": 10,
+          "kind": "hadith-or-wisdom",
+          "sourceTextCandidate": "لَا تَتَّخِذُوا شَيْئًا فِيهِ الرُّوحُ غَرَضًا.",
+          "sourceAttributionCandidate": "مسلم",
+          "fullyVowelledTextCandidate": "لَا تَتَّخِذُوا شَيْئًا فِيهِ الرُّوحُ غَرَضًا",
+          "translationCandidate": "Do not use any living creature as a target.",
+          "sourcePdfPage": 29,
+          "printedVowelizationObservation": "partial",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "printedHarakat": "checked",
+            "vowelizationReviewNote": "Fully vowelled proposal reviewed for syntax and compared with the printed form where the workbook includes harakat."
+          },
+          "reviewNote": "Printed wording, punctuation, and visible vowel marks checked against the enlarged PDF page image. The source field preserves partial marks exactly; the separate fully vowelled candidate remains a learning proposal."
+        }
+      ]
+    },
+    {
+      "title": "Unit 4 transition and Qur’anic examples",
+      "entries": [
+        {
+          "visualOrder": 11,
+          "kind": "quran",
+          "sourceTextCandidate": "إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ وَإِيتَاءِ ذِي الْقُرْبَى وَيَنْهَى عَنِ الْفَحْشَاءِ وَالْمُنْكَرِ وَالْبَغْيِ",
+          "sourceAttributionCandidate": null,
+          "fullyVowelledTextCandidate": "إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ وَإِيتَاءِ ذِي الْقُرْبَى وَيَنْهَى عَنِ الْفَحْشَاءِ وَالْمُنْكَرِ وَالْبَغْيِ",
+          "translationCandidate": "Indeed, Allah commands justice, goodness, and giving to relatives, and forbids indecency, wrongdoing, and transgression.",
+          "sourcePdfPage": 29,
+          "printedVowelizationObservation": "fully vowelled in print",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "printedHarakat": "checked"
+          },
+          "canonicalReferenceCandidates": [
+            {
+              "reference": "16:90",
+              "url": "https://quran.com/an-nahl/90"
+            }
+          ],
+          "reviewNote": "Compared the excerpt wording and printed vowel marks with the enlarged PDF page image. English meaning reviewed against the cited Qur’anic verse; the workbook excerpt boundary is preserved."
+        },
+        {
+          "visualOrder": 12,
+          "kind": "quran",
+          "sourceTextCandidate": "مَثَلُ الَّذِينَ يُنْفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ كَمَثَلِ حَبَّةٍ أَنْبَتَتْ سَبْعَ سَنَابِلَ فِي كُلِّ سُنْبُلَةٍ مِائَةُ حَبَّةٍ وَاللَّهُ يُضَاعِفُ لِمَنْ يَشَاءُ وَاللَّهُ وَاسِعٌ عَلِيمٌ",
+          "sourceAttributionCandidate": null,
+          "fullyVowelledTextCandidate": "مَثَلُ الَّذِينَ يُنْفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ كَمَثَلِ حَبَّةٍ أَنْبَتَتْ سَبْعَ سَنَابِلَ فِي كُلِّ سُنْبُلَةٍ مِائَةُ حَبَّةٍ وَاللَّهُ يُضَاعِفُ لِمَنْ يَشَاءُ وَاللَّهُ وَاسِعٌ عَلِيمٌ",
+          "translationCandidate": "The example of those who spend their wealth in the way of Allah is like a grain that grows seven ears, each bearing a hundred grains. Allah multiplies the reward for whomever He wills; Allah is All-Encompassing, All-Knowing.",
+          "sourcePdfPage": 29,
+          "printedVowelizationObservation": "fully vowelled in print",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "printedHarakat": "checked"
+          },
+          "canonicalReferenceCandidates": [
+            {
+              "reference": "2:261",
+              "url": "https://quran.com/al-baqarah/261"
+            }
+          ],
+          "reviewNote": "Compared the excerpt wording and printed vowel marks with the enlarged PDF page image. English meaning reviewed against the cited Qur’anic verse; the workbook excerpt boundary is preserved."
+        },
+        {
+          "visualOrder": 13,
+          "kind": "quran",
+          "sourceTextCandidate": "اللَّهُ يَرْزُقُ مَنْ يَشَاءُ بِغَيْرِ حِسَابٍ",
+          "sourceAttributionCandidate": null,
+          "fullyVowelledTextCandidate": "اللَّهُ يَرْزُقُ مَنْ يَشَاءُ بِغَيْرِ حِسَابٍ",
+          "translationCandidate": "Allah provides for whomever He wills without limit.",
+          "sourcePdfPage": 29,
+          "printedVowelizationObservation": "fully vowelled in print",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "printedHarakat": "checked"
+          },
+          "canonicalReferenceCandidates": [
+            {
+              "reference": "24:38",
+              "url": "https://quran.com/an-nur/38"
+            },
+            {
+              "reference": "2:212",
+              "url": "https://quran.com/al-baqarah/212"
+            }
+          ],
+          "reviewNote": "Compared the excerpt wording and printed vowel marks with the enlarged PDF page image. English meaning reviewed against the cited Qur’anic verse; the workbook excerpt boundary is preserved."
+        },
+        {
+          "visualOrder": 14,
+          "kind": "quran",
+          "sourceTextCandidate": "لِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+          "sourceAttributionCandidate": null,
+          "fullyVowelledTextCandidate": "لِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ",
+          "translationCandidate": "To Allah belongs all that is in the heavens and all that is on the earth.",
+          "sourcePdfPage": 29,
+          "printedVowelizationObservation": "fully vowelled in print",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "printedHarakat": "checked"
+          },
+          "canonicalReferenceCandidates": [
+            {
+              "reference": "2:284",
+              "url": "https://quran.com/al-baqarah/284"
+            }
+          ],
+          "reviewNote": "Compared the excerpt wording and printed vowel marks with the enlarged PDF page image. English meaning reviewed against the cited Qur’anic verse; the workbook excerpt boundary is preserved."
+        },
+        {
+          "visualOrder": 15,
+          "kind": "quran",
+          "sourceTextCandidate": "وَإِنَّ رَبَّكَ لَيَعْلَمُ مَا تُكِنُّ صُدُورُهُمْ وَمَا يُعْلِنُونَ",
+          "sourceAttributionCandidate": null,
+          "fullyVowelledTextCandidate": "وَإِنَّ رَبَّكَ لَيَعْلَمُ مَا تُكِنُّ صُدُورُهُمْ وَمَا يُعْلِنُونَ",
+          "translationCandidate": "Indeed, your Lord knows what their hearts conceal and what they reveal.",
+          "sourcePdfPage": 29,
+          "printedVowelizationObservation": "fully vowelled in print",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "printedHarakat": "checked"
+          },
+          "canonicalReferenceCandidates": [
+            {
+              "reference": "27:74",
+              "url": "https://quran.com/an-naml/74"
+            }
+          ],
+          "reviewNote": "Compared the excerpt wording and printed vowel marks with the enlarged PDF page image. English meaning reviewed against the cited Qur’anic verse; the workbook excerpt boundary is preserved."
+        },
+        {
+          "visualOrder": 16,
+          "kind": "quran",
+          "sourceTextCandidate": "شَهِدَ عَلَيْهِمْ سَمْعُهُمْ وَأَبْصَارُهُمْ وَجُلُودُهُمْ بِمَا كَانُوا يَعْمَلُونَ",
+          "sourceAttributionCandidate": null,
+          "fullyVowelledTextCandidate": "شَهِدَ عَلَيْهِمْ سَمْعُهُمْ وَأَبْصَارُهُمْ وَجُلُودُهُمْ بِمَا كَانُوا يَعْمَلُونَ",
+          "translationCandidate": "Their hearing, their sight, and their skins will testify against them concerning what they used to do.",
+          "sourcePdfPage": 29,
+          "printedVowelizationObservation": "fully vowelled in print",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "printedHarakat": "checked"
+          },
+          "canonicalReferenceCandidates": [
+            {
+              "reference": "41:20",
+              "url": "https://quran.com/fussilat/20"
+            }
+          ],
+          "reviewNote": "Compared the excerpt wording and printed vowel marks with the enlarged PDF page image. English meaning reviewed against the cited Qur’anic verse; the workbook excerpt boundary is preserved."
+        },
+        {
+          "visualOrder": 17,
+          "kind": "quran",
+          "sourceTextCandidate": "إِنَّ اللَّهَ يُدْخِلُ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ جَنَّاتٍ تَجْرِي مِنْ تَحْتِهَا الْأَنْهَارُ",
+          "sourceAttributionCandidate": null,
+          "fullyVowelledTextCandidate": "إِنَّ اللَّهَ يُدْخِلُ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ جَنَّاتٍ تَجْرِي مِنْ تَحْتِهَا الْأَنْهَارُ",
+          "translationCandidate": "Indeed, Allah admits those who believe and do righteous deeds into gardens beneath which rivers flow.",
+          "sourcePdfPage": 29,
+          "printedVowelizationObservation": "fully vowelled in print",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "printedHarakat": "checked"
+          },
+          "canonicalReferenceCandidates": [
+            {
+              "reference": "22:14",
+              "url": "https://quran.com/al-hajj/14"
+            },
+            {
+              "reference": "47:12",
+              "url": "https://quran.com/muhammad/12"
+            }
+          ],
+          "reviewNote": "Compared the excerpt wording and printed vowel marks with the enlarged PDF page image. English meaning reviewed against the cited Qur’anic verse; the workbook excerpt boundary is preserved."
+        },
+        {
+          "visualOrder": 18,
+          "kind": "quran",
+          "sourceTextCandidate": "وَلَوْ يُؤَاخِذُ اللَّهُ النَّاسَ بِظُلْمِهِمْ مَا تَرَكَ عَلَيْهَا مِنْ دَابَّةٍ وَلَكِنْ يُؤَخِّرُهُمْ إِلَى أَجَلٍ مُسَمًّى",
+          "sourceAttributionCandidate": null,
+          "fullyVowelledTextCandidate": "وَلَوْ يُؤَاخِذُ اللَّهُ النَّاسَ بِظُلْمِهِمْ مَا تَرَكَ عَلَيْهَا مِنْ دَابَّةٍ وَلَكِنْ يُؤَخِّرُهُمْ إِلَى أَجَلٍ مُسَمًّى",
+          "translationCandidate": "If Allah were to take people to task for their wrongdoing, He would not leave a single creature on earth. But He grants them respite until an appointed time.",
+          "sourcePdfPage": 29,
+          "printedVowelizationObservation": "fully vowelled in print",
+          "review": {
+            "visualTranscription": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "printedHarakat": "checked"
+          },
+          "canonicalReferenceCandidates": [
+            {
+              "reference": "16:61",
+              "url": "https://quran.com/an-nahl/61"
+            }
+          ],
+          "reviewNote": "Compared the excerpt wording and printed vowel marks with the enlarged PDF page image. English meaning reviewed against the cited Qur’anic verse; the workbook excerpt boundary is preserved."
+        }
+      ]
+    }
+  ]
+}

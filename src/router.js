@@ -1,6 +1,6 @@
 import { byId } from './utils/dom.js';
 
-export const SUPPORTED_VIEWS = ['home', 'vocabulary', 'terminology', 'rules', 'sarf', 'resources', 'feedback'];
+export const SUPPORTED_VIEWS = ['home', 'vocabulary', 'terminology', 'rules', 'reading', 'sarf', 'resources', 'feedback'];
 
 export function parseHashRoute(hashString) {
     const cleaned = String(hashString || '').replace(/^#/, '');
@@ -20,13 +20,22 @@ export function parseHashRoute(hashString) {
     return { view, subRoute };
 }
 
-export function createRouter({ sections, progressStore, onSectionError, onPageView }) {
+export function createRouter({ sections, progressStore, onSectionError, onPageView, onRouteChange }) {
     let activeView = 'home';
     let lastRoute = parseHashRoute(location.hash);
+    let lastSyncedHash = location.hash;
+    const scrollPositions = new Map();
 
-    async function navigateTo(view, subRoute = null, { updateUrl = true, push = false } = {}) {
+    function routeHash(view, subRoute = null) {
+        return subRoute ? `#${view}/${encodeURIComponent(subRoute)}` : `#${view}`;
+    }
+
+    async function navigateTo(view, subRoute = null, { updateUrl = true, push = updateUrl } = {}) {
         const previousRoute = lastRoute;
         const targetView = SUPPORTED_VIEWS.includes(view) ? view : 'home';
+        const targetHash = routeHash(targetView, subRoute);
+        const previousHash = location.hash || routeHash(previousRoute.view, previousRoute.subRoute);
+        if (previousHash !== targetHash) scrollPositions.set(previousHash, window.scrollY);
         activeView = targetView;
 
         SUPPORTED_VIEWS.forEach(name => {
@@ -41,14 +50,13 @@ export function createRouter({ sections, progressStore, onSectionError, onPageVi
         });
 
         if (updateUrl) {
-            const nextHash = subRoute && targetView === 'rules'
-                ? `#${targetView}/${encodeURIComponent(subRoute)}`
-                : `#${targetView}`;
+            const nextHash = targetHash;
             if (location.hash !== nextHash) {
                 if (push) history.pushState(null, '', nextHash);
                 else history.replaceState(null, '', nextHash);
             }
         }
+        lastSyncedHash = location.hash;
 
         if (progressStore && targetView !== 'home' && targetView !== 'feedback' && targetView !== 'resources') {
             progressStore.setLastVisited(targetView, targetView === 'rules' ? subRoute : null);
@@ -64,10 +72,15 @@ export function createRouter({ sections, progressStore, onSectionError, onPageVi
         }
         const activeRoute = parseHashRoute(location.hash);
         lastRoute = activeRoute;
+        if (onRouteChange) onRouteChange(activeRoute);
+        const restoreY = scrollPositions.get(routeHash(activeRoute.view, activeRoute.subRoute)) || 0;
+        window.requestAnimationFrame(() => window.scrollTo({ top: restoreY, behavior: 'auto' }));
         if (onPageView) onPageView(activeRoute.view, activeRoute.subRoute);
     }
 
-    function syncFromHash() {
+    function syncFromHash(force = false) {
+        if (!force && location.hash === lastSyncedHash) return;
+        lastSyncedHash = location.hash;
         const { view, subRoute } = parseHashRoute(location.hash);
         navigateTo(view, subRoute, { updateUrl: false });
     }
@@ -76,8 +89,10 @@ export function createRouter({ sections, progressStore, onSectionError, onPageVi
         if (location.hash === nextHash) return;
         if (push) history.pushState(null, '', nextHash);
         else history.replaceState(null, '', nextHash);
+        lastSyncedHash = location.hash;
         const nextRoute = parseHashRoute(nextHash);
         lastRoute = nextRoute;
+        if (onRouteChange) onRouteChange(nextRoute);
         if (onPageView) onPageView(nextRoute.view, nextRoute.subRoute);
     }
 

@@ -1,0 +1,266 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPages": [
+      24,
+      25
+    ],
+    "sourceTextStatus": "page-image-reviewed-with-continuation-checks; remaining marks pending",
+    "fullyVowelledTextStatus": "candidate-needs-grammar-review",
+    "translationStatus": "candidate-needs-review",
+    "note": "Review-only. Exercise 78 continues on page 25. Quran/Hadith quotations need exact-text and attribution review, separate from transcription. Some source text has page-line continuations; no content is imported into the public app."
+  },
+  "unit": "Unit 4 — Directly Nested Sentences",
+  "exercises": [
+    {
+      "number": 75,
+      "direction": "Translate the following into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "قَالُوا آمَنَّا بِرَبِّ الْعَالَمِينَ",
+          "translationCandidate": "They said, ‘We believe in the Lord of the worlds.’",
+          "printedTextCandidate": "﴿قَالُوا آمَنَّا بِرَبِّ الْعَالَمِينَ﴾",
+          "sourcePdfPage": 24,
+          "fullyVowelledTextCandidate": "قَالُوا آمَنَّا بِرَبِّ الْعَالَمِينَ",
+          "printedLayoutCandidate": "Item 1 on PDF page 24. Quranic floral end markers are separate from the excerpt text.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared the complete item and visible printed marks against the high-resolution PDF page 24 image and glyph-position transcription."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "قَالَ الرُّسُلُ لِقَوْمِهِمْ: لَا تَتَّخِذُوا الْأَصْنَامَ آلِهَةً",
+          "translationCandidate": "The messengers said to their people, ‘Do not take idols as gods.’",
+          "printedTextCandidate": "قَالَ الرُّسُلُ لِقَوْمِهِمْ: لَا تَتَّخِذُوا الْأَصْنَامَ آلِهَةً",
+          "sourcePdfPage": 24,
+          "fullyVowelledTextCandidate": "قَالَ الرُّسُلُ لِقَوْمِهِمْ: لَا تَتَّخِذُوا الْأَصْنَامَ آلِهَةً",
+          "printedLayoutCandidate": "Item 2 on PDF page 24; no separate verse marker printed.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared the complete item and visible printed marks against the high-resolution PDF page 24 image and glyph-position transcription."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "قَالَ مُوسَى لِقَوْمِهِ ... إِنَّكُمْ ظَلَمْتُمْ أَنْفُسَكُمْ",
+          "translationCandidate": "Musa said to his people, “…Indeed, you wronged yourselves.”",
+          "printedTextCandidate": "قَالَ مُوسَى لِقَوْمِهِ ... إِنَّكُمْ ظَلَمْتُمْ أَنْفُسَكُمْ",
+          "sourcePdfPage": 24,
+          "fullyVowelledTextCandidate": "قَالَ مُوسَى لِقَوْمِهِ ... إِنَّكُمْ ظَلَمْتُمْ أَنْفُسَكُمْ",
+          "printedLayoutCandidate": "The printed item includes an ellipsis before a Quranic excerpt with floral end markers; do not replace the ellipsis with a colon.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared against PDF page 24. The printed ellipsis and excerpt boundary are preserved; the excerpt is not expanded to the full verse."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "قُلْنَا لِلْمَلَائِكَةِ اسْجُدُوا لِآدَمَ فَسَجَدُوا إِلَّا إِبْلِيسَ",
+          "translationCandidate": "We said to the angels, ‘Prostrate to Adam,’ so they prostrated, except Iblis.",
+          "printedTextCandidate": "قُلْنَا لِلْمَلٰٓئِكَةِ اسْجُدُوْا لِاٰدَمَ فَسَجَدُوْ٘ا اِلَّا٘ اِبْلِيْسَ",
+          "sourcePdfPage": 24,
+          "fullyVowelledTextCandidate": "قُلْنَا لِلْمَلَائِكَةِ اسْجُدُوا لِآدَمَ فَسَجَدُوا إِلَّا إِبْلِيسَ",
+          "printedLayoutCandidate": "Quran excerpt, item 4; printed verse-end marker 34 follows إبليس, with floral markers at the excerpt boundary.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared the complete item and visible printed marks against the high-resolution PDF page 24 image and glyph-position transcription."
+          },
+          "printedVerseNumberCandidate": "34"
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "يَقُولُ اللَّهُ لِلْكَافِرِينَ يَوْمَ الْقِيَامَةِ: كُنْتُمْ تَسْتَكْبِرُونَ فِي الْأَرْضِ بِغَيْرِ الْحَقِّ",
+          "translationCandidate": "Allah says to the disbelievers on the Day of Resurrection, ‘You used to act arrogantly on earth without right.’",
+          "printedTextCandidate": "يَقُولُ اللَّهُ لِلْكَافِرِينَ يَوْمَ الْقِيَامَةِ: كُنْتُمْ تَسْتَكْبِرُوْنَ فِي الْاَرْضِ بِغَيْرِ الْحَقِّ",
+          "sourcePdfPage": 24,
+          "fullyVowelledTextCandidate": "يَقُولُ اللَّهُ لِلْكَافِرِينَ يَوْمَ الْقِيَامَةِ: كُنْتُمْ تَسْتَكْبِرُونَ فِي الْأَرْضِ بِغَيْرِ الْحَقِّ",
+          "printedLayoutCandidate": "Item 5 on PDF page 24. Quranic floral end markers are separate from the excerpt text.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared the complete item and visible printed marks against the high-resolution PDF page 24 image and glyph-position transcription."
+          }
+        }
+      ]
+    },
+    {
+      "number": 76,
+      "direction": "Translate the following into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "هُمْ يَكْفُرُونَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ مُسْتَكْبِرِينَ وَهُوَ خَلَقَهُمْ أَوَّلَ مَرَّةٍ",
+          "translationCandidate": "They disbelieve in Allah and the Last Day arrogantly, although He created them the first time.",
+          "printedTextCandidate": "هم يكفرون بالله وَالْيَوْمِ الْآخِرِ مستكبرين وَهُوَ خلقهم أَوَّلَ مَرَّةٍ",
+          "fullyVowelledTextCandidate": "هُمْ يَكْفُرُونَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ مُسْتَكْبِرِينَ وَهُوَ خَلَقَهُمْ أَوَّلَ مَرَّةٍ",
+          "sourcePdfPage": 24,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Checked against the high-resolution image and glyph text on PDF page 24. Only the marks visible in the printed candidate are included; the complete learning vowelization is separate."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "إن أولئك المشركون يسجدون لهذه الأصنام وقد نحتوها بأيديهم",
+          "printedTextCandidate": "إن أولئك المشركون يسجدون لهذه الأصنام وقد نحتوها بأيديهم",
+          "fullyVowelledTextCandidate": "إِنَّ أُولَئِكَ الْمُشْرِكِينَ يَسْجُدُونَ لِهَذِهِ الْأَصْنَامِ وَقَدْ نَحَتُوهَا بِأَيْدِيهِمْ",
+          "translationCandidate": "Indeed, those polytheists prostrate to these idols, which they carved with their own hands.",
+          "reviewNote": "The image and PDF glyph layer read الْمُشْرِكُونَ (ending و ن), not الْمُشْرِكِينَ. Preserve this unmarked printed form; the case/grammar question is flagged rather than silently corrected.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "The page image confirms the source is unmarked and prints the nominative plural ending with و in this position. The separate learning form applies the accusative required for the demonstrative’s appositive under إِنَّ; the exact printed source remains unchanged."
+          },
+          "sourcePdfPage": 24,
+          "grammaticallyCorrectedTextCandidate": "إِنَّ أُولَئِكَ الْمُشْرِكِينَ يَسْجُدُونَ لِهَذِهِ الْأَصْنَامِ وَقَدْ نَحَتُوهَا بِأَيْدِيهِمْ",
+          "addedVowelizationReviewNote": "Grammar check: أُولَئِكَ / هَؤُلَاءِ is اسم إنَّ; the following sound masculine plural is an appositive and takes the accusative ـين. The corrected learning ending is recorded separately from the printed و ending."
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "قَالَ لَنَا الْمُعَلِّمُونَ: اطْلُبُوا الْعِلْمَ تَبْتَغُونَ بِهِ وَجْهَ اللَّهِ وَالدَّارَ الْآخِرَةَ لَا الْمَالَ وَلَا الْجَاهَ",
+          "translationCandidate": "The teachers told us, ‘Seek knowledge, seeking thereby Allah’s pleasure and the Hereafter, not wealth or status.’",
+          "printedTextCandidate": "قال لنا المعلّمون: اطلبوا العِلْم تبتغون به وجه الله والدار الآخرة لا المال ولا الجاه",
+          "fullyVowelledTextCandidate": "قَالَ لَنَا الْمُعَلِّمُونَ: اطْلُبُوا الْعِلْمَ تَبْتَغُونَ بِهِ وَجْهَ اللَّهِ وَالدَّارَ الْآخِرَةَ لَا الْمَالَ وَلَا الْجَاهَ",
+          "sourcePdfPage": 24,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Checked against the high-resolution PDF page 24 image and glyph text. The printed mark on العِلْم is retained; added marks elsewhere stay in the separate learning form."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "إن هؤلاء المسلمون يطوفون ببيت الله الحرام الكعبة يدعون ربهم ويذكرونه إيمانا واحتسابا",
+          "translationCandidate": "These Muslims circumambulate the Sacred House of Allah, the Ka‘bah, calling upon their Lord and remembering Him in faith and seeking reward.",
+          "printedTextCandidate": "إن هؤلاء المسلمون يطوفون ببيت الله الحرام الكعبة يدعون ربهم ويذكرونه إيمانا واحتسابا",
+          "fullyVowelledTextCandidate": "إِنَّ هَؤُلَاءِ الْمُسْلِمِينَ يَطُوفُونَ بِبَيْتِ اللَّهِ الْحَرَامِ الْكَعْبَةِ يَدْعُونَ رَبَّهُمْ وَيَذْكُرُونَهُ إِيمَانًا وَاحْتِسَابًا",
+          "grammaticallyCorrectedTextCandidate": "إِنَّ هَؤُلَاءِ الْمُسْلِمِينَ يَطُوفُونَ بِبَيْتِ اللَّهِ الْحَرَامِ الْكَعْبَةِ يَدْعُونَ رَبَّهُمْ وَيَذْكُرُونَهُ إِيمَانًا وَاحْتِسَابًا",
+          "sourcePdfPage": 24,
+          "reviewNote": "Corrected against the page image and glyph layer: print reads المسلمون (with و), not المسلمين. The printed form is preserved; a possible grammatical correction is recorded separately for instructor review.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "The page image confirms the source is unmarked and prints the nominative plural ending with و in this position. The separate learning form applies the accusative required for the demonstrative’s appositive under إِنَّ; the exact printed source remains unchanged."
+          },
+          "addedVowelizationReviewNote": "Grammar check: أُولَئِكَ / هَؤُلَاءِ is اسم إنَّ; the following sound masculine plural is an appositive and takes the accusative ـين. The corrected learning ending is recorded separately from the printed و ending."
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "رَأَى سَيِّدُنَا يُوسُفُ بْنُ يَعْقُوبَ بْنِ إِسْحَاقَ بْنِ إِبْرَاهِيمَ عَلَيْهِ السَّلَامُ فِي الْمَنَامِ أَحَدَ عَشَرَ كَوْكَبًا وَالشَّمْسَ وَالْقَمَرَ يَسْجُدُونَ لَهُ",
+          "translationCandidate": "Our master Yusuf son of Ya‘qub son of Ishaq son of Ibrahim (peace be upon him) saw eleven stars, the sun, and the moon prostrating to him in a dream.",
+          "reviewNote": "The honorific ligature after Ibrahim is singular عليه السلام on the image; preserve that rather than expanding it to عليهم السلام.",
+          "printedTextCandidate": "رأى سيدنا يوسف بن يعقوب بن إسحاق بن إبراهيم عليه السلام في المنام أحد عشر كوكبا والشمس والقمر يسجدون له",
+          "sourcePdfPage": 24,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "The high-resolution page 24 image shows no vowel marks in the line; the singular honorific عليه السلام is preserved exactly. The printed source is unmarked; this separate, grammar-reviewed candidate supplies the full learning vowelization."
+          },
+          "fullyVowelledTextCandidate": "رَأَى سَيِّدُنَا يُوسُفُ بْنُ يَعْقُوبَ بْنِ إِسْحَاقَ بْنِ إِبْرَاهِيمَ عَلَيْهِ السَّلَامُ فِي الْمَنَامِ أَحَدَ عَشَرَ كَوْكَبًا وَالشَّمْسَ وَالْقَمَرَ يَسْجُدُونَ لَهُ"
+        }
+      ]
+    },
+    {
+      "number": 77,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "Do not disobey the Messenger of Allah whilst you are Muslims.",
+          "arabicAnswerCandidate": "لَا تَعْصُوا رَسُولَ اللَّهِ وَأَنْتُمْ مُسْلِمُونَ.",
+          "answerReview": {
+            "arabicAnswer": "checked",
+            "grammar": "checked",
+            "notes": "A fully vowelled model answer prepared for the English prompt; this Arabic is an answer candidate, not text printed in the workbook."
+          },
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 24 image; print cues and source wording are retained."
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "Look at those people circumambulating the House of Allah, the Ka‘bah, with humility.",
+          "arabicAnswerCandidate": "انْظُرُوا إِلَى أُولَئِكَ النَّاسِ يَطُوفُونَ بِبَيْتِ اللَّهِ الْكَعْبَةِ خَاشِعِينَ.",
+          "answerReview": {
+            "arabicAnswer": "checked",
+            "grammar": "checked",
+            "notes": "A fully vowelled model answer prepared for the English prompt; this Arabic is an answer candidate, not text printed in the workbook."
+          },
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 24 image; print cues and source wording are retained."
+        }
+      ]
+    },
+    {
+      "number": 78,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "لَا يَقْضِيَنَّ حَكَمٌ بَيْنَ اثْنَيْنِ وَهُوَ غَضْبَانُ",
+          "translationCandidate": "A judge must not judge between two people while angry.",
+          "sourceAttributionCandidate": "البخاري ومسلم",
+          "printedTextCandidate": "لَا يَقْضِيَنَّ حَكَمٌ بَيْنَ اثْنَيْنِ وَهُوَ غَضْبَانُ.",
+          "fullyVowelledTextCandidate": "لَا يَقْضِيَنَّ حَكَمٌ بَيْنَ اثْنَيْنِ وَهُوَ غَضْبَانُ",
+          "printedAttributionCandidate": "[البخاري ومسلم]",
+          "sourcePdfPage": 24,
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Printed text, marks, punctuation, and [البخاري ومسلم] label checked against the high-resolution PDF page 24 image. This visual check does not authenticate the hadith."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "مُرُوا أَوْلَادَكُمْ بِالصَّلَاةِ وَهُمْ أَبْنَاءُ سَبْعِ سِنِينَ، وَاضْرِبُوهُمْ عَلَيْهَا وَهُمْ أَبْنَاءُ عَشْرِ سِنِينَ، وَفَرِّقُوا بَيْنَهُمْ فِي الْمَضَاجِعِ",
+          "translationCandidate": "Command your children to pray when they are seven years old; strike them for it when they are ten, and separate them in their beds.",
+          "sourceAttributionCandidate": "أبو داود",
+          "sourcePdfPage": 25,
+          "reviewNote": "Exercise 78 item 2 continues at the top of PDF page 25; the full line, vowel marks, punctuation, and printed attribution [رواه أبو داود] were checked there. This is one item, not a new exercise.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "not-applicable",
+            "translation": "checked",
+            "notes": "Compared the entire continuation at the top of PDF page 25, including its end punctuation and printed attribution, against the high-resolution image. The direct translation preserves the printed verb اضربوهم. This visual check does not authenticate the hadith. the printed line is fully vowelled"
+          },
+          "printedTextCandidate": "مُرُوا أَوْلَادَكُمْ بِالصَّلَاةِ وَهُمْ أَبْنَاءُ سَبْعِ سِنِينَ، وَاضْرِبُوهُمْ عَلَيْهَا وَهُمْ أَبْنَاءُ عَشْرِ سِنِينَ، وَفَرِّقُوا بَيْنَهُمْ فِي الْمَضَاجِعِ.",
+          "fullyVowelledTextCandidate": "مُرُوا أَوْلَادَكُمْ بِالصَّلَاةِ وَهُمْ أَبْنَاءُ سَبْعِ سِنِينَ، وَاضْرِبُوهُمْ عَلَيْهَا وَهُمْ أَبْنَاءُ عَشْرِ سِنِينَ، وَفَرِّقُوا بَيْنَهُمْ فِي الْمَضَاجِعِ",
+          "printedAttributionCandidate": "[رواه أبو داود]"
+        }
+      ]
+    }
+  ]
+}

@@ -8,12 +8,12 @@ A lightweight, static client-side Arabic study site compatible with GitHub Pages
 - `src/main.js` & `src/router.js`: ES-module bootstrap and hash routing (`#home`, `#vocabulary`, `#terminology`, `#rules`, `#rules/<id>`, `#sarf`, `#resources`, `#feedback`).
 - `src/data/contentRegistry.js`: Lazy-loads study section modules and `sarf-engine-data.js` on demand, caches loaded modules, and normalizes stable item IDs.
 - `src/data/externalResources.js`: Curated external-resource types and the FSTU Sarf Games catalog; add future audio, books, drill books, and practice sites here.
-- `src/storage/progressStore.js` & `src/storage/backup.js`: Centralized versioned `localStorage` persistence (`arabic-study-center:progress:v2` with automatic migration from legacy `arabic-grammar-mastered-v1`), study statistics/streaks, and validated JSON export/import (merge or replace).
+- `src/storage/progressStore.js` & `src/storage/backup.js`: Centralized versioned `localStorage` persistence (`arabic-study-center:progress:v3`, migrating existing v2 and legacy `arabic-grammar-mastered-v1`), study statistics/streaks, and validated JSON export/import (merge or replace).
 - `src/components/`: Reusable study systems:
   - `flashcardSession.js` (flip, keyboard, swipe, audio, review status, shuffle, reset)
   - `quizEngine.js` (multiple-choice rendering, grading, inline feedback, score & attempt persistence)
   - `listRenderer.js` (grouped, searchable, paginated list rendering)
-- `src/sections/`: Section controllers (`home.js`, `vocabulary.js`, `terminology.js`, `rules.js`, `sarf.js`, `resources.js`, `feedback.js`).
+- `src/sections/`: Section controllers (`home.js`, `vocabulary.js`, `terminology.js`, `rules.js`, `reading.js`, `sarf.js`, `resources.js`, `feedback.js`).
 - `src/utils/`: Focused helpers (`dom.js`, `text.js`, `speech.js`).
 
 ## Content files
@@ -23,8 +23,9 @@ A lightweight, static client-side Arabic study site compatible with GitHub Pages
 - `data/terminology.js`: Grammar and morphology term cards.
 - `data/rules/index.js`: Grammar subjects and lesson catalog metadata.
 - `data/rules/lessons/*.js`: Individual lazy-loaded grammar lesson modules.
-- `data/rules/lessons/nominal-sentence-mastery.js`: The FSTU Nahw Unit 2 Section 1 course data in one file: 72 flashcards, 30 quiz exercises (including free-response Tarkīb), 13 worked examples, and the 14-form pronoun table (pp. 33–44, with relevant particle terms from p. 27).
-- `data/rules/lessons/unit-3-phrases-mastery.js`: Selected FSTU Nahw Unit 3 material in one file: Introduction, Parts 1–5, and Part 8 only (pp. 64–75, 83–88), with 85 flashcards, 18 quiz questions, worked Tarkīb examples, reference tables, and lesson terminology collected into Terminology. Parts 6 and 7 are omitted.
+- `data/readingWorkbook.js`: Reading Practice source map for the 43-page 2026 *Nahw Workbook*. `data/readingContent.js` is generated from page-image-reviewed drafts by `scripts/build_reading_content.py`; unresolved lines are withheld from reconstructed study text.
+- `data/rules/lessons/nominal-sentence-mastery.js`: The FSTU Nahw Unit 2 Section 1 course data in one file: 72 flashcards, 30 quiz exercises (including free-response Tarkīb), 13 worked examples, and the 14-form pronoun table (pp. 33–44, with relevant particle terms from p. 27). Its Rules curriculum is titled Jumla Ismiyyah and follows Part 1, Part 2, and the Pronouns supplement.
+- `data/rules/lessons/unit-3-phrases-mastery.js`: Selected FSTU Nahw Unit 3 material in one file: the Introduction and Parts 1–5 (pp. 64–75), with 65 flashcards, 15 quiz questions, worked Tarkīb examples, reference tables, and lesson terminology collected into Terminology. Parts 6–8 are not part of this curriculum.
 - `sarf-engine-data.js`: Generated Sarf conjugation engine data (lazy-loaded when Sarf Tables is opened).
 
 ### Add a vocabulary card
@@ -87,3 +88,15 @@ The `#resources` page groups companion links by resource type and topic. It incl
 ## Feedback form
 
 The Feedback & Requests page embeds the published Google Form directly. The iframe source is in `index.html`; replace it with the embed URL copied from Google Forms if the form changes. Keep the Google Form responder access open to anyone with its link and turn off any sign-in requirement when anonymous submissions are desired. The form owner can enable response notifications from the Responses tab. Google Forms controls the questions, response confirmation, timestamp, and response storage. Because the embedded form is cross-origin, the site cannot read submitted answers or reliably track success and failure in GA4. Only page opens and initial interaction with the embedded form are tracked; no form values are sent to analytics.
+
+
+
+## Reading Practice
+
+Reading Practice follows the supplied 43-page *First Steps to Understanding — Nahw Workbook* (first edition, 2026). It displays page-checked printed Arabic, with separate reveals for fully vowelled learning text and English translation. Any editorial learning corrections are labeled and explained separately while the exact printed text remains visible. The original PDF remains available in a collapsed comparison panel and is loaded when opened. The contents tree follows the printed Units 2–7, maps all 96 numbered exercises, and keeps material with unresolved curriculum placement separate. Bookmarks, review statuses, continue position, and progress summaries are saved locally; existing exercise and vocabulary IDs are preserved. The previous 70-page Tarkīb workbook map is archived under `review/` and has separate IDs from the current book. The user confirmed written permission to reproduce this workbook. These changes are local and have not been deployed.
+
+## Appearance and accessibility
+
+The site uses a shared visual token system in `styles.css` for surfaces, text, accent colors, spacing, shadows, and motion. `src/utils/theme.js` follows the device theme until the visitor chooses Light or Dark; that choice is saved under `arabic-study-center:theme:v1`, separately from study progress. The head initialization script applies the saved or system theme before the page paints. Arabic interface and learning text use Noto Naskh Arabic, while the workbook remains text-first and keeps the source PDF available for comparison.
+
+Flashcard counters announce card changes to assistive technology, and study progress bars expose their live percentage. The page has a keyboard skip link, visible focus states, named controls, reduced-motion support, responsive Sarf table scrolling, and print styles. Theme changes do not alter curriculum data or progress keys. The UI modernization audit and screenshots are in `review/ui-ux-modernization/`.

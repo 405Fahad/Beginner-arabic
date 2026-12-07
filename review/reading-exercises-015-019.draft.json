@@ -1,0 +1,358 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 8,
+    "sourceTextStatus": "page-image-checked; partial print marks separately recorded",
+    "fullyVowelledTextStatus": "learning forms checked; exercise 17 pronoun substitutions reviewed",
+    "translationStatus": "translations and Arabic answer candidates reviewed",
+    "note": "Review-only draft. Source lines preserve the marks visible on PDF page 8, including unmarked letters. Exercises 16 and 19 contain English prompts with separately reviewed Arabic answers. Exercise 17 answer forms were grammar-checked; all content remains outside production pending rights clearance."
+  },
+  "exercises": [
+    {
+      "number": 15,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "صدَق الرّسول",
+          "fullyVowelledCandidate": "صَدَقَ الرَّسُولُ.",
+          "translationCandidate": "The Messenger spoke the truth.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 8 image and positioned glyph layer; only source-visible marks (fatha, shadda) are retained. Full learning vowels remain in the separate candidate."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "آمَنَت فاطمة",
+          "fullyVowelledCandidate": "آمَنَتْ فَاطِمَةُ.",
+          "translationCandidate": "Fatima believed.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 8 image and positioned glyph layer; only source-visible marks (fatha, shadda) are retained. Full learning vowels remain in the separate candidate."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "توضّأت المؤمنات",
+          "fullyVowelledCandidate": "تَوَضَّأَتِ الْمُؤْمِنَاتُ.",
+          "translationCandidate": "The believing women performed ablution.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 8 image and positioned glyph layer; only source-visible marks (fatha, shadda) are retained. Full learning vowels remain in the separate candidate."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "لا يظلم الرّبّ",
+          "fullyVowelledCandidate": "لَا يَظْلِمُ الرَّبُّ.",
+          "translationCandidate": "The Lord does not wrong anyone.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 8 image and positioned glyph layer; only source-visible marks (fatha, shadda) are retained. Full learning vowels remain in the separate candidate."
+          }
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "The mother fasted.",
+          "arabicAnswerCandidate": "صَامَتِ الْأُمُّ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response candidate reviewed for grammar and meaning."
+          }
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "The people perform Hajj.",
+          "arabicAnswerCandidate": "يَحُجُّ النَّاسُ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response candidate reviewed for grammar and meaning."
+          }
+        },
+        {
+          "number": 3,
+          "sourcePrompt": "The believers (f) will be saved.",
+          "arabicAnswerCandidate": "سَتَنْجُو الْمُؤْمِنَاتُ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response candidate reviewed for grammar and meaning."
+          }
+        },
+        {
+          "number": 4,
+          "sourcePrompt": "The disbeliever acted proudly.",
+          "arabicAnswerCandidate": "اِسْتَكْبَرَ الْكَافِرُ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response candidate reviewed for grammar and meaning."
+          }
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "direction": "Rewrite the sentences by replacing the فَاعِل with a pronoun",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "جَلَسَ الْوَلَدُ وقامت البنت",
+          "answerCandidate": "هُوَ جَلَسَ وَهِيَ قَامَتْ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 8 image and positioned glyph layer. The source candidate preserves partial marks visible in print; the full learning form remains a separate field. The pronoun replacement answer was checked for agreement and meaning."
+          },
+          "fullyVowelledTextCandidate": "جَلَسَ الْوَلَدُ وَقَامَتِ الْبِنْتُ",
+          "translationCandidate": "The boy sat, and the girl stood up."
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "قامت الْبِنْتَانِ وجلس الأولاد",
+          "answerCandidate": "هُمَا قَامَتَا وَهُمْ جَلَسُوا.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 8 image and positioned glyph layer. The source candidate preserves partial marks visible in print; the full learning form remains a separate field. The pronoun replacement answer was checked for agreement and meaning."
+          },
+          "fullyVowelledTextCandidate": "قَامَتِ الْبِنْتَانِ وَجَلَسَ الْأَوْلَادُ",
+          "translationCandidate": "The two girls stood up, and the boys sat down."
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "تدخُل المعلمات ويخرُج المعلمون",
+          "answerCandidate": "هُنَّ يَدْخُلْنَ وَهُمْ يَخْرُجُونَ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 8 image and positioned glyph layer. The source candidate preserves partial marks visible in print; the full learning form remains a separate field. The pronoun replacement answer was checked for agreement and meaning."
+          },
+          "fullyVowelledTextCandidate": "تَدْخُلُ الْمُعَلِّمَاتُ وَيَخْرُجُ الْمُعَلِّمُونَ",
+          "translationCandidate": "The female teachers enter, and the male teachers leave."
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "جاءَت فاطمة وذهب أحمد",
+          "answerCandidate": "هِيَ جَاءَتْ وَهُوَ ذَهَبَ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 8 image and positioned glyph layer. The source candidate preserves partial marks visible in print; the full learning form remains a separate field. The pronoun replacement answer was checked for agreement and meaning."
+          },
+          "fullyVowelledTextCandidate": "جَاءَتْ فَاطِمَةُ وَذَهَبَ أَحْمَدُ",
+          "translationCandidate": "Fatimah came, and Ahmad left."
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "ينام الأطفال واستيقظ الوَالِدان",
+          "answerCandidate": "هُمْ يَنَامُونَ وَهُمَا اسْتَيْقَظَا.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 8 image and positioned glyph layer. The source candidate preserves partial marks visible in print; the full learning form remains a separate field. The pronoun replacement answer was checked for agreement and meaning."
+          },
+          "fullyVowelledTextCandidate": "يَنَامُ الْأَطْفَالُ وَاسْتَيْقَظَ الْوَالِدَانِ",
+          "translationCandidate": "The children sleep, and the parents woke up."
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "آمن المؤمنات وكفر الكافرات",
+          "answerCandidate": "هُنَّ آمَنَّ وَهُنَّ كَفَرْنَ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with the PDF page 8 image and positioned glyph layer. The exact printed words and marks are preserved above. FSTU Nahw (printed pp. 21–22) gives the feminine past-tense form with تْ; the separate learning form regularizes both verbs accordingly. The pronoun-replacement answer was checked for agreement and meaning; the printed source is not silently altered.",
+            "editorialCorrection": "checked"
+          },
+          "fullyVowelledTextCandidate": "آمَنَتِ الْمُؤْمِنَاتُ وَكَفَرَتِ الْكَافِرَاتُ.",
+          "translationCandidate": "The believing women believed, and the disbelieving women disbelieved.",
+          "learningTextRelationCandidate": "editorial-correction",
+          "learningTextLabelCandidate": "Editorially corrected learning Arabic",
+          "learningTextNoteCandidate": "The workbook prints masculine-singular verbs before feminine-plural subjects. This separate learning form adds the feminine past-tense suffix تْ, as shown by FSTU Nahw (printed p. 22) and the feminine-singular verb before a dual feminine subject in Exercise 17 item 2. The kasra in آمَنَتِ الْ marks connected reading before الْ. The printed wording above is unchanged."
+        },
+        {
+          "number": 7,
+          "sourceTextCandidate": "ضحك الولدان وبكتِ الْبِنْت",
+          "answerCandidate": "هُمَا ضَحِكَا وَهِيَ بَكَتْ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 8 image and positioned glyph layer. The source candidate preserves partial marks visible in print; the full learning form remains a separate field. The pronoun replacement answer was checked for agreement and meaning."
+          },
+          "fullyVowelledTextCandidate": "ضَحِكَ الْوَلَدَانِ وَبَكَتِ الْبِنْتُ",
+          "translationCandidate": "The two boys laughed, and the girl cried."
+        },
+        {
+          "number": 8,
+          "sourceTextCandidate": "عاشَ الولدان ومات الرجلان",
+          "answerCandidate": "هُمَا عَاشَا وَهُمَا مَاتَا.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 8 image and positioned glyph layer. The source candidate preserves partial marks visible in print; the full learning form remains a separate field. The pronoun replacement answer was checked for agreement and meaning."
+          },
+          "fullyVowelledTextCandidate": "عَاشَ الْوَلَدَانِ وَمَاتَ الرَّجُلَانِ",
+          "translationCandidate": "The two boys lived, and the two men died."
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "لا يظلِم الله النّاس",
+          "fullyVowelledCandidate": "لَا يَظْلِمُ اللَّهُ النَّاسَ.",
+          "translationCandidate": "Allah does not wrong people.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 8 image and positioned glyph layer. Visible partial marks, including the ﷺ ligature, are preserved separately from the fully vowelled candidate."
+          }
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "نسِي المُنافِقان الرّب",
+          "fullyVowelledCandidate": "نَسِيَ الْمُنَافِقَانِ الرَّبَّ.",
+          "translationCandidate": "The two hypocrites forgot the Lord.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 8 image and positioned glyph layer. Visible partial marks, including the ﷺ ligature, are preserved separately from the fully vowelled candidate."
+          }
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "يُطيع المؤمنون الرسول ﷺ",
+          "fullyVowelledCandidate": "يُطِيعُ الْمُؤْمِنُونَ الرَّسُولَ ﷺ.",
+          "translationCandidate": "The believers obey the Messenger ﷺ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 8 image and positioned glyph layer. Visible partial marks, including the ﷺ ligature, are preserved separately from the fully vowelled candidate."
+          }
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "حفِظت الصّالحات سورتَين",
+          "fullyVowelledCandidate": "حَفِظَتِ الصَّالِحَاتُ سُورَتَيْنِ.",
+          "translationCandidate": "The righteous women memorized two surahs.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked",
+            "notes": "Compared with PDF page 8 image and positioned glyph layer. Visible partial marks, including the ﷺ ligature, are preserved separately from the fully vowelled candidate."
+          }
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "Allah created the skies.",
+          "arabicAnswerCandidate": "خَلَقَ اللَّهُ السَّمَاوَاتِ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response candidate reviewed for grammar and meaning."
+          }
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "Allah guided the people.",
+          "arabicAnswerCandidate": "هَدَى اللَّهُ النَّاسَ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response candidate reviewed for grammar and meaning."
+          }
+        },
+        {
+          "number": 3,
+          "sourcePrompt": "The believers (f) love Aisha (may Allah be pleased with her).",
+          "arabicAnswerCandidate": "تُحِبُّ الْمُؤْمِنَاتُ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response candidate reviewed for grammar and meaning."
+          }
+        },
+        {
+          "number": 4,
+          "sourcePrompt": "The disbelievers rejected the messengers.",
+          "arabicAnswerCandidate": "كَذَّبَ الْكَافِرُونَ الرُّسُلَ.",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "not-applicable",
+            "addedVowelization": "checked",
+            "translation": "not-applicable",
+            "notes": "English prompt checked against the page image; Arabic response candidate reviewed for grammar and meaning."
+          }
+        }
+      ]
+    }
+  ]
+}

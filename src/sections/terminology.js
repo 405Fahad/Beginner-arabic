@@ -30,6 +30,8 @@ export function initTerminologySection({ contentRegistry, progressStore, analyti
         progressFillEl: byId('term-progress-fill'),
         progressLabelEl: byId('term-progress-label'),
         getDeckProgress: () => progressStore.getTerminologyDeckState(),
+        getResumeCardId: () => progressStore.getPreferences().lastTerminologyCardId,
+        onCurrentCardChange: cardId => progressStore.setTerminologyCardPosition(cardId),
         onMarkCard: (card, known) => {
             const eventParams = {
                 module: 'terminology',
@@ -283,8 +285,26 @@ export function initTerminologySection({ contentRegistry, progressStore, analyti
     });
 
     return {
-        async onEnter() {
+        async onEnter(subRoute) {
             await ensureLoaded();
+            if (typeof subRoute === 'string' && subRoute.startsWith('search:')) {
+                activeCategories = new Set(data.categories);
+                draftCategories = new Set(activeCategories);
+                updateCategoryPickerLabel();
+                searchInput.value = subRoute.slice(7);
+                filterTerminology();
+                setTerminologySubview('list');
+            } else if (!subRoute) {
+                const saved = progressStore.getPreferences().termCategories;
+                const validSaved = Array.isArray(saved) ? saved.filter(category => data.categories.includes(category)) : [];
+                activeCategories = new Set(validSaved.length ? validSaved : data.categories);
+                draftCategories = new Set(activeCategories);
+                renderCategoryPicker();
+                updateCategoryPickerLabel();
+                searchInput.value = '';
+                filterTerminology();
+                setTerminologySubview('cards');
+            }
         }
     };
 }

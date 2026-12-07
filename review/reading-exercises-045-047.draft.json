@@ -1,0 +1,300 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 16,
+    "sourceTextStatus": "pending-page-image-proofreading",
+    "fullyVowelledTextStatus": "candidate-needs-grammar-review",
+    "translationStatus": "candidate-needs-review",
+    "note": "Review-only candidates. Quran verse in Exercise 47 requires exact orthographic verification."
+  },
+  "unit": "Unit 3 — Prepositional Phrase",
+  "exercises": [
+    {
+      "number": 45,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "نظر الرجل إلى الكعبة حبا",
+          "translationCandidate": "The man looked at the Ka‘bah out of love.",
+          "printedTextCandidate": "نظَر الرَّجُل إِلَى الكعبة حُبّا",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 16,
+          "fullyVowelledTextCandidate": "نَظَرَ الرَّجُلُ إِلَى الْكَعْبَةِ حُبًّا"
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "أمر النبي ﷺ الناس بالصلاة",
+          "translationCandidate": "The Prophet ﷺ commanded the people to pray.",
+          "printedTextCandidate": "أمَر النّبيّ ﷺ النّاس بالصلاة",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 16,
+          "fullyVowelledTextCandidate": "أَمَرَ النَّبِيُّ ﷺ النَّاسَ بِالصَّلَاةِ"
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "يستمع إلى القرآن",
+          "translationCandidate": "The Qur’an is listened to.",
+          "printedTextCandidate": "يُسْتَمَع إِلى القرآن",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 16,
+          "fullyVowelledTextCandidate": "يُسْتَمَعُ إِلَى الْقُرْآنِ"
+        },
+        {
+          "number": 4,
+          "sourceTextCandidate": "أمر المسلمون بالصدق",
+          "translationCandidate": "The Muslims were commanded to be truthful.",
+          "fullyVowelledTextCandidate": "أُمِرَ الْمُسْلِمُونَ بِالصِّدْقِ",
+          "printedTextCandidate": "أُمِر المسلمون بالصِّدْق",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 16
+        },
+        {
+          "number": 5,
+          "sourceTextCandidate": "أفطر الصائمون بعد المغرب",
+          "translationCandidate": "The fasting people broke their fast after sunset.",
+          "printedTextCandidate": "أَفْطَرَ الصّائِمون بعد الْمَغْرِب",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 16,
+          "fullyVowelledTextCandidate": "أَفْطَرَ الصَّائِمُونَ بَعْدَ الْمَغْرِبِ"
+        },
+        {
+          "number": 6,
+          "sourceTextCandidate": "هاجر النبي ﷺ من مكة إلى يثرب",
+          "translationCandidate": "The Prophet ﷺ migrated from Makkah to Yathrib.",
+          "printedTextCandidate": "هاجر النّبيّ ﷺ من مكّة إِلى يثرب",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 16,
+          "fullyVowelledTextCandidate": "هَاجَرَ النَّبِيُّ ﷺ مِنْ مَكَّةَ إِلَى يَثْرِبَ"
+        },
+        {
+          "number": 7,
+          "sourceTextCandidate": "تصلي الصالحات بالليل بالخشوع",
+          "translationCandidate": "Righteous women pray at night with devotion.",
+          "printedTextCandidate": "تُصَلّي الصّالحات باللّيل بالخُشوع",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 16,
+          "fullyVowelledTextCandidate": "تُصَلِّي الصَّالِحَاتُ بِاللَّيْلِ بِالْخُشُوعِ"
+        },
+        {
+          "number": 8,
+          "sourceTextCandidate": "يجلس الطلاب أمام الأساتذة بأدب",
+          "translationCandidate": "The students sit in front of the teachers respectfully.",
+          "printedTextCandidate": "يجلس الطلاب أمام الأساتذة بأدب",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 16,
+          "fullyVowelledTextCandidate": "يَجْلِسُ الطُّلَّابُ أَمَامَ الْأَسَاتِذَةِ بِأَدَبٍ"
+        },
+        {
+          "number": 9,
+          "sourceTextCandidate": "اشترى الولد اللبن بدراهم",
+          "translationCandidate": "The boy bought milk for dirhams.",
+          "printedTextCandidate": "اشتَرَى الولد اللَّبَن بِدَراهِم",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 16,
+          "fullyVowelledTextCandidate": "اشْتَرَى الْوَلَدُ اللَّبَنَ بِدَرَاهِمَ"
+        },
+        {
+          "number": 10,
+          "sourceTextCandidate": "يكتب أحمد الدرس بالقلم",
+          "translationCandidate": "Ahmad writes the lesson with a pen.",
+          "printedTextCandidate": "يكتب أحمد الدّرس بالقلم",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 16,
+          "fullyVowelledTextCandidate": "يَكْتُبُ أَحْمَدُ الدَّرْسَ بِالْقَلَمِ"
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "direction": "Translate into Arabic",
+      "items": [
+        {
+          "number": 1,
+          "sourcePrompt": "Muslims perform wudhu with water.",
+          "arabicAnswerCandidate": "يَتَوَضَّأُ الْمُسْلِمُونَ بِالْمَاءِ.",
+          "sourcePdfPage": 16,
+          "promptReview": "English prompt and numbering checked against the high-resolution page image. Arabic answer is a reviewed proposal; no answer key is printed.",
+          "answerCandidateReview": "Proposed Arabic answer only; not a transcription of printed Arabic.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 16 image; print cues and source wording are retained."
+        },
+        {
+          "number": 2,
+          "sourcePrompt": "The people sat around the Ka‘bah doing zikr.",
+          "arabicAnswerCandidate": "جَلَسَ النَّاسُ حَوْلَ الْكَعْبَةِ بِالذِّكْرِ.",
+          "sourcePdfPage": 16,
+          "promptReview": "English prompt and numbering checked against the high-resolution page image. Arabic answer is a reviewed proposal; no answer key is printed.",
+          "answerCandidateReview": "Proposed Arabic answer only; not a transcription of printed Arabic.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 16 image; print cues and source wording are retained."
+        },
+        {
+          "number": 3,
+          "sourcePrompt": "Parents always make dua for children with love.",
+          "arabicAnswerCandidate": "يَدْعُو الْوَالِدَانِ لِلْأَوْلَادِ دَائِمًا بِالْمَحَبَّةِ.",
+          "sourcePdfPage": 16,
+          "promptReview": "English prompt and numbering checked against the high-resolution page image. Arabic answer is a reviewed proposal; no answer key is printed.",
+          "answerCandidateReview": "Proposed Arabic answer only; not a transcription of printed Arabic.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 16 image; print cues and source wording are retained."
+        },
+        {
+          "number": 4,
+          "sourcePrompt": "The believers seek protection with Allah from Shaytan.",
+          "arabicAnswerCandidate": "يَسْتَعِيذُ الْمُؤْمِنُونَ بِاللَّهِ مِنَ الشَّيْطَانِ.",
+          "sourcePdfPage": 16,
+          "promptReview": "English prompt and numbering checked against the high-resolution page image. Arabic answer is a reviewed proposal; no answer key is printed.",
+          "answerCandidateReview": "Proposed Arabic answer only; not a transcription of printed Arabic.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 16 image; print cues and source wording are retained."
+        },
+        {
+          "number": 5,
+          "sourcePrompt": "The imam stood in front of the people on the pulpit giving a khutbah.",
+          "arabicAnswerCandidate": "وَقَفَ الْإِمَامُ أَمَامَ النَّاسِ عَلَى الْمِنْبَرِ خَاطِبًا.",
+          "sourcePdfPage": 16,
+          "promptReview": "English prompt and numbering checked against the high-resolution page image. Arabic answer is a reviewed proposal; no answer key is printed.",
+          "answerCandidateReview": "Proposed Arabic answer only; not a transcription of printed Arabic.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 16 image; print cues and source wording are retained."
+        },
+        {
+          "number": 6,
+          "sourcePrompt": "The Hujjaj travelled from their homelands for Hajj and reached Makkah before Hajj and travelled to Madinah after Hajj.",
+          "arabicAnswerCandidate": "سَافَرَ الْحُجَّاجُ مِنْ أَوْطَانِهِمْ لِلْحَجِّ وَوَصَلُوا إِلَى مَكَّةَ قَبْلَ الْحَجِّ وَسَافَرُوا إِلَى الْمَدِينَةِ بَعْدَ الْحَجِّ.",
+          "sourcePdfPage": 16,
+          "promptReview": "English prompt and numbering checked against the high-resolution page image. Arabic answer is a reviewed proposal; no answer key is printed.",
+          "answerCandidateReview": "Proposed Arabic answer only; not a transcription of printed Arabic.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 16 image; print cues and source wording are retained."
+        },
+        {
+          "number": 7,
+          "sourcePrompt": "The masjid is close, so they walk to it and do not ride; and the market is far, so they ride to it and do not walk to it.",
+          "arabicAnswerCandidate": "الْمَسْجِدُ قَرِيبٌ، فَيَمْشُونَ إِلَيْهِ وَلَا يَرْكَبُونَ، وَالسُّوقُ بَعِيدٌ، فَيَرْكَبُونَ إِلَيْهِ وَلَا يَمْشُونَ إِلَيْهِ.",
+          "sourcePdfPage": 16,
+          "promptReview": "English prompt and numbering checked against the high-resolution page image. Arabic answer is a reviewed proposal; no answer key is printed.",
+          "answerCandidateReview": "Proposed Arabic answer only; not a transcription of printed Arabic.",
+          "review": {
+            "visualTranscription": "checked"
+          },
+          "sourcePromptReviewNote": "Compared the printed English wording and item number with the PDF page 16 image; print cues and source wording are retained."
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "direction": "Translate into English",
+      "items": [
+        {
+          "number": 1,
+          "sourceTextCandidate": "كتب عليكم الصيام",
+          "translationCandidate": "Fasting has been prescribed for you.",
+          "printedTextCandidate": "كُتِبَ عَلَيْكُمُ الصِّيَامُ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 16,
+          "presentationNote": "Printed Quranic marks, rosette/verse signs, and excerpt boundaries are transcribed separately. Canonical fully vowelled learning text is kept in its own field.",
+          "fullyVowelledTextCandidate": "كُتِبَ عَلَيْكُمُ الصِّيَامُ"
+        },
+        {
+          "number": 2,
+          "sourceTextCandidate": "أنزلنا إليك الكتاب بالحق",
+          "translationCandidate": "We sent down to you the Book in truth.",
+          "printedTextCandidate": "اَنْزَلْنَا إِلَيْكَ الْكِتٰبَ بِالْحَقِّ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 16,
+          "presentationNote": "Printed Quranic marks, rosette/verse signs, and excerpt boundaries are transcribed separately. Canonical fully vowelled learning text is kept in its own field.",
+          "fullyVowelledTextCandidate": "أَنْزَلْنَا إِلَيْكَ الْكِتَابَ بِالْحَقِّ"
+        },
+        {
+          "number": 3,
+          "sourceTextCandidate": "يؤمنون بالغيب ويقيمون الصلاة",
+          "translationCandidate": "They believe in the unseen and establish prayer.",
+          "printedTextCandidate": "يُؤْمِنُوْنَ بِالْغَيْبِ وَيُقِيْمُوْنَ الصَّلٰوةَ",
+          "review": {
+            "visualTranscription": "checked",
+            "printedHarakat": "checked",
+            "addedVowelization": "checked",
+            "translation": "checked"
+          },
+          "sourcePdfPage": 16,
+          "presentationNote": "Printed Quranic marks, rosette/verse signs, and excerpt boundaries are transcribed separately. Canonical fully vowelled learning text is kept in its own field.",
+          "fullyVowelledTextCandidate": "يُؤْمِنُونَ بِالْغَيْبِ وَيُقِيمُونَ الصَّلَاةَ"
+        }
+      ]
+    }
+  ]
+}

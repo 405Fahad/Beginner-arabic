@@ -1,0 +1,79 @@
+{
+  "source": {
+    "title": "First Steps to Understanding — Nahw Workbook",
+    "pdfPage": 39,
+    "sourceType": "image-only Arabic content",
+    "status": "review-only; not imported by the website",
+    "note": "This sparse page completes the three-practice quotation begun on page 38, then gives a short migration narrative and a sung line. Entry 1 is printed with full vowelization; entries 2 and 3 carry partial marks, including لمّا, آذَتْهُ, كذبّوه, and the fatha in أخذَت. The continuation and line boundaries are maintained; all three English translation candidates are reviewed. The ﷺ ligature is preserved. The song’s historical attribution is not asserted."
+  },
+  "unit": "Unit 7",
+  "entries": [
+    {
+      "visualOrder": 1,
+      "kind": "hadith-continuation",
+      "sourceTextCandidate": "وصلاة الضحى وبأن لا أنام حتى أوتر",
+      "printedTextCandidate": "وَصَلَاةُ الضُّحَى وَبِأَنْ لَا أَنَامَ حَتَّى أُوتِرَ",
+      "fullyVowelledTextCandidate": "وَصَلَاةِ الضُّحَى وَبِأَنْ لَا أَنَامَ حَتَّى أُوتِرَ",
+      "translationCandidate": "…and the forenoon prayer, and that I not sleep before praying Witr.",
+      "sourcePdfPage": 39,
+      "printedVowelizationObservation": "The printed page gives the final mark on صَلَاةُ as damma. The separate learning text uses the genitive صَلَاةِ, coordinated with بِصِيَامِ from the preceding page; the source spelling and teaching analysis are intentionally kept distinct.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "not-visible-on-page",
+        "printedHarakat": "checked"
+      },
+      "continuationNote": "continuation from PDF page 38",
+      "continuesFromPdfPage": 38,
+      "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+      "vowelizationReviewNote": "The workbook visibly prints وَصَلَاةُ. The learning form وَصَلَاةِ reflects coordination with بِصِيَامِ; retain the printed damma as a source discrepancy instead of silently correcting the book.",
+      "sourceVerificationEvidence": {
+        "references": [
+          "https://sunnah.com/muslim:722",
+          "https://sunnah.com/bukhari:1981"
+        ],
+        "note": "This page’s continuation matches the wording in Sahih Muslim 722 reported from Abu al-Darda; page 38 prints Abu Hurayrah before the quotation. The cross-page narrator discrepancy is recorded on the page 38 record and remains unresolved."
+      },
+      "continuationSourceReviewNote": "The continuation’s wording was compared with Sahih Muslim 722. Its narrator is not repeated on this page; the preceding page’s printed Abu Hurayrah attribution conflicts with the close Muslim parallel from Abu al-Darda and remains unresolved."
+    },
+    {
+      "visualOrder": 2,
+      "kind": "narrative",
+      "sourceTextCandidate": "لما وصل رسول الله صلى الله عليه وسلم المدينة مهاجرا ومعه أبو بكر بعد أن آذته قومه قريش وكذبوه وأخرجوه",
+      "printedTextCandidate": "لمّا وصل رسول الله ﷺ المدينة مهاجرا ومعه أبو بكر بعد أن آذَتْهُ قومه قريش وكذبّوه وأخرجوه",
+      "fullyVowelledTextCandidate": "لَمَّا وَصَلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْمَدِينَةَ مُهَاجِرًا وَمَعَهُ أَبُو بَكْرٍ بَعْدَ أَنْ آذَتْهُ قَوْمُهُ قُرَيْشٌ وَكَذَّبُوهُ وَأَخْرَجُوهُ",
+      "translationCandidate": "When the Messenger of Allah ﷺ arrived in Medina as a migrant, accompanied by Abu Bakr, after his people Quraysh had harmed him, denied him, and driven him out…",
+      "sourcePdfPage": 39,
+      "printedVowelizationObservation": "High-resolution image and extracted glyph layer show partial printed marks: shadda on م in لمّا, the visible fatha/sukun/damma sequence in آذَتْهُ, and shadda on ب in كذبّوه. The remaining words are unmarked; retain ﷺ after رسول الله. The separate fully vowelled learning text is not used to fill source-print marks.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "not-visible-on-page",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the page image and sentence context. كَذَّبُوهُ is rendered as “denied him.”"
+    },
+    {
+      "visualOrder": 3,
+      "kind": "poem-quotation",
+      "sourceTextCandidate": "أخذت بنات الأنصار ينشدن طلع البدر علينا",
+      "printedTextCandidate": "أخذَت بنات الأنصار ينشدن طلع البدر علينا",
+      "fullyVowelledTextCandidate": "أَخَذَتْ بَنَاتُ الْأَنْصَارِ يُنْشِدْنَ: طَلَعَ الْبَدْرُ عَلَيْنَا",
+      "translationCandidate": "The daughters of the Ansar began chanting, ‘The full moon has risen over us.’",
+      "sourcePdfPage": 39,
+      "printedVowelizationObservation": "High-resolution comparison shows a printed fatha on ذ in أخذَت; the remainder of the sung line is unmarked. The separate learning text supplies the remaining vowelization. No historical attribution is asserted.",
+      "review": {
+        "visualTranscription": "checked",
+        "addedVowelization": "checked",
+        "translation": "checked",
+        "sourceAttribution": "not-visible-on-page",
+        "printedHarakat": "checked"
+      },
+      "translationReviewNote": "Reviewed against the Arabic passage and its context. This check does not verify exact printed harakat or historical/source attribution.",
+      "vowelizationReviewNote": "Reviewed as a complete sentence followed by the sung line: أَخَذَتْ takes the feminine plural subject بَنَاتُ; يُنْشِدْنَ is the feminine plural verb."
+    }
+  ],
+  "releaseGate": "Do not import until the page image, continuation wording, vowelization, translation, and paragraph structure are checked."
+}
