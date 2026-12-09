@@ -255,17 +255,17 @@ export function bindAnalyticsConsent(analytics, documentRef = typeof document !=
         return;
     }
 
-    function openPanel() {
+    function openPanel({ focus = false } = {}) {
         if (message) {
             message.textContent = analytics.getConsent() === 'granted'
                 ? 'Analytics is on. Page views and feature usage are shared; study answers, scores, search terms, root letters, and progress records are not.'
                 : 'Optional analytics shares page views and feature usage to help improve the site. Study answers, scores, search terms, root letters, and progress records are not sent.';
         }
         panel.hidden = false;
-        acceptButton.focus();
+        if (focus) acceptButton.focus();
     }
 
-    settingsButton.addEventListener('click', openPanel);
+    settingsButton.addEventListener('click', () => openPanel({ focus: true }));
     acceptButton.addEventListener('click', () => {
         analytics.setConsent('granted');
         panel.hidden = true;

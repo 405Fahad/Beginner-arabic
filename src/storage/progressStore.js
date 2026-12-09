@@ -59,9 +59,12 @@ export function createDefaultProgressState() {
         },
         readingPractice: {
             lastPositionId: null,
+            scrollPositions: {},
+            positions: {},
+            numberedItems: {},
             items: {},
             bookmarks: [],
-            preferences: { fontScale: 1, highlightAddedHarakat: false }
+            preferences: { fontScale: 1, highlightAddedHarakat: false, vowelMode: 'original', appearance: 'night', readingMode: 'paginated', showTranslations: false }
         },
         stats: {
             studyDays: [],
@@ -162,6 +165,37 @@ export function normalizeProgressState(raw) {
     base.readingPractice.lastPositionId = typeof reading.lastPositionId === 'string'
         ? reading.lastPositionId
         : null;
+    if (isPlainObject(reading.scrollPositions)) {
+        Object.entries(reading.scrollPositions).forEach(([itemId, scrollTop]) => {
+            const value = Number(scrollTop);
+            if (itemId.trim() && Number.isFinite(value) && value >= 0) {
+                base.readingPractice.scrollPositions[itemId] = Math.min(value, 100000);
+            }
+        });
+    }
+    if (isPlainObject(reading.positions)) {
+        Object.entries(reading.positions).forEach(([itemId, position]) => {
+            if (!itemId.trim() || !isPlainObject(position)) return;
+            const pageIndex = nonNegativeInt(position.pageIndex, 0);
+            const scrollTop = Number(position.scrollTop);
+            base.readingPractice.positions[itemId] = {
+                recordKey: typeof position.recordKey === 'string' ? position.recordKey : '',
+                pageIndex,
+                recordPage: nonNegativeInt(position.recordPage, 0),
+                scrollTop: Number.isFinite(scrollTop) && scrollTop >= 0 ? Math.min(scrollTop, 100000) : 0,
+                updatedAt: typeof position.updatedAt === 'string' ? position.updatedAt : null
+            };
+        });
+    }
+    if (isPlainObject(reading.numberedItems)) {
+        Object.entries(reading.numberedItems).forEach(([recordKey, record]) => {
+            if (!recordKey.trim() || !isPlainObject(record) || typeof record.completed !== 'boolean') return;
+            base.readingPractice.numberedItems[recordKey] = {
+                completed: record.completed,
+                updatedAt: typeof record.updatedAt === 'string' ? record.updatedAt : null
+            };
+        });
+    }
     base.readingPractice.bookmarks = uniqueStringList(reading.bookmarks);
     if (isPlainObject(reading.items)) {
         Object.entries(reading.items).forEach(([itemId, record]) => {
@@ -178,6 +212,12 @@ export function normalizeProgressState(raw) {
         ? Math.max(0.85, Math.min(1.6, fontScale))
         : 1;
     base.readingPractice.preferences.highlightAddedHarakat = Boolean(readingPreferences.highlightAddedHarakat);
+    base.readingPractice.preferences.vowelMode = readingPreferences.vowelMode === 'full' ? 'full' : 'original';
+    base.readingPractice.preferences.appearance = ['paper', 'ivory', 'night'].includes(readingPreferences.appearance)
+        ? readingPreferences.appearance
+        : 'night';
+    base.readingPractice.preferences.readingMode = readingPreferences.readingMode === 'continuous' ? 'continuous' : 'paginated';
+    base.readingPractice.preferences.showTranslations = Boolean(readingPreferences.showTranslations);
 
     const stats = isPlainObject(raw.stats) ? raw.stats : {};
     base.stats.studyDays = uniqueStringList(stats.studyDays)
@@ -469,6 +509,43 @@ function touchActivity(type, targetId, label, detail = '', routeId = null) {
             persist();
             notify();
         },
+        setReadingScrollPosition(itemId, scrollTop) {
+            const value = Number(scrollTop);
+            if (typeof itemId !== 'string' || !itemId.trim() || !Number.isFinite(value) || value < 0) return;
+            const normalized = Math.min(value, 100000);
+            if (Math.abs((state.readingPractice.scrollPositions[itemId] || 0) - normalized) < 4) return;
+            state.readingPractice.scrollPositions[itemId] = normalized;
+            state.updatedAt = new Date().toISOString();
+            persist();
+        },
+        setReadingLocation(itemId, position) {
+            if (typeof itemId !== 'string' || !itemId.trim() || !isPlainObject(position)) return;
+            const next = {
+                recordKey: typeof position.recordKey === 'string' ? position.recordKey : '',
+                pageIndex: nonNegativeInt(position.pageIndex, 0),
+                recordPage: nonNegativeInt(position.recordPage, 0),
+                scrollTop: Math.min(Math.max(0, Number(position.scrollTop) || 0), 100000),
+                updatedAt: new Date().toISOString()
+            };
+            const current = state.readingPractice.positions[itemId];
+            if (current && current.recordKey === next.recordKey && current.pageIndex === next.pageIndex
+                && current.recordPage === next.recordPage
+                && Math.abs(current.scrollTop - next.scrollTop) < 4) return;
+            state.readingPractice.positions[itemId] = next;
+            state.updatedAt = next.updatedAt;
+            persist();
+        },
+        setReadingNumberedItemStatus(recordKey, completed) {
+            if (typeof recordKey !== 'string' || !recordKey.trim()) return;
+            if (completed) {
+                state.readingPractice.numberedItems[recordKey] = { completed: true, updatedAt: new Date().toISOString() };
+            } else {
+                delete state.readingPractice.numberedItems[recordKey];
+            }
+            state.updatedAt = new Date().toISOString();
+            persist();
+            notify();
+        },
         setReadingItemStatus(itemId, status, label = '') {
             if (typeof itemId !== 'string' || !itemId.trim()) return;
             if (status !== null && !READING_STATUSES.has(status)) return;
@@ -498,6 +575,17 @@ function touchActivity(type, targetId, label, detail = '', routeId = null) {
                 state.readingPractice.preferences.fontScale = Math.max(0.85, Math.min(1.6, scale));
             } else if (key === 'highlightAddedHarakat') {
                 state.readingPractice.preferences.highlightAddedHarakat = Boolean(value);
+            } else if (key === 'vowelMode') {
+                if (!['original', 'full'].includes(value)) return;
+                state.readingPractice.preferences.vowelMode = value;
+            } else if (key === 'appearance') {
+                if (!['paper', 'ivory', 'night'].includes(value)) return;
+                state.readingPractice.preferences.appearance = value;
+            } else if (key === 'readingMode') {
+                if (!['paginated', 'continuous'].includes(value)) return;
+                state.readingPractice.preferences.readingMode = value;
+            } else if (key === 'showTranslations') {
+                state.readingPractice.preferences.showTranslations = Boolean(value);
             } else return;
             state.updatedAt = new Date().toISOString();
             persist();
@@ -707,6 +795,20 @@ function touchActivity(type, targetId, label, detail = '', routeId = null) {
                     mergedReadingItems[itemId] = { ...record };
                 }
             });
+            const mergedReadingPositions = { ...state.readingPractice.positions };
+            Object.entries(incoming.readingPractice.positions).forEach(([itemId, position]) => {
+                const current = mergedReadingPositions[itemId];
+                if (!current || (position.updatedAt || '') > (current.updatedAt || '')) {
+                    mergedReadingPositions[itemId] = { ...position };
+                }
+            });
+            const mergedNumberedItems = { ...state.readingPractice.numberedItems };
+            Object.entries(incoming.readingPractice.numberedItems).forEach(([recordKey, record]) => {
+                const current = mergedNumberedItems[recordKey];
+                if (!current || (record.updatedAt || '') > (current.updatedAt || '')) {
+                    mergedNumberedItems[recordKey] = { ...record };
+                }
+            });
             const incomingReadingIsNewer = (incoming.updatedAt || '') > (state.updatedAt || '');
             const mergedReadingPosition = incomingReadingIsNewer && incoming.readingPractice.lastPositionId
                 ? incoming.readingPractice.lastPositionId
@@ -737,6 +839,9 @@ function touchActivity(type, targetId, label, detail = '', routeId = null) {
                 },
                 readingPractice: {
                     lastPositionId: mergedReadingPosition,
+                    scrollPositions: { ...state.readingPractice.scrollPositions, ...incoming.readingPractice.scrollPositions },
+                    positions: mergedReadingPositions,
+                    numberedItems: mergedNumberedItems,
                     items: mergedReadingItems,
                     bookmarks: mergeUnique(state.readingPractice.bookmarks, incoming.readingPractice.bookmarks),
                     preferences: incomingReadingIsNewer

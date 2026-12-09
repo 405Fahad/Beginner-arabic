@@ -16,6 +16,23 @@ def read(relative_path: str) -> str:
 
 
 class StaticIntegrityTests(unittest.TestCase):
+    def test_brand_logo_and_favicons_use_the_current_palette(self) -> None:
+        html = read("index.html")
+        svg = read("logo.svg")
+        styles = read("styles.css")
+
+        self.assertIn('href="logo.svg?v=3"', html)
+        self.assertIn('href="favicon.png?v=2"', html)
+        self.assertIn('href="favicon.ico?v=2"', html)
+        self.assertIn('src="logo.svg?v=3"', html)
+        self.assertIn('fill="#11110F"', svg)
+        self.assertIn('stroke="#F3F0E8"', svg)
+        self.assertIn('stroke="#D4BC85"', svg)
+        self.assertIn('stroke="#B4975A"', svg)
+        self.assertIn("rgba(180,151,90,.2)", styles)
+        self.assertTrue((ROOT / "favicon.png").read_bytes().startswith(b"\x89PNG\r\n\x1a\n"))
+        self.assertTrue((ROOT / "favicon.ico").read_bytes().startswith(b"\x00\x00\x01\x00"))
+
     def test_vocabulary_count_and_ids_match_manifest(self) -> None:
         source = read("data/vocabulary.js")
         ids = re.findall(r'"id"\s*:\s*"([^"]+)"', source)
@@ -86,9 +103,10 @@ class StaticIntegrityTests(unittest.TestCase):
     def test_reading_review_ledger_matches_current_book(self) -> None:
         ledger = json.loads(read("review/reading-practice-review.json"))
         self.assertEqual(ledger["source"]["pdfPageCount"], 43)
-        self.assertEqual(len(ledger["items"]), 96)
-        self.assertEqual(ledger["items"][0]["id"], "nahw-workbook-2026-exercise-001")
-        self.assertEqual(ledger["items"][-1]["exerciseNumber"], 96)
+        exercises = [item for item in ledger["items"] if isinstance(item.get("exerciseNumber"), int)]
+        self.assertEqual([item["exerciseNumber"] for item in exercises], list(range(1, 97)))
+        self.assertEqual(exercises[0]["id"], "nahw-workbook-2026-exercise-001")
+        self.assertEqual(exercises[-1]["id"], "nahw-workbook-2026-exercise-096")
         self.assertIn("prior written permission", ledger["source"]["rightsNotice"])
 
     def test_reading_practice_is_registered_and_embeds_the_correct_book(self) -> None:
@@ -103,6 +121,34 @@ class StaticIntegrityTests(unittest.TestCase):
         self.assertIn("initReadingSection", bootstrap)
         self.assertTrue((ROOT / "assets/FSTU-Nahw-Workbook-2026.pdf").is_file())
         self.assertTrue((ROOT / "assets/FSTU-Nahw-Workbook-2026.pdf").read_bytes().startswith(b"%PDF"))
+
+    def test_reading_pagination_preserves_numbered_positions_and_preferences(self) -> None:
+        html = read("index.html")
+        reader = read("src/sections/reading.js")
+        progress = read("src/storage/progressStore.js")
+
+        for element_id in (
+            "reading-numbered-navigator",
+            "reading-numbered-items",
+            "reading-numbered-complete",
+            "reading-segment-previous",
+            "reading-segment-next",
+            "reading-exercise-progress-track",
+        ):
+            self.assertIn(f'id="{element_id}"', html)
+        self.assertIn('data-reading-mode="paginated"', html)
+        self.assertIn('data-reading-mode="continuous"', html)
+        self.assertIn("splitRecordAtPrintedBoundaries", reader)
+        self.assertIn("group.printedNumbers", reader)
+        self.assertIn("reading-numbered-group-label", reader)
+        self.assertIn("recordPage", reader)
+        self.assertIn("ArrowRight", reader)
+        self.assertIn("pointerdown", reader)
+        self.assertIn("pointerup", reader)
+        self.assertIn("readingPractice.positions", progress)
+        self.assertIn("readingPractice.numberedItems", progress)
+        self.assertIn("readingMode", progress)
+        self.assertIn("showTranslations", progress)
 
 
 if __name__ == "__main__":

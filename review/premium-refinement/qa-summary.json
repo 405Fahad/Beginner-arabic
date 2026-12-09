@@ -1,0 +1,143 @@
+[
+  {
+    "screen": "landing-desktop",
+    "route": "landing",
+    "width": 1440,
+    "documentWidth": 1440,
+    "mainWidth": 1440,
+    "appError": ""
+  },
+  {
+    "screen": "landing-mobile",
+    "route": "landing",
+    "width": 390,
+    "documentWidth": 390,
+    "mainWidth": 390,
+    "appError": ""
+  },
+  {
+    "screen": "study-desk-desktop",
+    "route": "home",
+    "width": 1440,
+    "documentWidth": 1440,
+    "mainWidth": 1320,
+    "visiblePanel": "mode-home",
+    "firstVisitVisible": true,
+    "appError": ""
+  },
+  {
+    "screen": "study-desk-mobile",
+    "route": "home",
+    "width": 390,
+    "documentWidth": 390,
+    "mainWidth": 390,
+    "visiblePanel": "mode-home",
+    "firstVisitVisible": true,
+    "appError": ""
+  },
+  {
+    "screen": "rules-desktop",
+    "route": "rules",
+    "width": 1440,
+    "documentWidth": 1440,
+    "mainWidth": 1320,
+    "visiblePanel": "mode-rules",
+    "appError": ""
+  },
+  {
+    "screen": "rules-mobile",
+    "route": "rules",
+    "width": 390,
+    "documentWidth": 390,
+    "mainWidth": 390,
+    "visiblePanel": "mode-rules",
+    "appError": ""
+  },
+  {
+    "screen": "vocabulary-mobile",
+    "route": "vocabulary",
+    "width": 390,
+    "documentWidth": 390,
+    "mainWidth": 390,
+    "visiblePanel": "mode-vocabulary",
+    "appError": ""
+  },
+  {
+    "screen": "terminology-mobile",
+    "route": "terminology",
+    "width": 390,
+    "documentWidth": 390,
+    "mainWidth": 390,
+    "visiblePanel": "mode-terminology",
+    "appError": ""
+  },
+  {
+    "screen": "reading-desktop",
+    "route": "reading",
+    "width": 1440,
+    "documentWidth": 1440,
+    "mainWidth": 1320,
+    "visiblePanel": "mode-reading",
+    "appError": ""
+  },
+  {
+    "screen": "reading-mobile",
+    "route": "reading",
+    "width": 390,
+    "documentWidth": 390,
+    "mainWidth": 390,
+    "visiblePanel": "mode-reading",
+    "appError": ""
+  },
+  {
+    "screen": "sarf-desktop",
+    "route": "sarf",
+    "width": 1440,
+    "documentWidth": 1440,
+    "mainWidth": 1320,
+    "visiblePanel": "mode-sarf",
+    "appError": ""
+  },
+  {
+    "screen": "sarf-mobile",
+    "route": "sarf",
+    "width": 390,
+    "documentWidth": 390,
+    "mainWidth": 390,
+    "visiblePanel": "mode-sarf",
+    "appError": ""
+  },
+  {
+    "screen": "resources-mobile",
+    "route": "resources",
+    "width": 390,
+    "documentWidth": 390,
+    "mainWidth": 390,
+    "visiblePanel": "mode-resources",
+    "appError": ""
+  },
+  {
+    "screen": "feedback-mobile",
+    "route": "feedback",
+    "width": 390,
+    "documentWidth": 390,
+    "mainWidth": 390,
+    "visiblePanel": "mode-feedback",
+    "appError": ""
+  },
+  {
+    "screen": "landing-small-phone",
+    "route": "landing",
+    "width": 320,
+    "documentWidth": 320,
+    "noHorizontalOverflow": true,
+    "headerControlsOverlap": false
+  },
+  {
+    "screen": "study-desk-small-phone",
+    "route": "home",
+    "width": 320,
+    "documentWidth": 320,
+    "noHorizontalOverflow": true
+  }
+]

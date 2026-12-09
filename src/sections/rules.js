@@ -3,6 +3,7 @@ import { normalizeSearchQuery } from '../utils/text.js';
 import { createFlashcardSession } from '../components/flashcardSession.js';
 import { createQuizEngine } from '../components/quizEngine.js';
 import { renderGroupedList } from '../components/listRenderer.js';
+import { transitionDOM } from '../utils/viewTransitions.js';
 
 export function initRulesSection({ contentRegistry, progressStore, analytics, isSectionActive, onRouteChange }) {
     let catalog = null;
@@ -405,17 +406,20 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
             || (name === 'flashcards' && Boolean(activeRule?.flashcards?.length))
             || (name === 'quiz' && Boolean(activeRule?.quiz?.length)));
         const selectedTab = availableTabs.includes(tab) ? tab : 'lesson';
-        ['lesson', 'flashcards', 'quiz'].forEach(name => {
-            const hasContent = availableTabs.includes(name);
-            const selected = name === selectedTab && hasContent;
-            byId(`lesson-panel-${name}`).hidden = !hasContent || !selected;
-            const button = document.querySelector(`[data-lesson-tab="${name}"]`);
-            if (button) {
-                button.hidden = !hasContent;
-                button.classList.toggle('is-selected', selected);
-                button.setAttribute('aria-selected', String(selected));
-            }
-        });
+        const updateTab = () => {
+            ['lesson', 'flashcards', 'quiz'].forEach(name => {
+                const hasContent = availableTabs.includes(name);
+                const selected = name === selectedTab && hasContent;
+                byId(`lesson-panel-${name}`).hidden = !hasContent || !selected;
+                const button = document.querySelector(`[data-lesson-tab="${name}"]`);
+                if (button) {
+                    button.hidden = !hasContent;
+                    button.classList.toggle('is-selected', selected);
+                    button.setAttribute('aria-selected', String(selected));
+                }
+            });
+        };
+        transitionDOM(updateTab, { enabled: isSectionActive() });
         if (activeRule) {
             const routeId = `${activeRule.id}${activeRule.curriculumPartId ? `~${activeRule.curriculumPartId}` : ''}`;
             progressStore.setRuleTab(routeId, selectedTab);

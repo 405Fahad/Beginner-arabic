@@ -2,6 +2,7 @@ import { byId, el, setMixedScriptText } from '../utils/dom.js';
 import { normalizeSearchQuery } from '../utils/text.js';
 import { createFlashcardSession } from '../components/flashcardSession.js';
 import { renderGroupedList } from '../components/listRenderer.js';
+import { transitionDOM } from '../utils/viewTransitions.js';
 
 export function initVocabularySection({ contentRegistry, progressStore, analytics, isSectionActive }) {
     let data = null;
@@ -203,13 +204,15 @@ export function initVocabularySection({ contentRegistry, progressStore, analytic
     function setVocabularySubview(view) {
         currentSubview = view;
         const showCards = view === 'cards';
-        byId('vocabulary-card-view').hidden = !showCards;
-        byId('vocabulary-list-view').hidden = showCards;
-        byId('vocabulary-view-cards').classList.toggle('is-selected', showCards);
-        byId('vocabulary-view-list').classList.toggle('is-selected', !showCards);
-        byId('vocabulary-view-cards').setAttribute('aria-pressed', String(showCards));
-        byId('vocabulary-view-list').setAttribute('aria-pressed', String(!showCards));
-        if (!showCards && data) renderMasterList();
+        transitionDOM(() => {
+            byId('vocabulary-card-view').hidden = !showCards;
+            byId('vocabulary-list-view').hidden = showCards;
+            byId('vocabulary-view-cards').classList.toggle('is-selected', showCards);
+            byId('vocabulary-view-list').classList.toggle('is-selected', !showCards);
+            byId('vocabulary-view-cards').setAttribute('aria-pressed', String(showCards));
+            byId('vocabulary-view-list').setAttribute('aria-pressed', String(!showCards));
+            if (!showCards && data) renderMasterList();
+        }, { enabled: isSectionActive() });
     }
 
     function renderMasterList() {

@@ -18,6 +18,7 @@ export function initHomeSection({ contentRegistry, progressStore, onNavigate }) 
 
     const statsEl = byId('home-progress-stats');
     const resumeBtn = byId('home-resume-btn');
+    const firstVisitEl = byId('home-first-visit');
     const storageNoticeEl = byId('home-storage-notice');
     const recentListEl = byId('home-recent-list');
     const recentEmptyEl = byId('home-recent-empty');
@@ -48,6 +49,16 @@ export function initHomeSection({ contentRegistry, progressStore, onNavigate }) 
     function renderStats() {
         const summary = progressStore.getSummary();
         const snapshot = progressStore.getSnapshot();
+        if (firstVisitEl) {
+            const hasStudyHistory = Boolean(
+                (summary.lastVisited && summary.lastVisited !== 'home')
+                || summary.vocabMastered
+                || summary.termMastered
+                || summary.completedLessons
+                || snapshot.history?.length
+            );
+            firstVisitEl.hidden = hasStudyHistory;
+        }
         if (statsEl) {
             const parts = [
                 `${summary.vocabMastered} vocabulary cards mastered`,

@@ -3,39 +3,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#11110f">
     <script>
         (() => {
-            let theme = 'light';
+            document.documentElement.classList.add('has-js');
+            const supportedViews = new Set(['landing', 'home', 'vocabulary', 'terminology', 'rules', 'reading', 'sarf', 'resources', 'feedback']);
+            let requestedView = 'landing';
+            try {
+                requestedView = decodeURIComponent(location.hash.replace(/^#/, '').split('/')[0] || 'landing');
+            } catch { /* Use the public entry when the address has a malformed fragment. */ }
+            document.documentElement.dataset.initialView = supportedViews.has(requestedView) ? requestedView : 'landing';
+            let theme = 'dark';
             try {
                 const saved = localStorage.getItem('arabic-study-center:theme:v1');
-                theme = saved === 'dark' || saved === 'light'
-                    ? saved
-                    : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+                theme = saved === 'dark' || saved === 'light' ? saved : 'dark';
             } catch { /* Keep the page usable when storage is unavailable. */ }
             document.documentElement.dataset.theme = theme;
             document.documentElement.style.colorScheme = theme;
+            document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#11110f' : '#f7f5ef');
         })();
     </script>
     <title>Arabic Study Center · Learn Arabic with structure</title>
     <meta name="description" content="Study Arabic grammar, vocabulary, reading, and morphology with structured lessons, flashcards, and Sarf tables.">
-    <meta name="theme-color" content="#faf9f6">
-    <link rel="icon" type="image/svg+xml" href="logo.svg?v=2">
-    <link rel="icon" type="image/png" sizes="48x48" href="favicon.png?v=1">
-    <link rel="icon" type="image/x-icon" href="favicon.ico?v=1">
+    <link rel="icon" type="image/svg+xml" href="logo.svg?v=3">
+    <link rel="icon" type="image/png" sizes="48x48" href="favicon.png?v=2">
+    <link rel="icon" type="image/x-icon" href="favicon.ico?v=2">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="image" href="logo.svg?v=3">
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="luxury.css">
 </head>
 <body class="text-slate-800 antialiased min-h-screen flex flex-col justify-between">
-    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <a id="skip-link" class="skip-link" href="#public-main">Skip to main content</a>
+    <script>
+        document.getElementById('skip-link').href = document.documentElement.dataset.initialView === 'landing'
+            ? '#public-main'
+            : '#main-content';
+    </script>
 
-    <header class="site-header bg-white border-b border-slate-200 sticky top-0 z-50">
+    <header id="public-header" class="public-header" aria-label="Arabic Study Center">
+        <a class="public-brand" href="#landing" data-view-link="landing">
+            <img src="logo.svg?v=3" alt="" width="40" height="40" fetchpriority="high">
+            <span><strong>Arabic Study Center</strong><small>Arabic, studied with structure</small></span>
+        </a>
+        <nav class="public-nav" aria-label="Landing page navigation">
+            <button type="button" data-landing-scroll="landing-method">The method</button>
+            <button type="button" data-landing-scroll="landing-preview">A first look</button>
+            <button type="button" data-landing-scroll="landing-library">The study library</button>
+        </nav>
+        <div class="public-actions">
+            <button type="button" class="theme-toggle public-theme-toggle" data-theme-toggle aria-label="Switch theme" title="Switch theme">
+                <i class="fa-regular fa-moon" aria-hidden="true"></i><span data-theme-toggle-label>Dark</span>
+            </button>
+            <a class="public-enter-link" href="#home" data-view-link="home" aria-label="Enter the study center"><span class="public-enter-label">Enter the study center</span><span class="public-enter-short" aria-hidden="true">Enter</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </header>
+
+    <header id="app-header" class="site-header bg-white border-b border-slate-200 sticky top-0 z-50">
         <div class="max-w-6xl mx-auto px-4 py-3 flex flex-col sm:flex-row items-center justify-between gap-3">
             <a href="#home" class="brand-lockup" data-view-link="home">
-                <img class="site-logo" src="logo.svg" alt="" width="44" height="44">
+                <img class="site-logo" src="logo.svg?v=3" alt="" width="44" height="44">
                 <span class="brand-copy">
                     <strong>Arabic Study Center</strong>
                     <small>Arabic grammar, vocabulary &amp; morphology</small>
@@ -47,9 +77,9 @@
                 <span>Search</span><kbd>⌘K</kbd>
               </button>
               <nav class="primary-nav" aria-label="Primary navigation">
-                <button type="button" id="nav-home" class="is-active" aria-current="page" aria-controls="mode-home">
+                <button type="button" id="nav-home" class="is-active" aria-current="page" aria-controls="mode-home" aria-label="Study desk">
                     <i class="fa-solid fa-house" aria-hidden="true"></i>
-                    <span>Home</span>
+                    <span>Study desk</span>
                 </button>
                 <button type="button" id="nav-rules" aria-controls="mode-rules">
                     <i class="fa-solid fa-scroll" aria-hidden="true"></i>
@@ -115,43 +145,139 @@
                     <i class="fa-regular fa-compass" aria-hidden="true"></i><span>Explore</span>
                 </button>
               </nav>
-              <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme">
+              <button type="button" id="theme-toggle" class="theme-toggle" data-theme-toggle aria-label="Switch to dark theme" title="Switch to dark theme">
                 <i class="fa-regular fa-moon" aria-hidden="true"></i>
-                <span id="theme-toggle-label">Dark</span>
+                <span id="theme-toggle-label" data-theme-toggle-label>Dark</span>
               </button>
             </div>
         </div>
     </header>
+
+    <aside id="analytics-consent" class="analytics-consent" aria-labelledby="analytics-consent-title" hidden>
+        <div class="analytics-consent-copy">
+            <strong id="analytics-consent-title">Optional analytics</strong>
+            <p id="analytics-consent-message">Optional analytics shares page views and anonymous feature counts to help improve the site. Study answers, scores, search terms, and root letters are not sent.</p>
+        </div>
+        <div class="analytics-consent-actions">
+            <button id="analytics-consent-reject" class="secondary-button" type="button">Keep analytics off</button>
+            <button id="analytics-consent-accept" class="primary-button" type="button">Allow analytics</button>
+        </div>
+    </aside>
+
+    <main id="public-main" class="public-main" tabindex="-1">
+        <section id="mode-landing" class="public-landing" aria-labelledby="landing-title">
+            <div class="landing-shell">
+                <section class="landing-hero" aria-labelledby="landing-title">
+                    <div class="landing-hero-copy">
+                        <p class="landing-kicker"><span></span>A quiet place for serious study</p>
+                        <p class="landing-arabic font-arabic" lang="ar" dir="rtl">نَحْوٌ · صَرْفٌ · قِرَاءَةٌ</p>
+                        <h1 id="landing-title">Arabic, learned<br><em>from the inside out.</em></h1>
+                        <p class="landing-lede">A considered study space for grammar, vocabulary, reading, and morphology—built around lessons you can revisit and practice you can make your own.</p>
+                        <div class="landing-actions">
+                            <a class="landing-primary" href="#home" data-view-link="home">Enter the study center <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                            <button class="landing-secondary" type="button" data-landing-scroll="landing-method">See how learning is arranged</button>
+                        </div>
+                        <p class="landing-private-note"><i class="fa-solid fa-lock" aria-hidden="true"></i> Your study progress stays in this browser.</p>
+                    </div>
+                    <div class="landing-hero-art" aria-label="Arabic study, viewed through language and structure">
+                        <div class="landing-art-topline"><span>THE STUDY OF LANGUAGE</span><span>01 / 04</span></div>
+                        <div class="landing-calligraphy font-arabic" lang="ar" dir="rtl" aria-hidden="true">عَرَبِيَّةٌ</div>
+                        <div class="landing-art-caption"><span>THE WORD</span><span class="landing-art-rule"></span><span>THE SENTENCE</span></div>
+                        <p class="landing-art-translation">A language becomes clearer<br>one relationship at a time.</p>
+                        <span class="landing-art-seal font-arabic" lang="ar" dir="rtl" aria-hidden="true">ع</span>
+                    </div>
+                </section>
+
+                <section id="landing-method" class="landing-method" data-reveal aria-labelledby="landing-method-title">
+                    <div class="landing-section-intro">
+                        <p class="landing-kicker"><span></span>A rhythm you can return to</p>
+                        <h2 id="landing-method-title">Learn the pattern.<br><em>Then learn to see it.</em></h2>
+                    </div>
+                    <div class="landing-method-list">
+                        <article><span class="landing-step-index">01</span><div><h3>Understand the rule</h3><p>Study Nahw lessons with explanations, Arabic examples, translations, and Tarkīb where the material calls for it.</p></div><span class="font-arabic" lang="ar" dir="rtl">النَّحْوُ</span></article>
+                        <article><span class="landing-step-index">02</span><div><h3>Practice with intention</h3><p>Review vocabulary and terminology, work through dedicated flashcards, and test your understanding in short quizzes.</p></div><span class="font-arabic" lang="ar" dir="rtl">الْمُرَاجَعَةُ</span></article>
+                        <article><span class="landing-step-index">03</span><div><h3>Return where you left off</h3><p>Your recent study and learning progress stay on this device, ready for the next session.</p></div><span class="font-arabic" lang="ar" dir="rtl">الِاسْتِمْرَارُ</span></article>
+                    </div>
+                </section>
+
+                <section id="landing-preview" class="landing-preview" data-reveal aria-labelledby="landing-preview-title">
+                    <div class="landing-preview-heading">
+                        <p class="landing-kicker"><span></span>A small preview from the vocabulary deck</p>
+                        <h2 id="landing-preview-title">A word, held in view.</h2>
+                        <p>Flip a real vocabulary card. In the study center, each card belongs to a deck you can choose and revisit.</p>
+                    </div>
+                    <div class="landing-card-stage">
+                        <div id="landing-preview-card" class="landing-preview-card" aria-live="polite" aria-busy="true">
+                            <div class="landing-card-face landing-card-front">
+                                <span class="landing-card-label">ARABIC</span>
+                                <span id="landing-preview-arabic" class="landing-card-arabic font-arabic" lang="ar" dir="rtl">هٰذَا</span>
+                                <span id="landing-preview-subtext" class="landing-card-subtext">A demonstrative pronoun</span>
+                            </div>
+                            <div class="landing-card-face landing-card-back">
+                                <span class="landing-card-label">MEANING</span>
+                                <span id="landing-preview-english" class="landing-card-english">This (Masculine Singular)</span>
+                                <span id="landing-preview-extra" class="landing-card-extra font-arabic" lang="ar" dir="rtl">هٰذَا الرَّجُلُ</span>
+                            </div>
+                        </div>
+                        <div class="landing-card-controls">
+                            <span id="landing-preview-position" class="landing-card-position">A sample from Vocabulary</span>
+                            <button id="landing-preview-flip" type="button" class="landing-flip-button" aria-pressed="false"><i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i><span>Reveal meaning</span></button>
+                        </div>
+                        <a class="landing-inline-link" href="#vocabulary" data-view-link="vocabulary">Explore the vocabulary decks <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </section>
+
+                <section id="landing-library" class="landing-library" data-reveal aria-labelledby="landing-library-title">
+                    <div class="landing-library-heading"><p class="landing-kicker"><span></span>One workspace, distinct tools</p><h2 id="landing-library-title">A study library with<br><em>room to go deeper.</em></h2></div>
+                    <div class="landing-library-entries">
+                        <a href="#rules" data-view-link="rules"><span class="landing-entry-index">01</span><span class="landing-entry-copy"><strong>Grammar &amp; Nahw</strong><small>Structured lessons, flashcards, and quizzes</small></span><span class="font-arabic" lang="ar" dir="rtl">النَّحْوُ</span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        <a href="#vocabulary" data-view-link="vocabulary"><span class="landing-entry-index">02</span><span class="landing-entry-copy"><strong>Vocabulary</strong><small>Category-based cards and a searchable word list</small></span><span class="font-arabic" lang="ar" dir="rtl">الْمُفْرَدَاتُ</span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        <a href="#reading" data-view-link="reading"><span class="landing-entry-index">03</span><span class="landing-entry-copy"><strong>Reading Practice</strong><small>A sequence drawn from the Nahw workbook</small></span><span class="font-arabic" lang="ar" dir="rtl">الْقِرَاءَةُ</span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        <a href="#sarf" data-view-link="sarf"><span class="landing-entry-index">04</span><span class="landing-entry-copy"><strong>Sarf Tables</strong><small>Generate and compare conjugation patterns</small></span><span class="font-arabic" lang="ar" dir="rtl">الصَّرْفُ</span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        <a href="#terminology" data-view-link="terminology"><span class="landing-entry-index">05</span><span class="landing-entry-copy"><strong>Terminology</strong><small>Grammar and morphology terms with definitions</small></span><span class="font-arabic" lang="ar" dir="rtl">الْمُصْطَلَحَاتُ</span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        <a href="#resources" data-view-link="resources"><span class="landing-entry-index">06</span><span class="landing-entry-copy"><strong>Resources</strong><small>Audio, books, drills, and practice links</small></span><span class="font-arabic" lang="ar" dir="rtl">الْمَصَادِرُ</span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </div>
+                </section>
+
+                <section class="landing-closing" data-reveal>
+                    <p class="landing-kicker"><span></span>Begin with one lesson</p>
+                    <h2>There is always a next<br><em>clear step.</em></h2>
+                    <a class="landing-primary" href="#home" data-view-link="home">Open your study desk <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </section>
+            </div>
+        </section>
+    </main>
 
     <main id="main-content" class="site-main max-w-4xl mx-auto px-4 py-6 w-full flex-grow" tabindex="-1">
         <p id="app-error-banner" class="app-error-banner" role="alert" hidden></p>
         <nav id="contextual-breadcrumb" class="contextual-breadcrumb" aria-label="Breadcrumb" hidden></nav>
 
         <!-- HOME -->
-        <section id="mode-home" class="mode-panel">
-            <div class="home-hero">
+        <section id="mode-home" class="mode-panel" hidden>
+            <div class="dashboard-hero">
                 <div class="home-hero-copy">
-                    <p class="eyebrow"><span class="eyebrow-rule"></span>Arabic Study Center</p>
-                    <p class="home-hero-arabic font-arabic" lang="ar" dir="rtl">مَرْكَزُ دِرَاسَةِ اللُّغَةِ الْعَرَبِيَّةِ</p>
-                    <h1>A thoughtful place to study Arabic.</h1>
-                    <p>Build your understanding through structured grammar lessons, vocabulary review, reading practice, and Sarf tables—all in one quiet workspace.</p>
+                    <p class="eyebrow"><span class="eyebrow-rule"></span>Your study desk</p>
+                    <p class="home-hero-arabic font-arabic" lang="ar" dir="rtl">خُطْوَةٌ وَاحِدَةٌ فِي كُلِّ مَرَّةٍ</p>
+                    <h1>Welcome to your study space.</h1>
+                    <p>Pick up where you left off, or choose one clear subject for today.</p>
                     <div class="home-hero-actions">
                         <button type="button" id="home-resume-btn" class="primary-button" hidden>Continue studying</button>
                         <button type="button" class="primary-button home-start-button" data-open-view="rules">
-                            <span>Explore grammar lessons</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                            <span>Start with grammar</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
                         <button type="button" id="home-tour-open" class="text-button">How this study center works</button>
                     </div>
-                    <p class="home-local-note"><i class="fa-solid fa-lock" aria-hidden="true"></i> Your study progress stays in this browser.</p>
-                </div>
-                <aside class="home-hero-aside" aria-label="Study center at a glance">
-                    <span class="home-hero-index">A guided study space</span>
-                    <span class="home-hero-seal font-arabic" lang="ar" dir="rtl" aria-hidden="true">ع</span>
-                    <div class="home-hero-aside-copy">
-                        <strong>Learn with structure.</strong>
-                        <p>Read a lesson, practice its examples, then review what you know.</p>
+                    <div id="home-first-visit" class="dashboard-first-visit" hidden>
+                        <span>NEW TO THE STUDY CENTER</span>
+                        <p>Begin with a short grammar lesson. Your progress will stay on this device.</p>
                     </div>
-                    <span class="home-hero-aside-foot">LESSONS <i></i> PRACTICE <i></i> PROGRESS</span>
+                </div>
+                <aside class="dashboard-marginalia" aria-label="Arabic study reminder">
+                    <span class="dashboard-marginalia-label">A STUDY PRACTICE</span>
+                    <span class="dashboard-marginalia-arabic font-arabic" lang="ar" dir="rtl">تَدَرَّجْ</span>
+                    <p>Read closely.<br>Practice deliberately.<br>Return often.</p>
+                    <span class="dashboard-marginalia-rule"></span>
+                    <span class="dashboard-marginalia-english">A little, understood well.</span>
                 </aside>
             </div>
 
@@ -693,7 +819,7 @@
                     <div class="reading-hero">
                         <p class="eyebrow">Read in the book's order</p>
                         <h1>Reading Practice</h1>
-                        <p>Study the workbook in its printed order with page-checked Arabic, separate fully vowelled learning text, and English translations. The original PDF remains available beside every passage.</p>
+                        <p>Read the workbook in printed order. Keep its original vowelization, reveal additional harakat when useful, and check translations at your own pace.</p>
                         <div class="reading-overview-progress">
                             <div class="reading-progress-copy">
                                 <strong id="reading-progress-label">0 of 96 exercises studied</strong>
@@ -711,29 +837,91 @@
                         <div><p class="eyebrow">Printed curriculum</p><h2>Table of Contents</h2><p>Open a section to see its content. Items follow the workbook's order; pages without a verified lesson placement are grouped separately.</p></div>
                         <span class="reading-source-count">43 PDF pages</span>
                     </div>
-                    <div id="reading-overview-toc" class="reading-toc-tree" aria-label="Workbook table of contents"></div>
+                    <details class="reading-overview-toc-shell">
+                        <summary><span>Browse all sections</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+                        <div id="reading-overview-toc" class="reading-toc-tree" aria-label="Workbook table of contents"></div>
+                    </details>
                     <p class="reading-source-credit">Source: <em>First Steps to Understanding: Nahw Workbook</em>, first edition, Al-Qalam Institute, 2026. PDF page references are shown with each exercise.</p>
                 </div>
 
                 <div id="reading-workspace" class="reading-workspace" hidden>
+                    <div class="reading-position-track" role="progressbar" aria-label="Completed exercises in the textbook" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                        <span id="reading-position-progress-fill"></span>
+                    </div>
                     <div class="reading-workspace-topbar">
-                        <button id="reading-back-to-contents" class="secondary-button" type="button"><i class="fa-solid fa-list" aria-hidden="true"></i> Table of Contents</button>
-                        <span id="reading-workspace-position" class="reading-workspace-position"></span>
+                        <button id="reading-back-to-contents" class="reading-back-button" type="button" title="Back to reading library">
+                            <i class="fa-solid fa-arrow-left" aria-hidden="true"></i><span>Reading library</span>
+                        </button>
+                        <div class="reading-position-copy">
+                            <span id="reading-workspace-position" class="reading-workspace-position"></span>
+                            <span id="reading-page-ref" class="reading-page-ref"></span>
+                        </div>
                     </div>
                     <div class="reading-workspace-grid">
-                        <aside class="reading-sidebar" aria-label="Reading navigation">
-                            <div class="reading-sidebar-heading"><strong>Contents</strong><button id="reading-review-sidebar" class="reading-small-button" type="button">Review</button></div>
+                        <aside id="reading-toc-panel" class="reading-sidebar" aria-label="Reading table of contents" hidden>
+                            <div class="reading-sidebar-heading"><strong>Contents</strong><div><button id="reading-review-sidebar" class="reading-small-button" type="button" aria-pressed="false">Review saved</button><button id="reading-toc-close" class="reading-small-button reading-toc-close" type="button" aria-label="Close table of contents" title="Close contents"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div></div>
+                            <div class="reading-toc-legend" aria-label="Progress symbols"><span><i class="is-complete" aria-hidden="true"></i>Complete</span><span><i class="is-current" aria-hidden="true"></i>Current</span><span><i class="is-unread" aria-hidden="true"></i>Unread</span></div>
                             <div id="reading-sidebar-toc" class="reading-toc-tree reading-sidebar-tree"></div>
                         </aside>
                         <article class="reading-reader" aria-labelledby="reading-current-title">
-                            <div class="reading-item-heading">
+                            <header class="reading-item-heading">
                                 <div><p id="reading-breadcrumb" class="reading-breadcrumb"></p><h1 id="reading-current-title"></h1></div>
-                                <span id="reading-page-ref" class="reading-page-ref"></span>
+                            </header>
+                            <div id="reading-tools" class="reading-tools" aria-label="Reading controls">
+                                <button id="reading-toc-toggle" class="reading-icon-button" type="button" aria-expanded="false" aria-controls="reading-toc-panel" aria-label="Open table of contents" title="Table of contents">
+                                    <i class="fa-solid fa-list" aria-hidden="true"></i><span class="reading-control-label">Contents</span>
+                                </button>
+                                <span class="reading-tool-divider" aria-hidden="true"></span>
+                                <button id="reading-harakat-toggle" class="reading-icon-button" type="button" aria-pressed="false" aria-label="Show full harakat" title="Toggle full harakat">
+                                    <span class="reading-harakat-glyph" aria-hidden="true">عَ</span><span class="reading-control-label">Harakat</span>
+                                </button>
+                                <button id="reading-translation-toggle" class="reading-icon-button" type="button" aria-pressed="false" aria-label="Show all translations" title="Show all translations">
+                                    <i class="fa-solid fa-language" aria-hidden="true"></i><span class="reading-control-label">Translation</span>
+                                </button>
+                                <span class="reading-tool-divider" aria-hidden="true"></span>
+                                <div class="reading-font-tools" role="group" aria-label="Arabic text size">
+                                    <button id="reading-font-smaller" class="reading-icon-button reading-font-button" type="button" aria-label="Decrease text size" title="Decrease text size">A−</button>
+                                    <button id="reading-font-larger" class="reading-icon-button reading-font-button" type="button" aria-label="Increase text size" title="Increase text size">A+</button>
+                                </div>
+                                <button id="reading-bookmark" class="reading-icon-button" type="button" aria-pressed="false" aria-label="Bookmark this passage" title="Bookmark this passage">
+                                    <i class="fa-regular fa-bookmark" aria-hidden="true"></i><span class="reading-control-label">Bookmark</span>
+                                </button>
+                                <button id="reading-focus-toggle" class="reading-icon-button" type="button" aria-pressed="false" aria-label="Enter focus mode" title="Focus mode">
+                                    <i class="fa-solid fa-expand" aria-hidden="true"></i><span class="reading-control-label">Focus</span>
+                                </button>
+                                <details class="reading-appearance-menu">
+                                    <summary class="reading-icon-button" aria-label="Reading appearance settings" title="Reading appearance">
+                                        <i class="fa-solid fa-sliders" aria-hidden="true"></i><span class="reading-control-label">Appearance</span>
+                                    </summary>
+                                    <div class="reading-appearance-options" role="group" aria-label="Page appearance">
+                                        <button type="button" data-reading-appearance="paper">Paper</button>
+                                        <button type="button" data-reading-appearance="ivory">Ivory</button>
+                                        <button type="button" data-reading-appearance="night">Night</button>
+                                    </div>
+                                </details>
+                                <a id="reading-open-pdf" class="reading-icon-button reading-pdf-link" href="./assets/FSTU-Nahw-Workbook-2026.pdf" target="_blank" rel="noopener" title="Open the original workbook PDF" aria-label="Open the original workbook PDF">
+                                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span class="reading-control-label">Book</span>
+                                </a>
                             </div>
-                            <div class="reading-tools" aria-label="Reading controls">
-                                <button id="reading-bookmark" class="reading-icon-button" type="button" aria-pressed="false"><i class="fa-regular fa-bookmark" aria-hidden="true"></i><span>Bookmark</span></button>
-                                <button id="reading-fullscreen" class="reading-icon-button" type="button"><i class="fa-solid fa-expand" aria-hidden="true"></i><span>Focus</span></button>
-                                <a id="reading-open-pdf" class="reading-icon-button" href="./assets/FSTU-Nahw-Workbook-2026.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Open full book</span></a>
+                            <div class="reading-pagination-toolbar" aria-label="Numbered reading navigation">
+                                <details id="reading-numbered-navigator" class="reading-numbered-navigator">
+                                    <summary aria-label="Open numbered exercise navigator"><span id="reading-numbered-current">Question 1</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+                                    <div id="reading-numbered-items" class="reading-numbered-items" role="group" aria-label="Numbered items in this exercise"></div>
+                                </details>
+                                <div class="reading-exercise-progress">
+                                    <span id="reading-exercise-progress-label">0 / 0 questions complete</span>
+                                    <div id="reading-exercise-progress-track" class="reading-exercise-progress-track" role="progressbar" aria-label="Numbered items completed in this exercise" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="reading-exercise-progress-fill"></span></div>
+                                </div>
+                                <div id="reading-segment-navigation" class="reading-segment-navigation" role="group" aria-label="Pages in this exercise">
+                                    <button id="reading-segment-previous" type="button" aria-label="Previous reading page" title="Previous page"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+                                    <span id="reading-segment-position" aria-live="polite">1 / 1</span>
+                                    <button id="reading-segment-next" type="button" aria-label="Next reading page" title="Next page"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+                                </div>
+                                <button id="reading-numbered-complete" class="reading-numbered-complete" type="button" aria-pressed="false" title="Mark this numbered item complete" aria-label="Mark this numbered item complete"><i class="fa-regular fa-circle-check" aria-hidden="true"></i><span>Done</span></button>
+                                <div class="reading-mode-toggle" role="group" aria-label="Reading mode">
+                                    <button type="button" data-reading-mode="paginated" aria-pressed="true">Pages</button>
+                                    <button type="button" data-reading-mode="continuous" aria-pressed="false">Scroll</button>
+                                </div>
                             </div>
                             <div id="reading-content-stage" class="reading-content-stage">
                                 <div id="reading-reconstructed-content" class="reading-reconstructed-content" aria-live="polite"></div>
@@ -743,19 +931,21 @@
                                 </details>
                             </div>
                             <section class="reading-status-section" aria-labelledby="reading-status-title">
-                                <div><h3 id="reading-status-title">How did this passage feel?</h3><p>Opening or revealing help never changes your progress status.</p></div>
-                                <div id="reading-status-controls" class="reading-status-controls">
-                                    <button type="button" data-reading-status="completed">Completed</button>
-                                    <button type="button" data-reading-status="needs-practice">Needs more practice</button>
-                                    <button type="button" data-reading-status="difficult">Difficult</button>
-                                    <button type="button" data-reading-status="mastered">Mastered</button>
-                                </div>
-                                <button id="reading-clear-status" class="reading-clear-status" type="button" hidden>Clear status</button>
+                                <details class="reading-status-disclosure">
+                                    <summary><span><strong id="reading-status-title">Study progress</strong><small>Marking a status is separate from saving your reading position.</small></span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+                                    <div class="reading-status-controls" id="reading-status-controls">
+                                        <button type="button" data-reading-status="completed">Completed</button>
+                                        <button type="button" data-reading-status="needs-practice">Needs practice</button>
+                                        <button type="button" data-reading-status="difficult">Difficult</button>
+                                        <button type="button" data-reading-status="mastered">Mastered</button>
+                                    </div>
+                                    <button id="reading-clear-status" class="reading-clear-status" type="button" hidden>Clear status</button>
+                                </details>
                             </section>
                             <nav class="reading-navigation" aria-label="Reading sequence">
-                                <button id="reading-previous" class="secondary-button" type="button"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Previous</button>
+                                <button id="reading-previous" class="reading-sequence-button" type="button"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i><span>Previous</span></button>
                                 <span id="reading-sequence-count" class="reading-sequence-count"></span>
-                                <button id="reading-next" class="primary-button" type="button">Next <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                                <button id="reading-next" class="reading-sequence-button" type="button"><span>Next</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
                             </nav>
                         </article>
                     </div>
@@ -923,18 +1113,7 @@
         </div>
     </dialog>
 
-    <aside id="analytics-consent" class="analytics-consent" aria-labelledby="analytics-consent-title" hidden>
-        <div class="analytics-consent-copy">
-            <strong id="analytics-consent-title">Optional analytics</strong>
-            <p id="analytics-consent-message">Optional analytics shares page views and anonymous feature counts to help improve the site. Study answers, scores, search terms, and root letters are not sent.</p>
-        </div>
-        <div class="analytics-consent-actions">
-            <button id="analytics-consent-reject" class="secondary-button" type="button">Keep analytics off</button>
-            <button id="analytics-consent-accept" class="primary-button" type="button">Allow analytics</button>
-        </div>
-    </aside>
-
-    <footer class="site-footer">
+    <footer id="app-footer" class="site-footer">
         <span>Syed Fahad Ali · Arabic Study Center · Client-side reference</span>
         <span>·</span>
         <a href="#home" data-view-link="home">Home</a>
@@ -946,6 +1125,18 @@
         <a href="#resources" data-view-link="resources">External Resources</a>
         <a href="#feedback" data-view-link="feedback">Feedback &amp; Requests</a>
         <button id="analytics-settings" class="analytics-settings-button" type="button">Analytics settings</button>
+    </footer>
+
+    <footer id="public-footer" class="public-footer">
+        <a class="public-brand public-footer-brand" href="#landing" data-view-link="landing"><img src="logo.svg?v=3" alt="" width="36" height="36"><span><strong>Arabic Study Center</strong><small>Learn with care. Return with purpose.</small></span></a>
+        <nav aria-label="Footer navigation">
+            <a href="#rules" data-view-link="rules">Grammar &amp; Nahw</a>
+            <a href="#vocabulary" data-view-link="vocabulary">Vocabulary</a>
+            <a href="#reading" data-view-link="reading">Reading</a>
+            <a href="#resources" data-view-link="resources">Resources</a>
+            <a href="#feedback" data-view-link="feedback">Feedback</a>
+        </nav>
+        <span class="public-footer-note">Made for steady study.</span>
     </footer>
 
     <script type="module" src="./src/main.js"></script>

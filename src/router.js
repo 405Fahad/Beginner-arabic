@@ -1,47 +1,50 @@
 import { byId } from './utils/dom.js';
+import { transitionDOM } from './utils/viewTransitions.js';
 
-export const SUPPORTED_VIEWS = ['home', 'vocabulary', 'terminology', 'rules', 'reading', 'sarf', 'resources', 'feedback'];
+export const SUPPORTED_VIEWS = [
+    'landing', 'home', 'vocabulary', 'terminology', 'rules', 'reading', 'sarf', 'resources', 'feedback'
+];
+
+const LANDING_ROUTE = { view: 'landing', subRoute: null };
 
 export function parseHashRoute(hashString) {
     const cleaned = String(hashString || '').replace(/^#/, '');
-    if (!cleaned) return { view: 'home', subRoute: null };
+    if (!cleaned) return LANDING_ROUTE;
+
     const parts = cleaned.split('/');
-    let view = parts[0];
+    let view;
     let subRoute = null;
     try {
-        view = decodeURIComponent(view);
-        subRoute = parts[1] ? decodeURIComponent(parts[1]) : null;
+        view = decodeURIComponent(parts[0]);
+        subRoute = parts[1] ? decodeURIComponent(parts.slice(1).join('/')) : null;
     } catch {
-        return { view: 'home', subRoute: null };
+        return { view: null, subRoute: null };
     }
-    if (!SUPPORTED_VIEWS.includes(view)) {
-        return { view: 'home', subRoute: null };
-    }
+    if (!SUPPORTED_VIEWS.includes(view)) return { view: null, subRoute: null };
     return { view, subRoute };
 }
 
 export function createRouter({ sections, progressStore, onSectionError, onPageView, onRouteChange }) {
-    let activeView = 'home';
+    let activeView = 'landing';
     let lastRoute = parseHashRoute(location.hash);
+    if (!lastRoute.view) lastRoute = LANDING_ROUTE;
     let lastSyncedHash = location.hash;
+    let navigationSequence = 0;
     const scrollPositions = new Map();
 
     function routeHash(view, subRoute = null) {
         return subRoute ? `#${view}/${encodeURIComponent(subRoute)}` : `#${view}`;
     }
 
-    async function navigateTo(view, subRoute = null, { updateUrl = true, push = updateUrl } = {}) {
-        const previousRoute = lastRoute;
-        const targetView = SUPPORTED_VIEWS.includes(view) ? view : 'home';
-        const targetHash = routeHash(targetView, subRoute);
-        const previousHash = location.hash || routeHash(previousRoute.view, previousRoute.subRoute);
-        if (previousHash !== targetHash) scrollPositions.set(previousHash, window.scrollY);
-        activeView = targetView;
+    function applyRoute(route) {
+        activeView = route.view;
+        document.documentElement.dataset.currentView = route.view;
+        document.body.dataset.currentView = route.view;
 
         SUPPORTED_VIEWS.forEach(name => {
             const panel = byId(`mode-${name}`);
             const button = byId(`nav-${name}`);
-            const isCurrent = name === targetView;
+            const isCurrent = name === route.view;
             if (panel) panel.hidden = !isCurrent;
             if (button) {
                 button.classList.toggle('is-active', isCurrent);
@@ -49,40 +52,65 @@ export function createRouter({ sections, progressStore, onSectionError, onPageVi
             }
         });
 
-        if (updateUrl) {
-            const nextHash = targetHash;
-            if (location.hash !== nextHash) {
-                if (push) history.pushState(null, '', nextHash);
-                else history.replaceState(null, '', nextHash);
-            }
+        if (onRouteChange) onRouteChange(route);
+    }
+
+    async function navigateTo(view, subRoute = null, {
+        updateUrl = true,
+        push = updateUrl,
+        transition = true
+    } = {}) {
+        const targetView = SUPPORTED_VIEWS.includes(view) ? view : 'landing';
+        const targetRoute = { view: targetView, subRoute: subRoute || null };
+        const targetHash = routeHash(targetView, targetRoute.subRoute);
+        const previousRoute = lastRoute;
+        const previousHash = routeHash(previousRoute.view, previousRoute.subRoute);
+        const requestId = ++navigationSequence;
+
+        if (previousHash !== targetHash) scrollPositions.set(previousHash, window.scrollY);
+
+        if (updateUrl && location.hash !== targetHash) {
+            if (push) history.pushState(null, '', targetHash);
+            else history.replaceState(null, '', targetHash);
         }
         lastSyncedHash = location.hash;
 
-        if (progressStore && targetView !== 'home' && targetView !== 'feedback' && targetView !== 'resources') {
-            progressStore.setLastVisited(targetView, targetView === 'rules' ? subRoute : null);
-        }
-
+        let sectionError = null;
         const controller = sections[targetView];
         if (controller?.onEnter) {
             try {
-                await controller.onEnter(subRoute, { previousRoute });
+                // Prepare hidden content while the current page remains usable. There is no
+                // artificial loading pause; the new route appears as soon as it is ready.
+                await controller.onEnter(targetRoute.subRoute, { previousRoute });
             } catch (error) {
-                if (onSectionError) onSectionError(targetView, error);
+                sectionError = error;
             }
         }
-        const activeRoute = parseHashRoute(location.hash);
-        lastRoute = activeRoute;
-        if (onRouteChange) onRouteChange(activeRoute);
-        const restoreY = scrollPositions.get(routeHash(activeRoute.view, activeRoute.subRoute)) || 0;
+        if (requestId !== navigationSequence) return;
+
+        const committedRoute = parseHashRoute(location.hash);
+        const route = committedRoute.view ? committedRoute : targetRoute;
+        const update = () => applyRoute(route);
+        if (sectionError && onSectionError) onSectionError(targetView, sectionError);
+        transitionDOM(update, { enabled: transition });
+
+        lastRoute = route;
+        if (progressStore && !['landing', 'home', 'feedback', 'resources'].includes(route.view)) {
+            progressStore.setLastVisited(route.view, route.view === 'rules' ? route.subRoute : null);
+        }
+
+        const restoreY = scrollPositions.get(routeHash(route.view, route.subRoute)) || 0;
         window.requestAnimationFrame(() => window.scrollTo({ top: restoreY, behavior: 'auto' }));
-        if (onPageView) onPageView(activeRoute.view, activeRoute.subRoute);
+        if (onPageView) onPageView(route.view, route.subRoute);
     }
 
     function syncFromHash(force = false) {
         if (!force && location.hash === lastSyncedHash) return;
         lastSyncedHash = location.hash;
-        const { view, subRoute } = parseHashRoute(location.hash);
-        navigateTo(view, subRoute, { updateUrl: false });
+        const route = parseHashRoute(location.hash);
+        // Non-route fragments (such as the accessible skip link) are native page anchors.
+        if (!route.view) return;
+        navigateTo(route.view, route.subRoute, { updateUrl: false, transition: !force });
     }
 
     function setHashSilently(nextHash, push = false) {
@@ -91,6 +119,7 @@ export function createRouter({ sections, progressStore, onSectionError, onPageVi
         else history.replaceState(null, '', nextHash);
         lastSyncedHash = location.hash;
         const nextRoute = parseHashRoute(nextHash);
+        if (!nextRoute.view) return;
         lastRoute = nextRoute;
         if (onRouteChange) onRouteChange(nextRoute);
         if (onPageView) onPageView(nextRoute.view, nextRoute.subRoute);

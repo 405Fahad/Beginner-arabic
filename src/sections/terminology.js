@@ -2,6 +2,7 @@ import { byId, el, setMixedScriptText } from '../utils/dom.js';
 import { normalizeSearchQuery } from '../utils/text.js';
 import { createFlashcardSession } from '../components/flashcardSession.js';
 import { renderGroupedList } from '../components/listRenderer.js';
+import { transitionDOM } from '../utils/viewTransitions.js';
 
 export function initTerminologySection({ contentRegistry, progressStore, analytics, isSectionActive }) {
     let data = null;
@@ -184,13 +185,15 @@ export function initTerminologySection({ contentRegistry, progressStore, analyti
     function setTerminologySubview(view) {
         currentSubview = view;
         const showCards = view === 'cards';
-        byId('term-card-view').hidden = !showCards;
-        byId('term-list-view').hidden = showCards;
-        byId('term-view-cards').classList.toggle('is-selected', showCards);
-        byId('term-view-list').classList.toggle('is-selected', !showCards);
-        byId('term-view-cards').setAttribute('aria-pressed', String(showCards));
-        byId('term-view-list').setAttribute('aria-pressed', String(!showCards));
-        if (!showCards && data) renderTerminologyList();
+        transitionDOM(() => {
+            byId('term-card-view').hidden = !showCards;
+            byId('term-list-view').hidden = showCards;
+            byId('term-view-cards').classList.toggle('is-selected', showCards);
+            byId('term-view-list').classList.toggle('is-selected', !showCards);
+            byId('term-view-cards').setAttribute('aria-pressed', String(showCards));
+            byId('term-view-list').setAttribute('aria-pressed', String(!showCards));
+            if (!showCards && data) renderTerminologyList();
+        }, { enabled: isSectionActive() });
     }
 
     function renderTerminologyList() {

@@ -11,42 +11,40 @@ function readSavedTheme() {
 
 export function initThemeController() {
     const root = document.documentElement;
-    const button = document.getElementById('theme-toggle');
-    const label = document.getElementById('theme-toggle-label');
-    const icon = button?.querySelector('i');
-    const systemPreference = window.matchMedia('(prefers-color-scheme: dark)');
+    const toggleButtons = [...document.querySelectorAll('[data-theme-toggle], #theme-toggle')];
     let savedTheme = readSavedTheme();
-    let activeTheme = root.dataset.theme === 'dark' ? 'dark' : 'light';
+    let activeTheme = savedTheme || (root.dataset.theme === 'light' ? 'light' : 'dark');
 
     function applyTheme(theme, persist = false) {
         activeTheme = theme === 'dark' ? 'dark' : 'light';
         root.dataset.theme = activeTheme;
         root.style.colorScheme = activeTheme;
-        if (button) {
+        document.querySelector('meta[name="theme-color"]')?.setAttribute('content', activeTheme === 'dark' ? '#11110f' : '#f7f5ef');
+        toggleButtons.forEach(button => {
             const nextTheme = activeTheme === 'dark' ? 'light' : 'dark';
             button.setAttribute('aria-label', `Switch to ${nextTheme} theme`);
             button.setAttribute('title', `Switch to ${nextTheme} theme`);
             button.setAttribute('aria-pressed', String(activeTheme === 'dark'));
-        }
-        if (label) label.textContent = activeTheme === 'dark' ? 'Light' : 'Dark';
-        if (icon) icon.className = activeTheme === 'dark' ? 'fa-solid fa-sun' : 'fa-regular fa-moon';
+            const label = button.querySelector('[data-theme-toggle-label]')
+                || (button.id === 'theme-toggle' ? document.getElementById('theme-toggle-label') : null);
+            const icon = button.querySelector('i');
+            if (label) label.textContent = activeTheme === 'dark' ? 'Light' : 'Dark';
+            if (icon) icon.className = activeTheme === 'dark' ? 'fa-solid fa-sun' : 'fa-regular fa-moon';
+        });
         if (persist) {
             try {
                 localStorage.setItem(THEME_STORAGE_KEY, activeTheme);
                 savedTheme = activeTheme;
             } catch {
-                // The selected theme remains active for this page session.
+                // Keep the selected theme for the current page session when storage is blocked.
             }
         }
     }
 
     applyTheme(activeTheme);
-    button?.addEventListener('click', () => applyTheme(activeTheme === 'dark' ? 'light' : 'dark', true));
-    const followSystemTheme = event => {
-        if (!savedTheme) applyTheme(event.matches ? 'dark' : 'light');
-    };
-    if (systemPreference.addEventListener) systemPreference.addEventListener('change', followSystemTheme);
-    else systemPreference.addListener?.(followSystemTheme);
+    toggleButtons.forEach(button => {
+        button.addEventListener('click', () => applyTheme(activeTheme === 'dark' ? 'light' : 'dark', true));
+    });
 
     return { getTheme: () => activeTheme, setTheme: applyTheme };
 }

@@ -10,6 +10,7 @@ import { initSarfSection } from './sections/sarf.js';
 import { initFeedbackSection } from './sections/feedback.js';
 import { initResourcesSection } from './sections/resources.js';
 import { initReadingSection } from './sections/reading.js';
+import { initLandingSection } from './sections/landing.js';
 import { initCustomSelects } from './components/customSelect.js';
 import { bindAnalyticsConsent, createAnalytics } from './utils/analytics.js';
 import { initThemeController } from './utils/theme.js';
@@ -34,17 +35,19 @@ function clearLoadError() {
 }
 
 const VIEW_TITLES = {
-    home: 'Home', vocabulary: 'Vocabulary', terminology: 'Terminology', rules: 'Rules',
+    landing: 'Arabic Study Center', home: 'Study desk', vocabulary: 'Vocabulary', terminology: 'Terminology', rules: 'Rules',
     reading: 'Reading Practice', sarf: 'Sarf Tables', resources: 'Resources', feedback: 'Feedback & Requests'
 };
 
 function renderBreadcrumb(route) {
     const breadcrumb = byId('contextual-breadcrumb');
     if (!breadcrumb) return;
-    if (route.view === 'home') {
+    if (route.view === 'home' || route.view === 'landing') {
         breadcrumb.hidden = true;
         breadcrumb.replaceChildren();
-        document.title = 'Arabic Study Center · Learn Arabic with structure';
+        document.title = route.view === 'landing'
+            ? 'Arabic Study Center · Arabic, studied with structure'
+            : 'Study desk · Arabic Study Center';
         return;
     }
     const home = document.createElement('a');
@@ -119,6 +122,7 @@ function bootstrap() {
     let router = null;
 
     const sections = {
+        landing: initLandingSection({ contentRegistry }),
         home: initHomeSection({
             contentRegistry,
             progressStore,
@@ -156,8 +160,17 @@ function bootstrap() {
         sections,
         progressStore,
         onRouteChange: route => {
+            const isLanding = route.view === 'landing';
+            document.getElementById('public-header').hidden = !isLanding;
+            document.getElementById('public-main').hidden = !isLanding;
+            document.getElementById('public-footer').hidden = !isLanding;
+            document.getElementById('app-header').hidden = isLanding;
+            document.getElementById('main-content').hidden = isLanding;
+            document.getElementById('app-footer').hidden = isLanding;
+            document.getElementById('skip-link').href = isLanding ? '#public-main' : '#main-content';
             renderBreadcrumb(route);
             updateExploreNavigation(route);
+            document.documentElement.removeAttribute('data-initial-view');
         },
         onPageView: (view, subRoute) => {
             analytics.trackPageView(view, subRoute);
