@@ -1,0 +1,45 @@
+# Hans Wehr dictionary: local import
+
+The dictionary interface is currently hidden from the website navigation and routes. Its controller, local store, importer, and styles are retained for possible future reactivation; they are not initialized or loaded by the current public app.
+
+The public website contains the interface and search code only. It does not contain a Hans Wehr dataset. A dictionary file imported through the page is parsed in the browser and stored in IndexedDB on that device. Its entry text, search history, and bookmarks are not sent to Google Analytics or to a site backend.
+
+## Why the source file is not bundled
+
+The two repositories reviewed for this integration are [GibreelAbdullah/HansWehrDictionary](https://github.com/GibreelAbdullah/HansWehrDictionary) and [Condiolov/hans-wehr-arabic-dictionary](https://github.com/Condiolov/hans-wehr-arabic-dictionary). Their public repository metadata does not declare a license. The second project describes an open export format, but that statement does not establish redistribution permission for the underlying dictionary content. The first project notes that its transcription was extracted from scans and may contain errors. Neither repository establishes which print edition or printing its dataset represents.
+
+For an authorized local import, the most practical candidate is Condiolov's `db/arabic-english.db`: its documented `entries` table has Arabic headword, printed entry number, transliteration, and English text, which the converter recognizes. Its documented schema does not include roots or separately structured verb-form and derivative fields, so those views are available only if another authorized import supplies them. This is a format/coverage choice, not an endorsement of its transcription accuracy or a finding that the data may be republished. The Gibreel project is a full offline app with a bundled database, but its own README warns about scan transcription errors.
+
+The browser therefore labels edition information from the user-imported file, or “Edition not stated.” It does not infer missing roots, edition details, verb forms, or derivative lists. Entry text is shown from the imported field as supplied; the site does not use AI to rewrite it. A transcription should be checked against an authorized print source.
+
+## Import JSON or text
+
+The page accepts JSON arrays, JSON objects with an `entries` array, JSONL, simple flat YAML lists, and TXT blocks in the form `[entry number] Arabic headword (transliteration)` followed by an optional `EN:` marker and the English entry text. Entry rows should include an Arabic headword and a string field named `content`, `content_en`, `english`, `en`, `definition`, or `meaning`. The interface also recognizes common transliteration, root, form, derivative, entry-number, and source-reference fields.
+
+Structured **Verb Forms** and **Derived Words** tabs display only those extra fields when the supplied dataset includes them. The complete entry text remains the primary view.
+
+## Convert a SQLite export
+
+Use Python 3 and a dictionary SQLite file you are authorized to access. The converter uses only Python's standard library and refuses to write the exported dictionary inside this website repository.
+
+```sh
+python3 scripts/export_hans_wehr_local.py \
+  "/path/to/your-dictionary.sqlite" \
+  "/tmp/hans-wehr-local.json" \
+  --source-label "Your source label" \
+  --edition "Edition exactly as stated in your copy"
+```
+
+If the SQLite file has multiple tables that contain dictionary-like columns, pass `--table TABLE_NAME`. The script recognizes common column names for Arabic headword, English text, transliteration, root, number, verb forms, derivatives, and source references. It copies entry strings without rewriting them. It does not identify an edition for you. If the script cannot map the source schema, do not force a guessed mapping; inspect the database schema and create a source-specific export that preserves its fields.
+
+The Dictionary page is currently disabled and has no public route. If the feature is re-enabled for private local development, choose the generated JSON file in that browser, enter the source edition label only if you have verified it, and select **Import & replace local copy**. The import replaces the current local dictionary dataset, bookmarks, and search history for this browser only; it does not alter student lesson progress.
+
+## Search and navigation limits
+
+- Arabic search ignores harakat and normalizes common alef forms; source headwords remain unchanged in display.
+- English definition and transliteration searches match the imported text.
+- Root search, alphabetical root browsing, and previous/next root navigation are available only when the file explicitly includes roots.
+- Conjugated spellings can match if they appear as imported headwords or structured forms. The interface does not invent a root when the source does not provide one.
+- Sarf Kabir and Sarf Sagheer are generated by the site's existing Sarf engine and are labeled as generated material, separate from Hans Wehr.
+
+Each browser origin has separate IndexedDB storage. Importing on localhost does not populate the GitHub Pages origin, and importing on one device does not transfer the file to another.

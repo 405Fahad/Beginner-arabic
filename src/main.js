@@ -121,6 +121,7 @@ function bootstrap() {
     const contentRegistry = createContentRegistry(progressStore);
     let router = null;
 
+    const sarfSection = initSarfSection({ contentRegistry, analytics });
     const sections = {
         landing: initLandingSection({ contentRegistry }),
         home: initHomeSection({
@@ -148,10 +149,7 @@ function bootstrap() {
             onRouteChange: (hash, push) => router.setHashSilently(hash, push)
         }),
         reading: initReadingSection({ progressStore }),
-        sarf: initSarfSection({
-            contentRegistry,
-            analytics
-        }),
+        sarf: sarfSection,
         feedback: initFeedbackSection({ analytics }),
         resources: initResourcesSection()
     };

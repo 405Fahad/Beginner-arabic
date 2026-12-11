@@ -30,6 +30,7 @@ export function createRouter({ sections, progressStore, onSectionError, onPageVi
     if (!lastRoute.view) lastRoute = LANDING_ROUTE;
     let lastSyncedHash = location.hash;
     let navigationSequence = 0;
+    let hasCommittedRoute = false;
     const scrollPositions = new Map();
 
     function routeHash(view, subRoute = null) {
@@ -90,18 +91,21 @@ export function createRouter({ sections, progressStore, onSectionError, onPageVi
 
         const committedRoute = parseHashRoute(location.hash);
         const route = committedRoute.view ? committedRoute : targetRoute;
+        const routeChanged = !hasCommittedRoute ||
+            routeHash(lastRoute.view, lastRoute.subRoute) !== routeHash(route.view, route.subRoute);
         const update = () => applyRoute(route);
         if (sectionError && onSectionError) onSectionError(targetView, sectionError);
         transitionDOM(update, { enabled: transition });
 
         lastRoute = route;
+        hasCommittedRoute = true;
         if (progressStore && !['landing', 'home', 'feedback', 'resources'].includes(route.view)) {
             progressStore.setLastVisited(route.view, route.view === 'rules' ? route.subRoute : null);
         }
 
         const restoreY = scrollPositions.get(routeHash(route.view, route.subRoute)) || 0;
         window.requestAnimationFrame(() => window.scrollTo({ top: restoreY, behavior: 'auto' }));
-        if (onPageView) onPageView(route.view, route.subRoute);
+        if (routeChanged && onPageView) onPageView(route.view, route.subRoute);
     }
 
     function syncFromHash(force = false) {
@@ -120,9 +124,11 @@ export function createRouter({ sections, progressStore, onSectionError, onPageVi
         lastSyncedHash = location.hash;
         const nextRoute = parseHashRoute(nextHash);
         if (!nextRoute.view) return;
+        const routeChanged = routeHash(lastRoute.view, lastRoute.subRoute) !== routeHash(nextRoute.view, nextRoute.subRoute);
         lastRoute = nextRoute;
+        hasCommittedRoute = true;
         if (onRouteChange) onRouteChange(nextRoute);
-        if (onPageView) onPageView(nextRoute.view, nextRoute.subRoute);
+        if (routeChanged && onPageView) onPageView(nextRoute.view, nextRoute.subRoute);
     }
 
     return {

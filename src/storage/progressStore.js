@@ -6,9 +6,14 @@ export const LEGACY_MASTERY_KEY = 'arabic-grammar-mastered-v1';
 export const CURRENT_SCHEMA_VERSION = 3;
 const MAX_HISTORY_ENTRIES = 50;
 const READING_STATUSES = new Set(['completed', 'needs-practice', 'difficult', 'mastered']);
+const UNSAFE_OBJECT_KEYS = new Set(['__proto__', 'prototype', 'constructor']);
 
 function isPlainObject(value) {
     return Boolean(value) && typeof value === 'object' && !Array.isArray(value);
+}
+
+function isSafeObjectKey(value) {
+    return typeof value === 'string' && value.trim() && !UNSAFE_OBJECT_KEYS.has(value);
 }
 
 function uniqueStringList(value) {
@@ -146,7 +151,7 @@ export function normalizeProgressState(raw) {
 
     if (isPlainObject(rules.flashcards)) {
         Object.entries(rules.flashcards).forEach(([lessonId, deck]) => {
-            if (typeof lessonId === 'string' && lessonId.trim()) {
+            if (isSafeObjectKey(lessonId)) {
                 base.rules.flashcards[lessonId] = normalizeDeckState(deck, true);
             }
         });
@@ -154,7 +159,7 @@ export function normalizeProgressState(raw) {
 
     if (isPlainObject(rules.quizzes)) {
         Object.entries(rules.quizzes).forEach(([lessonId, record]) => {
-            if (typeof lessonId === 'string' && lessonId.trim()) {
+            if (isSafeObjectKey(lessonId)) {
                 const normalized = normalizeQuizRecord(record);
                 if (normalized) base.rules.quizzes[lessonId] = normalized;
             }
@@ -168,14 +173,14 @@ export function normalizeProgressState(raw) {
     if (isPlainObject(reading.scrollPositions)) {
         Object.entries(reading.scrollPositions).forEach(([itemId, scrollTop]) => {
             const value = Number(scrollTop);
-            if (itemId.trim() && Number.isFinite(value) && value >= 0) {
+            if (isSafeObjectKey(itemId) && Number.isFinite(value) && value >= 0) {
                 base.readingPractice.scrollPositions[itemId] = Math.min(value, 100000);
             }
         });
     }
     if (isPlainObject(reading.positions)) {
         Object.entries(reading.positions).forEach(([itemId, position]) => {
-            if (!itemId.trim() || !isPlainObject(position)) return;
+            if (!isSafeObjectKey(itemId) || !isPlainObject(position)) return;
             const pageIndex = nonNegativeInt(position.pageIndex, 0);
             const scrollTop = Number(position.scrollTop);
             base.readingPractice.positions[itemId] = {
@@ -189,7 +194,7 @@ export function normalizeProgressState(raw) {
     }
     if (isPlainObject(reading.numberedItems)) {
         Object.entries(reading.numberedItems).forEach(([recordKey, record]) => {
-            if (!recordKey.trim() || !isPlainObject(record) || typeof record.completed !== 'boolean') return;
+            if (!isSafeObjectKey(recordKey) || !isPlainObject(record) || typeof record.completed !== 'boolean') return;
             base.readingPractice.numberedItems[recordKey] = {
                 completed: record.completed,
                 updatedAt: typeof record.updatedAt === 'string' ? record.updatedAt : null
@@ -199,7 +204,7 @@ export function normalizeProgressState(raw) {
     base.readingPractice.bookmarks = uniqueStringList(reading.bookmarks);
     if (isPlainObject(reading.items)) {
         Object.entries(reading.items).forEach(([itemId, record]) => {
-            if (!itemId.trim() || !isPlainObject(record) || !READING_STATUSES.has(record.status)) return;
+            if (!isSafeObjectKey(itemId) || !isPlainObject(record) || !READING_STATUSES.has(record.status)) return;
             base.readingPractice.items[itemId] = {
                 status: record.status,
                 updatedAt: typeof record.updatedAt === 'string' ? record.updatedAt : null
@@ -269,6 +274,216 @@ export function migrateProgressPayload(parsed) {
     return normalizeProgressState(parsed);
 }
 
+function cloneState(state) {
+    return JSON.parse(JSON.stringify(state));
+}
+
+function sameValue(first, second) {
+    if (Object.is(first, second)) return true;
+    if (Array.isArray(first) || Array.isArray(second)) {
+        return Array.isArray(first) && Array.isArray(second)
+            && first.length === second.length
+            && first.every((value, index) => sameValue(value, second[index]));
+    }
+    if (isPlainObject(first) || isPlainObject(second)) {
+        if (!isPlainObject(first) || !isPlainObject(second)) return false;
+        const firstKeys = Object.keys(first).sort();
+        const secondKeys = Object.keys(second).sort();
+        return firstKeys.length === secondKeys.length
+            && firstKeys.every((key, index) => key === secondKeys[index] && sameValue(first[key], second[key]));
+    }
+    return false;
+}
+
+function mergeSetChanges(baseValues, localValues, remoteValues) {
+    const base = new Set(Array.isArray(baseValues) ? baseValues : []);
+    const local = new Set(Array.isArray(localValues) ? localValues : []);
+    const merged = new Set(Array.isArray(remoteValues) ? remoteValues : []);
+    new Set([...base, ...local]).forEach(value => {
+        const wasPresent = base.has(value);
+        const isPresent = local.has(value);
+        if (wasPresent === isPresent) return;
+        if (isPresent) merged.add(value);
+        else merged.delete(value);
+    });
+    return [...merged];
+}
+
+function mergeObjectChanges(baseValue, localValue, remoteValue) {
+    const base = isPlainObject(baseValue) ? baseValue : {};
+    const local = isPlainObject(localValue) ? localValue : {};
+    const merged = Object.assign(Object.create(null), isPlainObject(remoteValue) ? remoteValue : {});
+    new Set([...Object.keys(base), ...Object.keys(local)]).forEach(key => {
+        if (!isSafeObjectKey(key) || sameValue(local[key], base[key])) return;
+        if (Object.prototype.hasOwnProperty.call(local, key)) merged[key] = local[key];
+        else delete merged[key];
+    });
+    return merged;
+}
+
+function mergeDeckChanges(baseValue, localValue, remoteValue, keepPosition = false) {
+    const base = isPlainObject(baseValue) ? baseValue : {};
+    const local = isPlainObject(localValue) ? localValue : {};
+    const remote = isPlainObject(remoteValue) ? remoteValue : {};
+    const baseMastered = new Set(uniqueStringList(base.masteredIds));
+    const localMastered = new Set(uniqueStringList(local.masteredIds));
+    const baseReview = new Set(uniqueStringList(base.reviewIds));
+    const localReview = new Set(uniqueStringList(local.reviewIds));
+    const mastered = new Set(uniqueStringList(remote.masteredIds));
+    const review = new Set(uniqueStringList(remote.reviewIds));
+    const allIds = new Set([...baseMastered, ...localMastered, ...baseReview, ...localReview]);
+
+    allIds.forEach(id => {
+        const baseStatus = baseMastered.has(id) ? 'known' : baseReview.has(id) ? 'review' : 'unseen';
+        const localStatus = localMastered.has(id) ? 'known' : localReview.has(id) ? 'review' : 'unseen';
+        if (baseStatus === localStatus) return;
+        mastered.delete(id);
+        review.delete(id);
+        if (localStatus === 'known') mastered.add(id);
+        else if (localStatus === 'review') review.add(id);
+    });
+
+    const next = { masteredIds: [...mastered], reviewIds: [...review] };
+    if (keepPosition) {
+        next.currentCardId = local.currentCardId !== base.currentCardId
+            ? (typeof local.currentCardId === 'string' ? local.currentCardId : null)
+            : (typeof remote.currentCardId === 'string' ? remote.currentCardId : null);
+    }
+    return normalizeDeckState(next, keepPosition);
+}
+
+function mergeDeckMapChanges(baseValue, localValue, remoteValue) {
+    const base = isPlainObject(baseValue) ? baseValue : {};
+    const local = isPlainObject(localValue) ? localValue : {};
+    const merged = Object.assign(Object.create(null), isPlainObject(remoteValue) ? remoteValue : {});
+    Object.keys(base).concat(Object.keys(local)).forEach(key => {
+        if (!isSafeObjectKey(key) || sameValue(local[key], base[key])) return;
+        if (!Object.prototype.hasOwnProperty.call(local, key)) {
+            delete merged[key];
+            return;
+        }
+        const remoteDeck = merged[key];
+        merged[key] = mergeDeckChanges(base[key], local[key], remoteDeck, true);
+    });
+    return merged;
+}
+
+function mergeQuizChanges(baseValue, localValue, remoteValue) {
+    const base = isPlainObject(baseValue) ? baseValue : {};
+    const local = isPlainObject(localValue) ? localValue : {};
+    const merged = Object.assign(Object.create(null), isPlainObject(remoteValue) ? remoteValue : {});
+    new Set([...Object.keys(base), ...Object.keys(local)]).forEach(key => {
+        if (!isSafeObjectKey(key) || sameValue(local[key], base[key])) return;
+        const localRecord = local[key];
+        if (!localRecord) {
+            delete merged[key];
+            return;
+        }
+        const baseRecord = isPlainObject(base[key]) ? base[key] : { attempts: 0 };
+        const remoteRecord = isPlainObject(merged[key]) ? merged[key] : { attempts: 0 };
+        const localAttempts = nonNegativeInt(localRecord.attempts, 0);
+        const baseAttempts = nonNegativeInt(baseRecord.attempts, 0);
+        const remoteAttempts = nonNegativeInt(remoteRecord.attempts, 0);
+        const useLocalLast = (localRecord.lastAttemptAt || '') > (remoteRecord.lastAttemptAt || '');
+        merged[key] = {
+            bestScore: Math.max(nonNegativeInt(localRecord.bestScore, 0), nonNegativeInt(remoteRecord.bestScore, 0)),
+            lastScore: useLocalLast ? nonNegativeInt(localRecord.lastScore, 0) : nonNegativeInt(remoteRecord.lastScore, 0),
+            total: Math.max(nonNegativeInt(localRecord.total, 0), nonNegativeInt(remoteRecord.total, 0)),
+            attempts: baseAttempts + Math.max(0, localAttempts - baseAttempts) + Math.max(0, remoteAttempts - baseAttempts),
+            lastAttemptAt: useLocalLast ? localRecord.lastAttemptAt : remoteRecord.lastAttemptAt || null
+        };
+    });
+    return merged;
+}
+
+function mergeHistoryChanges(baseValue, localValue, remoteValue) {
+    const baseKeys = new Set((Array.isArray(baseValue) ? baseValue : []).map(entry => JSON.stringify(entry)));
+    const remoteEntries = Array.isArray(remoteValue) ? remoteValue : [];
+    const entries = [...remoteEntries];
+    const seen = new Set(remoteEntries.map(entry => JSON.stringify(entry)));
+    (Array.isArray(localValue) ? localValue : []).forEach(entry => {
+        const key = JSON.stringify(entry);
+        if (!baseKeys.has(key) && !seen.has(key)) {
+            seen.add(key);
+            entries.push(entry);
+        }
+    });
+    return entries.sort((first, second) => (second.at || '').localeCompare(first.at || '')).slice(0, MAX_HISTORY_ENTRIES);
+}
+
+function mergeConcurrentState(baseState, localState, remoteState) {
+    const base = normalizeProgressState(baseState);
+    const local = normalizeProgressState(localState);
+    const remote = normalizeProgressState(remoteState);
+    const lastStudiedAt = [local.stats.lastStudiedAt, remote.stats.lastStudiedAt].filter(Boolean).sort().pop() || null;
+    const mergedReadingPreferences = mergeObjectChanges(
+        base.readingPractice.preferences,
+        local.readingPractice.preferences,
+        remote.readingPractice.preferences
+    );
+
+    return normalizeProgressState({
+        ...remote,
+        updatedAt: [local.updatedAt, remote.updatedAt].filter(Boolean).sort().pop() || null,
+        preferences: mergeObjectChanges(base.preferences, local.preferences, remote.preferences),
+        vocabulary: {
+            ...remote.vocabulary,
+            ...mergeDeckChanges(base.vocabulary, local.vocabulary, remote.vocabulary),
+            legacyPendingKeys: mergeSetChanges(
+                base.vocabulary.legacyPendingKeys,
+                local.vocabulary.legacyPendingKeys,
+                remote.vocabulary.legacyPendingKeys
+            )
+        },
+        terminology: {
+            ...remote.terminology,
+            ...mergeDeckChanges(base.terminology, local.terminology, remote.terminology)
+        },
+        rules: {
+            ...remote.rules,
+            completedLessonIds: mergeSetChanges(
+                base.rules.completedLessonIds,
+                local.rules.completedLessonIds,
+                remote.rules.completedLessonIds
+            ),
+            flashcards: mergeDeckMapChanges(base.rules.flashcards, local.rules.flashcards, remote.rules.flashcards),
+            quizzes: mergeQuizChanges(base.rules.quizzes, local.rules.quizzes, remote.rules.quizzes)
+        },
+        readingPractice: {
+            ...remote.readingPractice,
+            lastPositionId: local.readingPractice.lastPositionId !== base.readingPractice.lastPositionId
+                ? local.readingPractice.lastPositionId
+                : remote.readingPractice.lastPositionId,
+            scrollPositions: mergeObjectChanges(
+                base.readingPractice.scrollPositions,
+                local.readingPractice.scrollPositions,
+                remote.readingPractice.scrollPositions
+            ),
+            positions: mergeObjectChanges(base.readingPractice.positions, local.readingPractice.positions, remote.readingPractice.positions),
+            numberedItems: mergeObjectChanges(
+                base.readingPractice.numberedItems,
+                local.readingPractice.numberedItems,
+                remote.readingPractice.numberedItems
+            ),
+            items: mergeObjectChanges(base.readingPractice.items, local.readingPractice.items, remote.readingPractice.items),
+            bookmarks: mergeSetChanges(
+                base.readingPractice.bookmarks,
+                local.readingPractice.bookmarks,
+                remote.readingPractice.bookmarks
+            ),
+            preferences: mergedReadingPreferences
+        },
+        stats: {
+            ...remote.stats,
+            studyDays: mergeSetChanges(base.stats.studyDays, local.stats.studyDays, remote.stats.studyDays).sort(),
+            totalReviews: Math.max(0, remote.stats.totalReviews + (local.stats.totalReviews - base.stats.totalReviews)),
+            totalQuizzes: Math.max(0, remote.stats.totalQuizzes + (local.stats.totalQuizzes - base.stats.totalQuizzes)),
+            lastStudiedAt
+        },
+        history: mergeHistoryChanges(base.history, local.history, remote.history)
+    });
+}
+
 function resolveBrowserStorage() {
     try {
         if (typeof window === 'undefined' || !window.localStorage) return null;
@@ -307,20 +522,67 @@ export function createProgressStore(customStorage) {
     let storageAvailable = Boolean(storage);
     let lastSerialized = null;
     let hadCorruptedRead = false;
+    let recoveryCopySaved = false;
+    let recoveryCopyKey = null;
+    let futureSchemaVersion = null;
+    let persistenceBlockedReason = null;
     const listeners = new Set();
+
+    function preserveCorruptedPayload(rawValue) {
+        if (!storage || typeof rawValue !== 'string') return false;
+        const stamp = new Date().toISOString().replace(/[:.]/g, '-');
+        const prefix = `${PROGRESS_STORAGE_KEY}:recovery:${stamp}`;
+        try {
+            let candidate = prefix;
+            let suffix = 2;
+            while (storage.getItem(candidate) !== null) {
+                candidate = `${prefix}-${suffix}`;
+                suffix += 1;
+            }
+            storage.setItem(candidate, rawValue);
+            recoveryCopyKey = candidate;
+            recoveryCopySaved = true;
+            return true;
+        } catch {
+            return false;
+        }
+    }
+
+    function readStoredPayload(rawValue) {
+        const parsed = JSON.parse(rawValue);
+        const version = isPlainObject(parsed) ? parsed.schemaVersion ?? 1 : 1;
+        if (Number.isInteger(version) && version > CURRENT_SCHEMA_VERSION) {
+            futureSchemaVersion = version;
+            persistenceBlockedReason = 'future-schema';
+            return normalizeProgressState(parsed);
+        }
+
+        const migrated = migrateProgressPayload(parsed);
+        if (version === CURRENT_SCHEMA_VERSION && !sameValue(parsed, migrated)) {
+            hadCorruptedRead = true;
+            if (!preserveCorruptedPayload(rawValue)) persistenceBlockedReason = 'corrupt-copy-failed';
+        }
+        return migrated;
+    }
 
     function loadInitialState() {
         if (!storage) return createDefaultProgressState();
+        let rawCurrent = null;
         try {
-            const rawCurrent = storage.getItem(PROGRESS_STORAGE_KEY);
+            rawCurrent = storage.getItem(PROGRESS_STORAGE_KEY);
             if (rawCurrent !== null) {
-                const parsed = JSON.parse(rawCurrent);
-                const migrated = migrateProgressPayload(parsed);
                 lastSerialized = rawCurrent;
-                return migrated;
+                return readStoredPayload(rawCurrent);
             }
         } catch {
             hadCorruptedRead = true;
+            if (typeof rawCurrent === 'string') {
+                if (!preserveCorruptedPayload(rawCurrent)) persistenceBlockedReason = 'corrupt-copy-failed';
+                lastSerialized = rawCurrent;
+            } else {
+                storageAvailable = false;
+                persistenceBlockedReason = 'storage-read-failed';
+            }
         }
 
         // Upgrade the previous versioned store without deleting its saved data.
@@ -329,7 +591,6 @@ export function createProgressStore(customStorage) {
             if (rawPrevious !== null) return migrateProgressPayload(JSON.parse(rawPrevious));
         } catch {
             hadCorruptedRead = true;
-            return createDefaultProgressState();
         }
 
         // No v2/v3 data yet: check the legacy mastery key without deleting it.
@@ -343,11 +604,13 @@ export function createProgressStore(customStorage) {
             }
         } catch {
             // Ignore malformed legacy storage and start clean in memory.
+            hadCorruptedRead = true;
         }
         return createDefaultProgressState();
     }
 
     let state = loadInitialState();
+    let baselineState = cloneState(state);
 
     function notify() {
         listeners.forEach(listener => {
@@ -364,17 +627,70 @@ export function createProgressStore(customStorage) {
             storageAvailable = false;
             return false;
         }
+        if (persistenceBlockedReason) return false;
         try {
+            const latestSerialized = storage.getItem(PROGRESS_STORAGE_KEY);
+            if (!force && latestSerialized !== lastSerialized) {
+                let remoteState = createDefaultProgressState();
+                if (latestSerialized !== null) {
+                    try {
+                        remoteState = readStoredPayload(latestSerialized);
+                    } catch {
+                        hadCorruptedRead = true;
+                        if (!preserveCorruptedPayload(latestSerialized)) {
+                            persistenceBlockedReason = 'corrupt-copy-failed';
+                            return false;
+                        }
+                    }
+                }
+                if (persistenceBlockedReason) return false;
+                state = mergeConcurrentState(baselineState, state, remoteState);
+                baselineState = cloneState(remoteState);
+                lastSerialized = latestSerialized;
+            }
+
             const candidate = JSON.stringify(state);
-            if (!force && candidate === lastSerialized) return true;
+            if (!force && candidate === lastSerialized) {
+                baselineState = cloneState(state);
+                storageAvailable = true;
+                return true;
+            }
             storage.setItem(PROGRESS_STORAGE_KEY, candidate);
             lastSerialized = candidate;
+            baselineState = cloneState(state);
             storageAvailable = true;
             return true;
         } catch {
             storageAvailable = false;
             return false;
         }
+    }
+
+    function syncExternalStorage(event) {
+        if (customStorage !== undefined || !storage || !event) return;
+        if (event.key !== PROGRESS_STORAGE_KEY && event.key !== null) return;
+        try {
+            if (event.storageArea && event.storageArea !== storage) return;
+            const remoteState = event.newValue === null
+                ? createDefaultProgressState()
+                : readStoredPayload(event.newValue);
+            if (persistenceBlockedReason) {
+                notify();
+                return;
+            }
+            state = mergeConcurrentState(baselineState, state, remoteState);
+            baselineState = cloneState(remoteState);
+            lastSerialized = event.newValue;
+            persist();
+            notify();
+        } catch {
+            hadCorruptedRead = true;
+            notify();
+        }
+    }
+
+    if (customStorage === undefined && storage && typeof window !== 'undefined' && window.addEventListener) {
+        window.addEventListener('storage', syncExternalStorage);
     }
 
 function touchActivity(type, targetId, label, detail = '', routeId = null) {
@@ -451,6 +767,14 @@ function touchActivity(type, targetId, label, detail = '', routeId = null) {
     return {
         isStorageAvailable: () => storageAvailable,
         hadCorruptedInitialRead: () => hadCorruptedRead,
+        getPersistenceStatus: () => ({
+            available: storageAvailable,
+            readOnlyReason: persistenceBlockedReason,
+            futureSchemaVersion,
+            hadCorruptedRead,
+            recoveryCopySaved,
+            recoveryCopyKey
+        }),
         getSnapshot: () => JSON.parse(JSON.stringify(state)),
         subscribe(listener) {
             listeners.add(listener);
@@ -733,18 +1057,22 @@ function touchActivity(type, targetId, label, detail = '', routeId = null) {
                 lastVisited: state.preferences.lastVisited,
                 lastRuleId: state.preferences.lastRuleId,
                 lastStudiedAt: state.stats.lastStudiedAt,
-                storageAvailable
+                storageAvailable,
+                readOnly: Boolean(persistenceBlockedReason)
             };
         },
 
         // Replace / merge support for backup recovery
         replaceState(nextState) {
+            if (persistenceBlockedReason) return false;
             state = normalizeProgressState(nextState);
             state.updatedAt = new Date().toISOString();
-            persist(true);
+            const saved = persist(true);
             notify();
+            return saved;
         },
         mergeState(incomingRaw) {
+            if (persistenceBlockedReason) return false;
             const incoming = normalizeProgressState(incomingRaw);
             const mergeUnique = (a, b) => [...new Set([...a, ...b])];
 
@@ -782,7 +1110,7 @@ function touchActivity(type, targetId, label, detail = '', routeId = null) {
                         bestScore: Math.max(cur.bestScore, inQuiz.bestScore),
                         lastScore: useIncomingLast ? inQuiz.lastScore : cur.lastScore,
                         total: Math.max(cur.total, inQuiz.total),
-                        attempts: cur.attempts + inQuiz.attempts,
+                        attempts: Math.max(cur.attempts, inQuiz.attempts),
                         lastAttemptAt: useIncomingLast ? inQuiz.lastAttemptAt : cur.lastAttemptAt
                     };
                 }
@@ -854,13 +1182,12 @@ function touchActivity(type, targetId, label, detail = '', routeId = null) {
                     totalQuizzes: Math.max(state.stats.totalQuizzes, incoming.stats.totalQuizzes),
                     lastStudiedAt: [state.stats.lastStudiedAt, incoming.stats.lastStudiedAt].filter(Boolean).sort().pop() || null
                 },
-                history: [...state.history, ...incoming.history]
-                    .sort((a, b) => (b.at || '').localeCompare(a.at || ''))
-                    .slice(0, MAX_HISTORY_ENTRIES)
+                history: mergeHistoryChanges([], [...state.history, ...incoming.history], [])
             });
             state.updatedAt = new Date().toISOString();
-            persist(true);
+            const saved = persist();
             notify();
+            return saved;
         }
     };
 }

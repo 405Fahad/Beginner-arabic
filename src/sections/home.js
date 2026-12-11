@@ -91,7 +91,21 @@ export function initHomeSection({ contentRegistry, progressStore, onNavigate }) 
         renderRecentActivity(snapshot.history || []);
 
         if (storageNoticeEl) {
-            storageNoticeEl.hidden = summary.storageAvailable;
+            const persistence = progressStore.getPersistenceStatus?.() || {};
+            let warning = '';
+            if (!summary.storageAvailable) {
+                warning = 'Browser storage is unavailable. Progress will remain for this tab only.';
+            } else if (persistence.readOnlyReason === 'future-schema') {
+                warning = `Saved progress belongs to a newer site version (schema ${persistence.futureSchemaVersion}). This version will not overwrite it.`;
+            } else if (persistence.readOnlyReason === 'corrupt-copy-failed') {
+                warning = 'Saved progress could not be read and a recovery copy could not be created. The existing data is protected; new progress will not be saved.';
+            } else if (persistence.hadCorruptedRead && persistence.recoveryCopySaved) {
+                warning = 'Some saved progress needed repair. A recovery copy was kept in this browser, and new progress can be saved.';
+            } else if (persistence.hadCorruptedRead) {
+                warning = 'Some older saved progress could not be read. Its original browser data was left in place.';
+            }
+            storageNoticeEl.textContent = warning || 'Browser storage is available.';
+            storageNoticeEl.hidden = !warning;
         }
     }
 
@@ -217,18 +231,22 @@ export function initHomeSection({ contentRegistry, progressStore, onNavigate }) 
     if (mergeBtn) {
         mergeBtn.addEventListener('click', () => {
             if (!pendingImport) return;
-            applyValidatedBackup(progressStore, pendingImport, 'merge');
+            const saved = applyValidatedBackup(progressStore, pendingImport, 'merge');
             hideConfirmPanel();
-            setBackupStatus('Backup merged with your current progress.');
+            setBackupStatus(saved
+                ? 'Backup merged with your current progress.'
+                : 'The backup could not be saved to browser storage. Keep the backup file and resolve the storage issue before closing this tab.', !saved);
         });
     }
 
     if (replaceBtn) {
         replaceBtn.addEventListener('click', () => {
             if (!pendingImport) return;
-            applyValidatedBackup(progressStore, pendingImport, 'replace');
+            const saved = applyValidatedBackup(progressStore, pendingImport, 'replace');
             hideConfirmPanel();
-            setBackupStatus('Current browser progress replaced with backup.');
+            setBackupStatus(saved
+                ? 'Current browser progress replaced with backup.'
+                : 'The backup could not be saved to browser storage. Keep the backup file and resolve the storage issue before closing this tab.', !saved);
         });
     }
 

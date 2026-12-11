@@ -70,7 +70,7 @@ export function validateBackupText(rawText) {
         if (parsed.app !== BACKUP_APP_ID) {
             return { ok: false, error: 'This JSON file does not belong to Arabic Study Center.' };
         }
-        if (parsed.formatVersion !== undefined && (!Number.isInteger(parsed.formatVersion) || parsed.formatVersion < 1)) {
+        if (parsed.formatVersion !== undefined && parsed.formatVersion !== BACKUP_FORMAT_VERSION) {
             return { ok: false, error: 'Unsupported backup format version.' };
         }
         if (!isPlainObject(parsed.progress)) {
@@ -158,8 +158,8 @@ export function validateBackupText(rawText) {
 
 export function applyValidatedBackup(progressStore, validatedProgress, mode = 'merge') {
     if (mode === 'replace') {
-        progressStore.replaceState(validatedProgress);
+        return progressStore.replaceState(validatedProgress);
     } else {
-        progressStore.mergeState(validatedProgress);
+        return progressStore.mergeState(validatedProgress);
     }
 }

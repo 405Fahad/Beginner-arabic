@@ -251,7 +251,10 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
             const summary = el('summary', { className: 'rule-category-summary' },
                 el('span', { className: 'rule-category-title', text: node.title }),
                 el('span', { className: 'font-arabic rule-category-arabic', text: node.arabicTitle, attrs: { lang: 'ar', dir: 'rtl' } }),
-                el('span', { className: 'rule-category-count', text: `${nodeLessons.length} lesson${nodeLessons.length === 1 ? '' : 's'}` })
+                el('span', {
+                    className: `rule-category-count${nodeLessons.length ? '' : ' is-unavailable'}`,
+                    text: nodeLessons.length ? `${nodeLessons.length} lesson${nodeLessons.length === 1 ? '' : 's'}` : 'Not available yet'
+                })
             );
             const details = el('details', {
                 className: node.children?.length ? 'rule-category-group' : 'rule-topic-category',
@@ -264,7 +267,7 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
             } else if (nodeLessons.length) {
                 details.append(el('div', { className: 'rules-grid' }, ...nodeLessons.map(renderLessonCard)));
             } else {
-                details.append(el('p', { className: 'rule-category-empty', text: 'No lessons have been added yet.' }));
+                details.append(el('p', { className: 'rule-category-empty', text: 'There are no lessons available in this section yet.' }));
             }
             return details;
         }

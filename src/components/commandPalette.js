@@ -119,8 +119,7 @@ export function initCommandPalette({ contentRegistry, router }) {
     function activate(item) {
         close();
         if (item.action === 'settings') {
-            router.navigateTo('home');
-            window.setTimeout(() => document.getElementById('theme-toggle')?.focus(), 40);
+            router.navigateTo('home').then(() => document.getElementById('theme-toggle')?.focus());
             return;
         }
         router.navigateTo(item.view || 'home', item.subRoute || null).then(() => {
@@ -189,9 +188,9 @@ export function initCommandPalette({ contentRegistry, router }) {
                                     detail: `${context} · ${miniLesson.summary || 'Lesson and practice'}`,
                                     view: 'rules',
                                     subRoute: `${node.curriculumLessonId}~${miniLesson.id}`,
-                            icon: 'fa-scroll',
-                            searchType: 'curriculum-lesson',
-                            keywords: 'grammar rules lesson flashcards quiz'
+                                    icon: 'fa-scroll',
+                                    searchType: 'curriculum-lesson',
+                                    keywords: 'grammar rules lesson flashcards quiz'
                                 }));
                             }
                             (node.lessonIds || []).forEach(id => {
@@ -229,6 +228,10 @@ export function initCommandPalette({ contentRegistry, router }) {
             render(STATIC_DESTINATIONS.map(entry => makeRouteItem(entry, true)).slice(0, 5), '');
             return;
         }
+        resultItems = [];
+        activeIndex = -1;
+        resultsEl.replaceChildren();
+        input.removeAttribute('aria-activedescendant');
         statusEl.textContent = 'Searching lessons and study lists…';
         const index = await ensureIndex();
         if (version !== searchVersion) return;

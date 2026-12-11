@@ -38,3 +38,24 @@ Updated: 2026-12-05 (America/Detroit)
 - The user then asked to have the 43-page book implemented. Added the PDF as a site asset, restored Reading Practice navigation/routing, and connected TOC exercise selections to PDF page anchors. The old source map stays archived.
 - The browser-local progress v3 migration remains in place and does not delete old records. The new source uses separate IDs from the previous book; the reader still stores bookmarks, statuses, and reading position.
 - No commit, push, deployment, or publication was performed. Python static checks are available; JavaScript/browser execution remains unavailable because Node.js and browser automation are not installed.
+
+## Premium interface refinement and QA (2026-12-09)
+
+- Refined mobile navigation contrast and spacing, flashcard face background seams, flashcard setting and card focus states, and flashcard toggle contrast. Replaced an unavailable feedback icon with a supported icon.
+- Fixed the command palette so stale matches cannot be activated while the new search index is loading. Removed a timed focus delay from its Settings result. Rules taxonomy groups with no available material now say so clearly instead of displaying a zero-lesson count.
+- Kept the Hans Wehr dictionary out of the public navigation and page flow; dictionary files remain local in the working tree. No dictionary dataset was added to the public build.
+- Checked all nine public routes at 320, 390, 768, 1024, and 1440 CSS pixels for horizontal overflow and browser errors. Exercised the mobile Explore menu, keyboard command palette, search-result navigation and focus, terminology picker, keyboard flashcard flip, Reading Practice contents disclosure, and Sarf generation. Verified the skip link remains hidden until keyboard focus.
+- Ran 13 Python tests successfully and `git diff --check` clean. Earlier route, interaction, and data-integrity checks are documented above.
+- Local cold-load samples were mixed: First Contentful Paint moved from 268 ms to 216 ms and DOMContentLoaded from 288 ms to 240 ms; the `load` event moved from 357 ms to 442 ms. Resource count stayed at 34, transferred navigation bytes were nearly unchanged (91,405 to 91,400), and JavaScript transfer increased by 296 bytes. These are single local samples, not a Lighthouse run or real-user performance data.
+- Captured before/after desktop and mobile screenshots plus a route walkthrough under `/private/tmp`. The embedded Google Form keeps Google's own visual styling, which is controlled by the third-party form.
+- No commit, push, deployment, or publication was performed.
+
+## Reliability fixes and release QA (2026-12-11)
+
+- Reproduced and fixed nine reliability issues across progress storage, backup import, and route analytics. See `docs/QA_ISSUE_TRACKER.md` for root causes and status.
+- Progress writes now merge concurrent tab changes, preserve malformed data before repair, and protect data from newer schemas. Backup merge is idempotent for attempts/history; invalid backup versions and unsafe map keys are rejected. Import UI reports failed saves.
+- Added route event deduplication and key-order-independent progress comparison.
+- Added isolated headless Chrome regressions and learning-data checks, plus a GitHub Actions quality workflow. Documented test commands and limitations in `docs/TESTING.md` and `docs/QA_REPORT.md`.
+- The full suite passed with 16 tests, including nine routes across seven viewport widths, 608 vocabulary, terminology, and rules flashcards, and 76 quiz answer mappings. `git diff --check` was clean. Chrome used a temporary profile; the real student profile was not accessed.
+- Safari, Firefox, Edge, iOS, and Android automation remain unavailable in this environment. The language content still needs teacher verification; the automated tests check data shape and answer mapping only.
+- No dictionary dataset was added; the dictionary remains unregistered and hidden from public navigation.

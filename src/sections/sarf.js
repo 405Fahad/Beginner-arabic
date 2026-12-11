@@ -140,7 +140,7 @@ export function initSarfSection({ contentRegistry, analytics }) {
         populateSarfPatterns();
     }
 
-    function renderSarfResult(chapter) {
+    function renderSarfResult(chapter, target = outputEl, tableType = 'both') {
         const fragment = document.createDocumentFragment();
         const printButton = el('button', {
             className: 'sarf-print-button',
@@ -180,7 +180,9 @@ export function initSarfSection({ contentRegistry, analytics }) {
             small.مجهول?.ماضي || '', small.مجهول?.مضارع || '', small.أمر || '',
             small.نهي || '', small.معروف?.فاعل || '', small.مجهول?.مفعول || ''
         ];
-        appendSarfTable(fragment, 'الصَّرْفُ الصَّغِيرُ', smallHeaders, [smallValues], { compact: true });
+        if (tableType !== 'kabir') {
+            appendSarfTable(fragment, 'الصَّرْفُ الصَّغِيرُ', smallHeaders, [smallValues], { compact: true });
+        }
 
         const largeHeaders = [
             'الماضي المعلوم', 'المضارع المعلوم', 'الماضي المجهول', 'المضارع المجهول',
@@ -201,13 +203,15 @@ export function initSarfSection({ contentRegistry, analytics }) {
             ];
         });
 
-        appendSarfTable(fragment, 'التَّصْرِيفُ الْكَبِيرُ', largeHeaders, rows, {
-            groupBreaks: [3, 6, 9, 12],
-            secondPersonRows: [6, 7, 8, 9, 10, 11],
-            extraColumnIndexes: [4, 5, 6, 7]
-        });
+        if (tableType !== 'saghir') {
+            appendSarfTable(fragment, 'التَّصْرِيفُ الْكَبِيرُ', largeHeaders, rows, {
+                groupBreaks: [3, 6, 9, 12],
+                secondPersonRows: [6, 7, 8, 9, 10, 11],
+                extraColumnIndexes: [4, 5, 6, 7]
+            });
+        }
 
-        outputEl.replaceChildren(fragment);
+        target.replaceChildren(fragment);
     }
 
     async function generateSarfTable(event) {
@@ -277,6 +281,35 @@ export function initSarfSection({ contentRegistry, analytics }) {
     return {
         async onEnter() {
             await ensureLoaded();
+        },
+        async patterns() {
+            const data = await ensureLoaded();
+            return Object.entries(data).flatMap(([typeId, chapters]) => Object.entries(chapters)
+                .filter(([, chapter]) => chapter && chapter.exists && chapter.title && chapter['صرف كبير'])
+                .map(([formId, chapter]) => ({
+                    typeId,
+                    type: chapter.type,
+                    formId,
+                    form: chapter.form,
+                    chapter: chapter.chapter,
+                    title: chapter.title
+                })))
+                .sort((first, second) => first.type.transliterated.localeCompare(second.type.transliterated)
+                    || first.form.number - second.form.number);
+        },
+        async renderForRoot({ rootLetters, typeId, formId, tableType = 'both', target }) {
+            const data = await ensureLoaded();
+            const letters = Array.isArray(rootLetters) ? rootLetters.map(cleanRootLetter) : [];
+            if (letters.length !== 3 || letters.some(letter => Array.from(letter).length !== 1 || !ARABIC_SINGLE_LETTER_RE.test(letter))) {
+                return { ok: false, error: 'Enter one Arabic root letter in each field.' };
+            }
+            const template = data?.[typeId]?.[formId];
+            if (!template) return { ok: false, error: 'That verb type and form are not available in this generator.' };
+            const chapter = replaceSarfRoots(template, { ف: letters[0], ع: letters[1], ل: letters[2] });
+            renderSarfResult(chapter, target, tableType);
+            const event = tableType === 'saghir' ? 'sarf_saghir_generated' : 'sarf_kabir_generated';
+            analytics?.track(event, { module: 'dictionary', verb_type: typeId, form_id: formId, table_type: tableType });
+            return { ok: true };
         }
     };
 }
