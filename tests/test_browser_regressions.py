@@ -214,6 +214,15 @@ class BrowserRegressionTests(unittest.TestCase):
                     cls.tearDownClass()
                     raise
                 time.sleep(0.1)
+        deadline = time.monotonic() + 10
+        while time.monotonic() < deadline:
+            try:
+                document = cls.browser.js("({url:location.href,state:document.readyState})")
+                if document["url"].startswith(prefix) and document["state"] == "complete":
+                    break
+            except (RuntimeError, AssertionError):
+                pass
+            time.sleep(0.05)
         cls.browser.js("window.__qaErrors=[]; addEventListener('error', e => __qaErrors.push(e.message)); addEventListener('unhandledrejection', e => __qaErrors.push(String(e.reason))); true")
 
     @classmethod
@@ -288,6 +297,81 @@ class BrowserRegressionTests(unittest.TestCase):
             timeout=45,
         )
         self.assertEqual(result["failures"], [])
+
+    def test_arabic_runs_keep_whole_phrases_rtl_in_mixed_script(self) -> None:
+        result = self.browser.js(
+            """(async()=>{
+                const readyDeadline=Date.now()+10000;
+                while(!location.href.includes('/index.html')&&Date.now()<readyDeadline)
+                    await new Promise(resolve=>setTimeout(resolve,20));
+                const {setMixedScriptText}=await import('/src/utils/dom.js?arabic-qa='+Date.now());
+                const phrase='جَاءَ ثَلَاثَةُ رِجَالٍ، وَزَيْدٌ';
+                const mixed='Exercise 18 → Question 7 → Page 2 of 3: '+phrase+'، ١٢.';
+                const host=document.createElement('p');
+                host.id='__qa-arabic-rendering';
+                host.style.cssText='position:fixed;left:16px;top:16px;box-sizing:border-box;width:min(460px,calc(100vw - 32px));margin:0;padding:18px;border:1px solid #d4bc85;border-radius:16px;background:#f7f4eb;color:#11110f;z-index:2147483647;font-size:28px;line-height:1.8;white-space:normal';
+                setMixedScriptText(host,mixed);
+                document.body.append(host);
+                const spans=[...host.querySelectorAll('.arabic-answer-fragment')];
+                const computed=spans.map(span=>getComputedStyle(span));
+                const arabicText=spans[0]?.textContent||'';
+                const textNode=spans[0]?.firstChild;
+                const wordRect=(word)=>{
+                    const start=arabicText.indexOf(word),range=document.createRange();
+                    range.setStart(textNode,start);range.setEnd(textNode,start+word.length);
+                    return range.getBoundingClientRect();
+                };
+                const firstWord=wordRect('جَاءَ'),secondWord=wordRect('ثَلَاثَةُ');
+                const pure=document.createElement('p');
+                setMixedScriptText(pure,'جَاءَ ثَلَاثَةُ رِجَالٍ');
+                document.body.append(pure);
+                const pureStyle=getComputedStyle(pure);
+                const numberFirst=document.createElement('p');
+                setMixedScriptText(numberFirst,'١٢ → جَاءَ ثَلَاثَةُ رِجَالٍ');
+                document.body.append(numberFirst);
+                const numberFirstDirection=getComputedStyle(numberFirst).direction;
+                const result={
+                    mixedText:host.textContent,
+                    arabicRuns:spans.map(span=>span.textContent),
+                    directions:computed.map(style=>style.direction),
+                    unicodeBidi:computed.map(style=>style.unicodeBidi),
+                    wrapperDirection:host.getAttribute('dir'),
+                    pureDirection:pureStyle.direction,
+                    numberFirstDirection,
+                    firstWordRight:firstWord.right,
+                    secondWordRight:secondWord.right,
+                    wraps:host.scrollHeight-parseFloat(getComputedStyle(host).paddingTop)-parseFloat(getComputedStyle(host).paddingBottom)>parseFloat(getComputedStyle(host).lineHeight),
+                    noHorizontalOverflow:host.scrollWidth<=host.clientWidth+1
+                };
+                pure.remove();
+                numberFirst.remove();
+                return result;
+            })()""",
+            timeout=30,
+        )
+        self.assertEqual(result["mixedText"], "Exercise 18 → Question 7 → Page 2 of 3: جَاءَ ثَلَاثَةُ رِجَالٍ، وَزَيْدٌ، ١٢.")
+        self.assertEqual(result["arabicRuns"], ["جَاءَ ثَلَاثَةُ رِجَالٍ، وَزَيْدٌ، ١٢"])
+        self.assertEqual(result["directions"], ["rtl"])
+        self.assertEqual(result["unicodeBidi"], ["isolate"])
+        self.assertEqual(result["wrapperDirection"], "ltr")
+        self.assertEqual(result["pureDirection"], "rtl")
+        self.assertEqual(result["numberFirstDirection"], "rtl")
+        self.assertGreater(result["firstWordRight"], result["secondWordRight"], "The first Arabic word should appear to the right of the next word.")
+        self.assertTrue(result["wraps"], "Long mixed-script text should wrap naturally at word boundaries.")
+        self.assertTrue(result["noHorizontalOverflow"], "Arabic wrapping must not cause horizontal overflow.")
+
+        for width, height in ((1440, 900), (390, 844)):
+            self.browser.call("Emulation.setDeviceMetricsOverride", {
+                "width": width, "height": height, "deviceScaleFactor": 1, "mobile": width < 700
+            })
+            layout = self.browser.js("""(()=>{
+                const host=document.getElementById('__qa-arabic-rendering');
+                return {width:host.clientWidth,scrollWidth:host.scrollWidth,innerWidth};
+            })()""")
+            self.assertLessEqual(layout["scrollWidth"], layout["width"] + 1)
+            screenshot = self.browser.call("Page.captureScreenshot", {"format": "png", "captureBeyondViewport": False})
+            Path(f"/private/tmp/arabic-rendering-{width}.png").write_bytes(base64.b64decode(screenshot["data"]))
+        self.browser.js("document.getElementById('__qa-arabic-rendering')?.remove(); true")
 
     def test_loaded_flashcards_and_quiz_answer_mappings_are_complete(self) -> None:
         result = self.browser.js(

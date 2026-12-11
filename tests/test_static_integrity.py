@@ -16,6 +16,19 @@ def read(relative_path: str) -> str:
 
 
 class StaticIntegrityTests(unittest.TestCase):
+    def test_curriculum_sources_contain_no_hidden_bidi_controls(self) -> None:
+        controls = {"\u061c", "\u200e", "\u200f", "\u202a", "\u202b", "\u202c", "\u202d", "\u202e"}
+        controls.update(chr(codepoint) for codepoint in range(0x2066, 0x206A))
+        sources = [*ROOT.joinpath("src").rglob("*.js"), *ROOT.joinpath("data").rglob("*.js")]
+        found = [
+            f"{path.relative_to(ROOT)}: U+{ord(character):04X}"
+            for path in sources
+            for character in path.read_text(encoding="utf-8")
+            if character in controls
+        ]
+
+        self.assertEqual(found, [], "Arabic strings should use logical Unicode order without hidden bidi controls.")
+
     def test_brand_logo_and_favicons_use_the_current_palette(self) -> None:
         html = read("index.html")
         svg = read("logo.svg")

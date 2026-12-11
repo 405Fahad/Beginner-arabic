@@ -26,12 +26,20 @@ export function el(tag, options = {}, ...children) {
     return node;
 }
 
-const ARABIC_RUN_RE = /([\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]+)/g;
+const ARABIC_CHARACTERS = '\\u0600-\\u06FF\\u0750-\\u077F\\u08A0-\\u08FF\\uFB50-\\uFDFF\\uFE70-\\uFEFF';
+const ARABIC_RUN_RE = new RegExp(`([${ARABIC_CHARACTERS}]+(?:[\\s\\u00A0]+[${ARABIC_CHARACTERS}]+)*)`, 'g');
+const ARABIC_CHAR_RE = new RegExp(`[${ARABIC_CHARACTERS}]`);
+const ARABIC_LETTER_RE = /[\u0621-\u063A\u0641-\u064A\u066E-\u06D3\u06FA-\u06FC\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFC]/;
 
 export function setMixedScriptText(container, value) {
-    const parts = String(value || '').split(ARABIC_RUN_RE);
+    const text = String(value || '');
+    if (!container.hasAttribute('dir')) {
+        const firstStrongCharacter = [...text].find(character => /[A-Za-z]/.test(character) || ARABIC_LETTER_RE.test(character));
+        container.dir = firstStrongCharacter && ARABIC_LETTER_RE.test(firstStrongCharacter) ? 'rtl' : 'ltr';
+    }
+    const parts = text.split(ARABIC_RUN_RE);
     container.replaceChildren(...parts.filter(Boolean).map(part => {
-        if (!/[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/.test(part)) {
+        if (!ARABIC_CHAR_RE.test(part)) {
             return document.createTextNode(part);
         }
         return el('span', {
