@@ -370,3 +370,9 @@ Updated: 2026-12-12 (America/Detroit)
 - Found one related reading-workbook item, `nahw-2026-u6-part-4`, with the Qur'anic direct-address passage `يَا أَيُّهَا الَّذِينَ آمَنُوا`. It provides contextual reading practice, not an explanation of vocative grammar. The verbal lesson's implicit “you” in commands/prohibitions is also a separate construction.
 - Classified Unit 6 Part 1 as a new instructional concept with links to related reading and command/prohibition practice. Recorded the distinction in the concept registry and overlap report; no site lesson, flashcard, or student progress was changed.
 - Exact comparison of source examples and Exercises 1–2 remains open under MR-022.
+
+## Initial Unit 6 reading-resource cross-reference (2026-12-12)
+
+- Located separate reading-workbook passages for explanatory (`nahw-2026-u6-part-2`), corrective (`-part-3`), vocative (`-part-4`), oath (`-part-5`), conditional (`-part-6`), and result (`-part-7`) sentences. Their Arabic texts and translations provide candidate application practice, not rule instruction.
+- Confirmed the reading-workbook numbering differs from the supplied 2024 textbook's Unit 6 Parts 1–6. Recorded stable IDs and the no-renumbering requirement in the draft map, overlap report, concept registry, and MR-010.
+- These are preliminary links; each passage still needs content-level comparison with the matching textbook conditions and examples before inclusion in the approval map. No learning content or progress data changed.

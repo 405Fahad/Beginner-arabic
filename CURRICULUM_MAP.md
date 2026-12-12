@@ -269,6 +269,7 @@ These are curriculum recommendations for review, not implementation instructions
 - Part 6 — جُمْلَة اِسْتِدْرَاكِيَّة (pp. 598–600): an independent sentence correcting an expectation; لكن as حرف مشبه بالفعل or حرف عطف, with or without و. Exercises 1–2 (pp. 599–600); summary (p. 600).
 - Unit 6 summary and key terms (p. 601); vocabulary (p. 602).
 - Appendix (pp. 603–610): glossary and Arabic term index, useful for cross-reference checking but not a separate lesson sequence. Other Publications (p. 611).
+- Separate reading-workbook items provide candidate application passages under `nahw-2026-u6-part-2` (explanatory), `-part-3` (corrective), `-part-4` (vocative), `-part-5` (oath), `-part-6` (conditional), and `-part-7` (result). The workbook's part numbers and labels differ from this book; preserve its IDs and link examples only after item-level verification. These passages are not substitutes for Unit 6 rule instruction.
 
 ## Reusable data architecture proposal (not implemented)
 
