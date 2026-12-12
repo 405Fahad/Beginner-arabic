@@ -1,6 +1,6 @@
 # Improvement sprint progress
 
-Updated: 2026-12-11 (America/Detroit)
+Updated: 2026-12-12 (America/Detroit)
 
 ## Completed this pass
 
@@ -67,10 +67,10 @@ Updated: 2026-12-11 (America/Detroit)
 - Added a Chrome browser regression for logical string preservation, RTL word placement, harakat, Arabic punctuation/digits, natural wrapping, and no horizontal overflow. The full test suite passes: 17 tests, including route checks across seven viewport widths.
 - Created `ARABIC_RENDERING_AUDIT.md`, `TEXTBOOK_COVERAGE.md`, `CURRICULUM_MAP.md`, `CONCEPT_REGISTRY.md`, `CURRICULUM_OVERLAP_REPORT.md`, and `MANUAL_REVIEW_QUEUE.md`. Marked the older `CURRICULUM_COVERAGE.md` as using a prior pagination scheme.
 - The full source analysis is not complete: 99 page images have been checked; 512 remain unchecked, and every page still needs substantive analysis. The current image samples include Unit 1 pp. 15–45, Unit 3 Section 1 phrase types, and Unit 3 Section 2 sentence-slot/phrase-slot applications. The curriculum map is preliminary and is not ready for approval or implementation.
-- Existing curriculum inventory: four Rules lessons, 247 flashcards, 76 quizzes; vocabulary has 287 cards / 14 categories. Runtime terminology count is 74, but the manifest advertises 82; this discrepancy remains queued for review.
+- Existing curriculum inventory: four Rules lessons, 247 flashcards, and 76 quizzes; vocabulary has 287 cards / 14 categories. The browser-loaded terminology deck has 74 cards across 14 groups, and its manifest now matches those runtime counts.
 - SafariDriver responds locally, but WebDriver session creation still reports that **Allow Remote Automation** is disabled in Safari Settings. No Safari session was opened; no administrator password or system setting was changed.
-- The Arabic renderer fix and regressions were committed as `adb131a` and pushed to `origin/main` at the user's explicit request. Only `src/utils/dom.js`, `tests/test_browser_regressions.py`, and `tests/test_static_integrity.py` were included. The full current suite passed afterward: 18 tests, including Chrome page/route regression and the Arabic rendering test. The draft audit documents remain uncommitted.
-- No major curriculum restructuring, new educational content, deployment, or publication was performed.
+- The Arabic renderer fix and regressions were committed as `adb131a` and pushed to `origin/main` at the user's explicit request. Only `src/utils/dom.js`, `tests/test_browser_regressions.py`, and `tests/test_static_integrity.py` were included. The full suite passed afterward: 18 tests, including Chrome page/route regression and Arabic rendering checks.
+- The audit documents were subsequently committed in `513ad09`. They do not restructure the active curriculum or change lesson data; their proposed curriculum map is preliminary and still needs approval before implementation.
 
 ## Continued Unit 3 source audit (2026-12-11)
 
@@ -356,3 +356,9 @@ Updated: 2026-12-11 (America/Detroit)
 - The core definition, `مُبْدَل مِنْهُ` / `بَدَل` roles, matching i‘rāb, English comma convention, any-slot behavior, and the p. 174 example are substantially represented. The book's recap chart and Exercises 1–2 provide broader translation and phrase-identification practice not yet mapped item by item.
 - The live Part 4 content cites p. 71 from the earlier pagination. Recorded the edition/page mismatch in the overlap report and MR-020 so future citations can be tied to the supplied 2024 book.
 - No new Part 4 rule is proposed from this initial comparison. No live content or student progress was changed.
+
+## CI correction and publication check (2026-12-12)
+
+- Investigated GitHub Actions run 3, which failed because the browser-loaded terminology deck contains 74 cards in 14 groups, while the manifest and regression expectation were set to 73 cards / 15 groups.
+- Corrected the manifest and curriculum inventory to 74 cards / 14 groups. Extended the browser regression to assert that manifest counts match the loaded deck and group list.
+- The full suite passes locally with headless Chrome: 18 tests, including route/layout, Arabic rendering, storage, data mapping, and manifest consistency checks. No learning content or saved student progress was modified.
