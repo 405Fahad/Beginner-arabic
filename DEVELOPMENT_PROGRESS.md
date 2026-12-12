@@ -307,16 +307,16 @@ Updated: 2026-12-12 (America/Detroit)
 - Updated `TEXTBOOK_COVERAGE.md`, `CURRICULUM_MAP.md`, and `CONCEPT_REGISTRY.md`. No production code, learning data, or curriculum structure was changed; the proposed map remains unapproved for implementation.
 - Next: inventory the existing educational data by stable ID, compare concepts and exercises against the source map, and classify new material versus expansions, contextual applications, repetition, and potential conflicts.
 
-## Terminology count reconciliation (2026-12-11)
+## Initial terminology count reconciliation (2026-12-11; superseded by browser verification below)
 
 - Evaluated the current JavaScript data modules in JavaScriptCore: 25 base terminology cards and 56 lesson-linked terms across the four Rules lessons.
-- Reproduced the registry's normalization (remove Arabic marks/tatweel, normalize alef variants, collapse whitespace). Eight records merge across seven Arabic keys, yielding 73 displayed cards. The prior manifest value 82 was stale; the browser regression expectation and manifest now match 73.
+- Initial source-only arithmetic counted eight suppressed lesson records and produced 73; this was later found to overcount one matching record. Browser-loaded registry results confirm seven lesson records are suppressed and 74 cards are displayed.
 - The merged terms include duplicate `اِسْمُ الْإِشَارَة` entries and shared terms for مُبْتَدَأ, خَبَر, نَعْت, مُشَار إِلَيْهِ, فَاعِل, and مَفْعُول بِهِ. Verify differing definitions/categories in MR-011 before further deduplication changes.
 - No lesson content, IDs, or student progress data changed. Static tests were run; the local browser test remained skipped due to sandbox process restrictions.
 
 ### Terminology merge follow-up
 
-- Parsed the base terminology data and checked normalized Arabic keys. Confirmed the 73 total is a rendered-record count, not a unique-term count: two base cards (`term-grammar-terms-demonstrative-pronoun` and `term-grammar-terms-a-demonstrative-noun`) normalize to the same `اسم الاشارة` key and both remain in the output. There are 72 distinct normalized keys across 73 records.
+- The initial analysis recorded 73 records / 72 normalized keys; browser normalization later confirmed 74 records / 73 unique normalized keys, with one duplicate base pair (`term-grammar-terms-demonstrative-pronoun` and `term-grammar-terms-a-demonstrative-noun`) sharing `اسم الاشارة`.
 - The first spelling `إِسْمُ` also differs from the source's hamzat-waṣl `اِسْمُ`; both base cards have near-synonymous English labels/definitions.
 - `mergeTerminologyCards()` only suppresses lesson records matching a prior key. It does not merge base cards with each other; when a lesson term matches, it can replace the base card's category and discards the lesson definition, example, tags, and difficulty. MR-011 now tracks a semantic review and an ID-preserving migration decision. No card or progress record was changed.
 
@@ -359,6 +359,14 @@ Updated: 2026-12-12 (America/Detroit)
 
 ## CI correction and publication check (2026-12-12)
 
-- Investigated GitHub Actions run 3 and found a platform-specific screenshot path (`/private/tmp`) that exists on macOS but not Ubuntu. Also reconciled the stale terminology count expectation with the browser-loaded 74-card deck.
+- Investigated GitHub Actions run 6 and found a platform-specific screenshot path (`/private/tmp`) that exists on macOS but not Ubuntu. Also reconciled the terminology count with the browser-loaded deck.
 - Corrected the manifest to 74 cards / 14 groups, made screenshot output use Python's platform temporary directory, and extended browser regression checks to compare both manifest counts to loaded content.
 - The full suite passes locally with headless Chrome: 18 tests, including route/layout, Arabic rendering, storage, data mapping, and manifest consistency checks. No learning content or saved student progress was modified.
+- GitHub Actions run 7 passed and GitHub Pages deployed `58d87a9`. The live manifest returns 74 terminology cards and 14 groups.
+
+## Initial site-content comparison: Unit 6 Part 1 (2026-12-12)
+
+- Searched the four registered Rules lessons, base terminology and vocabulary, and the reading workbook for vocative instruction and terminology. No existing grammar lesson or terminology card covers نداء, منادى, جواب النداء, vocative-particle omission, or the source's suffix note.
+- Found one related reading-workbook item, `nahw-2026-u6-part-4`, with the Qur'anic direct-address passage `يَا أَيُّهَا الَّذِينَ آمَنُوا`. It provides contextual reading practice, not an explanation of vocative grammar. The verbal lesson's implicit “you” in commands/prohibitions is also a separate construction.
+- Classified Unit 6 Part 1 as a new instructional concept with links to related reading and command/prohibition practice. Recorded the distinction in the concept registry and overlap report; no site lesson, flashcard, or student progress was changed.
+- Exact comparison of source examples and Exercises 1–2 remains open under MR-022.
