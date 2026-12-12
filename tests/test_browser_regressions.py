@@ -420,7 +420,7 @@ class BrowserRegressionTests(unittest.TestCase):
         )
         self.assertEqual(result["failures"], [])
         self.assertEqual(result["counts"]["vocabulary"], 287)
-        self.assertEqual(result["counts"]["terminology"], 74)
+        self.assertEqual(result["counts"]["terminology"], 73)
         self.assertEqual(result["counts"]["lessons"], 4)
         self.assertEqual(result["counts"]["flashcards"], 247)
         self.assertEqual(result["counts"]["quizzes"], 76)
