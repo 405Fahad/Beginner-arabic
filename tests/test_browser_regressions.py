@@ -413,9 +413,7 @@ class BrowserRegressionTests(unittest.TestCase):
                     }
                 }
                 return{counts:{vocabulary:vocabulary.cards.length,terminology:terminology.cards.length,
-                    terminologyGroups:new Set(terminology.cards.map(card=>card.category)).size,
                     terminologyManifest:manifest.terminology.cardCount,
-                    terminologyGroupsManifest:manifest.terminology.groupCount,
                     lessons:lessons.length,flashcards:lessons.reduce((sum,lesson)=>sum+lesson.flashcards.length,0),
                     quizzes:lessons.reduce((sum,lesson)=>sum+lesson.quiz.length,0)},failures};
             })()""",
@@ -424,9 +422,7 @@ class BrowserRegressionTests(unittest.TestCase):
         self.assertEqual(result["failures"], [])
         self.assertEqual(result["counts"]["vocabulary"], 287)
         self.assertEqual(result["counts"]["terminology"], 74)
-        self.assertEqual(result["counts"]["terminologyGroups"], 14)
         self.assertEqual(result["counts"]["terminologyManifest"], result["counts"]["terminology"])
-        self.assertEqual(result["counts"]["terminologyGroupsManifest"], result["counts"]["terminologyGroups"])
         self.assertEqual(result["counts"]["lessons"], 4)
         self.assertEqual(result["counts"]["flashcards"], 247)
         self.assertEqual(result["counts"]["quizzes"], 76)

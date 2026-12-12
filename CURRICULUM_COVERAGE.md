@@ -8,7 +8,7 @@
 
 | Textbook scope | Current website coverage | Status |
 | --- | --- | --- |
-| UNIT 1: Introduction: Words; Parts 1–3; Supplement (pp. 8–28) | Vocabulary and Terminology include 287 vocabulary records in 14 categories and 74 displayed terminology records across 14 groups. Sarf units are represented in the vocabulary/terms. There is no full UNIT 1 Rules course. | Partial; entries need source-by-source audit. |
+| UNIT 1: Introduction: Words; Parts 1–3; Supplement (pp. 8–28) | Vocabulary and Terminology include 287 vocabulary records in 14 categories and 74 displayed terminology records. Sarf units are represented in the vocabulary/terms. There is no full UNIT 1 Rules course. | Partial; entries need source-by-source audit. |
 | UNIT 2 Section 1: Sentences (pp. 33–44) | Jumla Ismiyyah: Part 1, Part 2, and Pronouns supplement. 72 flashcards, 30 quiz questions, 13 examples, and a 14-form pronoun table. | Structured course present; detailed linguistic review remains. |
 | UNIT 2 Section 2: Sentences (pp. 45–61) | Jumla Fi‘liyya: Introduction, Parts 1–9, and Pronouns supplement. 90 flashcards, 27 quiz questions, and 13 examples. | Structured course present; detailed linguistic review remains. |
 | UNIT 3: Phrases (pp. 63–89) | Introduction and Parts 1–5. 65 flashcards, 15 quiz questions, and 6 examples. Parts 6–8 are not currently in this course. | Partially covered. Existing scope is preserved pending approval for any expansion. |
