@@ -6,7 +6,7 @@ export default {
   },
   "terminology": {
     "cardCount": 74,
-    "groupCount": 15
+    "groupCount": 14
   },
   "rules": {
     "lessonCount": 4,
