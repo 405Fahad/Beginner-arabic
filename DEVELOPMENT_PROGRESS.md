@@ -376,3 +376,27 @@ Updated: 2026-12-12 (America/Detroit)
 - Located separate reading-workbook passages for explanatory (`nahw-2026-u6-part-2`), corrective (`-part-3`), vocative (`-part-4`), oath (`-part-5`), conditional (`-part-6`), and result (`-part-7`) sentences. Their Arabic texts and translations provide candidate application practice, not rule instruction.
 - Confirmed the reading-workbook numbering differs from the supplied 2024 textbook's Unit 6 Parts 1–6. Recorded stable IDs and the no-renumbering requirement in the draft map, overlap report, concept registry, and MR-010.
 - These are preliminary links; each passage still needs content-level comparison with the matching textbook conditions and examples before inclusion in the approval map. No learning content or progress data changed.
+
+## Initial site-content comparison: Unit 6 Part 2, oath (2026-12-12)
+
+- Searched existing terminology, vocabulary, and Rules lesson content for قَسَم / جواب القسم / واو القسم and oath instruction; no dedicated oath lesson or term was found.
+- Confirmed the existing vocabulary record `vocab-conjunctions-and` and Phrases card `conj-wa` teach وَ as a conjunction. The separate reading item `nahw-2026-u6-part-5` includes `فَوَالَّذِي ... لَهُوَ`, illustrating an oath and emphatic response without explaining the construction.
+- Classified the oath chapter as new sentence-level instruction related to, but distinct from, conjunction and preposition material. Exact source-example and Exercise 1 comparison remains in MR-023; no content was added.
+
+## Initial site-content comparison: Unit 6 Part 3, conditionals (2026-12-12)
+
+- Searched all registered Rules lessons, terminology, and vocabulary for interrogative/conditional concepts and forms. No dedicated conditional or interrogative lesson/term was found. The verbal lesson does contain commands and prohibitions, but not the condition/jawāb al-sharṭ system.
+- The separate reading workbook has conditional/result examples under `nahw-2026-u6-part-6` and `-part-7`; they do not provide rule instruction. Updated the overlap notes to avoid treating the new book's own Unit 4 interrogatives as existing site content.
+- Classified Unit 6 Part 3 as new instruction with possible links to verified verb and particle foundations. Detailed comparison of the textbook's real/unreal conditions and Exercises 1–9 remains open under MR-024; no learning content was added.
+
+## Initial site-content comparison: Unit 6 Part 4, command responses (2026-12-12)
+
+- Compared Unit 6 Part 4's source scope with the existing verbal lesson's pronoun supplement and its command/prohibition cards. Current content explains the implied addressee and translation of أَمْر / نَهْي, but not the following جواب construction or its fa/no-fa mood conditions.
+- Found candidate practice examples in reading-workbook item `nahw-2026-u6-part-7`; its results are passages, without the source's response-rule explanation.
+- Classified جَوَاب الأمر / جَوَاب النهي as a distinct contextual extension of command/prohibition material, not a duplicate of how commands are formed. Exercise and exact translation comparison remains open under MR-025; no lesson data was changed.
+
+## Initial site-content comparisons: Unit 6 Parts 5–6 (2026-12-12)
+
+- Part 5 search found the general vocabulary entry `vocab-conjunctions-so-then` for فَـ and a reading-workbook explanatory passage, but no current lesson/term for جُمْلَة تَعْلِيلِيَّة, فاء سببية, or لعل. The source also allows an explanatory sentence without a connector, so it is not reducible to the existing conjunction card.
+- Part 6 search found two stable vocabulary records for لَكِنْ as “but” and a separate corrective reading passage; no lesson explains اِسْتِدْرَاك or the difference between non-governing لَكِنْ and governing لَكِنَّ.
+- Classified both as distinct sentence-level instruction with candidate vocabulary/reading links. Source-specific examples, i‘rāb, and numbered exercises remain for comparison under MR-026 and MR-027; no production content changed.
