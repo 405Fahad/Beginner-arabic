@@ -223,6 +223,16 @@ function bootstrap() {
 
     initCommandPalette({ contentRegistry, router });
 
+    // The complete interactive Tarkīb workbook is hosted as a static page so
+    // its large source and analysis modules do not affect the main study app.
+    const tarkibWorkbookLink = byId('tarkib-workbook-link');
+    if (tarkibWorkbookLink) {
+        tarkibWorkbookLink.addEventListener('click', () => {
+            closeMobileMore();
+            location.assign(new URL('tarkib-workbook/', document.baseURI).href);
+        });
+    }
+
     document.querySelectorAll('[data-open-view]').forEach(button => {
         button.addEventListener('click', () => {
             clearLoadError();

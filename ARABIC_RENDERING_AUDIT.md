@@ -1,6 +1,6 @@
 # Arabic Rendering Integrity Audit
 
-**Status:** Shared rendering fix is pushed; static regressions pass. Safari and broad rendered-screen coverage remain open.
+**Status (2026-12-12):** Shared rendering fix is pushed. The current local Chrome browser suite and static checks pass. Safari remains unverified because Safari remote automation is not enabled in the current macOS profile.
 
 ## Finding and repair
 
@@ -25,13 +25,13 @@ The helper now groups Arabic words and their internal whitespace into one isolat
 - Standalone Arabic and Arabic-first text after leading digits receive RTL base direction; English-first mixed text remains LTR.
 - Long mixed-script content wraps without horizontal overflow.
 
-The same suite checks the public routes at seven viewport widths when Chrome can start. On the latest run in this workspace sandbox, the static suite passed and the browser regression was skipped because process/socket permissions prevent local browser testing. Safari automation remains blocked at the WebDriver startup boundary, as described below. Do not interpret skipped browser tests as a fresh rendered-browser pass.
+The same suite checks the public routes at seven viewport widths. On 2026-12-12, all 11 Chrome browser regression tests passed when run outside the restricted sandbox. The full standard suite ran 15 tests successfully, with its browser group skipped inside the sandbox; the separate elevated Chrome run completed the 11 browser checks. Desktop and mobile screenshots were captured and reviewed for the mixed-direction sample. These checks do not certify every individually rendered Arabic field.
 
 ## Safari check status
 
-The user authorized enabling Safari automation and said they would enable it. In this run, the preference key `AllowRemoteAutomation` is absent and launching `safaridriver --port 4444` exits without starting a usable session in the sandbox. No Safari session was opened and no system setting was changed. Earlier Chrome desktop/mobile screenshots are available under `/private/tmp/arabic-rendering-1440.png` and `/private/tmp/arabic-rendering-390.png`; they are not evidence of this run's current state.
+The user authorized temporary Safari automation. The current Safari preference lookup reports that `AllowRemoteAutomation` is absent, and Python Selenium is not installed. No Safari session was opened and no system setting was changed. Chrome screenshots from this run are available at `/private/tmp/arabic-rendering-1440.png` and `/private/tmp/arabic-rendering-390.png`; the sample rendering places the first Arabic word on the right and wraps without horizontal overflow.
 
-Latest verification after the 2026-12-11 documentation update: `python3 -m unittest discover -s tests -v` ran 14 tests, with 13 passing and the browser test skipped because of the sandbox's `Operation not permitted` launch restriction. `git diff --check` passed. The latest Safari preference check still does not find `AllowRemoteAutomation`, and `safaridriver --port 4444` exits before opening a session. Safari and a fresh live browser-rendering pass are not claimed as verified in this run.
+Latest verification on 2026-12-12: `python3 -m unittest discover -s tests -v` ran 15 tests, with all available tests passing and one browser skip under sandbox restrictions; a separate outside-sandbox run passed all 11 Chrome browser tests. Python compilation and `git diff --check` passed. Safari and a Safari-specific visual pass are not claimed as verified.
 
 ## Remaining visual audit
 

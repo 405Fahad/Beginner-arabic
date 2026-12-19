@@ -283,6 +283,7 @@ input:focus, textarea:focus, select:focus { border-color:var(--gold-rule)!import
 .flashcard-back #back-translit, .flashcard-back #term-translit { color:#d7d0c0; }
 .flashcard-back #back-extra, .flashcard-back #term-definition, .flashcard-back #rule-card-context { border-color:rgba(212,188,133,.23); color:#f3f0e8; background:rgba(212,188,133,.08); }
 .flashcard-back #term-example, .flashcard-back .arabic-answer-fragment { color:var(--card-gold); }
+.flashcard-back #term-source { color:#c8c0ad; }
 .flashcard-topline { color:var(--muted); }
 :root[data-theme="dark"] .flashcard-topline { color:var(--muted); }
 #front-text, #term-question, #rule-card-question { color:var(--ink); font-weight:600; }
@@ -309,6 +310,7 @@ input:focus, textarea:focus, select:focus { border-color:var(--gold-rule)!import
 .lesson-section > p, .lesson-example-translation, .lesson-breakdown dd { color:var(--muted); line-height:1.75; }
 .lesson-example, .mistake-card, .quiz-question label, .quiz-question-feedback, .quiz-result { border-color:var(--line); border-radius:5px; background:var(--surface-soft); }
 .lesson-example-arabic, .lesson-breakdown dt, .rules-master-arabic { color:var(--accent-dark); }
+.lesson-example-emphasis { text-decoration-color:var(--accent); text-decoration-thickness:.08em; text-underline-offset:.16em; }
 .lesson-table-scroll, .sarf-table-scroll { border-color:var(--line); border-radius:6px; }
 .lesson-table th, .sarf-table thead th { color:#171510; background:#d4bc85; }
 .lesson-table td, .sarf-table tbody td, .sarf-table tbody th { border-color:var(--line); color:var(--ink); background:var(--surface); }

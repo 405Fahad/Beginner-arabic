@@ -16,6 +16,49 @@ export default {
     "Sarf - Unit 9 (المركب)": "الصَّرْفُ — الْوَحْدَةُ التَّاسِعَة: الْمُرَكَّبُ",
     "Zarf (Nouns)": "ظُرُوفُ الزَّمَانِ وَالْمَكَانِ"
   },
+  "cardIdAliases":   {
+    "vocab-zarf-nouns-behind-2": "vocab-zarf-nouns-behind",
+    "vocab-zarf-nouns-in-front-of-2": "vocab-zarf-nouns-in-front-of",
+    "vocab-zarf-nouns-by-at-the-time-of-2": "vocab-zarf-nouns-by-at-the-time-of",
+    "vocab-zarf-nouns-after-2": "vocab-zarf-nouns-after",
+    "vocab-zarf-nouns-above-over-2": "vocab-zarf-nouns-above-over",
+    "vocab-zarf-nouns-between-amongst-2": "vocab-zarf-nouns-between-amongst",
+    "vocab-zarf-nouns-before-ago-2": "vocab-zarf-nouns-before-ago",
+    "vocab-zarf-nouns-under-below-2": "vocab-zarf-nouns-under-below",
+    "vocab-zarf-nouns-with-2": "vocab-zarf-nouns-with",
+    "vocab-zarf-nouns-around-2": "vocab-zarf-nouns-around",
+    "vocab-harf-jarr-for-belongs-to-2": "vocab-harf-jarr-for-belongs-to",
+    "vocab-harf-jarr-in-2": "vocab-harf-jarr-in",
+    "vocab-harf-jarr-until-even-2": "vocab-harf-jarr-until-even",
+    "vocab-harf-jarr-on-upon-2": "vocab-harf-jarr-on-upon",
+    "vocab-harf-jarr-regarding-from-2": "vocab-harf-jarr-regarding-from",
+    "vocab-harf-jarr-to-towards-2": "vocab-harf-jarr-to-towards",
+    "vocab-harf-jarr-like-2": "vocab-harf-jarr-like",
+    "vocab-harf-jarr-from-because-2": "vocab-harf-jarr-from-because",
+    "vocab-harf-jarr-with-because-2": "vocab-harf-jarr-with-because",
+    "vocab-ism-al-isharah-near-this-masculine-singular-2": "vocab-ism-al-isharah-near-this-masculine-singular",
+    "vocab-ism-al-isharah-near-these-two-masculine-dual-2": "vocab-ism-al-isharah-near-these-two-masculine-dual",
+    "vocab-ism-al-isharah-near-these-masculine-plural-2": "vocab-ism-al-isharah-near-these-masculine-plural",
+    "vocab-ism-al-isharah-near-this-feminine-singular-2": "vocab-ism-al-isharah-near-this-feminine-singular",
+    "vocab-ism-al-isharah-near-these-two-feminine-dual-2": "vocab-ism-al-isharah-near-these-two-feminine-dual",
+    "vocab-ism-al-isharah-near-these-feminine-plural-2": "vocab-ism-al-isharah-near-these-feminine-plural",
+    "vocab-ism-al-isharah-far-that-masculine-singular-2": "vocab-ism-al-isharah-far-that-masculine-singular",
+    "vocab-ism-al-isharah-far-those-two-masculine-dual-2": "vocab-ism-al-isharah-far-those-two-masculine-dual",
+    "vocab-ism-al-isharah-far-those-masculine-plural-2": "vocab-ism-al-isharah-far-those-masculine-plural",
+    "vocab-ism-al-isharah-far-that-feminine-singular-2": "vocab-ism-al-isharah-far-that-feminine-singular",
+    "vocab-ism-al-isharah-far-those-two-feminine-dual-2": "vocab-ism-al-isharah-far-those-two-feminine-dual",
+    "vocab-ism-al-isharah-far-those-feminine-plural-2": "vocab-ism-al-isharah-far-those-feminine-plural",
+    "vocab-conjunctions-and-2": "vocab-conjunctions-and",
+    "vocab-conjunctions-so-then-2": "vocab-conjunctions-so-then",
+    "vocab-conjunctions-then-2": "vocab-conjunctions-then",
+    "vocab-conjunctions-or-3": "vocab-conjunctions-or",
+    "vocab-conjunctions-or-4": "vocab-conjunctions-or-2",
+    "vocab-conjunctions-but-2": "vocab-conjunctions-but",
+    "vocab-conjunctions-rather-2": "vocab-conjunctions-rather",
+    "vocab-conjunctions-not-2": "vocab-conjunctions-not",
+    "vocab-conjunctions-until-even-2": "vocab-conjunctions-until-even",
+    "u6-ex-p584-enrich": "fstu-arabic-u4s1-give-preference"
+  },
   "cards": [
     {
       "id": "vocab-ism-al-isharah-near-this-masculine-singular",
@@ -192,7 +235,7 @@ export default {
       "subtext": "Conjunction",
       "arabic": "وَ",
       "translit": "Wa",
-      "extra": "Conjunction.",
+      "extra": "Conjunction. Also listed as “and — وَ” in FSTU Arabic (2024), Unit 3 Section 1 Summary, p. 235.",
       "tags": [
         "grammar",
         "conjunctions"
@@ -206,7 +249,7 @@ export default {
       "subtext": "Conjunction",
       "arabic": "فَـ",
       "translit": "Fa",
-      "extra": "Conjunction.",
+      "extra": "Conjunction. Also listed as “then — فَ” in FSTU Arabic (2024), Unit 3 Section 1 Summary, p. 235.",
       "tags": [
         "grammar",
         "conjunctions"
@@ -220,7 +263,7 @@ export default {
       "subtext": "Conjunction",
       "arabic": "ثُمَّ",
       "translit": "Thumma",
-      "extra": "Conjunction.",
+      "extra": "Conjunction. Also listed as “then — ثُمَّ” in FSTU Arabic (2024), Unit 3 Section 1 Summary, p. 235.",
       "tags": [
         "grammar",
         "conjunctions"
@@ -234,7 +277,7 @@ export default {
       "subtext": "Conjunction",
       "arabic": "أَوْ",
       "translit": "Aw",
-      "extra": "Conjunction.",
+      "extra": "Conjunction. Also listed as “either or — أَوْ” in FSTU Arabic (2024), Unit 3 Section 1 Summary, p. 235.",
       "tags": [
         "grammar",
         "conjunctions"
@@ -262,7 +305,7 @@ export default {
       "subtext": "Conjunction",
       "arabic": "لَكِنْ",
       "translit": "Lakin",
-      "extra": "Conjunction.",
+      "extra": "Conjunction. Also listed as “rather, but — لَكِنْ” in FSTU Arabic (2024), Unit 3 Section 1 Summary, p. 235.",
       "tags": [
         "grammar",
         "conjunctions"
@@ -276,7 +319,7 @@ export default {
       "subtext": "Conjunction",
       "arabic": "بَلْ",
       "translit": "Bal",
-      "extra": "Conjunction.",
+      "extra": "Conjunction. Also listed as “rather, but — بَلْ” in FSTU Arabic (2024), Unit 3 Section 1 Summary, p. 235.",
       "tags": [
         "grammar",
         "conjunctions"
@@ -288,9 +331,9 @@ export default {
       "category": "Conjunctions",
       "english": "Not",
       "subtext": "Conjunction",
-      "arabic": "لا",
+      "arabic": "لَا",
       "translit": "La",
-      "extra": "Conjunction.",
+      "extra": "Conjunction. Also listed as “not — لَا” in FSTU Arabic (2024), Unit 3 Section 1 Summary, p. 235.",
       "tags": [
         "grammar",
         "conjunctions"
@@ -318,10 +361,11 @@ export default {
       "subtext": "Adverb",
       "arabic": "خَلْفَ",
       "translit": "Khalfa",
-      "extra": "Behind",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293.",
       "tags": [
         "grammar",
-        "zarf-nouns"
+        "zarf-nouns",
+        "fstu-arabic-2024"
       ],
       "difficulty": "beginner"
     },
@@ -332,10 +376,11 @@ export default {
       "subtext": "Adverb",
       "arabic": "أَمَامَ",
       "translit": "Amaama",
-      "extra": "In front of",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293.",
       "tags": [
         "grammar",
-        "zarf-nouns"
+        "zarf-nouns",
+        "fstu-arabic-2024"
       ],
       "difficulty": "beginner"
     },
@@ -346,10 +391,11 @@ export default {
       "subtext": "Adverb",
       "arabic": "عِنْدَ",
       "translit": "'Inda",
-      "extra": "'Inda",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293. Also used in Unit 6 Part 1 Exercise 2, p. 566, as عِنْدَكَ / عِنْدَنَا, Unit 6 Part 3 Exercise 2, p. 578, as عِنْدَهُ, and Unit 6 Part 3 Exercise 4, p. 580, as عِنْدَكَ.",
       "tags": [
         "grammar",
-        "zarf-nouns"
+        "zarf-nouns",
+        "fstu-arabic-2024"
       ],
       "difficulty": "beginner"
     },
@@ -360,10 +406,11 @@ export default {
       "subtext": "Adverb",
       "arabic": "بَعْدَ",
       "translit": "Ba'da",
-      "extra": "Ba'da",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293.",
       "tags": [
         "grammar",
-        "zarf-nouns"
+        "zarf-nouns",
+        "fstu-arabic-2024"
       ],
       "difficulty": "beginner"
     },
@@ -374,10 +421,11 @@ export default {
       "subtext": "Adverb",
       "arabic": "فَوْقَ",
       "translit": "Fawqa",
-      "extra": "Fawqa",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293.",
       "tags": [
         "grammar",
-        "zarf-nouns"
+        "zarf-nouns",
+        "fstu-arabic-2024"
       ],
       "difficulty": "beginner"
     },
@@ -388,10 +436,11 @@ export default {
       "subtext": "Adverb",
       "arabic": "بَيْنَ",
       "translit": "Bayna",
-      "extra": "Bayna",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293.",
       "tags": [
         "grammar",
-        "zarf-nouns"
+        "zarf-nouns",
+        "fstu-arabic-2024"
       ],
       "difficulty": "beginner"
     },
@@ -402,10 +451,11 @@ export default {
       "subtext": "Adverb",
       "arabic": "قَبْلَ",
       "translit": "Qabla",
-      "extra": "Qabla",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293. Also used as مِنْ قَبْلُ in Unit 6 Part 3 Exercise 2, p. 578, قَبْلَ الْمَغْرِبِ in Exercise 3, p. 579, and قَبْلِي in Exercise 5, p. 581.",
       "tags": [
         "grammar",
-        "zarf-nouns"
+        "zarf-nouns",
+        "fstu-arabic-2024"
       ],
       "difficulty": "beginner"
     },
@@ -416,10 +466,11 @@ export default {
       "subtext": "Adverb",
       "arabic": "تَحْتَ",
       "translit": "Tahta",
-      "extra": "Tahta",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293.",
       "tags": [
         "grammar",
-        "zarf-nouns"
+        "zarf-nouns",
+        "fstu-arabic-2024"
       ],
       "difficulty": "beginner"
     },
@@ -430,10 +481,11 @@ export default {
       "subtext": "Adverb",
       "arabic": "مَعَ",
       "translit": "Ma'a",
-      "extra": "Ma'a",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293.",
       "tags": [
         "grammar",
-        "zarf-nouns"
+        "zarf-nouns",
+        "fstu-arabic-2024"
       ],
       "difficulty": "beginner"
     },
@@ -444,12 +496,90 @@ export default {
       "subtext": "Adverb",
       "arabic": "حَوْلَ",
       "translit": "Hawla",
-      "extra": "Hawla",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293.",
       "tags": [
         "grammar",
-        "zarf-nouns"
+        "zarf-nouns",
+        "fstu-arabic-2024"
       ],
       "difficulty": "beginner"
+    },
+    {
+      "id": "vocab-zarf-nouns-during-in-between",
+      "category": "Zarf (Nouns)",
+      "english": "During, in between",
+      "subtext": "Adverb",
+      "arabic": "خِلَالَ",
+      "translit": "Khilala",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293.",
+      "tags": ["grammar", "zarf-nouns", "fstu-arabic-2024"],
+      "difficulty": "beginner"
+    },
+    {
+      "id": "vocab-zarf-nouns-during",
+      "category": "Zarf (Nouns)",
+      "english": "During",
+      "subtext": "Adverb",
+      "arabic": "أَثْنَاءَ",
+      "translit": "Athnaa'a",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293.",
+      "tags": ["grammar", "zarf-nouns", "fstu-arabic-2024"],
+      "difficulty": "beginner"
+    },
+    {
+      "id": "vocab-zarf-nouns-there-at-that-time",
+      "category": "Zarf (Nouns)",
+      "english": "There, at that time",
+      "subtext": "Adverb",
+      "arabic": "هُنَالِكَ",
+      "translit": "Hunalika",
+      "extra": "Demonstrative used as a ظَرْف; FSTU Arabic, First Edition, Third Print (2024), Unit 3 Section 2, p. 294.",
+      "tags": ["grammar", "zarf-nouns", "fstu-arabic-2024"],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "vocab-zarf-nouns-there-thamma",
+      "category": "Zarf (Nouns)",
+      "english": "There",
+      "subtext": "Adverb",
+      "arabic": "ثَمَّ",
+      "translit": "Thamma",
+      "extra": "Demonstrative used as a ظَرْف; FSTU Arabic, First Edition, Third Print (2024), Unit 3 Section 2, p. 294.",
+      "tags": ["grammar", "zarf-nouns", "fstu-arabic-2024"],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "vocab-zarf-nouns-here-huna",
+      "category": "Zarf (Nouns)",
+      "english": "Here",
+      "subtext": "Adverb",
+      "arabic": "هُنَا",
+      "translit": "Huna",
+      "extra": "Demonstrative used as a ظَرْف; FSTU Arabic, First Edition, Third Print (2024), Unit 3 Section 2, p. 294.",
+      "tags": ["grammar", "zarf-nouns", "fstu-arabic-2024"],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "vocab-zarf-nouns-here-hahuna",
+      "category": "Zarf (Nouns)",
+      "english": "Here",
+      "subtext": "Adverb",
+      "arabic": "هَاهُنَا",
+      "translit": "Hahuna",
+      "extra": "Demonstrative used as a ظَرْف; FSTU Arabic, First Edition, Third Print (2024), Unit 3 Section 2, p. 294.",
+      "tags": ["grammar", "zarf-nouns", "fstu-arabic-2024"],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "vocab-zarf-nouns-there-hunaka",
+      "category": "Zarf (Nouns)",
+      "english": "There",
+      "subtext": "Adverb",
+      "arabic": "هُنَاكَ",
+      "translit": "Hunaka",
+      "extra": "Demonstrative used as a ظَرْف; FSTU Arabic, First Edition, Third Print (2024), Unit 3 Section 2, p. 294.",
+      "tags": ["grammar", "zarf-nouns", "fstu-arabic-2024"],
+      "difficulty": "intermediate"
     },
     {
       "id": "vocab-harf-jarr-for-belongs-to",
@@ -458,10 +588,11 @@ export default {
       "subtext": "Particle",
       "arabic": "لِـ",
       "translit": "Li",
-      "extra": "Li",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293.",
       "tags": [
         "grammar",
-        "harf-jarr"
+        "harf-jarr",
+        "fstu-arabic-2024"
       ],
       "difficulty": "beginner"
     },
@@ -472,10 +603,11 @@ export default {
       "subtext": "Particle",
       "arabic": "فِي",
       "translit": "Fee",
-      "extra": "Fee",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293.",
       "tags": [
         "grammar",
-        "harf-jarr"
+        "harf-jarr",
+        "fstu-arabic-2024"
       ],
       "difficulty": "beginner"
     },
@@ -486,24 +618,26 @@ export default {
       "subtext": "Particle",
       "arabic": "حَتَّى",
       "translit": "Hatta",
-      "extra": "Hatta",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293.",
       "tags": [
         "grammar",
-        "harf-jarr"
+        "harf-jarr",
+        "fstu-arabic-2024"
       ],
       "difficulty": "beginner"
     },
     {
       "id": "vocab-harf-jarr-on-upon",
       "category": "Harf Jarr",
-      "english": "On, upon",
+      "english": "On",
       "subtext": "Particle",
       "arabic": "عَلَى",
       "translit": "'Ala",
-      "extra": "'Ala",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293.",
       "tags": [
         "grammar",
-        "harf-jarr"
+        "harf-jarr",
+        "fstu-arabic-2024"
       ],
       "difficulty": "beginner"
     },
@@ -514,24 +648,26 @@ export default {
       "subtext": "Particle",
       "arabic": "عَنْ",
       "translit": "'An",
-      "extra": "'An",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293.",
       "tags": [
         "grammar",
-        "harf-jarr"
+        "harf-jarr",
+        "fstu-arabic-2024"
       ],
       "difficulty": "beginner"
     },
     {
       "id": "vocab-harf-jarr-to-towards",
       "category": "Harf Jarr",
-      "english": "To, towards",
+      "english": "To, towards, until",
       "subtext": "Particle",
       "arabic": "إِلَى",
       "translit": "Ila",
-      "extra": "Ila",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293.",
       "tags": [
         "grammar",
-        "harf-jarr"
+        "harf-jarr",
+        "fstu-arabic-2024"
       ],
       "difficulty": "beginner"
     },
@@ -542,598 +678,41 @@ export default {
       "subtext": "Particle",
       "arabic": "كَـ",
       "translit": "Ka",
-      "extra": "Ka",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293.",
       "tags": [
         "grammar",
-        "harf-jarr"
+        "harf-jarr",
+        "fstu-arabic-2024"
       ],
       "difficulty": "beginner"
     },
     {
       "id": "vocab-harf-jarr-from-because",
       "category": "Harf Jarr",
-      "english": "From, because",
+      "english": "From",
       "subtext": "Particle",
       "arabic": "مِنْ",
       "translit": "Min",
-      "extra": "Min",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293.",
       "tags": [
         "grammar",
-        "harf-jarr"
+        "harf-jarr",
+        "fstu-arabic-2024"
       ],
       "difficulty": "beginner"
     },
     {
       "id": "vocab-harf-jarr-with-because",
       "category": "Harf Jarr",
-      "english": "With, because",
-      "subtext": "Particle",
-      "arabic": "بِـ",
-      "translit": "Bi",
-      "extra": "Bi",
-      "tags": [
-        "grammar",
-        "harf-jarr"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-ism-al-isharah-near-this-masculine-singular-2",
-      "category": "Ism al-Isharah (Near)",
-      "english": "This (Masculine Singular)",
-      "subtext": "Near Masculine",
-      "arabic": "هٰذَا",
-      "translit": "Hatha",
-      "extra": "Example: هٰذَا الرَّجُلُ (This man)",
-      "tags": [
-        "grammar",
-        "ism-al-isharah-near"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-ism-al-isharah-near-these-two-masculine-dual-2",
-      "category": "Ism al-Isharah (Near)",
-      "english": "These two (Masculine Dual)",
-      "subtext": "Near Masculine Dual",
-      "arabic": "هٰذَانِ",
-      "translit": "Hathani",
-      "extra": "Dual masculine close by.",
-      "tags": [
-        "grammar",
-        "ism-al-isharah-near"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-ism-al-isharah-near-these-masculine-plural-2",
-      "category": "Ism al-Isharah (Near)",
-      "english": "These (Masculine Plural)",
-      "subtext": "Near Masculine Plural",
-      "arabic": "هٰؤُلَاءِ",
-      "translit": "Ha'ula'i",
-      "extra": "Plural close by.",
-      "tags": [
-        "grammar",
-        "ism-al-isharah-near"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-ism-al-isharah-near-this-feminine-singular-2",
-      "category": "Ism al-Isharah (Near)",
-      "english": "This (Feminine Singular)",
-      "subtext": "Near Feminine",
-      "arabic": "هٰذِهِ",
-      "translit": "Hathihi",
-      "extra": "Example: هٰذِهِ الْبِنْتُ (This girl)",
-      "tags": [
-        "grammar",
-        "ism-al-isharah-near"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-ism-al-isharah-near-these-two-feminine-dual-2",
-      "category": "Ism al-Isharah (Near)",
-      "english": "These two (Feminine Dual)",
-      "subtext": "Near Feminine Dual",
-      "arabic": "هَاتَانِ",
-      "translit": "Hatani",
-      "extra": "Dual feminine close by.",
-      "tags": [
-        "grammar",
-        "ism-al-isharah-near"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-ism-al-isharah-near-these-feminine-plural-2",
-      "category": "Ism al-Isharah (Near)",
-      "english": "These (Feminine Plural)",
-      "subtext": "Near Feminine Plural",
-      "arabic": "هٰؤُلَاءِ",
-      "translit": "Ha'ula'i",
-      "extra": "Plural close by (shared form).",
-      "tags": [
-        "grammar",
-        "ism-al-isharah-near"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-ism-al-isharah-far-that-masculine-singular-2",
-      "category": "Ism al-Isharah (Far)",
-      "english": "That (Masculine Singular)",
-      "subtext": "Far Masculine",
-      "arabic": "ذٰلِكَ",
-      "translit": "Thalika",
-      "extra": "Example: ذٰلِكَ الْكِتَابُ (That book)",
-      "tags": [
-        "grammar",
-        "ism-al-isharah-far"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-ism-al-isharah-far-those-two-masculine-dual-2",
-      "category": "Ism al-Isharah (Far)",
-      "english": "Those two (Masculine Dual)",
-      "subtext": "Far Masculine Dual",
-      "arabic": "ذَانِكَ",
-      "translit": "Thanika",
-      "extra": "Dual masculine far away.",
-      "tags": [
-        "grammar",
-        "ism-al-isharah-far"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-ism-al-isharah-far-those-masculine-plural-2",
-      "category": "Ism al-Isharah (Far)",
-      "english": "Those (Masculine Plural)",
-      "subtext": "Far Masculine Plural",
-      "arabic": "أُولٰئِكَ",
-      "translit": "Ula'ika",
-      "extra": "Plural far away.",
-      "tags": [
-        "grammar",
-        "ism-al-isharah-far"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-ism-al-isharah-far-that-feminine-singular-2",
-      "category": "Ism al-Isharah (Far)",
-      "english": "That (Feminine Singular)",
-      "subtext": "Far Feminine",
-      "arabic": "تِلْكَ",
-      "translit": "Tilka",
-      "extra": "Example: تِلْكَ الْمَدْرَسَةُ (That school)",
-      "tags": [
-        "grammar",
-        "ism-al-isharah-far"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-ism-al-isharah-far-those-two-feminine-dual-2",
-      "category": "Ism al-Isharah (Far)",
-      "english": "Those two (Feminine Dual)",
-      "subtext": "Far Feminine Dual",
-      "arabic": "تَانِكَ",
-      "translit": "Tanika",
-      "extra": "Dual feminine far away.",
-      "tags": [
-        "grammar",
-        "ism-al-isharah-far"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-ism-al-isharah-far-those-feminine-plural-2",
-      "category": "Ism al-Isharah (Far)",
-      "english": "Those (Feminine Plural)",
-      "subtext": "Far Feminine Plural",
-      "arabic": "أُولٰئِكَ",
-      "translit": "Ula'ika",
-      "extra": "Plural far away (shared form).",
-      "tags": [
-        "grammar",
-        "ism-al-isharah-far"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-conjunctions-and-2",
-      "category": "Conjunctions",
-      "english": "And",
-      "subtext": "Conjunction",
-      "arabic": "وَ",
-      "translit": "Wa",
-      "extra": "Conjunction.",
-      "tags": [
-        "grammar",
-        "conjunctions"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-conjunctions-so-then-2",
-      "category": "Conjunctions",
-      "english": "So, then",
-      "subtext": "Conjunction",
-      "arabic": "فَـ",
-      "translit": "Fa",
-      "extra": "Conjunction.",
-      "tags": [
-        "grammar",
-        "conjunctions"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-conjunctions-then-2",
-      "category": "Conjunctions",
-      "english": "Then",
-      "subtext": "Conjunction",
-      "arabic": "ثُمَّ",
-      "translit": "Thumma",
-      "extra": "Conjunction.",
-      "tags": [
-        "grammar",
-        "conjunctions"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-conjunctions-or-3",
-      "category": "Conjunctions",
-      "english": "Or",
-      "subtext": "Conjunction",
-      "arabic": "أَوْ",
-      "translit": "Aw",
-      "extra": "Conjunction.",
-      "tags": [
-        "grammar",
-        "conjunctions"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-conjunctions-or-4",
-      "category": "Conjunctions",
-      "english": "Or",
-      "subtext": "Conjunction",
-      "arabic": "أَمْ",
-      "translit": "Am",
-      "extra": "Conjunction.",
-      "tags": [
-        "grammar",
-        "conjunctions"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-conjunctions-but-2",
-      "category": "Conjunctions",
-      "english": "But",
-      "subtext": "Conjunction",
-      "arabic": "لَكِنْ",
-      "translit": "Lakin",
-      "extra": "Conjunction.",
-      "tags": [
-        "grammar",
-        "conjunctions"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-conjunctions-rather-2",
-      "category": "Conjunctions",
-      "english": "Rather",
-      "subtext": "Conjunction",
-      "arabic": "بَلْ",
-      "translit": "Bal",
-      "extra": "Conjunction.",
-      "tags": [
-        "grammar",
-        "conjunctions"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-conjunctions-not-2",
-      "category": "Conjunctions",
-      "english": "Not",
-      "subtext": "Conjunction",
-      "arabic": "لا",
-      "translit": "La",
-      "extra": "Conjunction.",
-      "tags": [
-        "grammar",
-        "conjunctions"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-conjunctions-until-even-2",
-      "category": "Conjunctions",
-      "english": "Until, even",
-      "subtext": "Conjunction",
-      "arabic": "حَتَّى",
-      "translit": "Hatta",
-      "extra": "Conjunction.",
-      "tags": [
-        "grammar",
-        "conjunctions"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-zarf-nouns-behind-2",
-      "category": "Zarf (Nouns)",
-      "english": "Behind",
-      "subtext": "Adverb",
-      "arabic": "خَلْفَ",
-      "translit": "Khalfa",
-      "extra": "Behind",
-      "tags": [
-        "grammar",
-        "zarf-nouns"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-zarf-nouns-in-front-of-2",
-      "category": "Zarf (Nouns)",
-      "english": "In front of",
-      "subtext": "Adverb",
-      "arabic": "أَمَامَ",
-      "translit": "Amaama",
-      "extra": "In front of",
-      "tags": [
-        "grammar",
-        "zarf-nouns"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-zarf-nouns-by-at-the-time-of-2",
-      "category": "Zarf (Nouns)",
-      "english": "By, at the time of",
-      "subtext": "Adverb",
-      "arabic": "عِنْدَ",
-      "translit": "Inda",
-      "extra": "Inda",
-      "tags": [
-        "grammar",
-        "zarf-nouns"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-zarf-nouns-after-2",
-      "category": "Zarf (Nouns)",
-      "english": "After",
-      "subtext": "Adverb",
-      "arabic": "بَعْدَ",
-      "translit": "Ba'da",
-      "extra": "Ba'da",
-      "tags": [
-        "grammar",
-        "zarf-nouns"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-zarf-nouns-above-over-2",
-      "category": "Zarf (Nouns)",
-      "english": "Above, Over",
-      "subtext": "Adverb",
-      "arabic": "فَوْقَ",
-      "translit": "Fawqa",
-      "extra": "Fawqa",
-      "tags": [
-        "grammar",
-        "zarf-nouns"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-zarf-nouns-between-amongst-2",
-      "category": "Zarf (Nouns)",
-      "english": "Between, amongst",
-      "subtext": "Adverb",
-      "arabic": "بَيْنَ",
-      "translit": "Bayna",
-      "extra": "Bayna",
-      "tags": [
-        "grammar",
-        "zarf-nouns"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-zarf-nouns-before-ago-2",
-      "category": "Zarf (Nouns)",
-      "english": "Before, ago",
-      "subtext": "Adverb",
-      "arabic": "قَبْلَ",
-      "translit": "Qabla",
-      "extra": "Qabla",
-      "tags": [
-        "grammar",
-        "zarf-nouns"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-zarf-nouns-under-below-2",
-      "category": "Zarf (Nouns)",
-      "english": "Under, below",
-      "subtext": "Adverb",
-      "arabic": "تَحْتَ",
-      "translit": "Tahta",
-      "extra": "Tahta",
-      "tags": [
-        "grammar",
-        "zarf-nouns"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-zarf-nouns-with-2",
-      "category": "Zarf (Nouns)",
       "english": "With",
-      "subtext": "Adverb",
-      "arabic": "مَعَ",
-      "translit": "Ma'a",
-      "extra": "Ma'a",
-      "tags": [
-        "grammar",
-        "zarf-nouns"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-zarf-nouns-around-2",
-      "category": "Zarf (Nouns)",
-      "english": "Around",
-      "subtext": "Adverb",
-      "arabic": "حَوْلَ",
-      "translit": "Hawla",
-      "extra": "Hawla",
-      "tags": [
-        "grammar",
-        "zarf-nouns"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-harf-jarr-for-belongs-to-2",
-      "category": "Harf Jarr",
-      "english": "For, belongs to",
-      "subtext": "Particle",
-      "arabic": "لِـ",
-      "translit": "Li",
-      "extra": "Li",
-      "tags": [
-        "grammar",
-        "harf-jarr"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-harf-jarr-in-2",
-      "category": "Harf Jarr",
-      "english": "In",
-      "subtext": "Particle",
-      "arabic": "فِي",
-      "translit": "Fee",
-      "extra": "Fee",
-      "tags": [
-        "grammar",
-        "harf-jarr"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-harf-jarr-until-even-2",
-      "category": "Harf Jarr",
-      "english": "Until, even",
-      "subtext": "Particle",
-      "arabic": "حَتَّى",
-      "translit": "Hatta",
-      "extra": "Hatta",
-      "tags": [
-        "grammar",
-        "harf-jarr"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-harf-jarr-on-upon-2",
-      "category": "Harf Jarr",
-      "english": "On, upon",
-      "subtext": "Particle",
-      "arabic": "عَلَى",
-      "translit": "Ala",
-      "extra": "Ala",
-      "tags": [
-        "grammar",
-        "harf-jarr"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-harf-jarr-regarding-from-2",
-      "category": "Harf Jarr",
-      "english": "Regarding, from",
-      "subtext": "Particle",
-      "arabic": "عَنْ",
-      "translit": "An",
-      "extra": "An",
-      "tags": [
-        "grammar",
-        "harf-jarr"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-harf-jarr-to-towards-2",
-      "category": "Harf Jarr",
-      "english": "To, towards",
-      "subtext": "Particle",
-      "arabic": "إِلَى",
-      "translit": "Ila",
-      "extra": "Ila",
-      "tags": [
-        "grammar",
-        "harf-jarr"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-harf-jarr-like-2",
-      "category": "Harf Jarr",
-      "english": "Like",
-      "subtext": "Particle",
-      "arabic": "كَـ",
-      "translit": "Ka",
-      "extra": "Ka",
-      "tags": [
-        "grammar",
-        "harf-jarr"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-harf-jarr-from-because-2",
-      "category": "Harf Jarr",
-      "english": "From, because",
-      "subtext": "Particle",
-      "arabic": "مِنْ",
-      "translit": "Min",
-      "extra": "Min",
-      "tags": [
-        "grammar",
-        "harf-jarr"
-      ],
-      "difficulty": "beginner"
-    },
-    {
-      "id": "vocab-harf-jarr-with-because-2",
-      "category": "Harf Jarr",
-      "english": "With, because",
       "subtext": "Particle",
       "arabic": "بِـ",
       "translit": "Bi",
-      "extra": "Bi",
+      "extra": "FSTU Arabic (2024), Unit 3 Section 2, pp. 242, 293.",
       "tags": [
         "grammar",
-        "harf-jarr"
+        "harf-jarr",
+        "fstu-arabic-2024"
       ],
       "difficulty": "beginner"
     },
@@ -1270,7 +849,7 @@ export default {
       "subtext": "Sarf Verb",
       "arabic": "حَسُنَ يَحْسُنُ حُسْنًا",
       "translit": "Past / Present / Masdar",
-      "extra": "Unit 1: المجرد (Root / Bare Verb)",
+      "extra": "Unit 1: المجرد (Root / Bare Verb). FSTU Arabic (2024), Unit 6 Part 3 Exercise 5, p. 581, uses حُسْن in the form حُسْنُهَا; its gloss is course-provided because the exercise supplies no word translations.",
       "tags": [
         "sarf",
         "sarf-unit-1"
@@ -1410,7 +989,7 @@ export default {
       "subtext": "Sarf Verb",
       "arabic": "ذَكَرَ يَذْكُرُ ذِكْرًا",
       "translit": "Past / Present / Masdar",
-      "extra": "Unit 1: المجرد (Root / Bare Verb)",
+      "extra": "Unit 1: المجرد (Root / Bare Verb). FSTU Arabic (2024), Unit 6 Part 1 Exercise 2, p. 566, uses the imperative اِذْكُرُوا; Unit 6 Part 3 Exercises 4–5, pp. 580–581, use الذِّكْر in أَهْل الذِّكْر and the imperative فَاذْكُرِ اللهَ. The contextual gloss is course-provided because the exercises give no word translations.",
       "tags": [
         "sarf",
         "sarf-unit-1"
@@ -2474,7 +2053,7 @@ export default {
       "subtext": "Sarf Verb",
       "arabic": "تَعَلَّمَ يَتَعَلَّمُ تَعَلُّمًا",
       "translit": "Past / Present / Masdar",
-      "extra": "Unit 2: المزيد فيه (Augmented Verb)",
+      "extra": "Unit 2: المزيد فيه (Augmented Verb). Also used in FSTU Arabic (2024), Unit 3 Section 1 Part 1 Exercise 4, item 11, p. 140; the English gloss is course-provided.",
       "tags": [
         "sarf",
         "sarf-unit-2"

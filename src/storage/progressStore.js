@@ -927,6 +927,48 @@ function touchActivity(type, targetId, label, detail = '', routeId = null) {
         resetVocabularyCards(cardIds) {
             resetDeckIds(state.vocabulary, cardIds);
         },
+        resolveVocabularyCardAliases(aliases, validCardIds) {
+            if (!isPlainObject(aliases)) return 0;
+            const validIds = new Set(uniqueStringList(validCardIds));
+            const aliasMap = new Map(Object.entries(aliases).filter(([alias, canonical]) =>
+                isSafeObjectKey(alias)
+                && isSafeObjectKey(canonical)
+                && !validIds.has(alias)
+                && validIds.has(canonical)
+            ));
+            if (!aliasMap.size) return 0;
+
+            const resolveId = id => aliasMap.get(id) || id;
+            const before = JSON.stringify({
+                masteredIds: state.vocabulary.masteredIds,
+                reviewIds: state.vocabulary.reviewIds,
+                lastVocabularyCardId: state.preferences.lastVocabularyCardId,
+                history: state.history
+            });
+            const mastered = new Set(state.vocabulary.masteredIds.map(resolveId));
+            const review = new Set(state.vocabulary.reviewIds.map(resolveId));
+            review.forEach(id => { if (mastered.has(id)) review.delete(id); });
+            state.vocabulary.masteredIds = [...mastered];
+            state.vocabulary.reviewIds = [...review];
+            state.preferences.lastVocabularyCardId = resolveId(state.preferences.lastVocabularyCardId);
+            state.history = state.history.map(entry => entry.type === 'vocabulary-card'
+                ? { ...entry, targetId: resolveId(entry.targetId) }
+                : entry);
+
+            const after = JSON.stringify({
+                masteredIds: state.vocabulary.masteredIds,
+                reviewIds: state.vocabulary.reviewIds,
+                lastVocabularyCardId: state.preferences.lastVocabularyCardId,
+                history: state.history
+            });
+            if (before !== after) {
+                state.updatedAt = new Date().toISOString();
+                persist();
+                notify();
+                return aliasMap.size;
+            }
+            return 0;
+        },
         resolveLegacyVocabularyKeys(cards) {
             const pending = state.vocabulary.legacyPendingKeys;
             if (!pending.length || !Array.isArray(cards) || !cards.length) return 0;
@@ -972,6 +1014,48 @@ function touchActivity(type, targetId, label, detail = '', routeId = null) {
         },
         resetTerminologyCards(cardIds) {
             resetDeckIds(state.terminology, cardIds);
+        },
+        resolveTerminologyCardAliases(aliases, validCardIds) {
+            if (!isPlainObject(aliases)) return 0;
+            const validIds = new Set(uniqueStringList(validCardIds));
+            const aliasMap = new Map(Object.entries(aliases).filter(([alias, canonical]) =>
+                isSafeObjectKey(alias)
+                && isSafeObjectKey(canonical)
+                && !validIds.has(alias)
+                && validIds.has(canonical)
+            ));
+            if (!aliasMap.size) return 0;
+
+            const resolveId = id => aliasMap.get(id) || id;
+            const before = JSON.stringify({
+                masteredIds: state.terminology.masteredIds,
+                reviewIds: state.terminology.reviewIds,
+                lastTerminologyCardId: state.preferences.lastTerminologyCardId,
+                history: state.history
+            });
+            const mastered = new Set(state.terminology.masteredIds.map(resolveId));
+            const review = new Set(state.terminology.reviewIds.map(resolveId));
+            review.forEach(id => { if (mastered.has(id)) review.delete(id); });
+            state.terminology.masteredIds = [...mastered];
+            state.terminology.reviewIds = [...review];
+            state.preferences.lastTerminologyCardId = resolveId(state.preferences.lastTerminologyCardId);
+            state.history = state.history.map(entry => entry.type === 'terminology-card'
+                ? { ...entry, targetId: resolveId(entry.targetId) }
+                : entry);
+
+            const after = JSON.stringify({
+                masteredIds: state.terminology.masteredIds,
+                reviewIds: state.terminology.reviewIds,
+                lastTerminologyCardId: state.preferences.lastTerminologyCardId,
+                history: state.history
+            });
+            if (before !== after) {
+                state.updatedAt = new Date().toISOString();
+                persist();
+                notify();
+                return aliasMap.size;
+            }
+            return 0;
         },
 
         // Rules lessons, flashcards, quizzes

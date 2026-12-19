@@ -62,6 +62,8 @@ export function initTerminologySection({ contentRegistry, progressStore, analyti
                 byId('term-arabic').textContent = isComplete ? 'مُمْتَاز' : '';
                 setMixedScriptText(byId('term-definition'), isComplete ? 'Reset progress to review these terms again.' : '');
                 byId('term-example').textContent = '';
+                byId('term-source').textContent = '';
+                byId('term-source').hidden = true;
                 setMixedScriptText(byId('term-translit'), '');
                 return;
             }
@@ -71,6 +73,9 @@ export function initTerminologySection({ contentRegistry, progressStore, analyti
             byId('term-arabic').textContent = card.arabic;
             setMixedScriptText(byId('term-definition'), card.extra || '');
             byId('term-example').textContent = card.exampleArabic || '';
+            const sourceReference = card.sourceReference || card.sourceScopeReference || '';
+            byId('term-source').textContent = sourceReference ? `Source scope: ${sourceReference}` : '';
+            byId('term-source').hidden = !sourceReference;
             setMixedScriptText(byId('term-translit'), card.translit || '');
         }
     });

@@ -94,7 +94,7 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
             setMixedScriptText(byId('rule-card-answer-text'), card.answer || '');
             byId('rule-card-arabic').textContent = card.arabic || '';
             byId('rule-card-arabic').hidden = !card.arabic;
-            setMixedScriptText(byId('rule-card-context'), [card.translit, card.context, card.page ? `p. ${card.page}` : ''].filter(Boolean).join(' · '));
+            setMixedScriptText(byId('rule-card-context'), [card.translit, card.context, card.sourceReference || card.sourceScopeReference || (card.page ? `p. ${card.page}` : '')].filter(Boolean).join(' · '));
         }
     });
 
@@ -303,29 +303,31 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
         actions.querySelector('button').addEventListener('click', () => openRule(lesson.id, true));
         details.append(actions);
 
-        const nodes = (node.curriculumNodes || []).map(part => {
+        const renderPart = part => {
             const partSummary = el('summary', { className: 'curriculum-part-summary' },
                 el('span', { className: 'curriculum-part-title', text: part.title }),
                 el('span', { className: 'font-arabic curriculum-part-arabic', text: part.arabicTitle, attrs: { lang: 'ar', dir: 'rtl' } }),
                 el('span', { className: 'curriculum-progress', text: `${part.cardCount} cards · ${part.quizCount} questions` })
             );
             const partDetails = el('details', {
-                className: 'curriculum-part',
+                className: `curriculum-part${part.children?.length ? ' curriculum-part-group' : ''}`,
                 dataset: { curriculumPartId: part.id }
             }, partSummary);
             partDetails.append(el('p', { className: 'curriculum-part-description', text: part.summary || '' }));
             const button = el('button', {
                 className: 'curriculum-study-button',
-                text: `Study ${part.title}`,
+                text: `Study ${part.children?.length ? 'all ' : ''}${part.title}`,
                 attrs: { type: 'button' }
             });
             button.addEventListener('click', () => openRule(lesson.id, true, part.id));
             partDetails.append(el('div', { className: 'curriculum-actions' }, button));
+            if (part.children?.length) partDetails.append(...part.children.map(renderPart));
             partDetails.addEventListener('toggle', () => {
                 if (partDetails.open) updateCurriculumProgress(partDetails.querySelector('.curriculum-progress'), lesson.id, part.id);
             });
             return partDetails;
-        });
+        };
+        const nodes = (node.curriculumNodes || []).map(renderPart);
         details.append(...nodes);
         details.addEventListener('toggle', () => {
             if (details.open) updateCurriculumProgress(summary.querySelector('.curriculum-progress'), lesson.id);
@@ -337,11 +339,33 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
         if (!target) return;
         contentRegistry.loadRuleLesson(lessonId).then(lesson => {
             if (!lesson) return;
-            const cards = (lesson.flashcards || []).filter(card => !curriculumPartId || card.curriculumPartId === curriculumPartId);
+            const scopeIds = curriculumPartId ? getCurriculumScopeIds(lesson, curriculumPartId) : null;
+            const cards = (lesson.flashcards || []).filter(card => !scopeIds || scopeIds.includes(card.curriculumPartId));
             const mastered = new Set(progressStore.getRuleDeckState(lessonId).masteredIds);
             const count = cards.filter(card => mastered.has(card.id)).length;
             target.textContent = `${count}/${cards.length} mastered · ${cards.length} cards`;
         }).catch(() => {});
+    }
+
+    function getCurriculumScopeIds(lesson, curriculumPartId) {
+        const root = (lesson.curriculumParts || []).find(part => part.id === curriculumPartId);
+        if (!root) return [];
+        const result = [];
+        const seen = new Set();
+        const visit = part => {
+            if (!part || seen.has(part.id)) return;
+            seen.add(part.id);
+            // Parent studies include any material attached directly to the
+            // parent as well as material belonging to its descendants.
+            result.push(part.id);
+            const childIds = Array.isArray(part.childPartIds) ? part.childPartIds : [];
+            childIds.forEach(childId => {
+                const child = (lesson.curriculumParts || []).find(item => item.id === childId);
+                if (child) visit(child);
+            });
+        };
+        visit(root);
+        return result;
     }
 
     async function renderRulesMasterList(matchingLessons, query) {
@@ -384,7 +408,9 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
             renderRow: card => el('article', { className: 'rules-master-card' },
                 el('div', { className: 'rules-master-card-heading' },
                     el('span', { className: 'rules-master-card-tag', text: card.category || card.tag || 'Rule practice' }),
-                    card.page ? el('span', { className: 'rules-master-card-page', text: `p. ${card.page}` }) : null
+                    card.sourceReference || card.sourceScopeReference || card.page
+                        ? el('span', { className: 'rules-master-card-page', text: card.sourceReference || card.sourceScopeReference || `p. ${card.page}` })
+                        : null
                 ),
                 el('h4', { text: card.question || 'Flashcard' }),
                 card.arabic ? el('p', { className: 'font-arabic rules-master-arabic', text: card.arabic, attrs: { lang: 'ar', dir: 'rtl' } }) : null,
@@ -503,15 +529,29 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
                 el('dt', { className: 'font-arabic', text: part.word, attrs: { lang: 'ar', dir: 'rtl' } }),
                 el('dd', { text: `${part.role} · ${part.meaning}` })
             ));
+            const translation = el('p', { className: 'lesson-example-translation' });
+            const translationText = String(example.english || '');
+            const emphasizedText = String(example.englishEmphasis || '');
+            const emphasisIndex = emphasizedText ? translationText.indexOf(emphasizedText) : -1;
+            if (emphasisIndex >= 0) {
+                translation.append(
+                    document.createTextNode(translationText.slice(0, emphasisIndex)),
+                    el('u', { className: 'lesson-example-emphasis', text: emphasizedText }),
+                    document.createTextNode(translationText.slice(emphasisIndex + emphasizedText.length))
+                );
+            } else {
+                translation.textContent = translationText;
+            }
             const article = el('article', { className: 'lesson-example' },
                 el('p', {
                     className: 'lesson-example-arabic font-arabic',
                     text: example.arabic,
                     attrs: { lang: 'ar', dir: 'rtl' }
                 }),
-                el('p', { className: 'lesson-example-translation', text: example.english })
+                translation
             );
-            if (example.page) article.append(el('p', { className: 'lesson-example-source', text: `Textbook p. ${example.page}` }));
+            if (example.sourceReference || example.sourceScopeReference) article.append(el('p', { className: 'lesson-example-source', text: example.sourceReference || example.sourceScopeReference }));
+            else if (example.page) article.append(el('p', { className: 'lesson-example-source', text: `Textbook p. ${example.page}` }));
             article.append(el('dl', { className: 'lesson-breakdown' }, ...breakdownRows));
             fragment.append(article);
         });
@@ -556,6 +596,7 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
             closeRule(false);
             return;
         }
+        const scopedPartIds = part ? getCurriculumScopeIds(lesson, curriculumPartId) : null;
         activeRule = part ? {
             ...lesson,
             title: part.title,
@@ -564,12 +605,12 @@ export function initRulesSection({ contentRegistry, progressStore, analytics, is
             curriculumPartId,
             completionProgressId: `${lesson.id}::${curriculumPartId}`,
             quizProgressId: `${lesson.id}::${curriculumPartId}`,
-            agreementTable: lesson.agreementTable?.curriculumPartId === curriculumPartId ? lesson.agreementTable : null,
-            referenceTables: (lesson.referenceTables || []).filter(table => table.curriculumPartId === curriculumPartId),
-            examples: (lesson.examples || []).filter(example => example.curriculumPartId === curriculumPartId),
-            commonMistakes: (lesson.commonMistakes || []).filter(mistake => mistake.curriculumPartId === curriculumPartId),
-            flashcards: (lesson.flashcards || []).filter(card => card.curriculumPartId === curriculumPartId),
-            quiz: (lesson.quiz || []).filter(question => question.curriculumPartId === curriculumPartId)
+            agreementTable: scopedPartIds.includes(lesson.agreementTable?.curriculumPartId) ? lesson.agreementTable : null,
+            referenceTables: (lesson.referenceTables || []).filter(table => scopedPartIds.includes(table.curriculumPartId)),
+            examples: (lesson.examples || []).filter(example => scopedPartIds.includes(example.curriculumPartId)),
+            commonMistakes: (lesson.commonMistakes || []).filter(mistake => scopedPartIds.includes(mistake.curriculumPartId)),
+            flashcards: (lesson.flashcards || []).filter(card => scopedPartIds.includes(card.curriculumPartId)),
+            quiz: (lesson.quiz || []).filter(question => scopedPartIds.includes(question.curriculumPartId))
         } : lesson;
         if (lesson.subject === 'nahw') {
             analytics?.track('nahw_topic_opened', {

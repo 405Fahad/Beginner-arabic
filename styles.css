@@ -218,6 +218,7 @@ body.min-h-screen { display:flex; min-height:100vh; flex-direction:column; justi
 .flashcard-back #term-arabic, .flashcard-back #rule-card-arabic { margin:0; }
 .flashcard-back #term-definition, .flashcard-back #rule-card-context { max-width:500px; }
 .flashcard-back #term-example { margin:4px 0 0; color:var(--card-gold); font-size:24px; line-height:1.5; }
+.flashcard-back #term-source { max-width:500px; margin:5px auto 0; color:var(--muted); font-size:10px; line-height:1.35; overflow-wrap:anywhere; }
 .flashcard-back #term-translit { margin:0; color:#d9d6ff; font-size:13px; }
 .rule-card-answer-text { margin:0; text-align:center; }
 .flashcard-back .arabic-answer-fragment { color:var(--card-gold); font-family:Lateef,"Noto Naskh Arabic",serif; font-weight:700; line-height:1.35; unicode-bidi:isolate; }
@@ -258,6 +259,8 @@ details[open] > .rule-category-summary::after { content:"−"; }
 .curriculum-study-button { padding:8px 13px; border:1px solid #d8d4f8; border-radius:10px; color:var(--accent-dark); background:#f7f5ff; font-size:11px; font-weight:750; cursor:pointer; }
 .curriculum-study-button:hover { border-color:var(--accent); background:#f0edff; }
 .curriculum-part { position:relative; margin:0 14px 8px 28px; overflow:visible; border:0; border-left:1px solid #d9d6f1; border-radius:0; background:transparent; }
+.curriculum-part-group > .curriculum-part { margin-left:18px; }
+.curriculum-part-group > .curriculum-part-summary .curriculum-part-title { font-weight:850; }
 .curriculum-part::before { position:absolute; top:23px; left:-1px; width:13px; border-top:1px solid #d9d6f1; content:""; }
 .curriculum-part-summary { display:flex; min-height:45px; flex-wrap:wrap; align-items:center; gap:5px 10px; padding:10px 10px 10px 18px; color:var(--ink); cursor:pointer; list-style:none; }
 .curriculum-part-summary::-webkit-details-marker { display:none; }

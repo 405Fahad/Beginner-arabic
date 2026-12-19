@@ -1,11 +1,17 @@
 // Grammar lesson module: Non-rational plural agreement
+const sourceRuleBasis = "Rule basis: FSTU Arabic, First Edition, Third Print (2024), Unit 3 Section 1 Part 1, p. 141. This is a lesson explanation or independently composed practice, not a claim that the wording/example is quoted from the textbook.";
+const demonstrativeRuleBasis = `${sourceRuleBasis} Demonstrative agreement cross-reference: Unit 3 Section 1 Part 2, p. 148.`;
+
+const withRuleBasis = (item, reference = sourceRuleBasis) => ({ ...item, sourceReference: item.sourceReference || reference });
+
 export default {
   "id": "non-rational-plural-agreement",
   "subject": "nahw",
   "title": "Non-rational plural agreement",
-  "arabicTitle": "جَمْعُ غَيْرِ الْعَاقِلِ",
-  "summary": "How non-human plural nouns commonly take feminine singular agreement.",
-  "explanation": "In Arabic, a plural noun referring to non-human things commonly takes feminine singular agreement. This pattern can appear with demonstratives, predicates, and adjectives. The noun remains plural; the agreeing word takes a feminine singular form.",
+  "arabicTitle": "جَمْعُ غَيْرِ الْعُقَلَاءِ",
+  "summary": "The common feminine singular treatment of non-human plurals, including a source-noted plural adjective option.",
+  "explanation": "In FSTU Arabic (2024), non-human plurals may be treated as singular and feminine for خَبَر, نَعْت, and فِعْل agreement. The source also notes that a نَعْت may sometimes occur in the plural. The plural noun itself remains plural. Human broken plurals are a separate case: see Phrases Part 1 for their source-stated singular feminine or singular masculine options.",
+  "sourceReferences": ["FSTU Arabic, First Edition, Third Print (2024), Unit 3 Section 1 Part 1, pp. 141–142. The non-human rule and the human broken-plural rule remain distinct."],
   "agreementTable": {
     "headers": [
       "Non-human plural",
@@ -96,8 +102,29 @@ export default {
           "meaning": "small"
         }
       ]
+    },
+    {
+      "id": "non-rational-plural-agreement-ex-fstu-141-rivers",
+      "arabic": "الْأَنْهَارُ كَبِيرَةٌ",
+      "english": "The rivers are big.",
+      "breakdown": [
+        { "word": "الْأَنْهَارُ", "role": "مُبْتَدَأٌ", "meaning": "Non-human plural subject; مَرْفُوعٌ" },
+        { "word": "كَبِيرَةٌ", "role": "خَبَرٌ", "meaning": "Feminine singular predicate; مَرْفُوعٌ" }
+      ],
+      "sourceReference": "FSTU Arabic, First Edition, Third Print (2024), Unit 3 Section 1 Part 1, p. 141. Printed teaching example and translation."
+    },
+    {
+      "id": "non-rational-plural-agreement-ex-fstu-141-days",
+      "arabic": "جَاءَتْ أَيَّامٌ مُبَارَكَةٌ",
+      "english": "Blessed days have come.",
+      "breakdown": [
+        { "word": "جَاءَتْ", "role": "فِعْلٌ مَاضٍ", "meaning": "Feminine singular verb before a non-human plural فَاعِلٌ" },
+        { "word": "أَيَّامٌ", "role": "فَاعِلٌ مُؤَخَّرٌ", "meaning": "Non-human plural subject; مَرْفُوعٌ" },
+        { "word": "مُبَارَكَةٌ", "role": "نَعْتٌ", "meaning": "Feminine singular adjective; مَرْفُوعٌ" }
+      ],
+      "sourceReference": "FSTU Arabic, First Edition, Third Print (2024), Unit 3 Section 1 Part 1, p. 141. Printed teaching example and translation."
     }
-  ],
+  ].map(example => withRuleBasis(example)),
   "commonMistakes": [
     {
       "id": "non-rational-plural-agreement-mistake-1",
@@ -111,26 +138,26 @@ export default {
       "correct": "هَذِهِ كُتُبٌ جَدِيدَةٌ",
       "explanation": "The lesson’s common agreement pattern uses the feminine singular demonstrative هَذِهِ with a non-human plural."
     }
-  ],
+  ].map(mistake => withRuleBasis(mistake)),
   "terminologyCards": [
     {
       "id": "term-rules-non-rational-plural",
       "category": "Non-rational plural agreement",
-      "categoryArabic": "جَمْعُ غَيْرِ الْعَاقِلِ",
+      "categoryArabic": "جَمْعُ غَيْرِ الْعُقَلَاءِ",
       "english": "Non-rational plural",
       "subtext": "Nahw Term",
-      "arabic": "جَمْعُ غَيْرِ الْعَاقِلِ",
+      "arabic": "جَمْعُ غَيْرِ الْعُقَلَاءِ",
       "extra": "A plural noun referring to non-human things; this lesson describes its common feminine singular agreement pattern.",
       "exampleArabic": "هَذِهِ الْكُتُبُ الْجَدِيدَةُ",
       "tags": ["grammar-terms", "rules"],
       "difficulty": "beginner"
     }
-  ],
+  ].map(term => withRuleBasis(term)),
   "flashcards": [
     {
       "id": "non-rational-plural-agreement-fc-what-is",
       "question": "What is جمع غير العاقل?",
-      "arabic": "جَمْعُ غَيْرِ الْعَاقِلِ",
+      "arabic": "جَمْعُ غَيْرِ الْعُقَلَاءِ",
       "translit": "Jam'u Ghayr al-'Aaqil",
       "context": "Non-human plurals: plural nouns referring to things, objects or non-rational beings rather than humans. Examples: كُتُبٌ (books), سَيَّارَاتٌ (cars), جِبَالٌ (mountains).",
       "tag": "Grammar Rule"
@@ -148,7 +175,7 @@ export default {
       "question": "How does جمع غير العاقل affect adjective agreement?",
       "arabic": "نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ",
       "translit": "Na't Mufrad Mu'annath",
-      "context": "Its adjective commonly takes feminine singular agreement. Example: كُتُبٌ جَدِيدَةٌ — New books.",
+      "context": "Its adjective commonly takes feminine singular agreement. The source also notes that a نَعْت may sometimes occur in the plural: آيَاتٌ بَيِّنَةٌ / آيَاتٌ بَيِّنَاتٌ. See FSTU Arabic 2024, Unit 3 Section 1 Part 1, p. 141. Example: كُتُبٌ جَدِيدَةٌ — New books.",
       "tag": "Grammar Rule"
     },
     {
@@ -258,7 +285,7 @@ export default {
     {
       "id": "non-rational-plural-agreement-fc-does-the-plural-pattern-change-the-agree",
       "question": "Does the plural pattern change the agreement rule for جمع غير العاقل?",
-      "arabic": "جَمْعُ غَيْرِ الْعَاقِلِ",
+      "arabic": "جَمْعُ غَيْرِ الْعُقَلَاءِ",
       "translit": "Jam'u Ghayr al-'Aaqil",
       "context": "No. Non-human plural agreement commonly follows feminine singular regardless of whether the plural is regular or broken.",
       "tag": "Grammar Rule"
@@ -287,7 +314,9 @@ export default {
       "context": "النَّوَافِذُ — windows. مُغْلَقَةٌ — closed, feminine singular. Non-human plural agreement.",
       "tag": "Translation"
     }
-  ],
+  ].map(card => withRuleBasis(card, /demonstrative|هَذِهِ|هَؤُلَاءِ/iu.test(`${card.question} ${card.arabic} ${card.context}`)
+    ? demonstrativeRuleBasis
+    : sourceRuleBasis)),
   "quiz": [
     {
       "id": "non-rational-plural-agreement-q-choose-the-common-feminine-singular-demo",
@@ -333,7 +362,9 @@ export default {
       "answer": 0,
       "feedback": "Use كَبِيرَةٌ, the feminine singular form."
     }
-  ],
+  ].map(question => withRuleBasis(question, /demonstrative|هَذِهِ|هَؤُلَاءِ/iu.test(`${question.prompt} ${question.feedback}`)
+    ? demonstrativeRuleBasis
+    : sourceRuleBasis)),
   "difficulty": "beginner",
   "tags": [
     "nahw",

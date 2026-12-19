@@ -1,4 +1,4 @@
-import { slugifyId, stripArabicDiacritics } from '../utils/text.js';
+import { slugifyId } from '../utils/text.js';
 
 function ensureUniqueIds(items, prefix, fallbackFields) {
     const used = new Set();
@@ -19,33 +19,53 @@ function ensureUniqueIds(items, prefix, fallbackFields) {
 }
 
 function mergeTerminologyCards(baseCards, ruleCards) {
-    const cards = baseCards.map(card => ({ ...card }));
-    const cardsByArabic = new Map();
-    cards.forEach(card => {
-        const key = normalizeArabicTerm(card.arabic);
-        if (key && !cardsByArabic.has(key)) cardsByArabic.set(key, card);
-    });
-    const additions = [];
-    ruleCards.forEach(card => {
-        const key = normalizeArabicTerm(card.arabic);
-        const existing = key ? cardsByArabic.get(key) : null;
-        if (existing) {
-            // Let a rule's textbook section organize an existing terminology card.
-            if (card.category) existing.category = card.category;
-            if (card.categoryArabic) existing.categoryArabic = card.categoryArabic;
-            return;
-        }
-        additions.push(card);
-        if (key) cardsByArabic.set(key, card);
-    });
-    return ensureUniqueIds([...cards, ...additions], 'term', ['category', 'english']);
+    // A shared Arabic label does not make two terminology records equivalent:
+    // lessons can give it a different grammatical role, definition, example,
+    // or source context. Keep each stable-ID record so loading the catalog
+    // cannot silently discard source-backed lesson detail.
+    return ensureUniqueIds([
+        ...(baseCards || []).map(card => ({ ...card })),
+        ...(ruleCards || []).map(card => ({ ...card }))
+    ], 'term', ['category', 'english']);
 }
 
-function normalizeArabicTerm(value) {
-    return stripArabicDiacritics(value)
-        .replace(/[أإآٱ]/g, 'ا')
-        .replace(/\s+/g, ' ')
-        .trim();
+function extractSourceScope(value) {
+    const text = String(value || '');
+    const match = text.match(/FSTU Arabic(?:\s*\([^)]*\))?[^.]*?\bpp?\.?\s*\d+[\d\s,–—-]*(?:\([^)]*\))?\.?/i);
+    return match?.[0]?.trim() || '';
+}
+
+function createCurriculumSourceScopes(parts, lessonReferences = []) {
+    const scopes = new Map();
+    const byId = new Map((parts || []).map(part => [part.id, part]));
+    const fallback = (lessonReferences || []).map(extractSourceScope).find(Boolean)
+        || (lessonReferences || []).find(value => String(value || '').trim())
+        || '';
+    const visit = (part, inherited = fallback, path = new Set()) => {
+        if (!part || path.has(part.id)) return;
+        const nextPath = new Set(path).add(part.id);
+        const own = extractSourceScope(part.sourceReference)
+            || extractSourceScope(part.explanation)
+            || extractSourceScope(part.summary);
+        const scope = own || inherited;
+        scopes.set(part.id, scope);
+        (part.childPartIds || []).forEach(childId => visit(byId.get(childId), scope, nextPath));
+    };
+    (parts || []).filter(part => !(parts || []).some(candidate => (candidate.childPartIds || []).includes(part.id)))
+        .forEach(part => visit(part));
+    (parts || []).forEach(part => { if (!scopes.has(part.id)) visit(part); });
+    return { scopes, fallback };
+}
+
+function addSourceScopes(items, scopes, fallback) {
+    return (items || []).map(item => {
+        if (item.sourceScopeReference) return item;
+        const directCurrentEditionReference = /FSTU Arabic/i.test(item.sourceReference || '');
+        const sourceScopeReference = directCurrentEditionReference
+            ? item.sourceReference
+            : scopes.get(item.curriculumPartId) || fallback;
+        return sourceScopeReference ? { ...item, sourceScopeReference } : item;
+    });
 }
 
 export function createContentRegistry(progressStore) {
@@ -74,21 +94,26 @@ export function createContentRegistry(progressStore) {
 
         loadVocabulary() {
             return loadCached('vocabulary', async () => {
-                const mod = await import('../../data/vocabulary.js');
+                const [mod, sourceMod] = await Promise.all([
+                    import('../../data/vocabulary.js'),
+                    import('../../data/fstu-arabic-vocabulary.js')
+                ]);
                 const raw = mod.default;
-                const cards = ensureUniqueIds(raw.cards || [], 'vocab', ['category', 'english']);
-                const categories = [...new Set(cards.map(card => card.category))];
+                const source = sourceMod.default;
+                const cards = ensureUniqueIds([...(raw.cards || []), ...(source.cards || [])], 'vocab', ['category', 'english']);
+                const categories = [...new Set(cards.flatMap(card => card.categories || [card.category]))];
                 const counts = new Map(
                     categories.map(category => [
                         category,
-                        cards.filter(card => card.category === category).length
+                        cards.filter(card => (card.categories || [card.category]).includes(category)).length
                     ])
                 );
                 if (progressStore) {
+                    progressStore.resolveVocabularyCardAliases(raw.cardIdAliases, cards.map(card => card.id));
                     progressStore.resolveLegacyVocabularyKeys(cards);
                 }
                 return {
-                    categoryNames: raw.categoryNames || {},
+                    categoryNames: { ...(raw.categoryNames || {}), ...(source.categoryNames || {}) },
                     cards,
                     categories,
                     counts
@@ -106,6 +131,9 @@ export function createContentRegistry(progressStore) {
                     return lesson?.terminologyCards || [];
                 }))).flat();
                 const cards = mergeTerminologyCards(raw.cards || [], ruleTerminology);
+                if (progressStore) {
+                    progressStore.resolveTerminologyCardAliases(raw.cardIdAliases, cards.map(card => card.id));
+                }
                 const categoryNames = { ...(raw.categoryNames || {}) };
                 ruleTerminology.forEach(card => {
                     if (card.category && !categoryNames[card.category]) {
@@ -143,10 +171,19 @@ export function createContentRegistry(progressStore) {
                 );
                 const mod = await import(resolvedUrl.href);
                 const lesson = mod.default;
+                const { scopes, fallback } = createCurriculumSourceScopes(
+                    lesson.curriculumParts || [], lesson.sourceReferences || []
+                );
                 return {
                     ...lesson,
-                    flashcards: ensureUniqueIds(lesson.flashcards || [], `${lesson.id}-fc`, ['question']),
-                    quiz: ensureUniqueIds(lesson.quiz || [], `${lesson.id}-q`, ['prompt'])
+                    flashcards: addSourceScopes(
+                        ensureUniqueIds(lesson.flashcards || [], `${lesson.id}-fc`, ['question']), scopes, fallback
+                    ),
+                    quiz: addSourceScopes(
+                        ensureUniqueIds(lesson.quiz || [], `${lesson.id}-q`, ['prompt']), scopes, fallback
+                    ),
+                    examples: addSourceScopes(lesson.examples || [], scopes, fallback),
+                    terminologyCards: addSourceScopes(lesson.terminologyCards || [], scopes, fallback)
                 };
             });
         },

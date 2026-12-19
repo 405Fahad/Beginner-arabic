@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Tarkīb Workbook · Arabic Study Center</title>
+  <link rel="stylesheet" href="./prototype.css">
+  <script type="module" src="./prototype.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#prototype-main">Skip to workbook prototype</a>
+  <div class="prototype-shell">
+    <header class="app-topbar">
+      <a class="brand" href="../index.html#home" aria-label="Arabic Study Center">
+        <svg class="brand-mark" aria-hidden="true" viewBox="0 0 40 40" fill="none">
+          <path d="M20 10.5c-4.7-3.2-9.1-3.7-14-2.2v20.5c5-1.6 9.5-.8 14 2.4 4.5-3.2 9-4 14-2.4V8.3c-4.9-1.5-9.3-1-14 2.2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+          <path d="M20 11v20M9.5 13.5c3.3-.5 6 .2 8.2 1.7M30.5 13.5c-3.3-.5-6 .2-8.2 1.7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+        <span><strong>Arabic Study Center</strong><small>TARKĪB WORKBOOK</small></span>
+      </a>
+      <div class="topbar-context">
+        <span class="context-overline">STUDY WORKSPACE</span>
+        <strong>Interactive Tarkīb</strong>
+      </div>
+      <div class="topbar-actions">
+        <span class="prototype-badge">MODEL PARSES IN REVIEW</span>
+        <button id="theme-toggle" class="quiet-button" type="button" aria-label="Switch appearance">Light appearance</button>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="workbook-sidebar" aria-label="Workbook navigation">
+        <div class="sidebar-intro">
+          <p class="eyebrow">TARKĪB WORKBOOK</p>
+          <h1>First Steps to<br><em>Understanding</em></h1>
+          <p class="sidebar-subtitle">Nahw · 2026 edition</p>
+        </div>
+
+        <div class="workbook-progress">
+          <div class="progress-copy"><span>Items practiced</span><strong id="practice-progress-label">0 / 157</strong></div>
+          <div class="progress-track" role="progressbar" aria-label="Workbook items explicitly marked practiced" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0"><span></span></div>
+          <small>Opening a page never marks it practiced.</small>
+        </div>
+
+        <section class="sample-navigation" aria-label="Complete workbook index">
+          <p class="nav-heading">COMPLETE WORKBOOK</p>
+          <label class="workbook-search-label" for="workbook-search">Find a question or section</label>
+          <input id="workbook-search" class="workbook-search" type="search" placeholder="Question number or section" autocomplete="off">
+          <div id="workbook-item-navigation" class="workbook-item-navigation"></div>
+        </section>
+
+        <div class="source-note">
+          <span class="source-note-mark" aria-hidden="true">✦</span>
+          <p>All 121 questions, the unnumbered opening exercise, and all 35 Appendix selections are available. Each item includes selectable Arabic tokens and textbook terminology for building a Tarkīb. Proposed model analyses and translations are clearly marked for instructor review.</p>
+        </div>
+      </aside>
+
+      <main id="prototype-main" class="study-main">
+        <div class="breadcrumb"><span>Workbook</span><span aria-hidden="true">/</span><span id="breadcrumb-location">Unit 4 · Section 1 · Part 3: حَالٌ</span><span aria-hidden="true">/</span><strong id="breadcrumb-question">Question 57</strong></div>
+
+        <section class="question-heading" aria-labelledby="question-title">
+          <div>
+            <p id="question-location" class="eyebrow">UNIT 4 · SECTION 1 · PART 3: حَالٌ</p>
+            <h2 id="question-title">A حال expressed by a word and a clause</h2>
+            <p class="question-meta"><span id="question-complexity" class="complexity-pill">INTERMEDIATE</span><span id="source-page">Printed page 24</span><span id="source-state">Source wording checked visually</span></p>
+          </div>
+          <div class="question-actions">
+            <button id="bookmark-button" class="icon-control" type="button" aria-pressed="false"><span aria-hidden="true">☆</span><span>Bookmark</span></button>
+            <button id="complete-item" class="icon-control" type="button" aria-pressed="false"><span aria-hidden="true">○</span><span>Mark practiced</span></button>
+            <button id="focus-button" class="icon-control" type="button" aria-pressed="false"><span aria-hidden="true">⛶</span><span>Focus</span></button>
+          </div>
+        </section>
+
+        <section class="mode-switcher" aria-label="Study mode">
+          <div class="mode-copy"><span class="mode-label">STUDY MODE</span><small>Choose how much of the analysis to see.</small></div>
+          <div class="mode-buttons" role="tablist">
+            <button type="button" role="tab" aria-selected="true" data-mode="full">Full analysis</button>
+            <button type="button" role="tab" aria-selected="false" data-mode="guided">Guided</button>
+            <button type="button" role="tab" aria-selected="false" data-mode="practice">Practice</button>
+          </div>
+        </section>
+
+        <section class="source-panel" aria-labelledby="source-heading">
+          <div class="source-panel-top">
+            <div><p class="eyebrow">SOURCE QUESTION <span id="question-number-label">57</span></p><h3 id="source-heading">Read the sentence in its printed form</h3></div>
+            <div class="source-tools">
+              <button id="text-variant" type="button" class="text-tool" aria-pressed="false">Show learning vowelization</button>
+              <button id="font-smaller" type="button" class="round-tool" aria-label="Decrease Arabic font size">A−</button>
+              <button id="font-larger" type="button" class="round-tool" aria-label="Increase Arabic font size">A+</button>
+            </div>
+          </div>
+          <p id="question-source" class="source-arabic font-arabic" lang="ar" dir="rtl"></p>
+          <div id="source-page-preview" class="source-page-preview" hidden>
+            <div class="source-page-preview-heading">
+              <span>Original workbook page</span>
+              <a id="source-open-link" href="../assets/FSTU-Nahw-Tarkib-Workbook-2026.pdf" target="_blank" rel="noopener">Open PDF in a new tab ↗</a>
+            </div>
+            <iframe id="source-pdf-frame" title="Original FSTU Nahw Tarkīb Workbook page" loading="lazy"></iframe>
+          </div>
+          <div id="learning-state" class="learning-state" hidden></div>
+          <div class="source-panel-bottom">
+            <span id="source-print-note">Original wording · printed marks preserved</span>
+            <div class="source-panel-actions">
+              <button id="source-page-toggle" type="button" class="text-tool" aria-expanded="false">Show original page</button>
+              <button id="translation-toggle" type="button" class="text-tool" aria-expanded="false">Reveal translation</button>
+            </div>
+          </div>
+          <div id="translation-panel" class="translation-panel" hidden>
+            <div class="translation-heading"><span>PROPOSED TRANSLATION</span><span class="review-tag">TEACHER REVIEW</span></div>
+            <p id="translation-text"></p>
+          </div>
+        </section>
+
+        <section class="analysis-section" aria-labelledby="analysis-title">
+          <div class="analysis-heading">
+            <div><p class="eyebrow">RECURSIVE TARKĪB</p><h3 id="analysis-title">Grammatical relationships</h3><p>Sentence, phrase, and word roles appear at their own level.</p></div>
+            <div class="diagram-controls">
+              <button id="zoom-out" class="round-tool" type="button" aria-label="Zoom out">−</button>
+              <span id="zoom-label" class="zoom-label">100%</span>
+              <button id="zoom-in" class="round-tool" type="button" aria-label="Zoom in">+</button>
+              <button id="reveal-analysis" class="gold-button" type="button">Reveal full diagram</button>
+            </div>
+          </div>
+          <div class="diagram-legend" aria-label="Diagram legend">
+            <span><i class="legend-dot sentence-dot"></i>Sentence or clause</span>
+            <span><i class="legend-dot phrase-dot"></i>Phrase group</span>
+            <span><i class="legend-dot word-dot"></i>Word role</span>
+            <span><i class="legend-mark">َ</i>Harakat in learning form</span>
+          </div>
+          <div id="diagram-viewport" class="diagram-viewport" tabindex="0" aria-label="Scrollable grammatical analysis diagram">
+            <div id="diagram-stage" class="diagram-stage">
+              <svg id="diagram-connectors" class="diagram-connectors" aria-hidden="true"></svg>
+              <div id="diagram-tree" class="diagram-tree"></div>
+            </div>
+          </div>
+          <div id="guided-controls" class="guided-controls" hidden>
+            <div><span class="step-indicator">GUIDED REVEAL</span><span id="guided-step-label">Sentence classification</span></div>
+            <button id="guided-next" class="gold-button" type="button">Reveal next level <span aria-hidden="true">→</span></button>
+          </div>
+          <details id="explanation-panel" class="explanation-panel">
+            <summary>Show grammatical notes and review flags</summary>
+            <ul id="question-notes"></ul>
+          </details>
+        </section>
+
+        <section id="analysis-pending" class="analysis-pending" aria-live="polite" hidden>
+          <p class="eyebrow">ANALYSIS IN REVIEW</p>
+          <h3 id="analysis-pending-title">This source item is indexed; its checked analysis is still being prepared.</h3>
+          <p id="analysis-pending-copy">The source page above is the workbook itself. No translation, added vowelization, or grammatical answer has been invented for this item.</p>
+        </section>
+
+        <section id="practice-panel" class="practice-panel" aria-labelledby="practice-title" hidden>
+          <div class="practice-heading"><div><p class="eyebrow">BUILD THE ANALYSIS</p><h3 id="practice-title">Group words, then assign their roles</h3><p>Choose adjacent words to form a phrase. Keep the original Arabic sequence intact.</p></div><span class="practice-count">Question 57 · Part 3: حَالٌ</span></div>
+          <div id="practice-word-bank" class="practice-word-bank" lang="ar" dir="rtl" aria-label="Select words from the sentence"></div>
+          <div class="practice-toolbar">
+            <span id="selection-count" aria-live="polite">No words selected</span>
+            <button id="group-words" type="button" class="secondary-button">Group selected words</button>
+            <button id="assign-role" type="button" class="secondary-button">Assign role</button>
+            <button id="check-practice" type="button" class="gold-button">Check</button>
+          </div>
+          <fieldset class="role-picker" aria-describedby="role-picker-hint">
+            <legend>Choose the grammatical slot</legend>
+            <p id="role-picker-hint">Select a role, then assign it to the active word group.</p>
+            <label class="role-search-label" for="role-search">Find a term</label>
+            <input id="role-search" class="role-search" type="search" autocomplete="off" placeholder="Search Arabic or English terminology">
+            <div id="role-filters" class="role-filters" role="group" aria-label="Filter grammatical slots">
+              <button type="button" class="role-filter is-active" data-role-filter="all" aria-pressed="true">All</button>
+              <button type="button" class="role-filter" data-role-filter="sentence" aria-pressed="false">Sentence &amp; phrase</button>
+              <button type="button" class="role-filter" data-role-filter="word" aria-pressed="false">Word roles</button>
+              <button type="button" class="role-filter" data-role-filter="form" aria-pressed="false">Word forms</button>
+              <button type="button" class="role-filter" data-role-filter="particle" aria-pressed="false">Particles &amp; morphemes</button>
+            </div>
+            <div id="practice-role-options" class="role-options" role="radiogroup" aria-label="Grammatical slots"></div>
+            <p id="role-empty" class="role-empty" hidden>No matching terminology in this question.</p>
+          </fieldset>
+          <p id="practice-message" class="practice-message" aria-live="polite">Select one word or a group of adjacent words to begin.</p>
+          <div id="practice-groups" class="practice-groups" role="list" aria-label="Your analysis groups"></div>
+          <div class="practice-footer">
+            <button id="practice-hint" type="button" class="text-tool">Give me a hint</button>
+            <button id="practice-reveal" type="button" class="text-tool">Reveal model analysis</button>
+          </div>
+        </section>
+
+        <footer class="study-footer">
+          <span>157 source items · original workbook pages linked · proposed model analyses require instructor review</span>
+          <div><button id="previous-question" type="button" class="nav-button">← Previous</button><button id="next-question" type="button" class="nav-button">Next →</button></div>
+        </footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

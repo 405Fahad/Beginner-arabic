@@ -178,20 +178,27 @@ export function initCommandPalette({ contentRegistry, router }) {
                         icon: 'fa-scroll'
                     }));
                     const lessonById = new Map(rulesResult.value.lessons.map(lesson => [lesson.id, lesson]));
+                    const visitCurriculumNodes = (nodes, lessonId, parent = '') => {
+                        (nodes || []).forEach(miniLesson => {
+                            const context = [parent, miniLesson.title].filter(Boolean).join(' · ');
+                            entries.push({
+                                title: miniLesson.title,
+                                arabic: miniLesson.arabicTitle,
+                                detail: `${context} · ${miniLesson.summary || 'Lesson and practice'}`,
+                                view: 'rules',
+                                subRoute: `${lessonId}~${miniLesson.id}`,
+                                icon: 'fa-scroll',
+                                searchType: 'curriculum-lesson',
+                                keywords: 'grammar rules lesson flashcards quiz'
+                            });
+                            visitCurriculumNodes(miniLesson.children, lessonId, context);
+                        });
+                    };
                     const visitTaxonomy = (nodes, parent = '') => {
                         (nodes || []).forEach(node => {
                             const context = [parent, node.title].filter(Boolean).join(' · ');
                             if (node.curriculumLessonId && Array.isArray(node.curriculumNodes)) {
-                                node.curriculumNodes.forEach(miniLesson => entries.push({
-                                    title: miniLesson.title,
-                                    arabic: miniLesson.arabicTitle,
-                                    detail: `${context} · ${miniLesson.summary || 'Lesson and practice'}`,
-                                    view: 'rules',
-                                    subRoute: `${node.curriculumLessonId}~${miniLesson.id}`,
-                                    icon: 'fa-scroll',
-                                    searchType: 'curriculum-lesson',
-                                    keywords: 'grammar rules lesson flashcards quiz'
-                                }));
+                                visitCurriculumNodes(node.curriculumNodes, node.curriculumLessonId, context);
                             }
                             (node.lessonIds || []).forEach(id => {
                                 const lesson = lessonById.get(id);
